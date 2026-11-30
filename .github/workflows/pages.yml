@@ -33,6 +33,10 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+          # Give every deployment attempt its own artifact to avoid stale duplicates.
+          name: shelfcheck-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: shelfcheck-pages-${{ github.run_id }}-${{ github.run_attempt }}
