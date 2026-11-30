@@ -1,8 +1,10 @@
 // Informational cross-platform ownership from GameEye; never feeds PS4 ownership,
 // collection progress, price advice, rejection or wishlist pruning.
 (()=>{
-  const labels={switch:'Switch',series:'Xbox Series X|S',one:'Xbox One'};
-  const keys=Object.keys(labels);
+  // Retain separate import snapshots so partial exports cannot erase either Xbox library.
+  // Present both generations as one deduplicated Xbox tag.
+  const labels={switch:'Switch',xbox:'Xbox'};
+  const keys=['switch','series','one'];
   function platformKey(value){
     const p=norm(value).replace(/^microsoft /,'').replace(/^nintendo /,'');
     if(p==='switch')return 'switch';
@@ -52,10 +54,10 @@
       const ids=index.canonical.get(norm(title));
       if(ids?.size===1)found=index.byGame.get([...ids][0]);
     }
-    return keys.filter(p=>found?.has(p));
+    return [...(found?.has('switch')?['switch']:[]),...(found?.has('series')||found?.has('one')?['xbox']:[])];
   }
   const style=document.createElement('style');
-  style.textContent='.other-platform-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}.other-platform-tag{display:inline-block;padding:4px 7px;border-radius:7px;border:1px solid #3c4655;font-size:.68rem;font-weight:800;line-height:1.35;color:#becbdc;background:#253040}.other-platform-tag.switch{color:#ffc3c9;background:#3b222b;border-color:#68404a}.other-platform-tag.series,.other-platform-tag.one{color:#b6e8b7;background:#1c362c;border-color:#365d49}#detail>.other-platform-tags{margin:10px 0}';
+  style.textContent='.other-platform-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}.other-platform-tag{display:inline-block;padding:4px 7px;border-radius:7px;border:1px solid #3c4655;font-size:.68rem;font-weight:800;line-height:1.35;color:#becbdc;background:#253040}.other-platform-tag.switch{color:#ffc3c9;background:#3b222b;border-color:#68404a}.other-platform-tag.xbox{color:#b6e8b7;background:#1c362c;border-color:#365d49}#detail>.other-platform-tags{margin:10px 0}';
   document.head.appendChild(style);
   function paintTags(host,platforms,anchor){
     if(!host)return;
@@ -93,5 +95,5 @@
   const oldProductDetail=detailProduct;detailProduct=function(){const r=oldProductDetail.apply(this,arguments);paintDetail();return r};
   const host=document.querySelector('#detail');
   if(host&&typeof MutationObserver==='function')new MutationObserver(paintDetail).observe(host,{childList:true});
-  window.SHELFCHECK_OTHER_PLATFORMS={version:1,capture,platformKey,makeIndex,labelsFor,paintCards,paintDetail};
+  window.SHELFCHECK_OTHER_PLATFORMS={version:2,capture,platformKey,makeIndex,labelsFor,paintCards,paintDetail};
 })();
