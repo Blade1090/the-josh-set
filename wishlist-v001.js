@@ -11,6 +11,20 @@
 // entry after ownership is independently decided elsewhere -- it never influences that
 // decision.
 (()=>{
+  // Physical compilation targets use a separate list of canonical product keys.
+  // They are shopping targets, never extra game identities or owned records.
+  function productWishlistKeys(){return new Set(Array.isArray(stateCache?.wishlistProducts)?stateCache.wishlistProducts:[])}
+  function wishlistProduct(key){return typeof findProduct==='function'?findProduct(key):null}
+  function productOwned(p){return !!p&&(productSet.has(p.key)||[...productSet].some(k=>wishlistProduct(k)?.key===p.key))}
+  function isProductWishlisted(key){const p=wishlistProduct(key);return !!p&&productWishlistKeys().has(p.key)}
+  function toggleProductWishlist(key){
+    const p=wishlistProduct(key);if(!p||productOwned(p))return;
+    const keys=productWishlistKeys();if(keys.has(p.key))keys.delete(p.key);else keys.add(p.key);
+    saveState({...stateCache,wishlistProducts:[...keys]});
+  }
+  function wishlistedProducts(){
+    return [...productWishlistKeys()].map(wishlistProduct).filter(p=>p&&!productOwned(p)&&productCoverage(p).covered.length>1);
+  }
   function wishlistIds(){return new Set(Array.isArray(stateCache?.wishlist)?stateCache.wishlist:[])}
   function isWishlisted(id){return wishlistIds().has(id)}
   function setWishlist(ids){saveState({...stateCache,wishlist:[...ids]})}
@@ -39,9 +53,11 @@
     if(!pruning){
       const list=Array.isArray(stateCache.wishlist)?stateCache.wishlist:[];
       const kept=list.filter(id=>{const x=byId.get(id);return !x||effectiveStatus(x)!=='OWNED'});
-      if(kept.length!==list.length){
+      const productList=Array.isArray(stateCache.wishlistProducts)?stateCache.wishlistProducts:[];
+      const keptProducts=productList.filter(key=>!productOwned(wishlistProduct(key)));
+      if(kept.length!==list.length||keptProducts.length!==productList.length){
         pruning=true;
-        try{saveState({...stateCache,wishlist:kept})}
+        try{saveState({...stateCache,wishlist:kept,wishlistProducts:keptProducts})}
         finally{pruning=false}
       }
     }
@@ -101,6 +117,31 @@
     }).observe(detailHost,{childList:true});
   }
 
+  // Resolve through the merged product index, not the older raw productMap.
+  // Some canonical titles (e.g. INSIDE / LIMBO) do not exist as raw map keys.
+  detailProduct=function(key){
+    const p=wishlistProduct(key);if(!p)return;
+    detailWishlistId=null;
+    const c=productCoverage(p),owned=productOwned(p),host=document.querySelector('#detail');
+    if(!host)return;
+    host.innerHTML=`<h2>${esc(p.title)}</h2><span class="badge ${owned?'OWNED':'NEEDED'}">${owned?'OWNED · COLLECTION':'NEEDED · COLLECTION'}</span><p>${owned?'This physical collection is on your shelf.':'This physical collection is a separate purchase target, not an extra game identity.'}</p><h3>Includes ${c.covered.length} game identities</h3><ul class="products">${c.covered.map(g=>`<li><button type="button" data-component-id="${g.id}">${esc(g.title)}</button> · <span class="badge ${status(g)}">${status(g)}</span></li>`).join('')}</ul>`;
+    const url=window.SHELFCHECK_COVER_ART?.productCover(p);
+    if(url){
+      const shell=document.createElement('div');shell.className='detail-cover-shell has-cover';
+      const img=document.createElement('img');img.className='detail-cover';img.src=url;img.alt=p.title+' cover';
+      img.onerror=()=>{shell.className='detail-cover-shell';shell.textContent='COVER NEEDED'};
+      shell.appendChild(img);shell.onclick=()=>window.SHELFCHECK_COVER_ART?.openLightbox(url,p.title);
+      host.querySelector('h2').after(shell);
+    }
+    if(!owned){
+      const w=document.createElement('button');w.type='button';w.className='wishlist-toggle';
+      const paint=()=>{const on=isProductWishlisted(p.key);w.textContent=on?'⭐ WISHLISTED':'☆ ADD TO WISHLIST';w.classList.toggle('active',on);w.setAttribute('aria-pressed',String(on))};
+      w.onclick=()=>{toggleProductWishlist(p.key);paint();render()};
+      host.querySelector('.badge').after(w);paint();
+    }
+    host.querySelectorAll('[data-component-id]').forEach(btn=>btn.onclick=()=>detail(Number(btn.dataset.componentId)));
+    if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
+  };
   // Normal browsing: a compact supplemental "⭐ WISHLIST" badge alongside the existing status
   // badge on every rendered card. Same post-process-the-rendered-DOM approach price-fix.js's
   // decoratePriceCards() already uses, rather than editing model-fix.js's render() card
@@ -111,7 +152,8 @@
       const title=card.querySelector('.top b')?.textContent;
       if(!title)continue;
       const x=items.find(g=>norm(g.title)===norm(title));
-      if(!x||!isWishlisted(x.id))continue;
+      const productCard=/COLLECTION|BEST WAY TO BUY/.test(card.querySelector('.badge')?.textContent||'');
+      if(productCard?!isProductWishlisted(title):(!x||!isWishlisted(x.id)))continue;
       const top=card.querySelector('.top');
       if(top&&!top.querySelector('.wishlist-badge')){
         const b=document.createElement('span');
@@ -179,13 +221,13 @@
   // shown, and removing the currently-displayed game from the Wishlist (or it becoming OWNED,
   // handled by the auto-removal above) simply makes it disappear from this live pool on the very
   // next draw -- no separate bookkeeping needed.
-  function wishlistRandomPool(){const q=norm($('#q').value);return wishlistedItems().filter(x=>!q||x.search.includes(q))}
+  function wishlistRandomPool(){const q=norm($('#q').value);return [...wishlistedItems(),...wishlistedProducts().map(p=>({id:'product:'+p.key,search:norm(p.title)+' '+productCoverage(p).covered.map(x=>x.search).join(' ')}))].filter(x=>!q||x.search.includes(q))}
   function resetDialogScroll(){if(dlg)dlg.scrollTop=0}
   function randomWishlistGame(){
     const pool=wishlistRandomPool();
     if(!pool.length){$('#syncmsg').textContent='Your wishlist is empty.';return}
     lastWishlistRandomId=drawWishlistRandomId(pool);
-    detail(lastWishlistRandomId);
+    if(typeof lastWishlistRandomId==='string'&&lastWishlistRandomId.startsWith('product:'))detailProduct(lastWishlistRandomId.slice(8));else detail(lastWishlistRandomId);
     resetDialogScroll();
     randomWishlistDetailButton();
     if(!dossiersReady||!hltbReady)setTimeout(randomWishlistDetailButton,520);
@@ -209,7 +251,7 @@
       if(verdict)verdict.after(b);
       else{const dossier=host.querySelector('.dossier');if(dossier)dossier.before(b);else host.appendChild(b)}
     }
-    if(lastWishlistRandomId!=null)renderRandomWishlistToggle(lastWishlistRandomId,host,b);
+    if(typeof lastWishlistRandomId==='number')renderRandomWishlistToggle(lastWishlistRandomId,host,b);
   }
   // Entry point, shown only in the Wishlist view itself -- same "info blurb + button" .hunt-
   // tools/.hunt-random box fun-features-v103.js's ownedTools() already uses for its own Random
@@ -235,7 +277,22 @@
       items=wishlisted;filter='ALL';
       try{_renderForWishlist()}
       finally{items=originalItems;filter=originalFilter}
-      if(!wishlisted.length&&!norm($('#q').value)){
+      const results=$('#results'),q=norm($('#q').value);
+      // Search may synthesize collection suggestions while rendering ordinary identities.
+      // In the Wishlist show only explicitly saved physical products.
+      const products=wishlistedProducts().filter(p=>!q||norm(p.title).includes(q)||productCoverage(p).covered.some(x=>x.search.includes(q)));
+      if(results.querySelectorAll)for(const card of results.querySelectorAll('article.card'))if(!card.hasAttribute('onclick')||card.hasAttribute('data-product-key'))card.remove();
+      if(products.length){
+        if(!wishlisted.length||!results.querySelector('article.card'))results.innerHTML='';
+        for(const p of products.slice().reverse()){
+          const c=productCoverage(p),card=document.createElement('article');card.className='card';
+          card.innerHTML=`<div class="top"><b>${esc(p.title)}</b><span class="badge NEEDED">NEEDED · COLLECTION</span></div><div class="sub">Adds ${c.missing.length} missing · ${c.covered.length} total in box</div>`;
+          card.setAttribute('data-product-key',p.key);card.setAttribute('onclick','detailProduct(this.dataset.productKey)');results.prepend(card);
+        }
+        window.SHELFCHECK_COVER_ART?.paint();
+      }
+      decorateWishlistBadges();
+      if(!wishlisted.length&&!wishlistedProducts().length&&!q){
         $('#results').innerHTML='<div class="muted" style="text-align:center;padding:22px 14px"><p style="font-weight:700;margin:0 0 8px">⭐ Your wishlist is empty</p><p style="margin:0">Save games you want to hunt for by tapping ☆ ADD TO WISHLIST from any needed game’s details.</p></div>';
       }
       wishlistTools();
@@ -245,5 +302,5 @@
     decorateWishlistBadges();
   };
 
-  window.SHELFCHECK_WISHLIST={version:3,isWishlisted,addWishlist,removeWishlist,toggleWishlist,wishlistedItems,decorateWishlistBadges,renderRandomWishlistToggle,randomWishlistGame,wishlistRandomPool,get lastWishlistRandomId(){return lastWishlistRandomId}};
+  window.SHELFCHECK_WISHLIST={version:4,isProductWishlisted,toggleProductWishlist,wishlistedProducts,isWishlisted,addWishlist,removeWishlist,toggleWishlist,wishlistedItems,decorateWishlistBadges,renderRandomWishlistToggle,randomWishlistGame,wishlistRandomPool,get lastWishlistRandomId(){return lastWishlistRandomId}};
 })();

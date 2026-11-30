@@ -155,6 +155,8 @@
     "2779": "https://image.api.playstation.com/vulcan/ap/rnd/202301/2406/dMDxb6opGxJGyirnlBZUtVNk.png", // Zero: Tsukihami No Kamen -> this census identity is JP-only (physical disc PLJM-17164); used the official Japanese PS Store cover for the 2023 "零 ～月蝕の仮面～" remaster that carries that physical release, verified.
   };
   const PRODUCT_COVER_OVERRIDES = {
+    // Verified US PS4 front cover, both games (505 Games retail double pack).
+    "inside limbo double pack": "https://i5.walmartimages.com/asr/6e3aa9d5-bab0-485e-a79a-02950fcefcaf.7b4bf61a7d6ccf5869f84bce5d00166d.jpeg",
     // Same fix, at the product level (used when browsing "COLLECTION"/"BEST WAY TO BUY" cards).
     "tomb raider i iii remastered": "https://image.api.playstation.com/vulcan/ap/rnd/202402/0221/b10e4dff0c3c4ba38ef9a331671b156c70bdfadc32a8f5cf.png",
     "tomb raider iv vi remastered": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1221/85006e3582d8b415bf4b7b2aa884c8ddf2f1a7d5d7d2083e.jpg",
