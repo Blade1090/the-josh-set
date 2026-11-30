@@ -14,29 +14,61 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  deploy:
-    # A cover-manifest run on a feature branch must never publish that branch's SHA to Pages.
+  build:
+    # Never publish the manifest from a feature branch.
     if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    outputs:
+      artifact_name: ${{ steps.artifact.outputs.name }}
     steps:
       - uses: actions/checkout@v4
         with:
-          # After a cover-manifest run, deploy main's tip: the bot's manifest commit is newer than the
-          # run's head_sha, and pushes made with GITHUB_TOKEN do not trigger this workflow themselves.
+          # A manifest workflow can create a newer commit without triggering push workflows.
           ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Choose unique artifact name
+        id: artifact
+        run: echo "name=shelfcheck-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
-          # Give every deployment attempt its own artifact to avoid stale duplicates.
-          name: shelfcheck-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          name: ${{ steps.artifact.outputs.name }}
+
+  deploy:
+    # GitHub deploy-pages can fail to see artifacts uploaded moments earlier in the
+    # same job (actions/deploy-pages#451). Separate jobs and retry deployment only.
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry1.outputs.page_url || steps.retry2.outputs.page_url }}
+    steps:
+      - name: Allow artifact metadata to settle
+        run: sleep 15
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
         with:
-          artifact_name: shelfcheck-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 20
+      - name: Retry deployment
+        id: retry1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
+      - name: Wait before final retry
+        if: steps.retry1.outcome == 'failure'
+        run: sleep 60
+      - name: Final deployment attempt
+        id: retry2
+        if: steps.retry1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
