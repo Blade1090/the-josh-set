@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-09T20:04:43.959Z",
+  "generatedAt": "2026-11-30T19:54:09.774Z",
   "summary": {
-    "generatedAt": "2026-11-09T20:04:43.959Z",
-    "included": 2661,
-    "good": 2385,
+    "generatedAt": "2026-11-30T19:54:09.774Z",
+    "included": 2660,
+    "good": 2384,
     "fallback": 8,
-    "review": 256,
-    "watch": 12,
-    "physicalVerify": 250,
-    "physicalLikely": 1495,
+    "review": 255,
+    "watch": 13,
+    "physicalVerify": 251,
+    "physicalLikely": 1493,
     "physicalConfirmed": 916,
     "manualConfirmedBad": 0,
     "manualFallback": 8,
@@ -17,21 +17,21 @@
     "reviewByReason": {
       "missing_cover": 15,
       "key_art_only": 223,
-      "missing_ps4_banner": 18
+      "missing_ps4_banner": 17
     },
     "watchByReason": {
-      "image_fetch_failed": 12
+      "image_fetch_failed": 13
     },
     "synthetic": 268,
     "displayTiers": {
-      "GOOD": 2385,
+      "GOOD": 2384,
       "FALLBACK": 8,
       "SYNTHETIC": 268,
       "BLANK": 0
     },
     "syntheticByRealState": {
-      "REVIEW": 256,
-      "WATCH": 12
+      "REVIEW": 255,
+      "WATCH": 13
     },
     "syntheticIgnoredRealCover": [],
     "syntheticMissingFile": []
@@ -1238,11 +1238,6 @@
       "reason": "missing_ps4_banner"
     },
     {
-      "id": 1753,
-      "title": "The First Tree: Console Edition",
-      "reason": "missing_ps4_banner"
-    },
-    {
       "id": 291,
       "title": "Damascus Gear: Operation Osaka",
       "reason": "missing_ps4_banner"
@@ -1414,6 +1409,11 @@
     {
       "id": 2696,
       "title": "Quintessential Quintuplets Fives Memories With You",
+      "reason": "image_fetch_failed"
+    },
+    {
+      "id": 1753,
+      "title": "The First Tree: Console Edition",
       "reason": "image_fetch_failed"
     },
     {
@@ -2974,8 +2974,8 @@
       "id": 1753,
       "title": "The First Tree: Console Edition",
       "url": "covers/ps4-synthetic/1753.jpg",
-      "realState": "REVIEW",
-      "realReason": "missing_ps4_banner"
+      "realState": "WATCH",
+      "realReason": "image_fetch_failed"
     },
     {
       "id": 2354,
