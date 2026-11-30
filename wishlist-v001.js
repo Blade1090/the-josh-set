@@ -48,30 +48,58 @@
     return result;
   };
 
-  // Random/Dossier: a prominent wishlist toggle next to the Random Game flow's own "ANOTHER
-  // RANDOM GAME" button. fun-features-v103.js's randomDetailButton() now calls this directly,
-  // synchronously, right after building/finding its own button (see fun-features-v103.js) --
-  // no polling, no setTimeout retry, no separate wrap of detail() needed. This previously
-  // wrapped the global detail() and polled for the ".another-random-thumb" marker on a 0ms/
-  // 650ms timer, independent of fun-features-v103.js's own identical-purpose retry for that
-  // same button; the two independent timers raced each other, which is exactly what made the
-  // toggle visibly flash on every "ANOTHER RANDOM GAME" press. Exposed on window rather than
-  // called via a hard import, so this stays the same kind of optional, removable add-on the
-  // rest of Wishlist is (fun-features-v103.js feature-detects it).
-  function renderRandomWishlistToggle(id,host,anchorEl){
+  // One shared toggle for ordinary, Random and Wishlist dossiers. The primary status
+  // badge is the anchor; Random's existing anchor is only a fallback for older hosts.
+  // Never reopen the dossier or advance the Random game when toggling.
+  let detailWishlistId=null;
+  function renderWishlistToggle(id,host,fallbackAnchor){
+    const x=byId.get(id);
+    if(!host||!x)return;
+    const heading=host.querySelector('h2');
+    if(heading&&heading.textContent!==x.title)return;
     let w=host.querySelector('.wishlist-toggle');
+    if(x.set!=='INCLUDED'||effectiveStatus(x)!=='NEEDED'){
+      if(w)w.remove();
+      return;
+    }
+    const badge=host.querySelector('.badge');
+    if(!badge&&!fallbackAnchor)return;
     if(!w){
       w=document.createElement('button');
+      w.type='button';
       w.className='wishlist-toggle';
-      anchorEl.before(w);
+      if(badge)badge.after(w);else fallbackAnchor.before(w);
+    }else if(badge&&badge.nextElementSibling!==w){
+      badge.after(w);
     }
-    const paint=()=>{const on=isWishlisted(id);w.textContent=on?'⭐ WISHLISTED':'☆ ADD TO WISHLIST';w.classList.toggle('active',on)};
-    // Toggles state and repaints this one button only -- no render(), no detail(), no
-    // randomGame() call, so the current Random dossier and game never change underneath it.
-    w.onclick=()=>{toggleWishlist(id);paint()};
+    const paint=()=>{const on=isWishlisted(id);w.textContent=on?'⭐ WISHLISTED':'☆ ADD TO WISHLIST';w.classList.toggle('active',on);if(w.setAttribute)w.setAttribute('aria-pressed',String(on))};
+    w.onclick=()=>{if(x.set!=='INCLUDED'||effectiveStatus(x)!=='NEEDED')return;toggleWishlist(id);paint()};
     paint();
   }
+  function renderRandomWishlistToggle(id,host,anchorEl){
+    if(detailWishlistId!==id)return;
+    renderWishlistToggle(id,host,anchorEl);
+  }
   window.renderRandomWishlistToggle=renderRandomWishlistToggle;
+
+  const _detailForWishlist=detail;
+  detail=function(id){
+    detailWishlistId=id;
+    const result=_detailForWishlist.apply(this,arguments);
+    renderWishlistToggle(id,document.querySelector('#detail'));
+    return result;
+  };
+  // Dossiers can repaint when data finishes loading; Reject can also insert its
+  // control after the badge. Restore/reposition the single toggle after either,
+  // without timers or observing the toggle's own internal text changes.
+  const detailHost=document.querySelector('#detail');
+  if(detailHost&&typeof MutationObserver==='function'){
+    new MutationObserver(()=>{
+      if(!dlg.open||detailWishlistId==null)return;
+      const x=byId.get(detailWishlistId),heading=detailHost.querySelector('h2');
+      if(x&&heading&&heading.textContent===x.title)renderWishlistToggle(detailWishlistId,detailHost);
+    }).observe(detailHost,{childList:true});
+  }
 
   // Normal browsing: a compact supplemental "⭐ WISHLIST" badge alongside the existing status
   // badge on every rendered card. Same post-process-the-rendered-DOM approach price-fix.js's
@@ -208,7 +236,7 @@
       try{_renderForWishlist()}
       finally{items=originalItems;filter=originalFilter}
       if(!wishlisted.length&&!norm($('#q').value)){
-        $('#results').innerHTML='<div class="muted" style="text-align:center;padding:22px 14px"><p style="font-weight:700;margin:0 0 8px">⭐ Your wishlist is empty</p><p style="margin:0">Save games you want to hunt for by tapping ☆ ADD TO WISHLIST from Random Game.</p></div>';
+        $('#results').innerHTML='<div class="muted" style="text-align:center;padding:22px 14px"><p style="font-weight:700;margin:0 0 8px">⭐ Your wishlist is empty</p><p style="margin:0">Save games you want to hunt for by tapping ☆ ADD TO WISHLIST from any needed game’s details.</p></div>';
       }
       wishlistTools();
       return;
@@ -217,5 +245,5 @@
     decorateWishlistBadges();
   };
 
-  window.SHELFCHECK_WISHLIST={version:2,isWishlisted,addWishlist,removeWishlist,toggleWishlist,wishlistedItems,decorateWishlistBadges,renderRandomWishlistToggle,randomWishlistGame,wishlistRandomPool,get lastWishlistRandomId(){return lastWishlistRandomId}};
+  window.SHELFCHECK_WISHLIST={version:3,isWishlisted,addWishlist,removeWishlist,toggleWishlist,wishlistedItems,decorateWishlistBadges,renderRandomWishlistToggle,randomWishlistGame,wishlistRandomPool,get lastWishlistRandomId(){return lastWishlistRandomId}};
 })();
