@@ -9,9 +9,9 @@
 //   2. the same initialism-fusing bridges other real period-separated titles
 //      (S.T.A.L.K.E.R., L.A. Noire, Worms W.M.D, Q.U.B.E., N.E.R.O.) -- proving this is a
 //      general fix, not a one-title alias
-//   3. the historical short-query false-positive guardrail set from
-//      audit-out/search-hardening-regression.json is unchanged, with the one documented,
-//      explainable exception ("xx" additionally matching "Final Fantasy X / X-2 HD Remaster")
+//   3. for the short-query false-positive guardrail set from
+//      audit-out/search-hardening-regression.json, the live matcher returns exactly what the
+//      pre-fix matcher returns on the same census, with the one documented, explainable exception ("xx" additionally matching "Final Fantasy X / X-2 HD Remaster")
 //   4. the existing cross-filter "Found in ShelfCheck, but not in the current filter"
 //      behavior is preserved for an owned title searched while on the NEEDED tab
 //
@@ -20,23 +20,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
+import { censusMutators } from './lib/runtime-census.mjs';
 
 const REPO = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 
-const CENSUS_MUTATORS = [
-  'census-cleanup.js', 'census-v034.js', 'census-collapse-v035.js', 'census-v035-final.js',
-  'census-v040-pricing-audit.js',
-  'census-v052-pricecharting-negative-space.js', 'census-v053-pricecharting-regional-sweep.js',
-  'census-v054-pricecharting-collection-gap.js', 'census-v055-pricecharting-ab-sweep.js',
-  'census-v056-pricecharting-cf-sweep.js', 'census-v057-pricecharting-gl-sweep.js',
-  'census-v058-pricecharting-mr-sweep.js', 'census-v059-pricecharting-sz-sweep.js',
-  'census-physical-omission-pass-v001.js', 'census-physical-omission-pass-v002.js',
-  'census-physical-omission-pass-v003.js',
-  'census-v060-integrity-scrub.js', 'census-integrity-pass-v001.js', 'census-integrity-pass-v002.js',
-  'ownership-reconcile-v071.js', 'ownership-reconcile-v072.js',
-  'curation-josh-set-pass-v001.js', 'curation-josh-set-pass-v002.js', 'curation-josh-set-pass-v003.js',
-  'curation-josh-set-pass-v004.js',
-];
+// Census mutators are derived from index.html (the same list the page runs), never hand-kept,
+// so this test always replays the current census instead of a stale snapshot of it.
+const CENSUS_MUTATORS = censusMutators(REPO);
 
 function readFile(name) { return fs.readFileSync(path.join(REPO, name), 'utf8'); }
 
@@ -112,29 +102,29 @@ async function main() {
     if (result !== true) fail(`"${q}" did not find "${title}" (searchTextMatches returned ${result})`);
   }
 
-  // 3) Historical short-query false-positive guardrail set must stay unchanged, with the one
-  // documented, explainable exception.
-  const included = () => run('items.filter(x=>x.set!=="EXCLUDED")');
-  const countFor = (queryRaw) => run(`(()=>{const q=norm(${JSON.stringify(queryRaw)}),qc=searchCompact(q);return items.filter(x=>x.set!=='EXCLUDED'&&searchTextMatches(x.search,q,qc)).length})()`);
-  // Baseline counts captured against today's live census with the OLD (pre-fix) matcher --
-  // this test runs against the fixed code, so we assert the specific expected post-fix counts
-  // directly rather than re-deriving "before" at test time.
-  //
-  // "a" was 1953 before this test's own CENSUS_MUTATORS list was corrected to include three
-  // already-merged mutators it was missing (census-physical-omission-pass-v003.js,
-  // ownership-reconcile-v072.js, curation-josh-set-pass-v004.js). Once included, the "a" count
-  // mechanically drops by exactly 1: curation pass #4 excludes two titles that contain "a"
-  // ("Hakoniwa Company Works", "Aikano: Yukizora No Triangle", -2) and physical-omission pass
-  // #3 adds one newly-INCLUDED title that also contains "a" ("Made in Abyss: Binary Star
-  // Falling into Darkness", +1) -- net -1, matching the observed 1953 -> 1952 exactly. Not a
-  // search-behavior change; every other guardrail query is unaffected.
-  const guardrailExpected = { dra: 47, the: 438, game: 37, ball: 12, ps: 22, a: 1952, of: 305, and: 161 };
-  for (const [q, expected] of Object.entries(guardrailExpected)) {
-    const count = countFor(q);
-    if (count !== expected) fail(`Guardrail query "${q}" changed: expected ${expected}, got ${count}`);
+  // 3) Short-query false-positive guardrail: the live matcher must return exactly the same set
+  // as the pre-initialism-fix matcher (searchTextMatches before commit 27c59bf: substring, then
+  // the >=5-char compact match, never fusing) on the SAME census, for every guardrail query from
+  // audit-out/search-hardening-regression.json. Comparing against that reference on the live
+  // census, instead of absolute counts, keeps this check about search behavior: census
+  // additions and exclusions change how many titles contain "a" or "the", not whether the
+  // initialism fix widened a short query.
+  const diffFor = (queryRaw) => run(`(()=>{const q=norm(${JSON.stringify(queryRaw)}),qc=searchCompact(q);
+    const ref=(s)=>s.includes(q)||(qc.length>=5&&searchCompact(s).includes(qc));
+    const live=[],refOnly=[],liveOnly=[];
+    for(const x of items){if(x.set==='EXCLUDED')continue;const l=searchTextMatches(x.search,q,qc),r=ref(x.search);
+      if(l)live.push(x.title);if(r&&!l)refOnly.push(x.title);if(l&&!r)liveOnly.push(x.title);}
+    return {live:live.length,refOnly,liveOnly}})()`);
+  for (const q of ['dra', 'the', 'game', 'ball', 'ps', 'a', 'of', 'and']) {
+    const d = diffFor(q);
+    if (!d.live) fail(`Guardrail query "${q}" matched nothing -- the census or matcher did not load`);
+    if (d.refOnly.length || d.liveOnly.length) fail(`Guardrail query "${q}" diverged from the pre-fix matcher: lost [${d.refOnly.join(', ')}], gained [${d.liveOnly.join(', ')}]`);
   }
-  const xxCount = countFor('xx');
-  if (xxCount !== 6) fail(`Expected the documented "xx" count of 6 (5 historical + the explainable Final Fantasy X/X-2 addition), got ${xxCount}`);
+  // The one documented, explainable exception: "xx" additionally matches
+  // "Final Fantasy X / X-2 HD Remaster" (its two standalone "X" tokens fuse to "xx").
+  const xx = diffFor('xx');
+  const xxExpectedExtra = ['Final Fantasy X / X-2 HD Remaster'];
+  if (xx.refOnly.length || JSON.stringify(xx.liveOnly) !== JSON.stringify(xxExpectedExtra)) fail(`"xx" should differ from the pre-fix matcher only by gaining ${JSON.stringify(xxExpectedExtra)}; lost [${xx.refOnly.join(', ')}], gained [${xx.liveOnly.join(', ')}]`);
 
   // 4) Cross-filter trust: an OWNED title searched while on NEEDED must still resolve via the
   // existing zeroResultHtml cross-filter path (present in ShelfCheck, but not in this filter),

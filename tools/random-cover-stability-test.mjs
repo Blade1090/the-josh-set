@@ -36,6 +36,15 @@ function readFile(name) { return fs.readFileSync(path.join(REPO, name), 'utf8');
 // before/after/insertAdjacentElement (siblings within #detail's own flat child list, matching
 // the real dossier markup where h2/the cover/the badge/Store Mode/the Random controls are all
 // direct children of #detail).
+function decodeEntities(s) {
+  return s.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos|#39);/gi, (_, e) => {
+    const k = e.toLowerCase();
+    if (k.startsWith('#x')) return String.fromCodePoint(parseInt(k.slice(2), 16));
+    if (k.startsWith('#')) return String.fromCodePoint(Number(k.slice(1)));
+    return { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" }[k];
+  });
+}
+
 function makeDetailHost() {
   let children = [];
   function queryAmong(list, sel) {
@@ -85,9 +94,15 @@ function makeDetailHost() {
       // A fresh detail() call always starts with a literal <h2> as its first element (see
       // dossiers.js's `top` string) -- synthesize that one real structural fact rather than a
       // full HTML parser, exactly like the rest of this test suite's DOM fakes do.
+      // wishlist-v001.js only inserts its toggle when that <h2>'s text equals the identity
+      // title and a .badge exists, so carry over the heading text (entity-decoded, as a real
+      // parser would) and the badge.
       host._lastRawHTML = html;
       const h2 = makeNode('h2');
+      const m = String(html).match(/<h2[^>]*>([\s\S]*?)<\/h2>/);
+      if (m) h2.textContent = decodeEntities(m[1].replace(/<[^>]*>/g, ''));
       children = [h2];
+      if (/class="badge/.test(String(html))) { const badge = makeNode('span'); badge.className = 'badge'; children.push(badge); }
     },
     querySelector: (sel) => (sel === '#v' ? vAnchor : queryAmong(children, sel)),
     appendChild(el) { children.push(el); return el; },
