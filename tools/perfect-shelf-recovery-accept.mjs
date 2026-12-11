@@ -31,7 +31,7 @@ if (!file) { console.error('usage: node tools/perfect-shelf-recovery-accept.mjs 
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const exp = read(file);
 const batch = exp.batch || (exp.campaign ? `replace-${exp.campaign}` : null);
-if (!/^(tweak|replace)-[\w-]+$/.test(batch || '')) { console.error('export names no tweak-/replace- batch'); process.exit(2); }
+if (!/^(tweak|replace|rectify)-[\w-]+$/.test(batch || '')) { console.error('export names no tweak-/replace-/rectify- batch'); process.exit(2); }
 const REC = 'audit-out/perfect-shelf/recovery';
 const cand = read(`${REC}/${batch}-candidates.json`);
 const ledger = read('audit-out/cover-approval-ledger.json');
@@ -66,7 +66,10 @@ for (const d of exp.decisions || []) {
     if (!now || (was.url || null) !== now.url || (was.sha256 || null) !== now.sha256) { bad('displayed art changed since the batch was built (identity-level baseline check): rebuild the batch and review again'); continue; }
   }
   const led = ledgerById.get(d.id);
-  if (!led || !['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'].includes(led.decision)) { bad(`ledger decision is ${led?.decision || 'none'}, not a REPLACE-type decision`); continue; }
+  // The one exception to "an owner APPROVE is never overridden": a unit that offers a refined version of
+  // exactly the image the owner approved (same identity, approved sha256 recorded on the unit).
+  const refines = t.refinesApproved && led?.decision === 'APPROVE' && led.sha256 === t.refinesApproved.sha256;
+  if (!led || !(['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'].includes(led.decision) || refines)) { bad(`ledger decision is ${led?.decision || 'none'}, not a REPLACE-type decision${t.refinesApproved ? ' (or not the approved image this unit refines)' : ''}`); continue; }
   const entry = { id: d.id, title: t.title, decision: d.decision, note: d.note || null, decidedAt: d.decidedAt || exp.exportedAt?.slice(0, 10), decidedBy: 'owner', export: file.split(/[\\/]/).pop(), coverInputsHash: liveHash, ...(moved ? { batchCoverInputsHash: cand.coverInputsHash } : {}) };
   if (d.decision === 'ACCEPT') {
     const c = t.candidates.find((x) => x.sha256 === d.sha256);

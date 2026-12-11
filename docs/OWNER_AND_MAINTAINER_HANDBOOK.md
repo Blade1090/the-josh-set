@@ -312,10 +312,18 @@ A recovery campaign works only on the owner's TWEAK/REPLACE decisions in the led
 
    **Versions.** When `maint-menu-v001.js` changes (for example, a layer's `?v=`), bump its `?v=` in `index.html` and in the `sw.js` precache list, and bump the `sw.js` cache name, in the same commit. The pwa-precache consistency test checks that the two agree.
 
+5. **Correction pilot (experimental).** `python tools/perfect-shelf-tweak.py 001 --rectify <ids>` makes corrected versions of images already in the replacement batch:
+   - perspective correction of slightly angled case renders (front face only, spine and background removed, PS4 case proportions, real pixels resampled, nothing generated);
+   - otherwise, the flat-front crop.
+
+   Outlines that are not a clean case are refused, as are cut banners. Each version names its source image and sha256, and the owner's verdict on that image. Review it with `tools/open-cover-review.cmd rectify`. Nothing is promoted without a separate, reviewed change. See `docs/maintenance/2026-12-11-perfect-shelf-correction-pilot-001.md`.
+
 Tests: `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`.
 
 #### Outstanding cover queue
 As of Data batch 001 (PR #142, 2026-12-11), 27 covers are queued for future recovery: 24 new identities and 3 existing identities whose GameEye or Gamereactor images now return HTTP 403 (DioField Chronicle, Fatal Fury: Battle Archives Volume 2, Black Desert). These sources were already tried and are exhausted or unsuitable: LaunchBox, PriceCharting, Wikipedia (original-platform key art) and GameFAQs (blocks automated requests). See `docs/maintenance/2026-12-11-data-omissions-handoff.md` and `covers.coverNeeded` in `audit-out/data-handoff-2026-12-11-ledger.json` on that branch.
+
+   **Expanded run:** `python tools/perfect-shelf-tweak.py <n> --rectify auto --from <replace batch> --perspective-only`. This offers perspective corrections for every identity that still lacks approved art, ordered missing artwork first, and refinements of earlier approved corrections. `MANUAL_FRONT` records hand-placed boundaries and `EXCLUDED_SOURCES` records sources refused after visual review, each with its reason. Review every candidate by eye before opening the gallery (`open-cover-review.cmd rectify <n>`).
 
 ## 6. Adding a missing physical game
 
