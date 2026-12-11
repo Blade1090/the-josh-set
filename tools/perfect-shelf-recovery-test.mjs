@@ -9,7 +9,8 @@ import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
-import { sha256 } from './lib/perfect-shelf.mjs';
+import { coverInputsHash, COVER_INPUT_FILES, sha256 } from './lib/perfect-shelf.mjs';
+import { censusMutators } from './lib/runtime-census.mjs';
 
 const ROOT = process.cwd();
 const run = promisify(execFile);
@@ -53,16 +54,19 @@ const SHA = sha256(bytes);
 function repo() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'perfect-shelf-recovery-test-'));
   fs.mkdirSync(path.join(dir, 'audit-out/perfect-shelf/recovery'), { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), '<script src="census-finalize.js"></script>');
+  const H = coverInputsHash(dir);
   fs.writeFileSync(path.join(dir, 'audit-out/cover-approval-ledger.json'), JSON.stringify({ entries: [
     { id: 1, title: 'One', decision: 'REPLACE' }, { id: 2, title: 'Two', decision: 'APPROVE' }, { id: 3, title: 'Three', decision: 'REPLACE' }] }));
   const c = (u) => ({ imageUrl: `${base}${u}`, sha256: SHA, source: 'estarland', screen: 'PASS', width: 600, height: 750 });
-  fs.writeFileSync(path.join(dir, 'audit-out/perfect-shelf/recovery/replace-901-candidates.json'), JSON.stringify({ summary: { campaign: 'replace-901' }, units: [
-    { id: 1, title: 'One', candidates: [c('/a.jpg')] }, { id: 2, title: 'Two', candidates: [c('/a.jpg')] }, { id: 3, title: 'Three', candidates: [c('/gone.jpg')] }] }));
+  fs.writeFileSync(path.join(dir, 'audit-out/perfect-shelf/recovery/replace-901-candidates.json'), JSON.stringify({ summary: { campaign: 'replace-901' }, coverInputsHash: H, units: [
+    { id: 1, title: 'One', current: { url: 'https://old/1.jpg', sha256: 'a1' }, candidates: [c('/a.jpg')] }, { id: 2, title: 'Two', candidates: [c('/a.jpg')] }, { id: 3, title: 'Three', candidates: [c('/gone.jpg')] }] }));
   return dir;
 }
-async function accept(dir, decisions, probe = { [SHA]: 'ok' }, tool = 'tools/cover-candidate-gallery.html') {
+const batchHash = (dir, b = 'replace-901') => JSON.parse(fs.readFileSync(path.join(dir, `audit-out/perfect-shelf/recovery/${b}-candidates.json`), 'utf8')).coverInputsHash;
+async function accept(dir, decisions, probe = { [SHA]: 'ok' }, tool = 'tools/cover-candidate-gallery.html', hash = batchHash(dir)) {
   const f = path.join(dir, 'export.json');
-  fs.writeFileSync(f, JSON.stringify({ tool, batch: 'replace-901', exportedAt: '2026-12-11T00:00:00Z', decisions, browserProbe: probe }));
+  fs.writeFileSync(f, JSON.stringify({ tool, batch: 'replace-901', coverInputsHash: hash, exportedAt: '2026-12-11T00:00:00Z', decisions, browserProbe: probe }));
   try { return { code: 0, ...JSON.parse((await run(process.execPath, [path.join(ROOT, 'tools/perfect-shelf-recovery-accept.mjs'), f], { cwd: dir })).stdout) }; }
   catch (e) { return { code: e.code, ...JSON.parse(e.stdout) }; }
 }
@@ -96,8 +100,27 @@ await test('accept: an image that no longer downloads is rejected', async () => 
 await test('accept: NONE_SUITABLE stores the rejected fingerprints; SUGGEST needs https', async () => {
   const dir = repo();
   const r = await accept(dir, [{ id: 1, decision: 'NONE_SUITABLE', rejected: [SHA, 'not-offered'] }, { id: 3, decision: 'SUGGEST', suggestedUrl: 'http://insecure/x.jpg' }]);
-  assert.equal(r.code, 1); assert.equal(r.applied, 1);
-  assert.deepEqual(out(dir).entries[0].rejectedSha256, [SHA]);
+  assert.equal(r.code, 1); assert.equal(r.written, false, 'one rejected decision means nothing is written');
+  assert.equal(fs.existsSync(path.join(dir, 'audit-out/perfect-shelf/recovery/replace-901-owner-decisions.json')), false);
+  const r2 = await accept(dir, [{ id: 1, decision: 'NONE_SUITABLE', rejected: [SHA, 'not-offered'] }]);
+  assert.equal(r2.code, 0); assert.deepEqual(out(dir).entries[0].rejectedSha256, [SHA]);
+});
+await test('accept: an export of a different batch state is refused whole, nothing written', async () => {
+  const dir = repo(); const r = await accept(dir, [A(1)], undefined, undefined, 'f'.repeat(64));
+  assert.equal(r.code, 1); assert.match(r.baseline, /different batch state/);
+  assert.equal(fs.existsSync(path.join(dir, 'audit-out/perfect-shelf/recovery/replace-901-owner-decisions.json')), false);
+});
+await test('accept: when cover inputs moved on, a stale baseline is refused and each identity must still show its batch image', async () => {
+  const dir = repo();
+  fs.writeFileSync(path.join(dir, 'covers-manifest.js'), '// changed after the batch was built');
+  let r = await accept(dir, [A(1)]);
+  assert.equal(r.code, 1); assert.match(r.baseline, /baseline is not fresh/);
+  const q = (sha) => fs.writeFileSync(path.join(dir, 'audit-out/perfect-shelf/review-queue.json'), JSON.stringify({ coverInputsHash: coverInputsHash(dir), units: [{ sha256: sha, identities: [{ id: 1, url: 'https://old/1.jpg' }] }] }));
+  q('b2'); r = await accept(dir, [A(1)]);
+  assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /displayed art changed/);
+  q('a1'); r = await accept(dir, [A(1)]);
+  assert.equal(r.code, 0); assert.equal(r.identityLevelBaseline, true);
+  const e = out(dir).entries[0]; assert.equal(e.coverInputsHash, coverInputsHash(dir)); assert.equal(e.batchCoverInputsHash, batchHash(dir));
 });
 await test('accept: decisions merge by identity across exports', async () => {
   const dir = repo();
@@ -110,12 +133,14 @@ await test('accept: a tweak whose source image changed is rejected; an unchanged
   const SRC = sha256(bytes);
   fs.writeFileSync(path.join(dir, 'preview.jpg'), other);
   const tc = (srcSha) => ({ source: 'tweak', imageUrl: 'preview.jpg', sha256: sha256(other), screen: 'PASS', width: 400, height: 500, recipe: { sourceUrl: `${base}/a.jpg`, sourceSha256: srcSha, box: [0, 0, 400, 500] } });
-  fs.writeFileSync(path.join(dir, 'audit-out/perfect-shelf/recovery/tweak-901-candidates.json'), JSON.stringify({ summary: { campaign: 'tweak-901' }, units: [
+  fs.writeFileSync(path.join(dir, 'audit-out/perfect-shelf/recovery/tweak-901-candidates.json'), JSON.stringify({ summary: { campaign: 'tweak-901' }, coverInputsHash: batchHash(dir), units: [
     { id: 1, title: 'One', candidates: [tc(SRC)] }, { id: 3, title: 'Three', candidates: [tc('0'.repeat(64))] }] }));
   const f = path.join(dir, 'export.json'), d = (id) => ({ id, decision: 'ACCEPT', imageUrl: 'preview.jpg', sha256: sha256(other) });
-  fs.writeFileSync(f, JSON.stringify({ tool: 'tools/cover-candidate-gallery.html', batch: 'tweak-901', decisions: [d(1), d(3)], browserProbe: { [sha256(other)]: 'ok' } }));
-  let r; try { r = JSON.parse((await run(process.execPath, [path.join(ROOT, 'tools/perfect-shelf-recovery-accept.mjs'), f], { cwd: dir })).stdout); } catch (e) { r = JSON.parse(e.stdout); }
-  assert.equal(r.applied, 1); assert.equal(r.rejectedDetail[0].id, 3); assert.match(r.rejectedDetail[0].why, /tweak source image changed/);
+  const go = async (ds) => { fs.writeFileSync(f, JSON.stringify({ tool: 'tools/cover-candidate-gallery.html', batch: 'tweak-901', coverInputsHash: batchHash(dir), decisions: ds, browserProbe: { [sha256(other)]: 'ok' } }));
+    try { return JSON.parse((await run(process.execPath, [path.join(ROOT, 'tools/perfect-shelf-recovery-accept.mjs'), f], { cwd: dir })).stdout); } catch (e) { return JSON.parse(e.stdout); } };
+  let r = await go([d(1), d(3)]);
+  assert.equal(r.written, false); assert.equal(r.rejectedDetail[0].id, 3); assert.match(r.rejectedDetail[0].why, /tweak source image changed/);
+  r = await go([d(1)]); assert.equal(r.written, true);
   const e = JSON.parse(fs.readFileSync(path.join(dir, 'audit-out/perfect-shelf/recovery/tweak-901-owner-decisions.json'), 'utf8')).entries[0];
   assert.deepEqual(e.recipe.box, [0, 0, 400, 500]);
 });
@@ -145,7 +170,16 @@ print(json.dumps({'diablo':r('Diablo IV'),'ghost':r('The Outbound Ghost'),'dead'
 
 // ---- committed campaign files ------------------------------------------------------------------------
 const C = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/replace-001-candidates.json', 'utf8'));
-const ledger = new Map(JSON.parse(fs.readFileSync('audit-out/cover-approval-ledger.json', 'utf8')).entries.map((e) => [e.id, e]));
+const LEDGER = JSON.parse(fs.readFileSync('audit-out/cover-approval-ledger.json', 'utf8'));
+// The batches were built from the owner's REPLACE decisions. A promoted ACCEPT later supersedes that
+// decision with an APPROVE (the REPLACE moves to history), so the batch checks read the decision the
+// batch was built from.
+const PROMOTED_EVIDENCE = /owner ACCEPT .*promoted by tools\/perfect-shelf-promote\.mjs/;
+const ledger = new Map(LEDGER.entries.map((e) => {
+  if (e.decision !== 'APPROVE' || !PROMOTED_EVIDENCE.test(e.evidence || '')) return [e.id, e];
+  const prior = (LEDGER.history || []).filter((h) => h.id === e.id).at(-1);
+  return [e.id, prior || e];
+}));
 const TW = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/tweak-001-candidates.json', 'utf8'));
 const CL = new Map(JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/replace-classification.json', 'utf8')).entries.map((e) => [e.id, e]));
 const REPLACE_TYPES = ['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'];
@@ -215,6 +249,164 @@ await test('batch 001: research log records an outcome for every target and sour
   const have = new Set(L.map((e) => `${e.id}|${e.source}`));
   for (const u of C.units) for (const s of ['estarland', 'limitedrun', 'pricecharting', 'gameye'])
     assert.ok(have.has(`${u.id}|${s}`) || u.candidates.some((c) => c.source === s), `${u.id} ${s}`);
+});
+
+// ---- promotion of owner-ACCEPTed candidates (tools/perfect-shelf-promote.mjs) ------------------------
+const layerSrc = fs.readFileSync('cover-perfect-shelf.js', 'utf8');
+const layerWin = {}; vm.runInNewContext(layerSrc, { window: layerWin });
+const META = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_META)), LCOVERS = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_COVERS));
+const ownerList = (f) => { const e = JSON.parse(fs.readFileSync(f, 'utf8')).entries; return Array.isArray(e) ? e : Object.values(e); };
+const ACCEPTS = [...ownerList('audit-out/perfect-shelf/recovery/tweak-001-owner-decisions.json'), ...ownerList('audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json')].filter((d) => d.decision === 'ACCEPT');
+await test('promotion: the layer holds exactly the owner ACCEPTs, each bound to the reviewed sha256', () => {
+  assert.deepEqual(Object.keys(META).map(Number).sort((a, b) => a - b), ACCEPTS.map((d) => d.id).sort((a, b) => a - b));
+  for (const d of ACCEPTS) assert.equal(META[d.id].sha256, d.sha256, `${d.id}`);
+  assert.deepEqual(Object.values(LCOVERS).sort(), Object.values(META).map((m) => m.url).sort(), 'title map and meta agree');
+});
+await test('promotion: stored crops are the reviewed bytes, with provenance, and only crops are stored', () => {
+  const src = JSON.parse(fs.readFileSync('covers/ps4/SOURCES.json', 'utf8')).covers;
+  for (const [id, m] of Object.entries(META)) {
+    if (!m.url.startsWith('covers/')) { assert.match(m.url, /^https:\/\//); continue; }
+    assert.equal(m.url, `covers/ps4/${id}.jpg`); assert.equal(sha256(fs.readFileSync(m.url)), m.sha256, `${id} bytes`);
+    assert.equal(src[id].sha256, m.sha256); assert.equal(src[id].originalSha256, m.derivedFrom.sha256); assert.deepEqual(src[id].cropBox, m.derivedFrom.box);
+    assert.match(src[id].original, /^https?:\/\//, `${id} names its source`);
+  }
+});
+await test('promotion: the owner layer loads last in the app and wins in every audit and resolver', () => {
+  const menu = fs.readFileSync('maint-menu-v001.js', 'utf8');
+  assert.ok(menu.indexOf("'cover-perfect-shelf.js") > menu.indexOf("'cover-launchbox-retail.js"), 'loaded after LaunchBox');
+  assert.match(menu, /s\.src='cover-perfect-shelf\.js\?v=1';/);
+  const sa = fs.readFileSync('tools/cover-source-audit.mjs', 'utf8');
+  assert.ok(sa.indexOf("Object.hasOwn(perfectShelf,key)") < sa.indexOf("source='LAUNCHBOX_BOX_FRONT'"), 'first source, own keys only');
+  assert.match(fs.readFileSync('tools/lib/perfect-shelf.mjs', 'utf8'), /'cover-perfect-shelf\.js', 'cover-quality-v001\.js'/);
+});
+await test('promotion: a title like "Constructor" never matches an inherited object property', async () => {
+  const rows = JSON.parse(fs.readFileSync('audit-out/cover-source-audit.json', 'utf8')).rows;
+  const owner = rows.filter((r) => r.source === 'OWNER_APPROVED');
+  assert.deepEqual(owner.map((r) => r.id).sort((a, b) => a - b), Object.keys(META).map(Number).sort((a, b) => a - b));
+  for (const r of owner) assert.equal(r.url, META[r.id].url);
+});
+await test('promotion: every promoted identity is GOOD as owner-approved, displayed, and never replaced by a recreated cover', () => {
+  const rows = new Map(JSON.parse(fs.readFileSync('audit-out/cover-visual-audit.json', 'utf8')).rows.map((r) => [r.id, r]));
+  for (const id of Object.keys(META).map(Number)) {
+    const r = rows.get(id); assert.equal(r.qualityState, 'GOOD', `${id}`); assert.equal(r.reasonCode, 'owner_approved_front'); assert.equal(r.sha256, META[id].sha256); assert.equal(r.displayTier, 'GOOD');
+  }
+  const py = fs.readFileSync('tools/cover-visual-audit.py', 'utf8');
+  assert.match(py, /if got and got==OWNER_SHA\.get\(url\):/, 'owner approval only holds for the reviewed bytes');
+  assert.match(py, /reason='owner_approval_stale'/);
+});
+await test('promotion: the ledger records each ACCEPT as an APPROVE of the promoted bytes and keeps the REPLACE in history', () => {
+  const cur = new Map(LEDGER.entries.map((e) => [e.id, e]));
+  for (const [id, m] of Object.entries(META)) {
+    const e = cur.get(Number(id)); assert.equal(e.decision, 'APPROVE', id); assert.equal(e.sha256, m.sha256); assert.equal(e.url, m.url); assert.match(e.evidence, PROMOTED_EVIDENCE);
+    assert.ok((LEDGER.history || []).some((h) => h.id === Number(id) && ['REPLACE', 'REPLACE_SOURCE'].includes(h.decision)), `${id} original decision kept`);
+  }
+});
+await test('promotion: DEFER and NONE_SUITABLE decisions are not promoted and keep their original ledger decision', () => {
+  for (const d of ownerList('audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json').filter((x) => x.decision !== 'ACCEPT')) {
+    assert.equal(META[d.id], undefined, `${d.id}`); assert.ok(REPLACE_TYPES.includes(LEDGER.entries.find((e) => e.id === d.id).decision), `${d.id}`);
+  }
+});
+await test('promotion: shared artwork only within one verified physical package', () => {
+  const bySha = {}; for (const [id, m] of Object.entries(META)) (bySha[m.sha256] ||= []).push(Number(id));
+  const shared = Object.values(bySha).filter((ids) => ids.length > 1);
+  assert.deepEqual(shared, [[2105, 2106, 2107]], 'only the Spyro Reignited Trilogy package is shared');
+});
+
+// ---- promotion engine end to end: sequential campaigns on a temp copy of the real census ----------------
+{
+  const IMG = { '/r1.jpg': Buffer.from('replacement-one'), '/r2.jpg': Buffer.from('replacement-two'), '/r3.jpg': Buffer.from('replacement-three') };
+  const srv = http.createServer((req, res) => { const b = IMG[req.url]; if (!b) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'content-type': 'image/jpeg' }); res.end(b); });
+  await new Promise((r) => srv.listen(0, '127.0.0.1', r));
+  const B = `http://127.0.0.1:${srv.address().port}`;
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'perfect-shelf-promote-test-'));
+  for (const f of new Set(['index.html', 'census-finalize.js', 'data0.txt', 'data1.txt', 'data2.txt', 'data3a.txt', 'data3b.txt', ...censusMutators(ROOT), ...COVER_INPUT_FILES]))
+    if (f !== 'cover-perfect-shelf.js' && fs.existsSync(f)) { fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true }); fs.copyFileSync(f, path.join(dir, f)); }
+  fs.mkdirSync(path.join(dir, 'covers/ps4'), { recursive: true }); fs.writeFileSync(path.join(dir, 'covers/ps4/SOURCES.json'), JSON.stringify({ note: 'test', covers: {} }));
+  fs.mkdirSync(path.join(dir, 'audit-out/perfect-shelf/recovery'), { recursive: true }); fs.mkdirSync(path.join(dir, 'work'), { recursive: true });
+  const CROP = Buffer.from('crop-bytes'); fs.writeFileSync(path.join(dir, 'work/65.jpg'), CROP);
+  const T = (id) => META[id].title;
+  const write = (f, o) => fs.writeFileSync(path.join(dir, 'audit-out/perfect-shelf/recovery', f), JSON.stringify(o));
+  const batch = (kind, n, items) => {   // items: [{id, url, bytes, recipe?}]
+    const h = coverInputsHash(dir);
+    write(`${kind}-${n}-candidates.json`, { coverInputsHash: h, units: items.map((i) => ({ id: i.id, title: T(i.id), candidates: [{ source: kind, imageUrl: i.url, sha256: sha256(i.bytes), ...(i.recipe ? { recipe: i.recipe } : {}) }] })) });
+    write(`${kind}-${n}-owner-decisions.json`, { entries: items.map((i) => ({ id: i.id, title: T(i.id), decision: 'ACCEPT', imageUrl: i.url, sha256: i.hash || sha256(i.bytes), source: kind, decidedAt: '2026-12-11', export: `test-${kind}-${n}.json`, coverInputsHash: i.stale ? 'e'.repeat(64) : h, ...(i.recipe ? { recipe: i.recipe } : {}) })) });
+  };
+  const promote = async (n) => { try { return { code: 0, ...JSON.parse((await run(process.execPath, [path.join(ROOT, 'tools/perfect-shelf-promote.mjs'), n], { cwd: dir, timeout: 120000 })).stdout) }; } catch (e) { return { code: e.code, ...JSON.parse(e.stdout) }; } };
+  const layer = () => { const w = {}; vm.runInNewContext(fs.readFileSync(path.join(dir, 'cover-perfect-shelf.js'), 'utf8'), { window: w }); return JSON.parse(JSON.stringify(w)); };
+  const ids = [65, 429, 996, 1102];
+
+  await test('promotion: campaign 901 promotes a crop and a replacement, verified against the live baseline', async () => {
+    batch('tweak', '901', [{ id: ids[0], url: 'work/65.jpg', bytes: CROP, recipe: { sourceUrl: 'https://example.com/src.jpg', sourceSha256: 'c'.repeat(64), box: [0, 0, 10, 12], steps: ['trim'] } }]);
+    batch('replace', '901', [{ id: ids[1], url: `${B}/r1.jpg`, bytes: IMG['/r1.jpg'] }]);
+    const r = await promote('901'); assert.equal(r.code, 0, JSON.stringify(r.problems)); assert.equal(r.layerTotal, 2);
+    const L = layer(); assert.deepEqual(Object.keys(L.SHELFCHECK_PERFECT_SHELF_META).map(Number), ids.slice(0, 2));
+    assert.deepEqual(fs.readFileSync(path.join(dir, 'covers/ps4/65.jpg')), CROP);
+    assert.ok(fs.existsSync(path.join(dir, 'audit-out/perfect-shelf/decisions/promote-replace-901+tweak-901-ledger-approvals.json')));
+  });
+  await test('promotion: re-running a promoted campaign writes nothing', async () => {
+    const before = fs.readFileSync(path.join(dir, 'cover-perfect-shelf.js'));
+    const r = await promote('901'); assert.equal(r.code, 0); assert.equal(r.newAccepts, 0);
+    assert.deepEqual(fs.readFileSync(path.join(dir, 'cover-perfect-shelf.js')), before);
+  });
+  await test('promotion: a later campaign keeps every earlier approval and supersedes only re-decided identities', async () => {
+    const before = layer().SHELFCHECK_PERFECT_SHELF_META;
+    batch('replace', '902', [{ id: ids[2], url: `${B}/r2.jpg`, bytes: IMG['/r2.jpg'] }, { id: ids[1], url: `${B}/r3.jpg`, bytes: IMG['/r3.jpg'] }]);
+    const r = await promote('902'); assert.equal(r.code, 0, JSON.stringify(r.problems));
+    assert.equal(r.carriedForward, 1); assert.deepEqual(r.supersededPrior, [ids[1]]);
+    const M = layer().SHELFCHECK_PERFECT_SHELF_META;
+    assert.deepEqual(Object.keys(M).map(Number), ids.slice(0, 3));
+    assert.deepEqual(M[ids[0]], before[ids[0]], 'earlier crop carried forward unchanged');
+    assert.equal(M[ids[1]].url, `${B}/r3.jpg`); assert.equal(M[ids[1]].supersedes.sha256, before[ids[1]].sha256);
+    assert.equal(Object.keys(layer().SHELFCHECK_PERFECT_SHELF_COVERS).length, 3);
+  });
+  await test('promotion: everything is verified before writing; one bad ACCEPT or a stale baseline writes nothing', async () => {
+    const before = fs.readFileSync(path.join(dir, 'cover-perfect-shelf.js'));
+    batch('replace', '903', [{ id: ids[3], url: `${B}/r1.jpg`, bytes: IMG['/r1.jpg'] }, { id: ids[2], url: `${B}/r2.jpg`, bytes: IMG['/r2.jpg'], hash: 'd'.repeat(64) }]);
+    let r = await promote('903'); assert.equal(r.code, 1); assert.ok(r.problems.length >= 1);
+    batch('replace', '904', [{ id: ids[3], url: `${B}/r1.jpg`, bytes: IMG['/r1.jpg'], stale: true }]);
+    r = await promote('904'); assert.equal(r.code, 1); assert.match(r.problems[0].why, /verified against cover inputs/);
+    assert.deepEqual(fs.readFileSync(path.join(dir, 'cover-perfect-shelf.js')), before);
+    assert.ok(!fs.existsSync(path.join(dir, 'audit-out/perfect-shelf/decisions/promote-replace-903-ledger-approvals.json')));
+    assert.ok(!fs.existsSync(path.join(dir, 'audit-out/perfect-shelf/decisions/promote-replace-904-ledger-approvals.json')));
+  });
+  await test('promotion: a carried-forward stored file that changed on disk blocks the next promotion', async () => {
+    fs.writeFileSync(path.join(dir, 'covers/ps4/65.jpg'), Buffer.from('tampered'));
+    batch('replace', '905', [{ id: ids[3], url: `${B}/r1.jpg`, bytes: IMG['/r1.jpg'] }]);
+    const r = await promote('905'); assert.equal(r.code, 1); assert.match(r.problems[0].why, /stored approved file/);
+  });
+  srv.close();
+}
+
+// ---- stale approved image: visual audit + the real runtime gate script -----------------------------------
+await test('stale approval: changed bytes become REVIEW owner_approval_stale, and the app shows the recreated cover or nothing', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'perfect-shelf-stale-test-'));
+  for (const f of ['covers/ps4/65.jpg', 'covers/ps4/76.jpg', 'covers/ps4/92.jpg']) { fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true }); fs.copyFileSync(f, path.join(dir, f)); }
+  fs.mkdirSync(path.join(dir, 'covers/ps4-synthetic'), { recursive: true }); fs.copyFileSync('covers/ps4/76.jpg', path.join(dir, 'covers/ps4-synthetic/65.jpg'));
+  fs.writeFileSync(path.join(dir, 'covers/ps4-synthetic/manifest.json'), JSON.stringify({ covers: { 65: { url: 'covers/ps4-synthetic/65.jpg' } } }));
+  fs.mkdirSync(path.join(dir, 'audit-out'), { recursive: true }); fs.writeFileSync(path.join(dir, 'audit-out/cover-manual-qa.json'), '{}');
+  const real = (f) => sha256(fs.readFileSync(f));
+  const meta = { 65: { title: META[65].title, url: 'covers/ps4/65.jpg', sha256: 'f'.repeat(64) },        // approved bytes differ: stale, has a recreated cover
+    76: { title: META[76].title, url: 'covers/ps4/76.jpg', sha256: real('covers/ps4/76.jpg') },             // unchanged
+    92: { title: META[92].title, url: 'covers/ps4/92.jpg', sha256: 'f'.repeat(64) } };                       // stale, no recreated cover
+  fs.writeFileSync(path.join(dir, 'cover-perfect-shelf.js'), `window.SHELFCHECK_PERFECT_SHELF_COVERS={};\nwindow.SHELFCHECK_PERFECT_SHELF_META=${JSON.stringify(meta)};\n`);
+  fs.writeFileSync(path.join(dir, 'src.json'), JSON.stringify({ generatedAt: 't', rows: Object.entries(meta).map(([id, m]) => ({ id: Number(id), title: m.title, source: 'OWNER_APPROVED', url: m.url })) }));
+  await run('python', [path.join(ROOT, 'tools/cover-visual-audit.py')], { cwd: dir, env: { ...process.env, COVER_AUDIT_SRC: 'src.json', COVER_AUDIT_OUTDIR: 'out' } });
+  const rows = new Map(JSON.parse(fs.readFileSync(path.join(dir, 'out/cover-visual-audit.json'), 'utf8')).rows.map((r) => [r.id, r]));
+  assert.deepEqual([rows.get(65).qualityState, rows.get(65).reasonCode, rows.get(65).displayTier], ['REVIEW', 'owner_approval_stale', 'SYNTHETIC']);
+  assert.deepEqual([rows.get(76).qualityState, rows.get(76).reasonCode], ['GOOD', 'owner_approved_front']);
+  assert.deepEqual([rows.get(92).qualityState, rows.get(92).displayTier], ['REVIEW', 'BLANK']);
+  // The production gate (cover-quality-v001.js) reads the runtime QA file the audit wrote.
+  const runtime = JSON.parse(fs.readFileSync(path.join(dir, 'out/cover-runtime-qa.json'), 'utf8'));
+  const doc = { readyState: 'complete', body: {}, querySelectorAll: () => [], querySelector: () => null, addEventListener() {} };
+  const win = { SHELFCHECK_COVER_ART: { coverFor: (x) => meta[x.id]?.url || null } };
+  const ctx = { window: win, document: doc, console, MutationObserver: class { observe() {} }, requestAnimationFrame: () => 0,
+    fetch: async (u) => ({ ok: true, json: async () => (/manual/.test(u) ? {} : runtime) }) };
+  vm.runInNewContext(fs.readFileSync('cover-quality-v001.js', 'utf8'), ctx);
+  for (let i = 0; i < 50 && !win.SHELFCHECK_COVER_POLICY?.state.ready; i++) await new Promise((r) => setTimeout(r, 10));
+  const show = (id) => JSON.parse(JSON.stringify(win.SHELFCHECK_COVER_POLICY.displayCoverFor({ id, title: meta[id].title })));
+  assert.deepEqual(show(65), { url: 'covers/ps4-synthetic/65.jpg', tier: 'SYNTHETIC' }, 'stale approved image hidden; recreated cover shown');
+  assert.deepEqual(show(92), { url: null, tier: 'NONE' }, 'stale approved image hidden; COVER NEEDED');
+  assert.equal(show(76).url, 'covers/ps4/76.jpg', 'unchanged approved image shown');
 });
 
 console.log(`\n${passed} passed${process.exitCode ? ', some FAILED' : ''}`);

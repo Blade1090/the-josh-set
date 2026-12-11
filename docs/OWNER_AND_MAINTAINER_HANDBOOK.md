@@ -285,7 +285,32 @@ A recovery campaign works only on the owner's TWEAK/REPLACE decisions in the led
    - **Defer**.
 
    Export the decisions, then run `node tools/perfect-shelf-recovery-accept.mjs <export.json> --dry-run`, followed by the same command without `--dry-run`. The tool re-downloads every accepted image and rejects it if the bytes changed. For a tweak it also rejects the decision if the source image changed. It writes `recovery/<batch>-owner-decisions.json`.
-4. **Promotion** of accepted images into the runtime cover layers is a separate, reviewed change. Accepted tweaks become repo-hosted trims under `covers/ps4/<id>.jpg` with `covers/ps4/SOURCES.json` provenance, as in commit 6009c1d. Accepted new sources go into the existing cover maps. Verify the result with the cover regression gate, and deploy only with owner approval.
+4. **Promotion** of accepted images is a separate, reviewed change. Run `node tools/perfect-shelf-promote.mjs <n> --dry-run`, then run it again without `--dry-run`. It promotes the ACCEPTs of every batch kind with that number (tweak, replace, rectify).
+
+   **Baseline.** The accept tool refuses an export whose coverInputsHash differs from its batch file. When the repository's cover inputs have moved on since the batch was built (for example, an unrelated promotion), it requires a fresh baseline, and it accepts a decision only if that identity still displays exactly the image (URL and sha256) its batch showed. Each recorded decision carries the live hash it was verified against. Promotion accepts only ACCEPTs verified against the live hash. ACCEPTs already in the layer with the same sha256 are skipped as already promoted.
+
+   **Cumulative.** Every approval already in `cover-perfect-shelf.js` is carried forward. A new ACCEPT for the same identity replaces only that entry and records `supersedes`. Carried-forward approvals are re-checked: the identity is still INCLUDED with a unique title, and any stored file still has its approved bytes.
+
+   **Verify before writing.** Before anything is written, it re-verifies:
+   - the identity is INCLUDED with a unique title;
+   - a replacement URL still serves the reviewed sha256, and a derived file's bytes equal the reviewed preview;
+   - a package match is still in that physical package;
+   - shared artwork appears only within one package;
+   - no unrelated `covers/ps4` file would be overwritten.
+
+   Any problem aborts with nothing written. It then writes:
+   - `cover-perfect-shelf.js` (loaded **last** by `maint-menu-v001.js`);
+   - derived files as `covers/ps4/<id>.jpg`, with provenance in `covers/ps4/SOURCES.json` (crop box, or the perspective corners);
+   - `audit-out/perfect-shelf/decisions/promote-<batches>-ledger-approvals.json`.
+
+   DEFER and NONE_SUITABLE decisions are never promoted. After writing:
+   1. `node tools/cover-source-audit.mjs`, then `python tools/cover-visual-audit.py`. Source `OWNER_APPROVED` is GOOD (`owner_approved_front`) only while the fetched bytes match the approved sha256. Otherwise it is REVIEW (`owner_approval_stale`), and the gate shows the recreated cover or COVER NEEDED. This is detected only when the audit runs, not in the browser; see `docs/COVER_ART_STANDARD.md`.
+   2. Rerun the three baseline steps above.
+   3. Run `node tools/cover-approval-ledger.mjs apply <ledger-approvals file>`. Each ACCEPT becomes an APPROVE of the promoted bytes, and the earlier decision stays in `history`.
+   4. Rerun the baseline.
+   5. Compare with an audit of the pre-promotion head: no other identity may change.
+
+   **Versions.** When `maint-menu-v001.js` changes (for example, a layer's `?v=`), bump its `?v=` in `index.html` and in the `sw.js` precache list, and bump the `sw.js` cache name, in the same commit. The pwa-precache consistency test checks that the two agree.
 
 Tests: `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`.
 

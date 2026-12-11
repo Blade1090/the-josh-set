@@ -14,7 +14,7 @@ export const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('h
 // Text is hashed with normalized line endings so Windows and CI checkouts agree.
 export const COVER_INPUT_FILES = ['index.html', 'census-finalize.js', 'data0.txt', 'data1.txt', 'data2.txt', 'data3a.txt', 'data3b.txt',
   'covers-manifest.js', 'cover-overrides.js', 'cover-art-v080.js', 'cover-title-overrides.js', 'cover-product-inherit.js',
-  'cover-pricecharting-retail.js', 'cover-launchbox-retail.js', 'cover-quality-v001.js', 'maint-menu-v001.js',
+  'cover-pricecharting-retail.js', 'cover-launchbox-retail.js', 'cover-perfect-shelf.js', 'cover-quality-v001.js', 'maint-menu-v001.js',
   'audit-out/cover-runtime-qa.json', 'audit-out/cover-manual-qa.json', 'covers/ps4-synthetic/manifest.json'];
 export function coverInputsHash(repo = process.cwd()) {
   const files = [...new Set([...COVER_INPUT_FILES, ...censusMutators(repo)])].sort();
@@ -30,7 +30,7 @@ export function coverInputsHash(repo = process.cwd()) {
 
 // What the app's coverFor() returns, emulated from the same files in browser load order:
 // cover-title-overrides.js defines SHELFCHECK_TITLE_COVERS; maint-menu-v001.js then loads the product
-// inherit, PriceCharting and LaunchBox layers (async=false, in that order), each spreading its title map
+// inherit, PriceCharting, LaunchBox and owner-approved Perfect Shelf layers (async=false, in that order), each spreading its title map
 // over SHELFCHECK_TITLE_COVERS, so later layers win. coverFor = title map || cover-art-v080 inline map ||
 // pinned GameEye retail (by id) || manifest+overrides (by id). The LaunchBox per-ID map is NOT used at
 // runtime; tools/cover-source-audit.mjs does use it, which is the NINJA GAIDEN discrepancy.
@@ -49,6 +49,7 @@ export function runtimeCoverResolver(repo = process.cwd(), gameye = {}) {
     ...(evalFile('cover-product-inherit.js').SHELFCHECK_PRODUCT_INHERIT_COVERS || {}),
     ...(evalFile('cover-pricecharting-retail.js').SHELFCHECK_PRICECHARTING_COVERS || {}),
     ...(evalFile('cover-launchbox-retail.js').SHELFCHECK_LAUNCHBOX_TITLES || {}),
+    ...(evalFile('cover-perfect-shelf.js').SHELFCHECK_PERFECT_SHELF_COVERS || {}),
   };
   const src = fs.readFileSync(path.join(repo, 'cover-art-v080.js'), 'utf8');
   const inline = JSON.parse(`{${(src.match(/const titleCovers=\{([\s\S]*?)\n\s*\};/) || [, ''])[1]}}`);

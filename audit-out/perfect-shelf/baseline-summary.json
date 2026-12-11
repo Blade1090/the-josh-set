@@ -1,29 +1,29 @@
 {
   "operation": "Operation Perfect Shelf (issue #147) phase 1 baseline",
-  "generatedAt": "2026-12-11T20:22:59.264Z",
-  "sourceAuditGeneratedAt": "2026-12-11T18:31:22.276Z",
+  "generatedAt": "2026-12-11T21:45:44.866Z",
+  "sourceAuditGeneratedAt": "2026-12-11T21:42:55.310Z",
   "includedIdentities": 2755,
   "productionDisplay": {
-    "REAL": 2451,
-    "SYNTHETIC": 268,
+    "REAL": 2507,
+    "SYNTHETIC": 213,
     "FALLBACK": 8,
-    "NONE": 28
+    "NONE": 27
   },
   "automatedQuality": {
-    "GOOD": 2451,
+    "GOOD": 2507,
     "WATCH": 14,
     "FALLBACK": 8,
-    "REVIEW": 282
+    "REVIEW": 226
   },
   "visualApproval": {
     "UNREVIEWED": 2230,
     "DEFERRED": 5,
-    "APPROVED": 138,
-    "REPLACE_PENDING": 382
+    "APPROVED": 228,
+    "REPLACE_PENDING": 292
   },
   "priorTitleLevelFixes": 91,
-  "distinctImages": 2431,
-  "unfingerprinted": 237,
+  "distinctImages": 2487,
+  "unfingerprinted": 193,
   "reviewUnits": 2711,
   "reviewUnitsNeedingDecision": 2214,
   "identitiesCoveredByIntentionalCompilationUnits": 73,
@@ -37,8 +37,8 @@
     "routine": 2208,
     "deferred": 3,
     "tweak_pending": 0,
-    "replace_pending": 380,
-    "approved": 117
+    "replace_pending": 292,
+    "approved": 205
   },
   "identitiesByBucket": {
     "quarantined": 0,
@@ -49,34 +49,35 @@
     "routine": 2229,
     "deferred": 3,
     "tweak_pending": 0,
-    "replace_pending": 382,
-    "approved": 138
+    "replace_pending": 292,
+    "approved": 228
   },
   "identityFlags": {
-    "key_art_only": 223,
-    "case_shell_framing": 172,
-    "low_res": 79,
-    "padded_or_mockup_suspect": 73,
-    "missing_cover": 42,
+    "key_art_only": 179,
+    "case_shell_framing": 171,
+    "low_res": 71,
+    "padded_or_mockup_suspect": 44,
+    "missing_cover": 30,
     "missing_ps4_banner": 17,
     "fetch_blocked_host": 12,
     "square_art_suspect": 9,
     "known_fallback": 8,
-    "aspect_off": 8,
+    "aspect_off": 7,
     "near_duplicate_art": 4,
     "broken_link": 2,
     "shared_image_unrelated": 2,
     "mockup_suspect": 1
   },
   "sources": {
-    "GAMEYE": 917,
+    "GAMEYE": 915,
     "LAUNCHBOX_BOX_FRONT": 807,
-    "CURATED_TITLE": 146,
-    "PRICECHARTING_BOX_FRONT": 537,
-    "PRODUCT_BOX_FRONT": 78,
-    "LEGACY_IGDB": 223,
-    "CURATED_ID": 5,
-    "MISSING": 42
+    "CURATED_TITLE": 136,
+    "PRICECHARTING_BOX_FRONT": 520,
+    "OWNER_APPROVED": 90,
+    "PRODUCT_BOX_FRONT": 74,
+    "LEGACY_IGDB": 179,
+    "CURATED_ID": 4,
+    "MISSING": 30
   },
   "accounting": {
     "includedIdentities": 2755,
@@ -95,7 +96,7 @@
     "ok": true
   },
   "quarantined": [],
-  "coverInputsHash": "5e6adcb17e245692dbbfac0bb677f049bd8d5ad5979fb473f0b9ce63dfef4cc0",
+  "coverInputsHash": "e4fdfb51db4775fc16d2fe3a5b2c41c302feed15a4c5eb9f5b7219b73c82fd2d",
   "candidateSets": {
     "2026-12-11 batches 001-002 gallery": {
       "listed": 71,
