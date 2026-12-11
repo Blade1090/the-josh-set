@@ -1,0 +1,3096 @@
+{
+ "generated": "2026-12-11",
+ "source": "shelfcheck-review-handoff-2026-12-11.zip (Data scout export + ChatGPT evidence review)",
+ "censusCommit": "d02acf824b605e197fe01b39e4463e377fcd9a8a",
+ "preflight": {
+  "script": "scout-preflight.mjs (handoff) run read-only against tools/lib/runtime-census.mjs",
+  "censusIncluded": 2660,
+  "censusAll": 3037,
+  "exactNormalizedMatches": 0,
+  "nearMatchReview": "Token-overlap review of every candidate and package title against every census title (INCLUDED and EXCLUDED), alias and product: no same-identity match. Related existing members on the same discs are linked, not re-added: RayStorm 2792, RayCrisis 2793, Commandos 2 - HD Remaster 2214, Unravel 1385. Exclusions untouched: Guilty Gear 560, Monster World IV 2213, Phoenix Wright trilogy wrapper 906."
+ },
+ "method": "Physical release: each package independently re-checked on PriceCharting (PS4/PAL/JP/Asian-English product page listing game disc count, IDs and release date). English: handoff evidence accepted only where the release region is English-language (NA/PAL/Asian English) or the handoff cites the exact Japanese SKU listing English; Japanese-only discs without that were held.",
+ "totals": {
+  "input": {
+   "identities": 93,
+   "packages": 75
+  },
+  "added": {
+   "identities": 90,
+   "packages": 72,
+   "batchA": 36,
+   "batchB": 45,
+   "batchC": 9
+  },
+  "alreadyPresent": {
+   "identities": 0,
+   "packages": 0
+  },
+  "rejected": {
+   "identities": 0,
+   "packages": 0
+  },
+  "held": {
+   "identities": 3,
+   "packages": 3
+  },
+  "reReview": {
+   "date": "2026-12-11",
+   "reviewed": 12,
+   "approved": 9,
+   "stillHeld": 3
+  }
+ },
+ "decisions": [
+  {
+   "handoff_id": "sc-ps4-game-9-monkeys-of-shaolin",
+   "title": "9 Monkeys of Shaolin",
+   "package_id": "sc-ps4-case-eu-9-monkeys-of-shaolin",
+   "package": "9 Monkeys of Shaolin",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3113,
+   "aliases": [
+    "Nine Monkeys of Shaolin"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/9-monkeys-of-shaolin",
+   "pricecharting": {
+    "title": "9 Monkeys of Shaolin",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "October 16, 2020",
+    "publisher": "Ravencourt / Buka Entertainment",
+    "pcid": "2515502",
+    "cib": 19.6,
+    "loose": 12.27
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-ace-attorney-investigations-2-prosecutors-gambit",
+   "title": "Ace Attorney Investigations 2: Prosecutor's Gambit",
+   "package_id": "sc-ps4-case-jp-ace-attorney-investigations-collection",
+   "package": "Ace Attorney Investigations Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3114,
+   "aliases": [
+    "Gyakuten Kenji 2",
+    "Ace Attorney Investigations 2"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/jp-playstation-4/ace-attorney-investigations-collection",
+   "pricecharting": {
+    "title": "Ace Attorney Investigations Collection",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "September 6, 2024",
+    "publisher": "Capcom",
+    "pcid": "7533977",
+    "cib": 36.82,
+    "loose": 35
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-ace-attorney-investigations-miles-edgeworth",
+   "title": "Ace Attorney Investigations: Miles Edgeworth",
+   "package_id": "sc-ps4-case-jp-ace-attorney-investigations-collection",
+   "package": "Ace Attorney Investigations Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3115,
+   "aliases": [
+    "Gyakuten Kenji"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/jp-playstation-4/ace-attorney-investigations-collection",
+   "pricecharting": {
+    "title": "Ace Attorney Investigations Collection",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "September 6, 2024",
+    "publisher": "Capcom",
+    "pcid": "7533977",
+    "cib": 36.82,
+    "loose": 35
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-bqm-blockquest-maker-complete-edition",
+   "title": "BQM: BlockQuest Maker – Complete Edition",
+   "package_id": "sc-ps4-case-jp-bqm-blockquest-maker-complete-edition",
+   "package": "BQM: BlockQuest Maker – Complete Edition",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3116,
+   "aliases": [
+    "BlockQuest Maker",
+    "BQM Block Quest Maker"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/jp-playstation-4/bqm-block-quest-maker-complete-edition",
+   "pricecharting": {
+    "title": "BQM Block Quest Maker: Complete Edition",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4988602172294",
+    "release": null,
+    "publisher": null,
+    "pcid": "6328811",
+    "cib": 21.1,
+    "loose": 21.1
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-calamity-angels-special-delivery",
+   "title": "Calamity Angels: Special Delivery",
+   "package_id": "sc-ps4-case-na-calamity-angels-special-delivery",
+   "package": "Calamity Angels: Special Delivery",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3117,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/calamity-angels-special-delivery",
+   "pricecharting": {
+    "title": "Calamity Angels: Special Delivery",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "819245021257",
+    "release": "February 20, 2026",
+    "publisher": "Idea Factory",
+    "pcid": "12053742",
+    "cib": 25.38,
+    "loose": 25.38
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-death-come-true",
+   "title": "Death Come True",
+   "package_id": "sc-ps4-case-jp-death-come-true",
+   "package": "Death Come True",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3118,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/jp-playstation-4/death-come-true",
+   "pricecharting": {
+    "title": "Death Come True",
+    "discs": "1 game disc",
+    "model": "#PLJM-16747",
+    "upc": null,
+    "release": "October 29, 2020",
+    "publisher": "IzanagiGames",
+    "pcid": "3508975",
+    "cib": 28.36,
+    "loose": 23.95
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-fatal-frame-maiden-of-black-water",
+   "title": "FATAL FRAME: Maiden of Black Water",
+   "package_id": "sc-ps4-case-asia-en-fatal-frame-maiden-of-black-water",
+   "package": "FATAL FRAME: Maiden of Black Water",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "first_pass_reason": "Asian-English disc exists (PriceCharting; PLAS-11044 per handoff), but whether English requires a day-one patch is unresolved under the current language-accessibility rule. Curator decision.",
+   "batch": "C",
+   "census_id": 3194,
+   "aliases": [
+    "Project Zero: Maiden of Black Water",
+    "Fatal Frame Maiden of Black Water"
+   ],
+   "evidence_url": "https://redump.info/disc/97290",
+   "supporting_urls": [
+    "https://redump.info/disc/97290",
+    "https://www.pricecharting.com/game/playstation-4/fatal-frame-maiden-of-black-water"
+   ],
+   "pricecharting": {
+    "title": "Fatal Frame: Maiden Of Black Water",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "November 30, 2021",
+    "publisher": "Koei Tecmo",
+    "pcid": "2909850",
+    "cib": 49.99,
+    "loose": 42.38
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/playstation-4/fatal-frame-maiden-of-black-water",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 97290 (Verified dump): Asian PS4 BD-25, PLAS-11044 / CUSA-28987, barcodes 4710782158481 and 4710782158504, dump languages En,Zh, voices English/Japanese; full 12.2 GB game image on disc. English text is on the disc itself, so no download-code dependency. PriceCharting playstation-4/fatal-frame-maiden-of-black-water: 1 game disc, released November 30, 2021, Koei Tecmo, \"Unrated, multi-region game\"."
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-five-nights-at-freddys",
+   "title": "Five Nights at Freddy's",
+   "package_id": "sc-ps4-case-na-five-nights-at-freddys-core-collection",
+   "package": "Five Nights at Freddy's: Core Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3119,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/five-nights-at-freddy%27s-core-collection",
+   "pricecharting": {
+    "title": "Five Nights at Freddy's [Core Collection]",
+    "discs": "1 game disc",
+    "model": "#2106721",
+    "upc": "814290016722",
+    "release": "January 12, 2021",
+    "publisher": "Maximum Games",
+    "pcid": "1220072",
+    "cib": 18.12,
+    "loose": 15.38
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-five-nights-at-freddys-2",
+   "title": "Five Nights at Freddy's 2",
+   "package_id": "sc-ps4-case-na-five-nights-at-freddys-core-collection",
+   "package": "Five Nights at Freddy's: Core Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3120,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/five-nights-at-freddy%27s-core-collection",
+   "pricecharting": {
+    "title": "Five Nights at Freddy's [Core Collection]",
+    "discs": "1 game disc",
+    "model": "#2106721",
+    "upc": "814290016722",
+    "release": "January 12, 2021",
+    "publisher": "Maximum Games",
+    "pcid": "1220072",
+    "cib": 18.12,
+    "loose": 15.38
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-five-nights-at-freddys-3",
+   "title": "Five Nights at Freddy's 3",
+   "package_id": "sc-ps4-case-na-five-nights-at-freddys-core-collection",
+   "package": "Five Nights at Freddy's: Core Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3121,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/five-nights-at-freddy%27s-core-collection",
+   "pricecharting": {
+    "title": "Five Nights at Freddy's [Core Collection]",
+    "discs": "1 game disc",
+    "model": "#2106721",
+    "upc": "814290016722",
+    "release": "January 12, 2021",
+    "publisher": "Maximum Games",
+    "pcid": "1220072",
+    "cib": 18.12,
+    "loose": 15.38
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-five-nights-at-freddys-4",
+   "title": "Five Nights at Freddy's 4",
+   "package_id": "sc-ps4-case-na-five-nights-at-freddys-core-collection",
+   "package": "Five Nights at Freddy's: Core Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3122,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/five-nights-at-freddy%27s-core-collection",
+   "pricecharting": {
+    "title": "Five Nights at Freddy's [Core Collection]",
+    "discs": "1 game disc",
+    "model": "#2106721",
+    "upc": "814290016722",
+    "release": "January 12, 2021",
+    "publisher": "Maximum Games",
+    "pcid": "1220072",
+    "cib": 18.12,
+    "loose": 15.38
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-five-nights-at-freddys-sister-location",
+   "title": "Five Nights at Freddy's: Sister Location",
+   "package_id": "sc-ps4-case-na-five-nights-at-freddys-core-collection",
+   "package": "Five Nights at Freddy's: Core Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3123,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/five-nights-at-freddy%27s-core-collection",
+   "pricecharting": {
+    "title": "Five Nights at Freddy's [Core Collection]",
+    "discs": "1 game disc",
+    "model": "#2106721",
+    "upc": "814290016722",
+    "release": "January 12, 2021",
+    "publisher": "Maximum Games",
+    "pcid": "1220072",
+    "cib": 18.12,
+    "loose": 15.38
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-guilty-gear-strive",
+   "title": "Guilty Gear -Strive-",
+   "package_id": "sc-ps4-case-na-guilty-gear-strive",
+   "package": "Guilty Gear -Strive-",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3124,
+   "aliases": [
+    "Guilty Gear Strive"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/guilty-gear-strive",
+   "pricecharting": {
+    "title": "Guilty Gear: Strive",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "811122030079",
+    "release": "April 9, 2021",
+    "publisher": "Arc System Works",
+    "pcid": "1317355",
+    "cib": 34.24,
+    "loose": 32.35
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Original Guilty Gear exclusion #560 is unaffected."
+  },
+  {
+   "handoff_id": "sc-ps4-game-klonoa-2-lunateas-veil",
+   "title": "Klonoa 2: Lunatea's Veil",
+   "package_id": "sc-ps4-case-eu-klonoa-phantasy-reverie-series",
+   "package": "Klonoa Phantasy Reverie Series",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3125,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/klonoa-phantasy-reverie-series",
+   "pricecharting": {
+    "title": "Klonoa Phantasy Reverie Series",
+    "discs": "1 game disc",
+    "model": "#CUSA-29749",
+    "upc": "3391892021356",
+    "release": "July 8, 2022",
+    "publisher": "Bandai Namco Europe",
+    "pcid": "3784142",
+    "cib": 23.6,
+    "loose": 18.94
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-klonoa-door-to-phantomile",
+   "title": "Klonoa: Door to Phantomile",
+   "package_id": "sc-ps4-case-eu-klonoa-phantasy-reverie-series",
+   "package": "Klonoa Phantasy Reverie Series",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3126,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/klonoa-phantasy-reverie-series",
+   "pricecharting": {
+    "title": "Klonoa Phantasy Reverie Series",
+    "discs": "1 game disc",
+    "model": "#CUSA-29749",
+    "upc": "3391892021356",
+    "release": "July 8, 2022",
+    "publisher": "Bandai Namco Europe",
+    "pcid": "3784142",
+    "cib": 23.6,
+    "loose": 18.94
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-kyurinagas-revenge",
+   "title": "Kyurinaga's Revenge",
+   "package_id": "sc-ps4-case-eu-kyurinagas-revenge-limited-edition",
+   "package": "Kyurinaga's Revenge: Limited Edition",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3127,
+   "aliases": [
+    "Kyurinagas Revenge"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/kyurinaga%27s-revenge",
+   "pricecharting": {
+    "title": "Kyurinaga's Revenge",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": null,
+    "publisher": null,
+    "pcid": "65023",
+    "cib": 12.9,
+    "loose": 8.73
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Physical CUSA and release date not established; do not use the digital values as physical identifiers."
+  },
+  {
+   "handoff_id": "sc-ps4-game-mass-effect",
+   "title": "Mass Effect",
+   "package_id": "sc-ps4-case-na-mass-effect-legendary-edition",
+   "package": "Mass Effect Legendary Edition",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3128,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/mass-effect-legendary-edition",
+   "pricecharting": {
+    "title": "Mass Effect [Legendary Edition]",
+    "discs": "2 game discs",
+    "model": "#2107033",
+    "upc": "014633742831,014633377637",
+    "release": "May 14, 2021",
+    "publisher": "Electronic Arts",
+    "pcid": "1935107",
+    "cib": 68.07,
+    "loose": 56
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Counts-as resolved by Josh. Two physical discs in one case; three remastered identities."
+  },
+  {
+   "handoff_id": "sc-ps4-game-mass-effect-2",
+   "title": "Mass Effect 2",
+   "package_id": "sc-ps4-case-na-mass-effect-legendary-edition",
+   "package": "Mass Effect Legendary Edition",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3129,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/mass-effect-legendary-edition",
+   "pricecharting": {
+    "title": "Mass Effect [Legendary Edition]",
+    "discs": "2 game discs",
+    "model": "#2107033",
+    "upc": "014633742831,014633377637",
+    "release": "May 14, 2021",
+    "publisher": "Electronic Arts",
+    "pcid": "1935107",
+    "cib": 68.07,
+    "loose": 56
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Counts-as resolved by Josh. Two physical discs in one case; three remastered identities."
+  },
+  {
+   "handoff_id": "sc-ps4-game-mass-effect-3",
+   "title": "Mass Effect 3",
+   "package_id": "sc-ps4-case-na-mass-effect-legendary-edition",
+   "package": "Mass Effect Legendary Edition",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3130,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/mass-effect-legendary-edition",
+   "pricecharting": {
+    "title": "Mass Effect [Legendary Edition]",
+    "discs": "2 game discs",
+    "model": "#2107033",
+    "upc": "014633742831,014633377637",
+    "release": "May 14, 2021",
+    "publisher": "Electronic Arts",
+    "pcid": "1935107",
+    "cib": 68.07,
+    "loose": 56
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Counts-as resolved by Josh. Two physical discs in one case; three remastered identities."
+  },
+  {
+   "handoff_id": "sc-ps4-game-mega-man-battle-network",
+   "title": "Mega Man Battle Network",
+   "package_id": "sc-ps4-case-na-mega-man-battle-network-legacy-collection",
+   "package": "Mega Man Battle Network Legacy Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3131,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/mega-man-battle-network-legacy-collection",
+   "pricecharting": {
+    "title": "Mega Man Battle Network Legacy Collection",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "013388560912,013388917501",
+    "release": "April 14, 2023",
+    "publisher": "Capcom",
+    "pcid": "5013698",
+    "cib": 22.74,
+    "loose": 20.27
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Counts-as resolved by Josh. Six numbered identities; alternate versions are not separate identities."
+  },
+  {
+   "handoff_id": "sc-ps4-game-mega-man-battle-network-2",
+   "title": "Mega Man Battle Network 2",
+   "package_id": "sc-ps4-case-na-mega-man-battle-network-legacy-collection",
+   "package": "Mega Man Battle Network Legacy Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3132,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/mega-man-battle-network-legacy-collection",
+   "pricecharting": {
+    "title": "Mega Man Battle Network Legacy Collection",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "013388560912,013388917501",
+    "release": "April 14, 2023",
+    "publisher": "Capcom",
+    "pcid": "5013698",
+    "cib": 22.74,
+    "loose": 20.27
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Counts-as resolved by Josh. Six numbered identities; alternate versions are not separate identities."
+  },
+  {
+   "handoff_id": "sc-ps4-game-mega-man-battle-network-3",
+   "title": "Mega Man Battle Network 3",
+   "package_id": "sc-ps4-case-na-mega-man-battle-network-legacy-collection",
+   "package": "Mega Man Battle Network Legacy Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3133,
+   "aliases": [
+    "Mega Man Battle Network 3 Blue",
+    "Mega Man Battle Network 3 White"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/mega-man-battle-network-legacy-collection",
+   "pricecharting": {
+    "title": "Mega Man Battle Network Legacy Collection",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "013388560912,013388917501",
+    "release": "April 14, 2023",
+    "publisher": "Capcom",
+    "pcid": "5013698",
+    "cib": 22.74,
+    "loose": 20.27
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Counts-as resolved by Josh. Six numbered identities; alternate versions are not separate identities."
+  },
+  {
+   "handoff_id": "sc-ps4-game-mega-man-battle-network-4",
+   "title": "Mega Man Battle Network 4",
+   "package_id": "sc-ps4-case-na-mega-man-battle-network-legacy-collection",
+   "package": "Mega Man Battle Network Legacy Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3134,
+   "aliases": [
+    "Mega Man Battle Network 4 Red Sun",
+    "Mega Man Battle Network 4 Blue Moon"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/mega-man-battle-network-legacy-collection",
+   "pricecharting": {
+    "title": "Mega Man Battle Network Legacy Collection",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "013388560912,013388917501",
+    "release": "April 14, 2023",
+    "publisher": "Capcom",
+    "pcid": "5013698",
+    "cib": 22.74,
+    "loose": 20.27
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Counts-as resolved by Josh. Six numbered identities; alternate versions are not separate identities."
+  },
+  {
+   "handoff_id": "sc-ps4-game-mega-man-battle-network-5",
+   "title": "Mega Man Battle Network 5",
+   "package_id": "sc-ps4-case-na-mega-man-battle-network-legacy-collection",
+   "package": "Mega Man Battle Network Legacy Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3135,
+   "aliases": [
+    "Mega Man Battle Network 5 Team ProtoMan",
+    "Mega Man Battle Network 5 Team Colonel"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/mega-man-battle-network-legacy-collection",
+   "pricecharting": {
+    "title": "Mega Man Battle Network Legacy Collection",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "013388560912,013388917501",
+    "release": "April 14, 2023",
+    "publisher": "Capcom",
+    "pcid": "5013698",
+    "cib": 22.74,
+    "loose": 20.27
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Counts-as resolved by Josh. Six numbered identities; alternate versions are not separate identities."
+  },
+  {
+   "handoff_id": "sc-ps4-game-mega-man-battle-network-6",
+   "title": "Mega Man Battle Network 6",
+   "package_id": "sc-ps4-case-na-mega-man-battle-network-legacy-collection",
+   "package": "Mega Man Battle Network Legacy Collection",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3136,
+   "aliases": [
+    "Mega Man Battle Network 6 Cybeast Gregar",
+    "Mega Man Battle Network 6 Cybeast Falzar"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/mega-man-battle-network-legacy-collection",
+   "pricecharting": {
+    "title": "Mega Man Battle Network Legacy Collection",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "013388560912,013388917501",
+    "release": "April 14, 2023",
+    "publisher": "Capcom",
+    "pcid": "5013698",
+    "cib": 22.74,
+    "loose": 20.27
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Counts-as resolved by Josh. Six numbered identities; alternate versions are not separate identities."
+  },
+  {
+   "handoff_id": "sc-ps4-game-metal-slug-tactics",
+   "title": "Metal Slug Tactics",
+   "package_id": "sc-ps4-case-eu-metal-slug-tactics-first-edition",
+   "package": "Metal Slug Tactics: First Edition",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3137,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/metal-slug-tactics",
+   "pricecharting": {
+    "title": "Metal Slug Tactics",
+    "discs": "1 game disc",
+    "model": "#CUSA-46824",
+    "upc": "3760415190105",
+    "release": "November 5, 2024",
+    "publisher": "Pix'n Love",
+    "pcid": "8890202",
+    "cib": 35.77,
+    "loose": 35.77
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "The exact EU English language link is weaker than the NA listing. Review the EU SKU or use the corroborated English NA route; no second identity."
+  },
+  {
+   "handoff_id": "sc-ps4-game-rayforce",
+   "title": "RayForce",
+   "package_id": "sc-ps4-case-jp-rayz-arcade-chronology",
+   "package": "Ray'z Arcade Chronology",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3138,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/jp-playstation-4/ray%27z-arcade-chronology",
+   "pricecharting": {
+    "title": "Ray'z Arcade Chronology",
+    "discs": "1 game disc",
+    "model": "#PLJM-17088",
+    "upc": "4988611322260",
+    "release": "March 9, 2023",
+    "publisher": "Taito",
+    "pcid": "4953610",
+    "cib": 54.95,
+    "loose": 54.95
+   },
+   "linked_existing": [
+    2792,
+    2793
+   ],
+   "handoff_curator_note": "Do not re-add RayStorm or RayCrisis, their HD variants, or the prototype R-Gear."
+  },
+  {
+   "handoff_id": "sc-ps4-game-rocket-knight-adventures",
+   "title": "Rocket Knight Adventures",
+   "package_id": "sc-ps4-case-na-rocket-knight-adventures-re-sparked",
+   "package": "Rocket Knight Adventures: Re-Sparked",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3139,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/rocket-knight-adventures-re-sparked",
+   "pricecharting": {
+    "title": "Rocket Knight Adventures: Re-Sparked",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "June 11, 2024",
+    "publisher": "Limited Run Games",
+    "pcid": "6944341",
+    "cib": 22,
+    "loose": 22
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "The two Sparkster games are different campaigns, not duplicate regional versions."
+  },
+  {
+   "handoff_id": "sc-ps4-game-shadow-generations",
+   "title": "Shadow Generations",
+   "package_id": "sc-ps4-case-jp-sonic-x-shadow-generations",
+   "package": "Sonic X Shadow Generations",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3140,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/sonic-x-shadow-generations",
+   "pricecharting": {
+    "title": "Sonic X Shadow Generations",
+    "discs": "1 game disc",
+    "model": "#PS4-SXSG-GME-CVR",
+    "upc": "810148576653",
+    "release": "October 25, 2024",
+    "publisher": "Sega, Limited Run Games",
+    "pcid": "7880812",
+    "cib": 130.65,
+    "loose": 130.65
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "No third credit for the wrapper, DLC or bonus material."
+  },
+  {
+   "handoff_id": "sc-ps4-game-song-of-horror",
+   "title": "Song of Horror",
+   "package_id": "sc-ps4-case-eu-song-of-horror-deluxe-edition",
+   "package": "Song of Horror: Deluxe Edition",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3141,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/song-of-horror-deluxe-edition",
+   "pricecharting": {
+    "title": "Song of Horror [Deluxe Edition]",
+    "discs": "1 game disc",
+    "model": "#CUSA-20539",
+    "upc": "8437020062428,8437020062497",
+    "release": "July 30, 2021",
+    "publisher": "Meridiem Games",
+    "pcid": "2368701",
+    "cib": 77.95,
+    "loose": 77.55
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-songbird-symphony",
+   "title": "Songbird Symphony",
+   "package_id": "sc-ps4-case-eu-songbird-symphony",
+   "package": "Songbird Symphony",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3142,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/songbird-symphony",
+   "pricecharting": {
+    "title": "Songbird Symphony",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "September 20, 2019",
+    "publisher": "PQube",
+    "pcid": "69359",
+    "cib": 7.26,
+    "loose": 7.14
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-sonic-generations",
+   "title": "Sonic Generations",
+   "package_id": "sc-ps4-case-jp-sonic-x-shadow-generations",
+   "package": "Sonic X Shadow Generations",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3143,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/sonic-x-shadow-generations",
+   "pricecharting": {
+    "title": "Sonic X Shadow Generations",
+    "discs": "1 game disc",
+    "model": "#PS4-SXSG-GME-CVR",
+    "upc": "810148576653",
+    "release": "October 25, 2024",
+    "publisher": "Sega, Limited Run Games",
+    "pcid": "7880812",
+    "cib": 130.65,
+    "loose": 130.65
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "No third credit for the wrapper, DLC or bonus material."
+  },
+  {
+   "handoff_id": "sc-ps4-game-space-elite-force",
+   "title": "Space Elite Force",
+   "package_id": "sc-ps4-case-eu-space-elite-force-2-in-1",
+   "package": "Space Elite Force 2 in 1",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3144,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/space-elite-force-2-in-1",
+   "pricecharting": {
+    "title": "Space Elite Force 2 in 1",
+    "discs": "1 game disc",
+    "model": "#CUSA 32616",
+    "upc": "3760328371943",
+    "release": "March 20, 2023",
+    "publisher": "Red Art Games",
+    "pcid": "5107853",
+    "cib": 26.42,
+    "loose": 26.42
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-space-elite-force-ii",
+   "title": "Space Elite Force II",
+   "package_id": "sc-ps4-case-eu-space-elite-force-2-in-1",
+   "package": "Space Elite Force 2 in 1",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3145,
+   "aliases": [
+    "Space Elite Force 2"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/space-elite-force-2-in-1",
+   "pricecharting": {
+    "title": "Space Elite Force 2 in 1",
+    "discs": "1 game disc",
+    "model": "#CUSA 32616",
+    "upc": "3760328371943",
+    "release": "March 20, 2023",
+    "publisher": "Red Art Games",
+    "pcid": "5107853",
+    "cib": 26.42,
+    "loose": 26.42
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-sparkster",
+   "title": "Sparkster",
+   "package_id": "sc-ps4-case-na-rocket-knight-adventures-re-sparked",
+   "package": "Rocket Knight Adventures: Re-Sparked",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3146,
+   "aliases": [
+    "Sparkster SNES"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/rocket-knight-adventures-re-sparked",
+   "pricecharting": {
+    "title": "Rocket Knight Adventures: Re-Sparked",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "June 11, 2024",
+    "publisher": "Limited Run Games",
+    "pcid": "6944341",
+    "cib": 22,
+    "loose": 22
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "The two Sparkster games are different campaigns, not duplicate regional versions."
+  },
+  {
+   "handoff_id": "sc-ps4-game-sparkster-rocket-knight-adventures-2",
+   "title": "Sparkster: Rocket Knight Adventures 2",
+   "package_id": "sc-ps4-case-na-rocket-knight-adventures-re-sparked",
+   "package": "Rocket Knight Adventures: Re-Sparked",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3147,
+   "aliases": [
+    "Sparkster Rocket Knight Adventures II"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/rocket-knight-adventures-re-sparked",
+   "pricecharting": {
+    "title": "Rocket Knight Adventures: Re-Sparked",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "June 11, 2024",
+    "publisher": "Limited Run Games",
+    "pcid": "6944341",
+    "cib": 22,
+    "loose": 22
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "The two Sparkster games are different campaigns, not duplicate regional versions."
+  },
+  {
+   "handoff_id": "sc-ps4-game-subnautica-below-zero",
+   "title": "Subnautica: Below Zero",
+   "package_id": "sc-ps4-case-na-subnautica-below-zero",
+   "package": "Subnautica: Below Zero",
+   "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
+   "disposition": "ADDED",
+   "batch": "A",
+   "census_id": 3148,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/subnautica-below-zero",
+   "pricecharting": {
+    "title": "Subnautica: Below Zero",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "722674127196",
+    "release": "May 14, 2021",
+    "publisher": "Bandai Namco Entertainment",
+    "pcid": "1935110",
+    "cib": 17.54,
+    "loose": 12.99
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-autobahn-police-simulator-2",
+   "title": "Autobahn Police Simulator 2",
+   "package_id": "sc-ps4-case-eu-autobahn-police-simulator-2",
+   "package": "Autobahn Police Simulator 2",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3149,
+   "aliases": [
+    "Autobahnpolizei Simulator 2"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/autobahn-police-simulator-2",
+   "pricecharting": {
+    "title": "Autobahn Police Simulator 2",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4015918147248",
+    "release": "February 20, 2020",
+    "publisher": "Aerosoft GmbH",
+    "pcid": "72125",
+    "cib": 14.19,
+    "loose": 11.14
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Review simulation curation only if needed; distinguish sequel."
+  },
+  {
+   "handoff_id": "sc-ps4-game-autobahn-police-simulator-3",
+   "title": "Autobahn Police Simulator 3",
+   "package_id": "sc-ps4-case-eu-autobahn-police-simulator-3",
+   "package": "Autobahn Police Simulator 3",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3150,
+   "aliases": [
+    "Autobahnpolizei Simulator 3"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/autobahn-police-simulator-3",
+   "pricecharting": {
+    "title": "Autobahn Police Simulator 3",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "June 23, 2022",
+    "publisher": null,
+    "pcid": "5134180",
+    "cib": 21.91,
+    "loose": 20.35
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Review simulation curation only if needed; distinguish predecessor."
+  },
+  {
+   "handoff_id": "sc-ps4-game-bus-driver-simulator",
+   "title": "Bus Driver Simulator",
+   "package_id": "sc-ps4-case-eu-bus-driver-simulator",
+   "package": "Bus Driver Simulator",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3151,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/bus-driver-simulator",
+   "pricecharting": {
+    "title": "Bus Driver Simulator",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": null,
+    "publisher": null,
+    "pcid": "5997805",
+    "cib": 24.08,
+    "loose": 24.08
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Review personal curation, not physical eligibility; do not exclude merely because of joke."
+  },
+  {
+   "handoff_id": "sc-ps4-game-carto",
+   "title": "Carto",
+   "package_id": "sc-ps4-case-na-carto",
+   "package": "Carto",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3152,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/carto",
+   "pricecharting": {
+    "title": "Carto",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "850021640392",
+    "release": "October 27, 2020",
+    "publisher": "Humble Games, iam8bit",
+    "pcid": "2253683",
+    "cib": 19.99,
+    "loose": 19.99
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-chaos-on-deponia",
+   "title": "Chaos on Deponia",
+   "package_id": "sc-ps4-case-eu-chaos-on-deponia",
+   "package": "Chaos on Deponia",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3153,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/chaos-on-deponia",
+   "pricecharting": {
+    "title": "Chaos on Deponia",
+    "discs": "1 game disc",
+    "model": "#CUSA-08542",
+    "upc": "4260252080816",
+    "release": "December 6, 2017",
+    "publisher": "Daedalic Entertainment",
+    "pcid": "2143000",
+    "cib": 13.7,
+    "loose": 13.7
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-commandos-3-hd-remaster",
+   "title": "Commandos 3 – HD Remaster",
+   "package_id": "sc-ps4-case-eu-commandos-2-and-3-hd-remaster-double-pack",
+   "package": "Commandos 2 & 3 HD Remaster Double Pack",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3154,
+   "aliases": [
+    "Commandos 3 HD Remaster"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/commandos-2-&-3-hd-remaster-double-pack",
+   "pricecharting": {
+    "title": "Commandos 2 & 3 HD Remaster Double Pack",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4260458363171",
+    "release": "November 10, 2022",
+    "publisher": null,
+    "pcid": "7641290",
+    "cib": 18.56,
+    "loose": 18.56
+   },
+   "linked_existing": [
+    2214
+   ],
+   "handoff_curator_note": "Do not re-add Commandos 2 #2214."
+  },
+  {
+   "handoff_id": "sc-ps4-game-damascus-gear-operation-tokyo-hd-edition",
+   "title": "Damascus Gear: Operation Tokyo HD Edition",
+   "package_id": "sc-ps4-case-na-damascus-gear-operation-tokyo-hd-edition",
+   "package": "Damascus Gear: Operation Tokyo HD Edition",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3155,
+   "aliases": [
+    "Damascus Gear Operation Tokyo"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/damascus-gear-operation-tokyo-hd-edition",
+   "pricecharting": {
+    "title": "Damascus Gear Operation Tokyo HD Edition",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "819976022943",
+    "release": "September 6, 2019",
+    "publisher": "Limited Run Games",
+    "pcid": "65559",
+    "cib": 19.8,
+    "loose": 19.8
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-dead-or-school",
+   "title": "Dead or School",
+   "package_id": "sc-ps4-case-eu-dead-or-school",
+   "package": "Dead or School",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3156,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/dead-or-school",
+   "pricecharting": {
+    "title": "Dead or School",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": null,
+    "publisher": "Marvelous Europe",
+    "pcid": "1341242",
+    "cib": 39.81,
+    "loose": 39.81
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-death-end-re-quest-code-z",
+   "title": "Death end re;Quest: Code Z",
+   "package_id": "sc-ps4-case-na-death-end-re-quest-code-z",
+   "package": "Death end re;Quest: Code Z",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3157,
+   "aliases": [
+    "Death end reQuest Code Z"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/death-end-re;quest-code-z",
+   "pricecharting": {
+    "title": "Death End Re;Quest Code Z",
+    "discs": "1 game disc",
+    "model": "#2112159",
+    "upc": "819245021165",
+    "release": "May 13, 2025",
+    "publisher": "Idea Factory International",
+    "pcid": "8828030",
+    "cib": 36.21,
+    "loose": 36.21
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-doraemon-story-of-seasons",
+   "title": "Doraemon Story of Seasons",
+   "package_id": "sc-ps4-case-eu-doraemon-story-of-seasons",
+   "package": "Doraemon Story of Seasons",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3158,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/doraemon-story-of-seasons",
+   "pricecharting": {
+    "title": "Doraemon: Story Of Seasons",
+    "discs": "1 game disc",
+    "model": "#CUSA-18501",
+    "upc": "3391892008357",
+    "release": "October 19, 2019",
+    "publisher": "BANDAI NAMCO Entertainment Europe S.A.S.",
+    "pcid": "1903007",
+    "cib": 11.99,
+    "loose": 2.33
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Review existing licensed-game curation precedent."
+  },
+  {
+   "handoff_id": "sc-ps4-game-dragon-fantasy-the-volumes-of-westeria",
+   "title": "Dragon Fantasy: The Volumes of Westeria",
+   "package_id": "sc-ps4-case-na-dragon-fantasy-the-volumes-of-westeria",
+   "package": "Dragon Fantasy: The Volumes of Westeria",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3159,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/dragon-fantasy-the-volumes-of-westeria",
+   "pricecharting": {
+    "title": "Dragon Fantasy: The Volumes of Westeria",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "819976022523",
+    "release": "April 5, 2019",
+    "publisher": "Limited Run Games",
+    "pcid": "58409",
+    "cib": 23.06,
+    "loose": 20.05
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-dungeons-ii",
+   "title": "Dungeons II",
+   "package_id": "sc-ps4-case-eu-dungeons-ii",
+   "package": "Dungeons II",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3160,
+   "aliases": [
+    "Dungeons 2"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/dungeons-2",
+   "pricecharting": {
+    "title": "Dungeons 2",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "May 27, 2016",
+    "publisher": null,
+    "pcid": "57743",
+    "cib": 11.59,
+    "loose": 9.68
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-dungreed",
+   "title": "Dungreed",
+   "package_id": "sc-ps4-case-na-dungreed",
+   "package": "Dungreed",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3161,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/dungreed",
+   "pricecharting": {
+    "title": "Dungreed",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "852961008287",
+    "release": "October 27, 2020",
+    "publisher": "Nicalis",
+    "pcid": "222498",
+    "cib": 23.95,
+    "loose": 20.41
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-far-cry-3-blood-dragon-classic-edition",
+   "title": "Far Cry 3: Blood Dragon: Classic Edition",
+   "package_id": "sc-ps4-case-na-far-cry-3-blood-dragon-classic-edition",
+   "package": "Far Cry 3: Blood Dragon: Classic Edition",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3162,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/far-cry-3-blood-dragon-classic-edition",
+   "pricecharting": {
+    "title": "Far Cry 3: Blood Dragon: Classic Edition",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "810148574079",
+    "release": "September 30, 2024",
+    "publisher": "Limited Run Games",
+    "pcid": "7161869",
+    "cib": 49.99,
+    "loose": 48.21
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-felix-the-cat",
+   "title": "Felix the Cat",
+   "package_id": "sc-ps4-case-na-felix-the-cat",
+   "package": "Felix the Cat",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "first_pass_reason": "No PS4 physical product found (PriceCharting lists Switch and PS5 only); LRG PS4 disc not shown shipped. Also needs curator confirmation of the one-identity port rule.",
+   "batch": "C",
+   "census_id": 3195,
+   "aliases": [],
+   "evidence_url": "https://www.doesitplay.org/game/Felix%20The%20Cat/ps4/PS4%20Pro?region=ESRB&version=Limited+Run+Games",
+   "supporting_urls": [
+    "https://www.doesitplay.org/game/Felix%20The%20Cat/ps4/PS4%20Pro?region=ESRB&version=Limited+Run+Games",
+    "https://limitedrungames.com/products/limited-run-526-felix-the-cat-ps4",
+    "https://www.pricecharting.com/game/playstation-4/felix-the-cat"
+   ],
+   "pricecharting": {
+    "title": "Felix the Cat",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "October 1, 2024",
+    "publisher": "Limited Run Games",
+    "pcid": "7747442",
+    "cib": 34.52,
+    "loose": 34.52
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/playstation-4/felix-the-cat",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Limited Run Games #526 PS4 disc. DoesItPlay PS4 Pro test of the ESRB Limited Run Games disc: offline play yes, download required no, v1.01 on disc, disc includes NA NES, Japanese Famicom and Game Boy versions (counted as one identity under the port rule; no wrapper identity). PriceCharting playstation-4/felix-the-cat: 1 game disc, Limited Run Games, released October 1, 2024."
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-fuga-melodies-of-steel",
+   "title": "Fuga: Melodies of Steel",
+   "package_id": "sc-ps4-case-na-fuga-melodies-of-steel",
+   "package": "Fuga: Melodies of Steel",
+   "handoff_status": "SHIPPING_CONFIRMED_RECEIPT_PENDING",
+   "disposition": "HELD",
+   "reason": "Re-reviewed 2026-12-11: Limited Run's standard-edition page shows a page-level \"Now Shipping\" banner with PS4 sold out, but no independent fulfillment record (Redump dump, DoesItPlay test, PriceCharting PS4 listing, retailer stock or owner photo) was found. Held until independent receipt evidence exists.",
+   "first_pass_reason": "No PS4 physical product found (PriceCharting lists PS5/Switch only). Publisher \"now shipping\" status alone is not receipt evidence.",
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "STILL_HELD",
+    "checked": [
+     "https://limitedrungames.com/products/fuga-melodies-of-steel-standard-edition-switch-ps5-ps4-xbox",
+     "web search: PS4 unboxing / Redump / PriceCharting"
+    ]
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-fuga-melodies-of-steel-2",
+   "title": "Fuga: Melodies of Steel 2",
+   "package_id": "sc-ps4-case-na-fuga-melodies-of-steel-2",
+   "package": "Fuga: Melodies of Steel 2",
+   "handoff_status": "SHIPPING_CONFIRMED_RECEIPT_PENDING",
+   "disposition": "HELD",
+   "reason": "Re-reviewed 2026-12-11: Limited Run's standard-edition page shows a page-level \"Now Shipping\" banner with PS4 sold out, but no independent fulfillment record (Redump dump, DoesItPlay test, PriceCharting PS4 listing, retailer stock or owner photo) was found. Held until independent receipt evidence exists.",
+   "first_pass_reason": "No PS4 physical product found (PriceCharting lists PS5/Switch only). Publisher \"now shipping\" status alone is not receipt evidence.",
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "STILL_HELD",
+    "checked": [
+     "https://limitedrungames.com/products/fuga-melodies-of-steel-standard-edition-switch-ps5-ps4-xbox",
+     "web search: PS4 unboxing / Redump / PriceCharting"
+    ]
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-fuga-melodies-of-steel-3",
+   "title": "Fuga: Melodies of Steel 3",
+   "package_id": "sc-ps4-case-na-fuga-melodies-of-steel-3",
+   "package": "Fuga: Melodies of Steel 3",
+   "handoff_status": "SHIPPING_CONFIRMED_RECEIPT_PENDING",
+   "disposition": "HELD",
+   "reason": "Re-reviewed 2026-12-11: Limited Run's standard-edition page shows a page-level \"Now Shipping\" banner with PS4 sold out, but no independent fulfillment record (Redump dump, DoesItPlay test, PriceCharting PS4 listing, retailer stock or owner photo) was found. Held until independent receipt evidence exists.",
+   "first_pass_reason": "No PS4 physical product found (PriceCharting lists PS5/Switch only). Publisher \"now shipping\" status alone is not receipt evidence.",
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "STILL_HELD",
+    "checked": [
+     "https://limitedrungames.com/products/fuga-melodies-of-steel-standard-edition-switch-ps5-ps4-xbox",
+     "web search: PS4 unboxing / Redump / PriceCharting"
+    ]
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-get-even",
+   "title": "Get Even",
+   "package_id": "sc-ps4-case-eu-get-even",
+   "package": "Get Even",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3163,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/get-even",
+   "pricecharting": {
+    "title": "Get Even",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "June 23, 2017",
+    "publisher": "Bandai Namco Games",
+    "pcid": "63669",
+    "cib": 16.53,
+    "loose": 11.06
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-graven",
+   "title": "Graven",
+   "package_id": "sc-ps4-case-na-graven",
+   "package": "Graven",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3164,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/graven",
+   "pricecharting": {
+    "title": "Graven",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "June 25, 2024",
+    "publisher": null,
+    "pcid": "8730501",
+    "cib": 34.99,
+    "loose": 30.99
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-gunvolt-chronicles-luminous-avenger-ix-2",
+   "title": "Gunvolt Chronicles: Luminous Avenger iX 2",
+   "package_id": "sc-ps4-case-na-gunvolt-chronicles-luminous-avenger-ix-2",
+   "package": "Gunvolt Chronicles: Luminous Avenger iX 2",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3165,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/gunvolt-chronicles-luminous-avenger-ix-2",
+   "pricecharting": {
+    "title": "Gunvolt Chronicles: Luminous Avenger iX 2",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "819976028808",
+    "release": "April 1, 2022",
+    "publisher": null,
+    "pcid": "3714634",
+    "cib": 37.86,
+    "loose": 37.5
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-leisure-suit-larry-wet-dreams-dry-twice",
+   "title": "Leisure Suit Larry: Wet Dreams Dry Twice",
+   "package_id": "sc-ps4-case-eu-leisure-suit-larry-wet-dreams-dry-twice",
+   "package": "Leisure Suit Larry: Wet Dreams Dry Twice",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3166,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/leisure-suit-larry-wet-dreams-dry-twice",
+   "pricecharting": {
+    "title": "Leisure Suit Larry: Wet Dreams Dry Twice",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4020628702588,4020628703134",
+    "release": null,
+    "publisher": "Assemble Entertainment",
+    "pcid": "2255220",
+    "cib": 34.89,
+    "loose": 21.42
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-little-witch-nobeta",
+   "title": "Little Witch Nobeta",
+   "package_id": "sc-ps4-case-na-little-witch-nobeta",
+   "package": "Little Witch Nobeta",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3167,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/little-witch-nobeta",
+   "pricecharting": {
+    "title": "Little Witch Nobeta",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "819245020915",
+    "release": "March 7, 2023",
+    "publisher": "Idea Factory International",
+    "pcid": "4766763",
+    "cib": 40.45,
+    "loose": 30.89
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-manifold-garden",
+   "title": "Manifold Garden",
+   "package_id": "sc-ps4-case-jp-manifold-garden",
+   "package": "Manifold Garden",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "first_pass_reason": "Japanese PLAYISM disc exists (PLJM-16835); English on that disc not independently confirmed (the Asian store build lists English).",
+   "batch": "C",
+   "census_id": 3196,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/123944",
+   "supporting_urls": [
+    "https://redump.info/disc/123944",
+    "https://www.play-asia.com/en/manifold-garden-english/13/70e7j5",
+    "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden"
+   ],
+   "pricecharting": {
+    "title": "Manifold Garden",
+    "discs": "1 game disc",
+    "model": "PLJM-16835",
+    "upc": null,
+    "release": null,
+    "publisher": "Playism",
+    "pcid": "3964427",
+    "cib": 38.58,
+    "loose": 37.99
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 123944 (Verified dump): Japanese PS4 BD-25, PLJM-16835 / CUSA-27129, barcode 4589794580166. Play-Asia product \"Manifold Garden (English)\" for this Japanese PS4 SKU lists languages including English; official release 20 May 2021. PriceCharting jp-playstation-4/manifold-garden: 1 game disc, Playism, #PLJM-16835."
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-mantis-burn-racing",
+   "title": "Mantis Burn Racing",
+   "package_id": "sc-ps4-case-jp-mantis-burn-racing",
+   "package": "Mantis Burn Racing",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "first_pass_reason": "Japanese Flyhigh Works disc exists (PLJM-16321, JAN 4589886950075); English on that disc is supported only by one retailer label. Confirm from case back or in-game options.",
+   "batch": "C",
+   "census_id": 3197,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/112672",
+   "supporting_urls": [
+    "https://redump.info/disc/112672",
+    "https://www.pricecharting.com/game/jp-playstation-4/mantis-burn-racing"
+   ],
+   "pricecharting": {
+    "title": "Mantis Burn Racing",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4589886950075",
+    "release": "December 6, 2018",
+    "publisher": "Flyhigh Works",
+    "pcid": "4046763",
+    "cib": 60.97,
+    "loose": 60.97
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/jp-playstation-4/mantis-burn-racing",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 112672: Japanese PS4 BD-25, PLJM-16321 / CUSA-12166, barcode 4589886950075, dump title \"Mantis Burn Racing (Japan) (En,Ja,Fr,De,Es,It,Nl,Pt,Ru)\" (English listed as a disc language); full 25 GB image. Non-annual racer. Battle Cars DLC not counted; cancelled NA physical run not used. PriceCharting jp-playstation-4/mantis-burn-racing: 1 game disc, Flyhigh Works, released December 6, 2018."
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-might-and-magic-clash-of-heroes-definitive-edition",
+   "title": "Might & Magic: Clash of Heroes – Definitive Edition",
+   "package_id": "sc-ps4-case-na-might-and-magic-clash-of-heroes-definitive-edition",
+   "package": "Might & Magic: Clash of Heroes – Definitive Edition",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3168,
+   "aliases": [
+    "Might and Magic Clash of Heroes Definitive Edition"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/might-&-magic-clash-of-heroes-definitive-edition",
+   "pricecharting": {
+    "title": "Might & Magic: Clash Of Heroes Definitive Edition",
+    "discs": "1 game disc",
+    "model": "#PS4-MMCH-CVR",
+    "upc": "810105674378",
+    "release": "May 30, 2024",
+    "publisher": "Dotemu",
+    "pcid": "6792156",
+    "cib": 24.44,
+    "loose": 24.44
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-monochrome-mobius-rights-and-wrongs-forgotten",
+   "title": "Monochrome Mobius: Rights and Wrongs Forgotten",
+   "package_id": "sc-ps4-case-eu-monochrome-mobius-rights-and-wrongs-forgotten-deluxe-edition",
+   "package": "Monochrome Mobius: Rights and Wrongs Forgotten (Deluxe Edition)",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3169,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/monochrome-mobius-rights-and-wrongs-forgotten-deluxe-edition",
+   "pricecharting": {
+    "title": "Monochrome Mobius: Rights and Wrongs Forgotten: Deluxe Edition",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "September 8, 2023",
+    "publisher": null,
+    "pcid": "6241208",
+    "cib": 31.57,
+    "loose": 31.57
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-monster-jam-steel-titans",
+   "title": "Monster Jam Steel Titans",
+   "package_id": "sc-ps4-case-na-monster-jam-steel-titans",
+   "package": "Monster Jam Steel Titans",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3170,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/monster-jam-steel-titans",
+   "pricecharting": {
+    "title": "Monster Jam Steel Titans",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "811994022004",
+    "release": "June 25, 2019",
+    "publisher": "THQ Nordic",
+    "pcid": "59657",
+    "cib": 10.26,
+    "loose": 9.99
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Review non-annual racing/sports precedent; do not automatically include or exclude."
+  },
+  {
+   "handoff_id": "sc-ps4-game-my-girlfriend-is-a-mermaid-refine",
+   "title": "My Girlfriend is a Mermaid!? Refine",
+   "package_id": "sc-ps4-case-jp-my-girlfriend-is-a-mermaid-refine",
+   "package": "My Girlfriend is a Mermaid!? Refine",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "first_pass_reason": "Japanese PS4 disc exists (PriceCharting, JAN 4580567440403) and the PS4 game supports English text, but English on the Japanese disc build is not independently confirmed; the English release was otherwise digital-only.",
+   "batch": "C",
+   "census_id": 3198,
+   "aliases": [
+    "Boku no Kanojo wa Ningyohime!? Refine",
+    "My Girlfriend is a Mermaid Refine"
+   ],
+   "evidence_url": "https://redump.info/disc/131103",
+   "supporting_urls": [
+    "https://redump.info/disc/131103",
+    "https://play.asia/blog/2022/06/01/my-girlfriend-is-a-mermaid-refine-for-ps4-with-english-support-launches-on-july-7-pre-order-now/",
+    "https://www.pricecharting.com/game/jp-playstation-4/my-girlfriend-is-a-mermaid-refine"
+   ],
+   "pricecharting": {
+    "title": "My Girlfriend is a Mermaid!? Refine",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4580567440403",
+    "release": "July 7, 2022",
+    "publisher": null,
+    "pcid": "5954491",
+    "cib": 32.31,
+    "loose": 32.31
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/jp-playstation-4/my-girlfriend-is-a-mermaid-refine",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 131103: Japanese PS4 BD-25, PLJM-16915 / CUSA-28944, barcode 4580567440403, 8.0 GB game image. Play-Asia (1 June 2022): the Japanese PS4 physical release has English, Japanese, Korean and Traditional Chinese language options, released July 7 2022. Full visual novel, not DLC. PriceCharting jp-playstation-4/my-girlfriend-is-a-mermaid-refine: 1 game disc."
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-nickelodeon-kart-racers-3-slime-speedway",
+   "title": "Nickelodeon Kart Racers 3: Slime Speedway",
+   "package_id": "sc-ps4-case-na-nickelodeon-kart-racers-3-slime-speedway",
+   "package": "Nickelodeon Kart Racers 3: Slime Speedway",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3171,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/nickelodeon-kart-racers-3-slime-speedway",
+   "pricecharting": {
+    "title": "Nickelodeon Kart Racers 3: Slime Speedway",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "810110660069",
+    "release": "October 14, 2022",
+    "publisher": "Gamermill",
+    "pcid": "4175895",
+    "cib": 12.99,
+    "loose": 11
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Check existing kart racer/series precedent."
+  },
+  {
+   "handoff_id": "sc-ps4-game-oninaki",
+   "title": "Oninaki",
+   "package_id": "sc-ps4-case-eu-oninaki",
+   "package": "Oninaki",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3172,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/oninaki",
+   "pricecharting": {
+    "title": "Oninaki",
+    "discs": "1 game disc",
+    "model": "#CUSA-15266",
+    "upc": "5021290085466",
+    "release": "August 22, 2019",
+    "publisher": "Square Enix Ltd.",
+    "pcid": "65104",
+    "cib": 20.17,
+    "loose": 17.56
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-paperman-adventure-delivered",
+   "title": "Paperman: Adventure Delivered",
+   "package_id": "sc-ps4-case-eu-paperman-adventure-delivered",
+   "package": "Paperman: Adventure Delivered",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3173,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/paperman-adventure-delivered",
+   "pricecharting": {
+    "title": "Paperman: Adventure Delivered",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "September 21, 2023",
+    "publisher": null,
+    "pcid": "5975217",
+    "cib": 8.99,
+    "loose": 8.99
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-pilot-sports",
+   "title": "Pilot Sports",
+   "package_id": "sc-ps4-case-eu-pilot-sports",
+   "package": "Pilot Sports",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3174,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/pilot-sports",
+   "pricecharting": {
+    "title": "Pilot Sports",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "May 24, 2024",
+    "publisher": null,
+    "pcid": "7128642",
+    "cib": 15.72,
+    "loose": 15.72
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Review arcade flight rather than annual sports; no automatic exclusion."
+  },
+  {
+   "handoff_id": "sc-ps4-game-pong-quest",
+   "title": "PONG Quest",
+   "package_id": "sc-ps4-case-na-pong-quest",
+   "package": "PONG Quest",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3175,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/pong-quest",
+   "pricecharting": {
+    "title": "Pong Quest",
+    "discs": "1 game disc",
+    "model": "#LR-P398",
+    "upc": "810105677584",
+    "release": "April 21, 2020",
+    "publisher": "Atari Interactive",
+    "pcid": "5827806",
+    "cib": 20.67,
+    "loose": 20.67
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-powerwash-simulator",
+   "title": "PowerWash Simulator",
+   "package_id": "sc-ps4-case-eu-powerwash-simulator",
+   "package": "PowerWash Simulator",
+   "handoff_status": "HOLD",
+   "disposition": "ADDED",
+   "first_pass_reason": "Kept on HOLD as handed off: PriceCharting lists NA and PAL PS4 boxes, but code-in-box versus disc is not resolved for every SKU. Needs disc photo or offline play test.",
+   "batch": "C",
+   "census_id": 3199,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/135072",
+   "supporting_urls": [
+    "https://redump.info/disc/135072",
+    "https://www.consollection.com/comparateur-jeu-video/5021290096370.php",
+    "https://www.pricecharting.com/game/pal-playstation-4/powerwash-simulator"
+   ],
+   "pricecharting": {
+    "title": "Powerwash Simulator",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "June 13, 2023",
+    "publisher": null,
+    "pcid": "5977622",
+    "cib": 14.88,
+    "loose": 11.43
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/pal-playstation-4/powerwash-simulator",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 135072: European PS4 BD-25, CUSA-29984, barcode 5021290096370 (Square Enix cover PPOWS4FE01, disc MPOWS4MB01), 4.1 GB game image on the disc. The boxed-release download-code wording applies to Switch per curator note (Square Enix German announcement); this EU PS4 SKU carries the game on disc. Only this disc SKU is relied on. PriceCharting pal-playstation-4/powerwash-simulator: 1 game disc, released June 13, 2023."
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-quake",
+   "title": "Quake",
+   "package_id": "sc-ps4-case-na-quake",
+   "package": "Quake",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "first_pass_reason": "Standalone LRG PS4 disc not shown shipped (PriceCharting lists PS5/Switch standalone only). A PAL PS4 \"Action Pack: Quake + DOOM Slayers Collection\" exists (EAN 5055856429425) but that is a different package and needs a curator decision on its contents.",
+   "batch": "C",
+   "census_id": 3200,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/106550",
+   "supporting_urls": [
+    "https://redump.info/disc/106550",
+    "https://limitedrungames.com/products/limited-run-419-quake-ps4",
+    "https://www.pricecharting.com/game/playstation-4/quake"
+   ],
+   "pricecharting": {
+    "title": "Quake",
+    "discs": "1 game disc",
+    "model": "LR-P299",
+    "upc": "819976027160",
+    "release": "August 19, 2021",
+    "publisher": "Limited Run Games",
+    "pcid": "3105054",
+    "cib": 29.99,
+    "loose": 24.99
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/playstation-4/quake",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Limited Run Games #419. Redump 106550 (Verified dump): USA PS4 BD-25, CUSA-24593, barcode 819976027160, additional serials MRLR-0419-DSC / MRLR-0419-CVR, languages En,Fr,De,Es,It,Ru; full 25 GB image. Original enhanced Quake, not Quake II; expansions not counted. PriceCharting playstation-4/quake: 1 game disc, Limited Run Games, UPC 819976027160, released August 19, 2021."
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-road-to-guangdong",
+   "title": "Road to Guangdong",
+   "package_id": "sc-ps4-case-eu-road-to-guangdong",
+   "package": "Road to Guangdong",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3176,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/road-to-guangdong",
+   "pricecharting": {
+    "title": "Road to Guangdong",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": null,
+    "publisher": null,
+    "pcid": "1687354",
+    "cib": 7.82,
+    "loose": 7.82
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-shadow-man-remastered",
+   "title": "Shadow Man Remastered",
+   "package_id": "sc-ps4-case-na-shadow-man-remastered",
+   "package": "Shadow Man Remastered",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3177,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/shadow-man-remastered",
+   "pricecharting": {
+    "title": "Shadow Man Remastered",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "819976029218",
+    "release": "January 13, 2022",
+    "publisher": "Limited Run Games",
+    "pcid": "4357885",
+    "cib": 55.17,
+    "loose": 55.17
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-shadow-warrior-3-definitive-edition",
+   "title": "Shadow Warrior 3: Definitive Edition",
+   "package_id": "sc-ps4-case-eu-shadow-warrior-3-definitive-edition",
+   "package": "Shadow Warrior 3: Definitive Edition",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3178,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/shadow-warrior-3-definitive-edition",
+   "pricecharting": {
+    "title": "Shadow Warrior 3: Definitive Edition",
+    "discs": "1 game disc",
+    "model": "#CUSA-26358",
+    "upc": "5056635602336",
+    "release": "May 19, 2023",
+    "publisher": "Devolver Digital",
+    "pcid": "5233853",
+    "cib": 21.42,
+    "loose": 21.42
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-silence",
+   "title": "Silence",
+   "package_id": "sc-ps4-case-eu-silence",
+   "package": "Silence",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "first_pass_reason": "Only marketplace evidence (eBay EAN 4250181201918, spong Blu-ray listing); no collector-database product found. Likely a real Daedalic boxed release; confirm the EAN before adding.",
+   "batch": "C",
+   "census_id": 3201,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/132120",
+   "supporting_urls": [
+    "https://redump.info/disc/132120",
+    "https://www.pricecharting.com/game/pal-playstation-4/silence",
+    "https://store.playstation.com/en-gb/product/EP8923-CUSA03174_00-DAEDASILENCE0001"
+   ],
+   "pricecharting": {
+    "title": "Silence",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4260252080519",
+    "release": "May 12, 2017",
+    "publisher": "Daedalic Entertainment",
+    "pcid": "63628",
+    "cib": 13.19,
+    "loose": 11.52
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/pal-playstation-4/silence",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 132120: European PS4 BD-25, CUSA-03174, barcode 4260252080519, 5.6 GB game image (Daedalic Entertainment). English: same EU CUSA on PS Store lists English. Not Fade to Silence. PriceCharting pal-playstation-4/silence: 1 game disc, Daedalic Entertainment, EAN 4260252080519, released May 12, 2017."
+   }
+  },
+  {
+   "handoff_id": "sc-ps4-game-sonic-racing-crossworlds",
+   "title": "Sonic Racing: CrossWorlds",
+   "package_id": "sc-ps4-case-jp-sonic-racing-crossworlds",
+   "package": "Sonic Racing: CrossWorlds",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3179,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/sonic-racing-crossworlds",
+   "pricecharting": {
+    "title": "Sonic Racing: CrossWorlds",
+    "discs": "1 game disc",
+    "model": "#2112600",
+    "upc": "840486502991",
+    "release": "September 25, 2025",
+    "publisher": "SEGA, Limited Run Games",
+    "pcid": "10726533",
+    "cib": 56.17,
+    "loose": 56.17
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Non-annual kart racer; review consistent precedent."
+  },
+  {
+   "handoff_id": "sc-ps4-game-space-moth-lunar-edition",
+   "title": "Space Moth: Lunar Edition",
+   "package_id": "sc-ps4-case-eu-star-hunter-dx-and-space-moth-lunar-edition",
+   "package": "Star Hunter DX & Space Moth: Lunar Edition",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3180,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/star-hunter-dx-&-space-moth-lunar-edition",
+   "pricecharting": {
+    "title": "Star Hunter DX & Space Moth: Lunar Edition",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": null,
+    "publisher": "Strictly Limited Games",
+    "pcid": "3510545",
+    "cib": 33.44,
+    "loose": 33.44
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-star-hunter-dx",
+   "title": "Star Hunter DX",
+   "package_id": "sc-ps4-case-eu-star-hunter-dx-and-space-moth-lunar-edition",
+   "package": "Star Hunter DX & Space Moth: Lunar Edition",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3181,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/star-hunter-dx-&-space-moth-lunar-edition",
+   "pricecharting": {
+    "title": "Star Hunter DX & Space Moth: Lunar Edition",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": null,
+    "publisher": "Strictly Limited Games",
+    "pcid": "3510545",
+    "cib": 33.44,
+    "loose": 33.44
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-state-of-mind",
+   "title": "State of Mind",
+   "package_id": "sc-ps4-case-eu-state-of-mind",
+   "package": "State of Mind",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3182,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/state-of-mind",
+   "pricecharting": {
+    "title": "State of Mind",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4260252080908",
+    "release": null,
+    "publisher": "Daedalic Entertainment",
+    "pcid": "144760",
+    "cib": 17.9,
+    "loose": 17.9
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-super-robot-wars-t",
+   "title": "Super Robot Wars T",
+   "package_id": "sc-ps4-case-asia-en-super-robot-wars-t",
+   "package": "Super Robot Wars T",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3183,
+   "aliases": [
+    "Super Robot Taisen T"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/asian-english-playstation-4/super-robot-wars-t",
+   "pricecharting": {
+    "title": "Super Robot Wars T",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "March 20, 2019",
+    "publisher": "Bandai Namco",
+    "pcid": "4409144",
+    "cib": 32,
+    "loose": 32
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-super-robot-wars-v",
+   "title": "Super Robot Wars V",
+   "package_id": "sc-ps4-case-asia-en-super-robot-wars-v",
+   "package": "Super Robot Wars V",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3184,
+   "aliases": [
+    "Super Robot Taisen V"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/asian-english-playstation-4/super-robot-wars-v",
+   "pricecharting": {
+    "title": "Super Robot Wars V",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "February 23, 2017",
+    "publisher": "Bandai Namco",
+    "pcid": "4409140",
+    "cib": 44.5,
+    "loose": 44.5
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-super-robot-wars-x",
+   "title": "Super Robot Wars X",
+   "package_id": "sc-ps4-case-asia-en-super-robot-wars-x",
+   "package": "Super Robot Wars X",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3185,
+   "aliases": [
+    "Super Robot Taisen X"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/asian-english-playstation-4/super-robot-wars-x",
+   "pricecharting": {
+    "title": "Super Robot Wars X",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "8885011013216",
+    "release": "April 26, 2018",
+    "publisher": "Bandai Namco",
+    "pcid": "4409141",
+    "cib": 40.76,
+    "loose": 40.76
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-the-king-of-fighters-2002-unlimited-match",
+   "title": "The King of Fighters 2002 Unlimited Match",
+   "package_id": "sc-ps4-case-na-the-king-of-fighters-2002-unlimited-match",
+   "package": "The King of Fighters 2002 Unlimited Match",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3186,
+   "aliases": [
+    "King of Fighters 2002 Unlimited Match"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/king-of-fighters-2002-unlimited-match",
+   "pricecharting": {
+    "title": "King of Fighters 2002 Unlimited Match",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "819976025685",
+    "release": "March 14, 2021",
+    "publisher": "Limited Run Games",
+    "pcid": "2254405",
+    "cib": 47.43,
+    "loose": 40.98
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-the-legend-of-tianding",
+   "title": "The Legend of Tianding",
+   "package_id": "sc-ps4-case-na-the-legend-of-tianding",
+   "package": "The Legend of Tianding",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3187,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/the-legend-of-tianding",
+   "pricecharting": {
+    "title": "The Legend of Tianding",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "April 21, 2023",
+    "publisher": "Limited Run Games, Neon Doctrine",
+    "pcid": "5115824",
+    "cib": 32.63,
+    "loose": 32.63
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-treasures-of-the-aegean",
+   "title": "Treasures of the Aegean",
+   "package_id": "sc-ps4-case-na-treasures-of-the-aegean",
+   "package": "Treasures of the Aegean",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3188,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/treasures-of-the-aegean",
+   "pricecharting": {
+    "title": "Treasures of the Aegean",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "658848200412",
+    "release": "October 14, 2022",
+    "publisher": null,
+    "pcid": "5298661",
+    "cib": 9.22,
+    "loose": 9.22
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-tsukihime-a-piece-of-blue-glass-moon",
+   "title": "TSUKIHIME -A piece of blue glass moon-",
+   "package_id": "sc-ps4-case-na-tsukihime-a-piece-of-blue-glass-moon-limited-edition",
+   "package": "TSUKIHIME -A piece of blue glass moon- (Limited Edition)",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3189,
+   "aliases": [
+    "Tsukihime A Piece of Blue Glass Moon"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/tsukihime-a-piece-of-blue-glass-moon-limited-edition",
+   "pricecharting": {
+    "title": "Tsukihime: A Piece Of Blue Glass Moon [Limited Edition]",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "850055839144",
+    "release": "June 27, 2024",
+    "publisher": "Koei Tecmo",
+    "pcid": "6944157",
+    "cib": 190.47,
+    "loose": 190.47
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-unravel-two",
+   "title": "Unravel Two",
+   "package_id": "sc-ps4-case-eu-unravel-yarny-bundle",
+   "package": "Unravel: Yarny Bundle",
+   "handoff_status": "PARTIAL_EVIDENCE",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3190,
+   "aliases": [
+    "Unravel 2"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/pal-playstation-4/unravel-yarny-bundle",
+   "pricecharting": {
+    "title": "Unravel: Yarny Bundle",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "5035228123410",
+    "release": "December 7, 2018",
+    "publisher": "Electronic Arts",
+    "pcid": "65639",
+    "cib": 43.59,
+    "loose": 39.22
+   },
+   "linked_existing": [
+    1385
+   ],
+   "handoff_curator_note": "Do not re-add Unravel #1385."
+  },
+  {
+   "handoff_id": "sc-ps4-game-we-love-katamari-reroll-royal-reverie",
+   "title": "We Love Katamari REROLL+ Royal Reverie",
+   "package_id": "sc-ps4-case-asia-en-we-love-katamari-reroll-royal-reverie",
+   "package": "We Love Katamari REROLL+ Royal Reverie",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3191,
+   "aliases": [
+    "We Love Katamari Reroll Royal Reverie"
+   ],
+   "evidence_url": "https://www.pricecharting.com/game/asian-english-playstation-4/we-love-katamari-reroll-+-royal-reverie",
+   "pricecharting": {
+    "title": "We Love Katamari Reroll + Royal Reverie",
+    "discs": "1 game disc",
+    "model": "#PLAS-11390",
+    "upc": "8885011017573",
+    "release": "June 2, 2023",
+    "publisher": "BANDAI NAMCO Entertainment",
+    "pcid": "11004209",
+    "cib": null,
+    "loose": null
+   },
+   "linked_existing": [],
+   "handoff_curator_note": null
+  },
+  {
+   "handoff_id": "sc-ps4-game-windjammers-2",
+   "title": "Windjammers 2",
+   "package_id": "sc-ps4-case-na-windjammers-2",
+   "package": "Windjammers 2",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3192,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/windjammers-2",
+   "pricecharting": {
+    "title": "Windjammers 2",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "819976028402",
+    "release": "July 25, 2022",
+    "publisher": "Limited Run Games",
+    "pcid": "3848206",
+    "cib": 32.99,
+    "loose": 32.99
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Arcade sports sequel; compare prior Windjammers decision."
+  },
+  {
+   "handoff_id": "sc-ps4-game-wonder-boy-asha-in-monster-world",
+   "title": "Wonder Boy: Asha in Monster World",
+   "package_id": "sc-ps4-case-na-wonder-boy-asha-in-monster-world",
+   "package": "Wonder Boy: Asha in Monster World",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "batch": "B",
+   "census_id": 3193,
+   "aliases": [],
+   "evidence_url": "https://www.pricecharting.com/game/playstation-4/wonder-boy-asha-in-monster-world",
+   "pricecharting": {
+    "title": "Wonder Boy: Asha in Monster World",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "850010758251",
+    "release": "May 28, 2021",
+    "publisher": "ININ Games",
+    "pcid": "1935128",
+    "cib": 14.16,
+    "loose": 13.79
+   },
+   "linked_existing": [],
+   "handoff_curator_note": "Preserve Monster World IV #2213 exclusion. Download code does not earn a count."
+  },
+  {
+   "handoff_id": "sc-ps4-game-world-of-warriors",
+   "title": "World of Warriors",
+   "package_id": "sc-ps4-case-eu-world-of-warriors",
+   "package": "World of Warriors",
+   "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
+   "disposition": "ADDED",
+   "first_pass_reason": "PAL disc exists (Sony, 2018) but the game launched as free-to-play online; whether the disc is playable offline today is unverified. Needs live-service/dead-disc review.",
+   "batch": "C",
+   "census_id": 3202,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/76149",
+   "supporting_urls": [
+    "https://redump.info/disc/76149",
+    "https://store.playstation.com/en-gb/concept/220257",
+    "https://www.pricecharting.com/game/pal-playstation-4/world-of-warriors"
+   ],
+   "pricecharting": {
+    "title": "World of Warriors",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "711719864950",
+    "release": "March 21, 2018",
+    "publisher": "Sony Interactive Entertainment",
+    "pcid": "70352",
+    "cib": 4.76,
+    "loose": 4.76
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/pal-playstation-4/world-of-warriors",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 76149: European PS4 BD-25, CUSA-04098, 3.7 GB game image (Redump barcode 711719863854; Data cited 711719864059 and PriceCharting 711719864950 — barcode varies by pressing). PS Store: 1-4 players, local co-op and 2v2 local versus; online play optional, so the disc is playable offline. PriceCharting pal-playstation-4/world-of-warriors: 1 game disc, Sony Interactive Entertainment, released March 21, 2018."
+   }
+  }
+ ],
+ "pricing": {
+  "directA": 10,
+  "directB": 40,
+  "productPrices": 12,
+  "pending": [
+   {
+    "title": "We Love Katamari REROLL+ Royal Reverie",
+    "package": "We Love Katamari REROLL+ Royal Reverie",
+    "reason": "No CIB price on the evidence product page; loose is never used as CIB"
+   }
+  ],
+  "directC": 9
+ },
+ "covers": {
+  "method": "Evidence product page image via tools/pricecharting-cover-recovery.py image_from_product + validate_image (PS4 header gate), then manual visual review of every passing image against docs/COVER_ART_STANDARD.md",
+  "acceptedIdentities": 49,
+  "addedToPricechartingRetail": 27,
+  "addedToProductInherit": 22,
+  "coverNeeded": [
+   {
+    "id": 3139,
+    "title": "Rocket Knight Adventures",
+    "package": "Rocket Knight Adventures: Re-Sparked",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/rocket-knight-adventures-re-sparked",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/d37d7ddedacb84ff14d26c3eb8b2e902223124f057f41f47ee080b276ddad492/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 630,
+     "height": 699,
+     "aspect": 0.9013,
+     "bannerColumnSpan": 0.6083,
+     "bannerPixelRatio": 0.2998
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 0.9013)"
+   },
+   {
+    "id": 3146,
+    "title": "Sparkster",
+    "package": "Rocket Knight Adventures: Re-Sparked",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/rocket-knight-adventures-re-sparked",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/d37d7ddedacb84ff14d26c3eb8b2e902223124f057f41f47ee080b276ddad492/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 630,
+     "height": 699,
+     "aspect": 0.9013,
+     "bannerColumnSpan": 0.6083,
+     "bannerPixelRatio": 0.2998
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 0.9013)"
+   },
+   {
+    "id": 3147,
+    "title": "Sparkster: Rocket Knight Adventures 2",
+    "package": "Rocket Knight Adventures: Re-Sparked",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/rocket-knight-adventures-re-sparked",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/d37d7ddedacb84ff14d26c3eb8b2e902223124f057f41f47ee080b276ddad492/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 630,
+     "height": 699,
+     "aspect": 0.9013,
+     "bannerColumnSpan": 0.6083,
+     "bannerPixelRatio": 0.2998
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 0.9013)"
+   },
+   {
+    "id": 3144,
+    "title": "Space Elite Force",
+    "package": "Space Elite Force 2 in 1",
+    "productUrl": "https://www.pricecharting.com/game/pal-playstation-4/space-elite-force-2-in-1",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/282ddef5873b56c3799fe7b79ecb0efe1b916b402a51161187dd8d5f290b13a3/1600.jpg",
+    "reason": "angled_product_shot",
+    "gate": "PASS",
+    "metrics": {
+     "width": 880,
+     "height": 1323,
+     "aspect": 0.6652,
+     "bannerColumnSpan": 0.9667,
+     "bannerPixelRatio": 0.3038
+    },
+    "note": "passed automated gate; rejected on manual visual review"
+   },
+   {
+    "id": 3145,
+    "title": "Space Elite Force II",
+    "package": "Space Elite Force 2 in 1",
+    "productUrl": "https://www.pricecharting.com/game/pal-playstation-4/space-elite-force-2-in-1",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/282ddef5873b56c3799fe7b79ecb0efe1b916b402a51161187dd8d5f290b13a3/1600.jpg",
+    "reason": "angled_product_shot",
+    "gate": "PASS",
+    "metrics": {
+     "width": 880,
+     "height": 1323,
+     "aspect": 0.6652,
+     "bannerColumnSpan": 0.9667,
+     "bannerPixelRatio": 0.3038
+    },
+    "note": "passed automated gate; rejected on manual visual review"
+   },
+   {
+    "id": 3153,
+    "title": "Chaos on Deponia",
+    "package": "Chaos on Deponia",
+    "productUrl": "https://www.pricecharting.com/game/pal-playstation-4/chaos-on-deponia",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/35b0e468e28601254c1bb44d8e44ab7b8d0d5646455eb6bf3092c6ccd649db8d/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1298,
+     "height": 1600,
+     "aspect": 0.8113,
+     "bannerColumnSpan": 0.6167,
+     "bannerPixelRatio": 0.2776
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (PS4 header not detected)"
+   },
+   {
+    "id": 3159,
+    "title": "Dragon Fantasy: The Volumes of Westeria",
+    "package": "Dragon Fantasy: The Volumes of Westeria",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/dragon-fantasy-the-volumes-of-westeria",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94ltj6RbcavseBP64Pr83YbSic3ic5Y04qs1GfJARepkXYvuuISRWVgaO9Khh6BlCZQRDZVvFgAcKq5QS44OULu-NigQPu55F8SA_1rigf0X_C3UiobAvIvu1snsVMLrQR2gX7e7j_Hwd4qtt2pPXppri9d8g/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 405,
+     "height": 512,
+     "aspect": 0.791,
+     "bannerColumnSpan": 0.7,
+     "bannerPixelRatio": 0.5416
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (PS4 header not detected)"
+   },
+   {
+    "id": 3162,
+    "title": "Far Cry 3: Blood Dragon: Classic Edition",
+    "package": "Far Cry 3: Blood Dragon: Classic Edition",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/far-cry-3-blood-dragon-classic-edition",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/oe45gvvcf4z6qrtq/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1306,
+     "height": 1450,
+     "aspect": 0.9007,
+     "bannerColumnSpan": 0.6139,
+     "bannerPixelRatio": 0.3013
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 0.9007)"
+   },
+   {
+    "id": 3164,
+    "title": "Graven",
+    "package": "Graven",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/graven",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/gkhamgjq3s45goau/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1383,
+     "height": 1536,
+     "aspect": 0.9004,
+     "bannerColumnSpan": 0.5861,
+     "bannerPixelRatio": 0.1653
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 0.9004)"
+   },
+   {
+    "id": 3165,
+    "title": "Gunvolt Chronicles: Luminous Avenger iX 2",
+    "package": "Gunvolt Chronicles: Luminous Avenger iX 2",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/gunvolt-chronicles-luminous-avenger-ix-2",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/26e344f67d19bc9898a3507a5e17cfde13ef5e095ec4e08bf06fed8a9456f6f4/1600.jpg",
+    "reason": "angled_product_shot",
+    "gate": "PASS",
+    "metrics": {
+     "width": 372,
+     "height": 549,
+     "aspect": 0.6776,
+     "bannerColumnSpan": 0.925,
+     "bannerPixelRatio": 0.5309
+    },
+    "note": "passed automated gate; rejected on manual visual review"
+   },
+   {
+    "id": 3168,
+    "title": "Might & Magic: Clash of Heroes – Definitive Edition",
+    "package": "Might & Magic: Clash of Heroes – Definitive Edition",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/might-&-magic-clash-of-heroes-definitive-edition",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/c86244dc639feccc0733d155555e39bf84f14e2df0dd14a69fa75757fb66b7d9/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1536,
+     "height": 1536,
+     "aspect": 1,
+     "bannerColumnSpan": 0.6694,
+     "bannerPixelRatio": 0.3553
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 1)"
+   },
+   {
+    "id": 3169,
+    "title": "Monochrome Mobius: Rights and Wrongs Forgotten",
+    "package": "Monochrome Mobius: Rights and Wrongs Forgotten (Deluxe Edition)",
+    "productUrl": "https://www.pricecharting.com/game/pal-playstation-4/monochrome-mobius-rights-and-wrongs-forgotten-deluxe-edition",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/d39274a0f2d62a923df165aa14411dd7acd388b7da7f6d621075a2b3d200e56b/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 720,
+     "height": 720,
+     "aspect": 1,
+     "bannerColumnSpan": 0.7833,
+     "bannerPixelRatio": 0.4701
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 1)"
+   },
+   {
+    "id": 3175,
+    "title": "PONG Quest",
+    "package": "PONG Quest",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/pong-quest",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/417058c3ad266101d0a7da4bf90fc714820f2e167803f25462f85b625fc2f1d6/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1200,
+     "height": 1332,
+     "aspect": 0.9009,
+     "bannerColumnSpan": 0.6083,
+     "bannerPixelRatio": 0.303
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 0.9009)"
+   },
+   {
+    "id": 3177,
+    "title": "Shadow Man Remastered",
+    "package": "Shadow Man Remastered",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/shadow-man-remastered",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/d708337f51222c7d4e6d803c682cdd39079144670754a1da2a3a12f4eefcef82/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 591,
+     "height": 656,
+     "aspect": 0.9009,
+     "bannerColumnSpan": 0.575,
+     "bannerPixelRatio": 0.25
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 0.9009)"
+   },
+   {
+    "id": 3179,
+    "title": "Sonic Racing: CrossWorlds",
+    "package": "Sonic Racing: CrossWorlds",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/sonic-racing-crossworlds",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/ct4qo66j74ad2fco/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1306,
+     "height": 1450,
+     "aspect": 0.9007,
+     "bannerColumnSpan": 0.6222,
+     "bannerPixelRatio": 0.1903
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 0.9007)"
+   },
+   {
+    "id": 3180,
+    "title": "Space Moth: Lunar Edition",
+    "package": "Star Hunter DX & Space Moth: Lunar Edition",
+    "productUrl": "https://www.pricecharting.com/game/pal-playstation-4/star-hunter-dx-&-space-moth-lunar-edition",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/0f2bccbb876a4afb4b576f956e6f101b4907994695a795ab55b8614ea8610723/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1000,
+     "height": 1000,
+     "aspect": 1,
+     "bannerColumnSpan": 0.575,
+     "bannerPixelRatio": 0.2248
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 1)"
+   },
+   {
+    "id": 3181,
+    "title": "Star Hunter DX",
+    "package": "Star Hunter DX & Space Moth: Lunar Edition",
+    "productUrl": "https://www.pricecharting.com/game/pal-playstation-4/star-hunter-dx-&-space-moth-lunar-edition",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/0f2bccbb876a4afb4b576f956e6f101b4907994695a795ab55b8614ea8610723/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1000,
+     "height": 1000,
+     "aspect": 1,
+     "bannerColumnSpan": 0.575,
+     "bannerPixelRatio": 0.2248
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 1)"
+   },
+   {
+    "id": 3184,
+    "title": "Super Robot Wars V",
+    "package": "Super Robot Wars V",
+    "productUrl": "https://www.pricecharting.com/game/asian-english-playstation-4/super-robot-wars-v",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/81cef90cdecf3f45c5cf2a395f312bf45e3ab6210cddd60a93180ef8d7d886e5/1600.jpg",
+    "reason": "photo_of_case",
+    "gate": "PASS",
+    "metrics": {
+     "width": 648,
+     "height": 800,
+     "aspect": 0.81,
+     "bannerColumnSpan": 0.9028,
+     "bannerPixelRatio": 0.3236
+    },
+    "note": "passed automated gate; rejected on manual visual review"
+   },
+   {
+    "id": 3185,
+    "title": "Super Robot Wars X",
+    "package": "Super Robot Wars X",
+    "productUrl": "https://www.pricecharting.com/game/asian-english-playstation-4/super-robot-wars-x",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/0169d5b7ca17ab472e36bd7c4d7ccacdc15893ac54df1805ca6d0bb9e5fb15a7/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1237,
+     "height": 1500,
+     "aspect": 0.8247,
+     "bannerColumnSpan": 0.9917,
+     "bannerPixelRatio": 0.6568
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (PS4 header not detected)"
+   },
+   {
+    "id": 3187,
+    "title": "The Legend of Tianding",
+    "package": "The Legend of Tianding",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/the-legend-of-tianding",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/597d40cb657568908fdc6729bc00d55bb803c0048bcb89d49f2206884a106a92/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1306,
+     "height": 1450,
+     "aspect": 0.9007,
+     "bannerColumnSpan": 0.6083,
+     "bannerPixelRatio": 0.2998
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 0.9007)"
+   },
+   {
+    "id": 3189,
+    "title": "TSUKIHIME -A piece of blue glass moon-",
+    "package": "TSUKIHIME -A piece of blue glass moon- (Limited Edition)",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/tsukihime-a-piece-of-blue-glass-moon-limited-edition",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/dff4c5f74ecf981ab3b687f4c065483816d1c6e8093480523716e2f51da3d165/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1255,
+     "height": 1500,
+     "aspect": 0.8367,
+     "bannerColumnSpan": 0.9972,
+     "bannerPixelRatio": 0.6744
+    },
+    "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (PS4 header not detected)"
+   },
+   {
+    "id": 3191,
+    "title": "We Love Katamari REROLL+ Royal Reverie",
+    "package": "We Love Katamari REROLL+ Royal Reverie",
+    "productUrl": "https://www.pricecharting.com/game/asian-english-playstation-4/we-love-katamari-reroll-+-royal-reverie",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/7dmaukzpohtzki4p/1600.jpg",
+    "reason": "photo_of_case",
+    "gate": "PASS",
+    "metrics": {
+     "width": 1200,
+     "height": 1600,
+     "aspect": 0.75,
+     "bannerColumnSpan": 0.9139,
+     "bannerPixelRatio": 0.2886
+    },
+    "note": "passed automated gate; rejected on manual visual review"
+   },
+   {
+    "id": 3195,
+    "title": "Felix the Cat",
+    "package": "Felix the Cat",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/felix-the-cat",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/4ocxgcwhbipmsivl/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 650,
+     "height": 722,
+     "aspect": 0.9003,
+     "bannerColumnSpan": 0.6083,
+     "bannerPixelRatio": 0.2992
+    },
+    "note": "failed automated PS4 retail-front gate (non-standard aspect or banner metrics); left COVER NEEDED rather than forced"
+   },
+   {
+    "id": 3196,
+    "title": "Manifold Garden",
+    "package": "Manifold Garden",
+    "productUrl": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/ef81d657eaf60a7c64d97cf0150d1dc1bb1026e9eab2879dbf3aec927532ced2/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1500,
+     "height": 1500,
+     "aspect": 1,
+     "bannerColumnSpan": 0.7944,
+     "bannerPixelRatio": 0.4148
+    },
+    "note": "failed automated PS4 retail-front gate (non-standard aspect or banner metrics); left COVER NEEDED rather than forced"
+   }
+  ],
+  "reasonCodes": "docs/COVER_ART_STANDARD.md",
+  "recoveredFollowUp20261211": [
+   {
+    "id": 3124,
+    "title": "Guilty Gear -Strive-",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "North America",
+    "url": "https://images.launchbox-app.com/r2_27005e1a-6fe3-4d51-af65-74f7a1c57d54.png",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3127,
+    "title": "Kyurinaga's Revenge",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "Europe",
+    "url": "https://images.launchbox-app.com/4a70817e-b23b-4ff6-99af-24ba11bb03fe.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3141,
+    "title": "Song of Horror",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "Germany",
+    "url": "https://images.launchbox-app.com/c071b895-fc75-41ab-9c1a-55f3bc8aeef4.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3151,
+    "title": "Bus Driver Simulator",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "Europe",
+    "url": "https://images.launchbox-app.com/759663c9-dc4e-4aa0-8af3-196a7488c088.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3155,
+    "title": "Damascus Gear: Operation Tokyo HD Edition",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "North America",
+    "url": "https://images.launchbox-app.com/31522114-9f39-48f3-92bc-4dc7ae9d3894.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3156,
+    "title": "Dead or School",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "Europe",
+    "url": "https://images.launchbox-app.com/ba85b0f7-9de1-40bf-b65c-bd260e4bd719.png",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3158,
+    "title": "Doraemon Story of Seasons",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "North America",
+    "url": "https://images.launchbox-app.com/aa266243-a3ef-4a3f-9303-5226cadd15cc.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3170,
+    "title": "Monster Jam Steel Titans",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "North America",
+    "url": "https://images.launchbox-app.com/71ce18d3-99d9-46d5-bc6c-60d5701891fb.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3183,
+    "title": "Super Robot Wars T",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "Japan",
+    "url": "https://images.launchbox-app.com/3a4a9408-d9ea-46a7-8410-b2521b4278f4.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3186,
+    "title": "The King of Fighters 2002 Unlimited Match",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "Europe",
+    "url": "https://images.launchbox-app.com/r2_fe217227-d3fd-4bac-bd18-6ce73b18adcf.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3188,
+    "title": "Treasures of the Aegean",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "North America",
+    "url": "https://images.launchbox-app.com/4a9d3b5b-7d23-443e-acbc-0557319ba621.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3190,
+    "title": "Unravel Two",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "North America",
+    "url": "https://images.launchbox-app.com/78791ef9-4936-473e-a885-6bbc3cbadcea.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3192,
+    "title": "Windjammers 2",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "North America",
+    "url": "https://images.launchbox-app.com/5d92b2f5-f2be-4389-86a7-9a9b579c1806.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3193,
+    "title": "Wonder Boy: Asha in Monster World",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "North America",
+    "url": "https://images.launchbox-app.com/6bc24179-ca9b-43da-8eec-a91656570f62.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3197,
+    "title": "Mantis Burn Racing",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "Japan",
+    "url": "https://images.launchbox-app.com/c06f89f3-a28e-4f55-a5ce-56e0d27f0547.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3200,
+    "title": "Quake",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "North America",
+    "url": "https://images.launchbox-app.com/fecd890e-caa8-4502-b81a-fd6d36ae2319.png",
+    "review": "manual visual review: flat PS4 retail front"
+   },
+   {
+    "id": 3202,
+    "title": "World of Warriors",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "Europe",
+    "url": "https://images.launchbox-app.com/39f95ccd-d73c-406b-85b7-6ab3cf030484.jpg",
+    "review": "manual visual review: flat PS4 retail front"
+   }
+  ]
+ },
+ "reReviewMethod": "Batch C (2026-12-11): the 12 first-pass holds were re-checked against Data's original evidence URLs rather than PriceCharting alone. Accepted evidence: Redump disc records (serial, barcode, game image size, dump languages), DoesItPlay offline disc tests, Play-Asia language listings for the exact Japanese SKU, plus PriceCharting for disc count and price. An English patch requirement is not treated as download-code-only when the disc carries the full game. Fuga 1-3 stay held without independent fulfillment evidence.",
+ "dossiers": {
+  "followUp20261211": {
+   "file": "dossier-overrides-90.js",
+   "count": 11,
+   "validation": "tools/dossier-generate.mjs validate() PASS for all 11"
+  }
+ }
+}
