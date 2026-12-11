@@ -48,7 +48,7 @@
     if(!document.querySelector('script[data-shelfcheck-launchbox-covers]')){
       const s=document.createElement('script');
       s.async=false;
-      s.src='cover-launchbox-retail.js?v=2';
+      s.src='cover-launchbox-retail.js?v=3';
       s.dataset.shelfcheckLaunchboxCovers='1';
       s.onerror=()=>console.warn('ShelfCheck: LaunchBox cover recovery layer unavailable.');
       document.body.appendChild(s);

@@ -88,6 +88,7 @@
     {productTitle:'Bayonetta & Vanquish',sourceTitle:'Bayonetta & Vanquish 10th Anniversary Bundle',m:28.81,c:'Playstation 4'}, // covers 149, 1779
     {productTitle:'Minecraft: Story Mode Complete Adventure',sourceTitle:'Minecraft: Story Mode Complete Adventure',m:79.99,c:'Playstation 4',verifiedSingleIdentityProduct:true}, // covers 783 only; Season Two is not a separate census identity
 {productTitle:"Ace Attorney Investigations Collection",sourceTitle:"Ace Attorney Investigations Collection",m:36.82,c:"JP Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"The Great Ace Attorney Chronicles",sourceTitle:"The Great Ace Attorney Chronicles",m:40.73,c:"JP Playstation 4"}, // Data batch 002, 2026-12-11
     {productTitle:"Five Nights at Freddy's: Core Collection",sourceTitle:"Five Nights at Freddy's [Core Collection]",m:18.12,c:"Playstation 4"}, // Data handoff 2026-12-11
     {productTitle:"Klonoa Phantasy Reverie Series",sourceTitle:"Klonoa Phantasy Reverie Series",m:23.6,c:"PAL Playstation 4"}, // Data handoff 2026-12-11
     {productTitle:"Mass Effect Legendary Edition",sourceTitle:"Mass Effect [Legendary Edition]",m:68.07,c:"Playstation 4"}, // Data handoff 2026-12-11
