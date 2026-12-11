@@ -89,5 +89,43 @@ const victim = originalDecisions.decisions.filter((d) => d.action === 'ADD_GAMEY
   fs.rmSync(dir, { recursive: true, force: true });
 }
 
+// 7. Malformed or conflicting explicit decisions authorize nothing: refused, nothing written, row intact.
+const ev = 'test: curator review';
+const refusedCases = [
+  ['CHANGE_VERIFIED with evidence but no hours (would delete)', [{ id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev }], /no replacement hours/],
+  ['CHANGE_VERIFIED with all hours null', [{ id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev, main: null, extras: null, completionist: null }], /no replacement hours/],
+  ['CHANGE_VERIFIED without evidence', [{ id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', main: 9 }], /missing evidence/],
+  ['CHANGE_VERIFIED with blank evidence', [{ id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: '  ', main: 9 }], /missing evidence/],
+  ['CHANGE_VERIFIED with non-numeric hours', [{ id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev, main: '9' }], /positive numbers/],
+  ['CHANGE_VERIFIED with zero/negative hours', [{ id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev, main: 0, extras: -2 }], /positive numbers/],
+  ['CHANGE_VERIFIED whose title does not match the id', [{ id: victim.id, title: 'Some Other Game', action: 'CHANGE_VERIFIED', evidence: ev, main: 9 }], /title does not match/],
+  ['REJECT_VERIFIED whose title does not match the id', [{ id: victim.id, title: 'Some Other Game', action: 'REJECT_VERIFIED', evidence: ev }], /title does not match/],
+  ['REJECT_VERIFIED without evidence', [{ id: victim.id, title: victim.title, action: 'REJECT_VERIFIED' }], /missing evidence/],
+  ['CHANGE_VERIFIED and REJECT_VERIFIED for one id', [{ id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev, main: 9 }, { id: victim.id, title: victim.title, action: 'REJECT_VERIFIED', evidence: ev }], /conflicting explicit decisions/],
+  ['two CHANGE_VERIFIED for one id', [{ id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev, main: 9 }, { id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev, main: 10 }], /conflicting explicit decisions/],
+  ['a malformed CHANGE_VERIFIED next to a valid REJECT_VERIFIED', [{ id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev }, { id: victim.id, title: victim.title, action: 'REJECT_VERIFIED', evidence: ev }], /malformed CHANGE_VERIFIED/],
+];
+for (const [name, extra, why] of refusedCases) {
+  const dir = sandbox((d) => writeJson(d, 'audit-out/hltb-research-decisions.json', { ...originalDecisions, decisions: [...originalDecisions.decisions, ...extra] }));
+  const before = read(dir, 'hltb-v105-research.js'), beforeDec = read(dir, 'audit-out/hltb-research-decisions.json');
+  const r = run(dir);
+  const intact = read(dir, 'hltb-v105-research.js') === before && read(dir, 'audit-out/hltb-research-decisions.json') === beforeDec;
+  check(r.status === 1 && why.test(r.stderr) && intact, `${name}: refused, nothing written`);
+  fs.rmSync(dir, { recursive: true, force: true });
+}
+
+// 8. A valid CHANGE_VERIFIED replaces exactly that row's hours and keeps every other row.
+{
+  const change = { id: victim.id, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev, matchedTitle: victim.matchedTitle, gameyeId: victim.gameyeId, main: 9.5, extras: null, completionist: 20 };
+  const dir = sandbox((d) => writeJson(d, 'audit-out/hltb-research-decisions.json', { ...originalDecisions, decisions: [...originalDecisions.decisions, change] }));
+  const r = run(dir);
+  const rows = rowsOf(read(dir, 'hltb-v105-research.js'));
+  const row = rows.find((x) => x[1] === victim.title);
+  const others = rows.filter((x) => x[1] !== victim.title), origOthers = originalRows.filter((x) => x[1] !== victim.title);
+  check(r.status === 0 && rows.length === originalRows.length && JSON.stringify(row?.slice(2, 6)) === JSON.stringify([9.5, null, 20, 'GAMEYE_HLTB'])
+    && JSON.stringify(others) === JSON.stringify(origOthers), 'a valid CHANGE_VERIFIED replaces only that row\'s hours');
+  fs.rmSync(dir, { recursive: true, force: true });
+}
+
 console.log(failed ? `FAIL: ${failed} check(s) failed` : 'PASS: HLTB rebuild guard holds; verified timings cannot be silently lost.');
 process.exit(failed ? 1 : 0);

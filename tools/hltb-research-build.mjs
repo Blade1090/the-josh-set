@@ -21,6 +21,10 @@
 //     with identical values in the new layer, and every recorded ADD_GAMEYE id must still be there.
 //     The only way to drop or change one is an explicit evidenced decision for that id:
 //     REJECT_VERIFIED (drop) or CHANGE_VERIFIED with main/extras/completionist (replace).
+//   - explicit decisions are validated first: each needs non-empty evidence and a title matching the
+//     identity; CHANGE_VERIFIED needs at least one positive hour value and only ever replaces (a
+//     change that would leave no row is refused); two or more explicit decisions for one id are a
+//     conflict. A malformed or conflicting decision authorizes nothing and fails the build.
 //   - on any violation the build exits 1 and writes nothing.
 import fs from 'node:fs';
 
@@ -40,8 +44,35 @@ const readLayer = (src) => { const i = src.indexOf('const rows='), j = src.index
 const prevLayer = fs.existsSync(layerPath) ? readLayer(fs.readFileSync(layerPath, 'utf8')) : [];
 if (!prevLayer) { console.error(`Cannot parse ${layerPath}; refusing to overwrite it.`); process.exit(1); }
 
-const explicit = new Map(book.decisions.filter((d) => ['REJECT_VERIFIED', 'CHANGE_VERIFIED'].includes(d.action) && d.evidence).map((d) => [d.id, d]));
+const problems = [];
 const recorded = book.decisions.filter((d) => d.action === 'ADD_GAMEYE');
+// Explicit REJECT_VERIFIED / CHANGE_VERIFIED decisions: only valid, unconflicted ones authorize anything.
+const rejects = new Map(), changes = new Map();
+{
+  const knownTitle = new Map([...rowsById].map(([id, r]) => [id, r.title]));
+  for (const d of recorded) if (!knownTitle.has(d.id)) knownTitle.set(d.id, d.title);
+  const byId = new Map();
+  for (const d of book.decisions.filter((x) => ['REJECT_VERIFIED', 'CHANGE_VERIFIED'].includes(x.action))) {
+    const label = `${d.action} for id ${d.id} (${d.title ?? 'no title'})`;
+    const why = [];
+    if (!Number.isInteger(d.id)) why.push('id is not an integer');
+    if (typeof d.evidence !== 'string' || !d.evidence.trim()) why.push('missing evidence');
+    if (typeof d.title !== 'string' || !norm(d.title)) why.push('missing title');
+    else if (knownTitle.has(d.id) && norm(knownTitle.get(d.id)) !== norm(d.title)) why.push(`title does not match id ${d.id} ("${knownTitle.get(d.id)}")`);
+    if (d.action === 'CHANGE_VERIFIED') {
+      const vals = [d.main, d.extras, d.completionist];
+      if (vals.some((v) => v != null && !(typeof v === 'number' && Number.isFinite(v) && v > 0))) why.push('hour values must be positive numbers or null');
+      if (!vals.some((v) => v != null)) why.push('no replacement hours (a change cannot delete; use REJECT_VERIFIED)');
+    }
+    if (why.length) { problems.push(`malformed ${label}: ${why.join('; ')}`); continue; }
+    byId.set(d.id, [...(byId.get(d.id) || []), d]);
+  }
+  for (const [id, ds] of byId) {
+    if (ds.length > 1) { problems.push(`conflicting explicit decisions for id ${id}: ${ds.map((d) => d.action).join(', ')}`); continue; }
+    (ds[0].action === 'REJECT_VERIFIED' ? rejects : changes).set(id, ds[0]);
+  }
+}
+const explicitIds = new Set([...rejects.keys(), ...changes.keys()]);
 const recordedIds = new Set(recorded.map((d) => d.id));
 const manual = book.decisions.filter((d) => d.action !== 'ADD_GAMEYE' && d.action !== 'GAMEYE_REVIEW');
 const manualIds = new Set(manual.map((d) => d.id));
@@ -64,16 +95,16 @@ for (const c of Object.values(cand)) {
   if (spread > 0.10) reviews.push({ ...entry, action: 'GAMEYE_REVIEW', evidence: entry.evidence + ' -- conflicting values, not applied' });
   else fresh.push({ ...entry, action: 'ADD_GAMEYE' });
 }
-const adds = [...recorded.filter((d) => !explicit.has(d.id)), ...fresh].sort((a, b) => a.id - b.id);
+const adds = [...recorded.filter((d) => !explicitIds.has(d.id)), ...fresh].sort((a, b) => a.id - b.id);
 book.decisions = [...manual, ...adds, ...reviews];
 
 // Runtime rows: [hltbKey, title, a, e, c, q, matchedTitle, source]
 const prevByTitle = new Map(prevLayer.map((row) => [row[1], row]));
-const problems = [], layer = [];
+const layer = [];
 for (const d of book.decisions) {
   const r = rowsById.get(d.id);
   const title = r?.title ?? d.title;
-  if (d.action === 'ADD_GAMEYE' || (d.action === 'CHANGE_VERIFIED' && d.evidence && [d.main, d.extras, d.completionist].some((v) => v != null))) {
+  if (d.action === 'ADD_GAMEYE' || changes.get(d.id) === d) {
     layer.push([norm(title), title, d.main ?? null, d.extras ?? null, d.completionist ?? null, 'GAMEYE_HLTB', d.matchedTitle, d.gameyeId ? `GAMEYE:${d.gameyeId}` : d.evidence]);
     continue;
   }
@@ -89,16 +120,24 @@ for (const d of book.decisions) {
 
 // Guard: nothing verified may disappear or change without an explicit evidenced decision.
 const VERIFIED = new Set(['AUTO_OK', 'WEB_OK', 'MANUAL_OK', 'INHERITED_OK', 'GAMEYE_HLTB']);
-const exemptKeys = new Set([...explicit.values()].map((d) => norm(rowsById.get(d.id)?.title ?? d.title)));
+const keyOf = (d) => norm(rowsById.get(d.id)?.title ?? d.title);
+const exemptKeys = new Set([...rejects.values()].map(keyOf)); // only a valid REJECT_VERIFIED may remove a row
+const changeByKey = new Map([...changes.values()].map((d) => [keyOf(d), d]));
 const newByKey = new Map(layer.map((row) => [row[0], row]));
 for (const row of prevLayer) {
   if (!VERIFIED.has(row[5]) || exemptKeys.has(row[0])) continue;
   const now = newByKey.get(row[0]);
+  const change = changeByKey.get(row[0]);
+  if (change) {
+    const want = [change.main ?? null, change.extras ?? null, change.completionist ?? null];
+    if (!now || now[5] !== 'GAMEYE_HLTB' || JSON.stringify(now.slice(2, 5)) !== JSON.stringify(want)) problems.push(`CHANGE_VERIFIED for ${row[1]} does not produce its replacement row; refusing (a change never deletes)`);
+    continue;
+  }
   if (!now) problems.push(`verified row would be dropped: ${row[1]} (${row[0]})`);
   else if (JSON.stringify(now) !== JSON.stringify(row)) problems.push(`verified row would change: ${row[1]}: ${JSON.stringify(row.slice(2, 7))} -> ${JSON.stringify(now.slice(2, 7))}`);
 }
 const addIds = new Set(adds.map((d) => d.id));
-for (const d of recorded) if (!addIds.has(d.id) && !explicit.has(d.id)) problems.push(`ADD_GAMEYE decision would be dropped: ${d.id} ${d.title}`);
+for (const d of recorded) if (!addIds.has(d.id) && !explicitIds.has(d.id)) problems.push(`ADD_GAMEYE decision would be dropped: ${d.id} ${d.title}`);
 const summary = { manual: manual.length, addGameye: adds.length, carriedForward: adds.length - fresh.length, newGameye: fresh.length, gameyeReview: reviews.length, layerRows: layer.length, previousLayerRows: prevLayer.length, mode: CHECK ? 'check' : 'write' };
 if (problems.length) {
   console.error(`HLTB rebuild guard: ${problems.length} problem(s); nothing written.\n` + problems.slice(0, 50).map((p) => '  - ' + p).join('\n'));
