@@ -49,10 +49,19 @@ Examples confirming that automated GOOD is not approval: the questionable bucket
 ## Checks and known discrepancies
 
 - **Regression gate** (`cover-regression-gate.py`, committed audit vs. fresh scratch audit): 68 GOOD gained, 2 lost. EVE: Valkyrie (445) is now EXCLUDED, so that loss is expected. Fatal Fury: Battle Archives Volume 2 (470) is the known HTTP 403. The committed `cover-visual-audit.json` is older than the runtime gate, which PR #149 refreshed.
-- **Runtime cross-check:** the baseline's displayed tier and real URL match the running app's `SHELFCHECK_COVER_POLICY.displayCoverFor` for 2,753 of 2,755 identities. The 2 exceptions are NINJA GAIDEN Sigma (2091) and Sigma 2 (2092). `cover-source-audit.mjs` prefers LaunchBox's per-ID map (the Master Collection art), while the app's title map shows each game's own LaunchBox front. This pre-existing precedence difference is deliberately left unchanged and recorded in the handbook's open work and in CLAUDE.md for later maintenance. Until then, those two identities' review unit shows the collection image.
+- **Runtime cross-check:** every identity's own URL in the queue equals the app's runtime `coverFor()` choice (browser check and `tools/perfect-shelf-integrity-test.mjs`), so nothing is quarantined. The 2 apparent mismatches found during phase 1 were a queue defect, now fixed: NINJA GAIDEN Sigma (2091), Sigma 2 (2092) and 3: Razor's Edge (2093) display different LaunchBox URLs that serve identical bytes (the NINJA GAIDEN Master Collection PS4 front, their shared physical package). The review unit therefore groups them; each identity keeps its own URL, and the ledger re-verifies each URL. An earlier note blaming cover-source-audit.mjs precedence was wrong: the audit matches the app.
 - **Fetching limits:** 12 GameFAQs images cannot be fetched by the audit (GameFAQs blocks automated requests). The gallery test-loads every image in the browser and records failures in its export.
 - **CLAUDE.md** cites 2,068 INCLUDED identities (from the dossier factory run). The current finalized runtime census has 2,755; this baseline uses the runtime census.
 
 ## Not done (next phase, pending owner go-ahead)
 
 Owner review of the queue in the gallery; then targeted recovery for the missing, broken, not_authentic and REPLACE units, using the existing engines against scratch target lists. No bulk replacement campaign has started.
+
+## Integrity hardening (PR #150 follow-up, 2026-12-11)
+
+- APPROVE requires a fingerprinted image that loaded in the current gallery session (button, keyboard and import paths). The ledger additionally re-downloads each identity's URL and rejects mismatched or unreachable bytes.
+- The queue records `coverInputsHash`; the ledger rejects every decision if cover or census inputs changed after the baseline.
+- Accounting is checked against the complete finalized census (2,755), including audit rows that are missing or no longer included.
+- A generic quarantine bucket blocks any identity whose audited image differs from the app's runtime choice (0 at this baseline).
+- `audit-out/perfect-shelf/READ_ONLY_PHASE` stops the cover audit workflow from publishing runtime gate changes. The bot's timestamp-only refresh (384feaf) was reverted to PR #149's file.
+- 28 regression tests: `node tools/perfect-shelf-integrity-test.mjs`.

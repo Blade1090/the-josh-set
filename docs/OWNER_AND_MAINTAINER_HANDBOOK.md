@@ -213,6 +213,7 @@ The first two commands are the existing audits pointed at a scratch folder (`aud
 
 | Bucket | Meaning |
 | --- | --- |
+| `quarantined` | The audited image is not the image the app's `coverFor()` returns (emulated from the same files in browser load order). No decision of any kind is accepted until the audit agrees with the runtime. None at the 2026-12-11 baseline. |
 | `missing` | The app shows COVER NEEDED: no real or synthetic art. |
 | `broken` | The app shows real art but the image fails to fetch (non-bot-blocking host). |
 | `not_authentic` | The app shows a synthetic recreation, or there is no qualifying real art (IGDB key art, gate-hidden images). |
@@ -229,6 +230,15 @@ Progress survives census additions and re-baselining. A stored decision follows 
 **Candidate sets.** Covers already researched and shown to the owner in an earlier batch gallery are listed in `audit-out/perfect-shelf/candidates/*.json` (ID, title, URL). The baseline tags matching units while the identity still displays that URL, and the gallery offers an "Earlier gallery" filter so they can be approved without repeating research. Listing is not approval. The 2026-12-11 Data batch 001/002 gallery contributes 71 covers (57 review units).
 
 **Accounting.** `perfect-shelf-baseline.mjs` exits non-zero unless every INCLUDED identity is in exactly one review unit with a known bucket, and every ledger entry either matches its identity's current art or is reported as changed or no longer included (`summary.accounting` in `baseline-summary.json`).
+
+**Approval integrity.** Approve is enabled only for a fingerprinted (sha256), non-quarantined image that has loaded in the current gallery session; the keyboard shortcut and imported decisions follow the same rule. The ledger then requires that (rules in `tools/lib/perfect-shelf.mjs`):
+- the review queue is fresh: its `coverInputsHash` matches the repository's current cover layers, quality gate files and census inputs, otherwise every decision is rejected;
+- the identity still displays the reviewed fingerprint;
+- for APPROVE, a fresh download of each identity's own URL has the reviewed sha256, and a gallery decision recorded a successful browser load.
+
+Images the audit cannot download (for example GameFAQs) therefore cannot be approved until they are fingerprinted. `node tools/cover-approval-ledger.mjs check --fetch` re-verifies every recorded approval. Regression tests: `node tools/perfect-shelf-integrity-test.mjs`.
+
+**Read-only phase.** While `audit-out/perfect-shelf/READ_ONLY_PHASE` exists, `.github/workflows/cover-visual-audit.yml` still runs and uploads the audit but does not commit `audit-out/cover-runtime-qa.json`. Remove the file in a reviewed PR when production cover changes resume.
 
 **5. Record decisions in the ledger.**
 
@@ -288,7 +298,7 @@ Open work after this initial guide:
 - Consider adding a machine-checked backup/restore regression, a dependency manifest where needed, and a release checklist that requires documentation updates.
 - Maintain a private off-device backup routine and a known-good deployment reference.
 - Recover the 27 queued covers from Data batch 001 (see *Outstanding cover queue* in section 5) when a new qualifying retail-front source becomes available.
-- Cover-audit precedence: `tools/cover-source-audit.mjs` prefers the LaunchBox per-ID map, but the app's LaunchBox title map wins. NINJA GAIDEN Sigma (2091) and Sigma 2 (2092) are audited against the Master Collection art while the app shows their own fronts. Align the audit with the runtime in a separate, reviewed change (it alters production audit output).
+- Review units with identical bytes at several URLs: NINJA GAIDEN Sigma (2091), Sigma 2 (2092) and 3: Razor's Edge (2093) display different LaunchBox URLs that serve identical bytes (the NINJA GAIDEN Master Collection PS4 front, their shared physical package). The review unit therefore groups them; each identity keeps its own URL, and the ledger re-verifies each URL. An earlier note blaming cover-source-audit.mjs precedence was wrong: the audit matches the app.
 - Operation Perfect Shelf (issue #147): owner review of the deduplicated whole-census queue, then targeted recovery of the missing, broken and REPLACE units. Baseline: `docs/maintenance/2026-12-11-operation-perfect-shelf-baseline.md`.
 
 ## 9. Decision log

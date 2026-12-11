@@ -1,6 +1,6 @@
 {
   "operation": "Operation Perfect Shelf (issue #147) phase 1 baseline",
-  "generatedAt": "2026-12-11T18:46:02.031Z",
+  "generatedAt": "2026-12-11T18:56:05.990Z",
   "sourceAuditGeneratedAt": "2026-12-11T18:31:22.276Z",
   "includedIdentities": 2755,
   "productionDisplay": {
@@ -12,8 +12,8 @@
   "automatedQuality": {
     "GOOD": 2451,
     "WATCH": 14,
-    "REVIEW": 282,
-    "FALLBACK": 8
+    "FALLBACK": 8,
+    "REVIEW": 282
   },
   "visualApproval": {
     "UNREVIEWED": 2752,
@@ -27,6 +27,7 @@
   "identitiesCoveredByIntentionalCompilationUnits": 73,
   "intentionalCompilationUnits": 29,
   "unitsByBucket": {
+    "quarantined": 0,
     "missing": 28,
     "broken": 1,
     "not_authentic": 267,
@@ -37,6 +38,7 @@
     "approved": 3
   },
   "identitiesByBucket": {
+    "quarantined": 0,
     "missing": 28,
     "broken": 1,
     "not_authentic": 267,
@@ -64,26 +66,32 @@
   },
   "sources": {
     "GAMEYE": 917,
-    "PRICECHARTING_BOX_FRONT": 537,
     "LAUNCHBOX_BOX_FRONT": 807,
     "CURATED_TITLE": 146,
-    "LEGACY_IGDB": 223,
+    "PRICECHARTING_BOX_FRONT": 537,
     "PRODUCT_BOX_FRONT": 78,
-    "MISSING": 42,
-    "CURATED_ID": 5
+    "LEGACY_IGDB": 223,
+    "CURATED_ID": 5,
+    "MISSING": 42
   },
   "accounting": {
+    "includedIdentities": 2755,
+    "auditRows": 2755,
+    "includedMissingFromAudit": [],
+    "auditRowsNotIncluded": [],
     "identitiesInUnits": 2755,
-    "identitiesMissingFromUnits": [],
+    "includedMissingFromUnits": [],
+    "unitIdentitiesNotIncluded": [],
     "identitiesInSeveralUnits": [],
     "unitsWithUnknownBucket": 0,
-    "bucketTotalMatchesUnits": true,
     "ledgerEntries": 3,
     "ledgerEntriesMatchedToCurrentArt": 3,
     "ledgerEntriesChangedSinceDecision": [],
     "ledgerEntriesNotIncluded": [],
     "ok": true
   },
+  "quarantined": [],
+  "coverInputsHash": "5e6adcb17e245692dbbfac0bb677f049bd8d5ad5979fb473f0b9ce63dfef4cc0",
   "candidateSets": {
     "2026-12-11 batches 001-002 gallery": {
       "listed": 71,

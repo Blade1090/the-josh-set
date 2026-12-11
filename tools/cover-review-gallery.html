@@ -151,7 +151,11 @@
   const STORE='shelfcheck-perfect-shelf-review-v1'; // own key; the app's state keys are never touched
   const PAGE=48;
   const REASONS=['photo_of_case','angled_product_shot','mockup_or_promo','key_art_only','digital_store_art','missing_ps4_banner','blurry_or_low_res','cropped_or_incomplete','wrong_platform','wrong_region_or_edition','image_fetch_failed','missing_cover','physical_release_unverified','manual_review'];
-  const BUCKET_LABEL={missing:'Missing (nothing shown)',broken:'Broken link',not_authentic:'No authentic art shown',questionable:'Questionable',routine:'Automated pass only',deferred:'Deferred',replace_pending:'Replace pending (ledger)',approved:'Approved (ledger)'};
+  // APPROVE needs a real, fingerprinted image that has loaded in THIS page session, outside quarantine.
+  // The ledger re-downloads the image and checks its sha256 again before recording the approval.
+  const approvable=(u,loaded)=>!!(u&&u.url&&u.sha256&&u.bucket!=='quarantined'&&loaded); // @test approvable
+  const loadedNow=new Set();
+  const BUCKET_LABEL={quarantined:'Quarantined (cannot approve)',missing:'Missing (nothing shown)',broken:'Broken link',not_authentic:'No authentic art shown',questionable:'Questionable',routine:'Automated pass only',deferred:'Deferred',replace_pending:'Replace pending (ledger)',approved:'Approved (ledger)'};
   const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const params=new URLSearchParams(location.hash.slice(1));
   const queueUrl=params.get('queue')||'../audit-out/perfect-shelf/review-queue.json';
@@ -216,14 +220,17 @@
       u.display==='SYNTHETIC'?'<span class="tag bad">app shows a synthetic recreation</span>':u.display==='NONE'?'<span class="tag bad">app shows COVER NEEDED</span>':'',
       !u.url&&u.syntheticUrl?'<span class="tag bad">image above is the synthetic recreation (never approvable)</span>':'',
       ...(u.candidateSets||[]).map(s=>`<span class="tag comp">shown in earlier gallery: ${esc(s)}</span>`),
+      u.bucket==='quarantined'?`<span class="tag bad">${esc(u.quarantine||'quarantined')}</span>`:'',
+      !u.sha256&&u.url?'<span class="tag bad">not fingerprinted</span>':'',
       u.intentionalCompilation?`<span class="tag comp">compilation art · ${ids.length} identities · one package</span>`:'',
       ...u.flags.filter(f=>f!=='missing_cover').map(f=>`<span class="tag">${esc(f.replaceAll('_',' '))}</span>`),
       store.probe[u.unit]==='failed'?'<span class="tag bad">fails to load in this browser</span>':''].join('');
-    const canApprove=!!u.url;
+    const canApprove=approvable(u,loadedNow.has(u.unit));
+    const why=u.bucket==='quarantined'?'Quarantined: '+(u.quarantine||''):!u.url?'Nothing authentic to approve':!u.sha256?'Not fingerprinted by the audit: cannot be approved':'Waiting for the image to load';
     return `<figure class="unit" tabindex="0" data-unit="${esc(u.unit)}" data-decision="${d?.decision||''}">${art}<figcaption><b>${esc(ids[0].title)}${ids.length>1?` <span class="id">+${ids.length-1}</span>`:''}</b>
       <div class="ids">${ids.map(x=>`ID ${x.id} · ${esc(x.title)}`).join('<br>')}</div>
       <span class="dims">${u.width?`${u.width}×${u.height}`:'no fingerprint'}${u.sha256?` · ${u.sha256.slice(0,10)}`:''} · #${u.n}</span><div>${tags}</div>
-      <div class="card-actions"><button data-act="APPROVE" aria-pressed="${d?.decision==='APPROVE'}" ${canApprove?'':'disabled title="Nothing authentic to approve"'}>Approve</button><button data-act="REPLACE" aria-pressed="${d?.decision==='REPLACE'}">Replace</button><button data-act="DEFER" aria-pressed="${d?.decision==='DEFER'}">Defer</button></div>
+      <div class="card-actions"><button data-act="APPROVE" aria-pressed="${d?.decision==='APPROVE'}" ${canApprove?'':`disabled title="${esc(why)}"`}>Approve</button><button data-act="REPLACE" aria-pressed="${d?.decision==='REPLACE'}">Replace</button><button data-act="DEFER" aria-pressed="${d?.decision==='DEFER'}">Defer</button></div>
       <div class="replace-form"><select data-f="reason"><option value="">reason…</option>${REASONS.map(r=>`<option${d?.reason===r?' selected':''}>${r}</option>`).join('')}</select>
       <input data-f="replacementUrl" placeholder="Replacement image URL (optional)" value="${esc(d?.replacementUrl||'')}"><input data-f="note" placeholder="Note (optional)" value="${esc(d?.note||'')}"></div></figcaption></figure>`;
   }
@@ -233,12 +240,12 @@
     fig.querySelectorAll('button[data-act]').forEach(b=>b.onclick=()=>decide(u,b.dataset.act,fig));
     fig.querySelectorAll('[data-f]').forEach(inp=>inp.onchange=()=>{const d=decisionFor(u);if(d){d[inp.dataset.f]=inp.value.trim()||null;save()}});
     const im=fig.querySelector('img');
-    if(im&&u.url){const ok=()=>{if(store.probe[u.unit]!=='ok'){store.probe[u.unit]='ok';save()}};const bad=()=>{store.probe[u.unit]='failed';save();fig.querySelector('.art').insertAdjacentHTML('beforeend','<span class="placeholder">FAILS TO LOAD</span>');im.remove()};
+    if(im&&u.url){const ok=()=>{loadedNow.add(u.unit);const b=fig.querySelector('button[data-act=APPROVE]');if(b&&approvable(u,true)){b.disabled=false;b.removeAttribute('title')}if(store.probe[u.unit]!=='ok'){store.probe[u.unit]='ok';save()}};const bad=()=>{loadedNow.delete(u.unit);store.probe[u.unit]='failed';save();fig.querySelector('.art').insertAdjacentHTML('beforeend','<span class="placeholder">FAILS TO LOAD</span>');im.remove()};
       if(im.complete)(im.naturalWidth?ok:bad)();else{im.addEventListener('load',ok);im.addEventListener('error',bad)}}
   }
   function setCur(fig){document.querySelectorAll('figure.unit.cur').forEach(f=>f.classList.remove('cur'));fig.classList.add('cur');cur=fig}
   function decide(u,act,fig){
-    if(act==='APPROVE'&&!u.url)return;
+    if(act==='APPROVE'&&!approvable(u,loadedNow.has(u.unit))&&decisionFor(u)?.decision!=='APPROVE')return; // also guards keyboard A
     const prev=decisionFor(u);if(prev&&prev.unit!==u.unit)delete store.decisions[prev.unit];
     if(prev?.decision===act)delete store.decisions[u.unit];
     else store.decisions[u.unit]={unit:u.unit,decision:act,ids:u.identities.map(x=>x.id),titles:u.identities.map(x=>x.title),url:u.url,sha256:u.sha256,reason:prev?.reason||(act==='REPLACE'?suggest(u):null),note:prev?.note||null,replacementUrl:prev?.replacementUrl||null,decidedAt:new Date().toISOString().slice(0,10),decidedBy:'owner',bucket:u.bucket};
@@ -266,7 +273,13 @@
   }
   function importDecisions(e){
     const f=e.target.files[0];if(!f)return;
-    f.text().then(t=>{const j=JSON.parse(t);let n=0;for(const d of j.decisions||[]){if(d?.unit&&['APPROVE','REPLACE','DEFER'].includes(d.decision)){store.decisions[d.unit]=d;n++}}Object.assign(store.probe,j.browserProbe||{});save();render();alert(`Imported ${n} decisions.`)}).catch(err=>alert('Import failed: '+err.message));
+    f.text().then(t=>{const j=JSON.parse(t);let n=0,skipped=0;const byUnit=new Map(units.map(u=>[u.unit,u]));
+      for(const d of j.decisions||[]){if(!(d?.unit&&['APPROVE','REPLACE','DEFER'].includes(d.decision)))continue;
+        const u=byUnit.get(d.unit)||units.find(x=>x.unit.split('#')[0]===d.unit.split('#')[0]&&x.identities.some(i=>(d.ids||[]).includes(i.id)));
+        // Imported approvals must name the current fingerprint of a non-quarantined unit and must have loaded where they were made.
+        if(d.decision==='APPROVE'&&!(u&&d.sha256&&d.sha256===u.sha256&&u.bucket!=='quarantined'&&(j.browserProbe||{})[d.unit]==='ok')){skipped++;continue}
+        store.decisions[d.unit]=d;n++}
+      Object.assign(store.probe,j.browserProbe||{});save();render();alert(`Imported ${n} decisions.`+(skipped?` Skipped ${skipped} approvals whose image is stale, unfingerprinted, quarantined or never loaded.`:''))}).catch(err=>alert('Import failed: '+err.message));
     e.target.value='';
   }
 })();

@@ -50,7 +50,7 @@
 - After The Fall and Project LUX require curator review because they appear PSVR-required.
 - Prototype requires curator review because its qualifying physical PS4 path may be through the Biohazard Bundle.
 - Operation Perfect Shelf (issue #147) is a long-term cover maintenance project. Workflow: handbook section "Operation Perfect Shelf". Owner visual approvals live in audit-out/cover-approval-ledger.json (bound to image sha256); automated GOOD is not an approval. Do not start bulk cover recovery or change production artwork without explicit instruction.
-- Known cover-audit discrepancy (kept deliberately for later maintenance): tools/cover-source-audit.mjs prefers the LaunchBox per-ID map over the LaunchBox title map, but the app's title map wins at runtime. For NINJA GAIDEN Sigma (2091) and Sigma 2 (2092) the audit evaluates the Master Collection art while the app shows each game's own front.
+- Cover review integrity (issue #147): NINJA GAIDEN Sigma (2091), Sigma 2 (2092) and 3: Razor's Edge (2093) display different LaunchBox URLs that serve identical bytes (the NINJA GAIDEN Master Collection PS4 front, their shared physical package). The review unit therefore groups them; each identity keeps its own URL, and the ledger re-verifies each URL. An earlier note blaming cover-source-audit.mjs precedence was wrong: the audit matches the app. Any identity whose audited URL differs from the app's runtime choice is quarantined and cannot be approved. While audit-out/perfect-shelf/READ_ONLY_PHASE exists, the cover audit workflow does not publish runtime quality changes.
 - Pressure Overdrive and R-Type Dimensions EX test dossiers contain factual inaccuracies discovered after validation and must not be promoted unchanged.
 
 ## IMPORTANT

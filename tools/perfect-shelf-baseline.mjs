@@ -16,6 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadRuntimeCensus, norm } from './lib/runtime-census.mjs';
+import { accountCensus, coverInputsHash, runtimeCoverResolver } from './lib/perfect-shelf.mjs';
 
 const DIR = 'audit-out/perfect-shelf';
 const WORK = path.join(DIR, 'work');
@@ -33,6 +34,12 @@ const candidateSets = fs.existsSync(CAND_DIR) ? fs.readdirSync(CAND_DIR).filter(
 const synManifest = readJson('covers/ps4-synthetic/manifest.json', { covers: {} }).covers || {};
 
 const census = await loadRuntimeCensus();
+const inputsHash = coverInputsHash();
+// Pinned GameEye retail layer (same source as tools/cover-source-audit.mjs) for the runtime emulation.
+const gameyeSrc = fs.readFileSync('tools/cover-source-audit.mjs', 'utf8').match(/https:\/\/raw\.githubusercontent\.com[^']+cover-gameye-retail\.js/)[0];
+const gameyeCtx = { window: {} };
+{ const res = await fetch(gameyeSrc); if (!res.ok) throw new Error(`GameEye layer ${res.status}`); (await import('node:vm')).runInNewContext(await res.text(), gameyeCtx); }
+const runtimeCoverFor = runtimeCoverResolver(process.cwd(), gameyeCtx.window.SHELFCHECK_GAMEYE_RETAIL || {});
 const included = new Map(census.included.map((x) => [x.id, x]));
 const packagesById = new Map();
 for (const p of census.ctx.productMap.values()) {
@@ -95,10 +102,12 @@ function flagsFor(r) {
   return f;
 }
 
+// Rows come from the complete finalized census. An INCLUDED identity the audit did not cover still gets a
+// row (flagged, and it fails accounting); audit rows for identities no longer INCLUDED are counted, not used.
+const auditById = new Map(visual.rows.map((v) => [v.id, v]));
 const rows = [];
-for (const v of visual.rows) {
-  const x = included.get(v.id);
-  if (!x) continue; // the scratch audit was built from the same census; guard anyway
+for (const x of census.included) {
+  const v = auditById.get(x.id) || { id: x.id, title: x.title, source: 'NOT_AUDITED', url: null, qualityState: 'REVIEW', reasonCode: 'missing_from_audit' };
   const disp = productionDisplay(v.title, v.url);
   const row = {
     id: v.id, title: v.title, source: v.source, url: v.url || null,
@@ -110,6 +119,11 @@ for (const v of visual.rows) {
     approval: approvalFor(v.id, v.url, v.sha256),
   };
   row.flags = row.url ? flagsFor({ ...v, url: row.url }) : ['missing_cover'];
+  if (!auditById.has(x.id)) row.flags.push('missing_from_audit');
+  // Quarantine: the audit's image is not the one the app's coverFor() returns, so approving it would
+  // approve the wrong artwork. The identity cannot be approved until the audit agrees with the runtime.
+  row.runtimeUrl = runtimeCoverFor(x);
+  if ((row.runtimeUrl || null) !== (row.url || null)) row.quarantine = `audit image differs from the image the app displays (${row.runtimeUrl || 'none'})`;
   const prodShows = row.display === 'REAL' || row.display === 'FALLBACK';
   if (prodShows && (row.auto === 'REVIEW' || row.auto === 'WATCH')) row.flags.push('gate_drift_now_failing');
   if (!prodShows && row.url && row.auto === 'GOOD') row.flags.push('gate_drift_now_passing');
@@ -120,7 +134,7 @@ for (const v of visual.rows) {
 // Deduplicate by image fingerprint. Identities sharing one image form one review unit only when they
 // share a physical package (intentional compilation art). Unrelated identities showing the same image
 // are split per identity and flagged, because one of them is probably wrong.
-const fpKey = (r) => (r.sha256 ? `sha:${r.sha256}` : r.url ? `url:${r.url}` : `none:${r.id}`);
+const fpKey = (r) => (r.quarantine ? `quarantine:${r.id}` : r.sha256 ? `sha:${r.sha256}` : r.url ? `url:${r.url}` : `none:${r.id}`);
 const byFp = new Map();
 for (const r of rows) { const k = fpKey(r); if (!byFp.has(k)) byFp.set(k, []); byFp.get(k).push(r); }
 const byDhash = new Map();
@@ -145,9 +159,10 @@ for (const [k, group] of byFp) {
 
 const QUESTIONABLE = new Set(['case_photo_suspect', 'mockup_suspect', 'padded_or_mockup_suspect', 'aspect_off', 'square_art_suspect', 'low_res', 'known_fallback',
   'shared_image_unrelated', 'near_duplicate_art', 'gate_drift_now_failing', 'gate_drift_now_passing', 'changed_since_decision', 'missing_ps4_banner', 'fetch_blocked_host']);
-const BUCKETS = ['missing', 'broken', 'not_authentic', 'questionable', 'routine', 'deferred', 'replace_pending', 'approved'];
+const BUCKETS = ['quarantined', 'missing', 'broken', 'not_authentic', 'questionable', 'routine', 'deferred', 'replace_pending', 'approved'];
 function bucketFor(u) {
   const rs = u.rows, flags = new Set(rs.flatMap((r) => r.flags)), states = new Set(rs.map((r) => r.approval.state));
+  if (rs.some((r) => r.quarantine)) return 'quarantined';
   if (rs.every((r) => r.approval.state === 'APPROVED')) return 'approved';
   if (rs.every((r) => r.approval.state === 'REPLACE_PENDING')) return 'replace_pending';
   if (rs.some((r) => r.display === 'NONE')) return 'missing';
@@ -167,8 +182,11 @@ const out = units.map((u) => {
     source: r0.source, auto: r0.auto, autoReason: r0.autoReason, fetchError: r0.fetchError,
     display: r0.display, syntheticUrl: u.rows.find((r) => r.display === 'SYNTHETIC')?.displayUrl || null,
     intentionalCompilation: u.intentionalCompilation, flags,
+    quarantine: u.rows.find((r) => r.quarantine)?.quarantine || null, runtimeUrl: u.rows.find((r) => r.quarantine)?.runtimeUrl || null,
     packages: [...new Set(u.rows.flatMap((r) => r.packages))],
-    identities: u.rows.map((r) => ({ id: r.id, title: r.title, approval: r.approval.state })),
+    // Each identity keeps its own URL: one review unit can hold identical bytes served from several URLs
+    // (e.g. LaunchBox serves the NINJA GAIDEN Master Collection front at three URLs).
+    identities: u.rows.map((r) => ({ id: r.id, title: r.title, url: r.url, approval: r.approval.state })),
     candidateSets: candidateSets.filter((c) => c.ids.some((x) => u.rows.some((r) => r.id === x.id && r.url === x.url))).map((c) => c.set),
   };
 }).sort((a, b) => RANK[a.bucket] - RANK[b.bucket] || b.flags.length - a.flags.length || a.identities[0].title.localeCompare(b.identities[0].title));
@@ -198,26 +216,14 @@ const summary = {
   identityFlags: Object.fromEntries(Object.entries(flagCounts).sort((a, b) => b[1] - a[1])),
   sources: count(rows, (r) => r.source),
 };
-// Accounting: every INCLUDED identity sits in exactly one unit with a known bucket, and every ledger
-// entry is either reflected in its identity's approval state or reported as an orphan.
-const seenIds = new Map();
-for (const u of out) for (const x of u.identities) seenIds.set(x.id, (seenIds.get(x.id) || 0) + 1);
-const ledgerIds = (ledger.entries || []).map((e) => e.id);
-const rowById = new Map(rows.map((r) => [r.id, r]));
-summary.accounting = {
-  identitiesInUnits: [...seenIds.values()].reduce((a, b) => a + b, 0),
-  identitiesMissingFromUnits: rows.filter((r) => !seenIds.has(r.id)).map((r) => r.id),
-  identitiesInSeveralUnits: [...seenIds].filter(([, n]) => n > 1).map(([id]) => id),
-  unitsWithUnknownBucket: out.filter((u) => !BUCKETS.includes(u.bucket)).length,
-  bucketTotalMatchesUnits: Object.values(summary.unitsByBucket).reduce((a, b) => a + b, 0) === out.length,
-  ledgerEntries: ledgerIds.length,
-  ledgerEntriesMatchedToCurrentArt: ledgerIds.filter((id) => ['APPROVED', 'REPLACE_PENDING', 'DEFERRED'].includes(rowById.get(id)?.approval.state)).length,
-  ledgerEntriesChangedSinceDecision: ledgerIds.filter((id) => rowById.get(id)?.approval.state === 'CHANGED_SINCE_DECISION'),
-  ledgerEntriesNotIncluded: ledgerIds.filter((id) => !rowById.has(id)),
-};
+// Accounting against the complete finalized census (tools/lib/perfect-shelf.mjs accountCensus).
+summary.accounting = accountCensus({
+  includedIds: census.included.map((x) => x.id), rowIds: visual.rows.map((v) => v.id), units: out, buckets: BUCKETS,
+  ledgerEntries: ledger.entries || [], approvalById: new Map(rows.map((r) => [r.id, r.approval.state])),
+});
 const A = summary.accounting;
-A.ok = A.identitiesInUnits === rows.length && !A.identitiesMissingFromUnits.length && !A.identitiesInSeveralUnits.length && !A.unitsWithUnknownBucket
-  && A.bucketTotalMatchesUnits && A.ledgerEntriesMatchedToCurrentArt + A.ledgerEntriesChangedSinceDecision.length + A.ledgerEntriesNotIncluded.length === A.ledgerEntries;
+summary.quarantined = rows.filter((r) => r.quarantine).map((r) => ({ id: r.id, title: r.title, auditUrl: r.url, runtimeUrl: r.runtimeUrl }));
+summary.coverInputsHash = inputsHash;
 summary.candidateSets = Object.fromEntries(candidateSets.map((c) => {
   const us = out.filter((u) => u.candidateSets.includes(c.set));
   const matched = us.reduce((n, u) => n + u.identities.filter((x) => c.ids.some((y) => y.id === x.id)).length, 0);
@@ -226,7 +232,7 @@ summary.candidateSets = Object.fromEntries(candidateSets.map((c) => {
 const baselineId = `${summary.generatedAt.slice(0, 10)}-${rows.length}-${out.length}`;
 summary.baselineId = baselineId;
 fs.mkdirSync(WORK, { recursive: true });
-fs.writeFileSync(path.join(DIR, 'review-queue.json'), JSON.stringify({ baselineId, generatedAt: summary.generatedAt, buckets: BUCKETS, units: out }, null, 1));
+fs.writeFileSync(path.join(DIR, 'review-queue.json'), JSON.stringify({ baselineId, generatedAt: summary.generatedAt, coverInputsHash: inputsHash, buckets: BUCKETS, units: out }, null, 1));
 fs.writeFileSync(path.join(DIR, 'baseline-summary.json'), JSON.stringify(summary, null, 2));
 fs.writeFileSync(path.join(WORK, 'baseline-rows.json'), JSON.stringify(rows, null, 1));
 console.log(JSON.stringify(summary, null, 2));

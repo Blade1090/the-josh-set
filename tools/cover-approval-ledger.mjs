@@ -16,9 +16,19 @@
 //         "sha256":"..","reason":"photo_of_case","note":"..","decidedAt":"2026-12-11","decidedBy":"owner"}]}
 //       Each decision is checked against audit-out/perfect-shelf/review-queue.json: the identity must
 //       still display the reviewed URL/fingerprint, otherwise it is rejected as stale.
-//   node tools/cover-approval-ledger.mjs check
+//   node tools/cover-approval-ledger.mjs check [--fetch]
 //       Validates the ledger and reports decisions whose artwork has changed since review.
+//       --fetch also re-downloads every approved image and confirms its sha256.
+//
+// Integrity rules (tools/lib/perfect-shelf.mjs decisionProblem; tested by perfect-shelf-integrity-test.mjs):
+//   - The review queue must be fresh: its coverInputsHash must equal the repository's current cover and
+//     census inputs, otherwise every decision is rejected (re-run the baseline first).
+//   - Quarantined units cannot receive any decision.
+//   - Every decision must refer to the image the identity displays now (sha256, or URL when unfingerprinted).
+//   - APPROVE needs a fingerprinted image, a successful load in the review browser when the decision came
+//     from the gallery, and a fresh download of the identity's own URL whose sha256 equals the reviewed one.
 import fs from 'node:fs';
+import { coverInputsHash, decisionProblem, fetchFingerprint } from './lib/perfect-shelf.mjs';
 
 const LEDGER = 'audit-out/cover-approval-ledger.json';
 const QUEUE = 'audit-out/perfect-shelf/review-queue.json';
@@ -37,7 +47,7 @@ const ledger = fs.existsSync(LEDGER) ? read(LEDGER) : {
 };
 const queue = fs.existsSync(QUEUE) ? read(QUEUE) : null;
 const current = new Map();
-if (queue) for (const u of queue.units) for (const x of u.identities) current.set(x.id, { title: x.title, url: u.url, sha256: u.sha256, unit: u.unit });
+if (queue) for (const u of queue.units) for (const x of u.identities) current.set(x.id, { title: x.title, url: x.url !== undefined ? x.url : u.url, sha256: u.sha256, unit: u.unit, bucket: u.bucket, quarantine: u.quarantine });
 
 function save() {
   ledger.entries.sort((a, b) => a.id - b.id);
@@ -50,23 +60,29 @@ if (cmd === 'apply') {
   if (!file || !queue) { console.error(!file ? 'usage: apply <decisions.json>' : `missing ${QUEUE}: run tools/perfect-shelf-baseline.mjs first`); process.exit(2); }
   const input = read(file);
   const list = Array.isArray(input) ? input : input.decisions || [];
+  const probe = Array.isArray(input) ? {} : input.browserProbe || {};
+  const fromGallery = !Array.isArray(input) && /cover-review-gallery/.test(input.tool || '');
   const byId = new Map(ledger.entries.map((e) => [e.id, e]));
   const res = { applied: 0, unchanged: 0, rejected: [] };
+  const fresh = queue.coverInputsHash && queue.coverInputsHash === coverInputsHash();
+  const fetched = new Map();
   for (const d of list) {
     const decision = String(d.decision || '').toUpperCase();
     if (!DECISIONS.has(decision)) { res.rejected.push({ d, why: 'unknown decision' }); continue; }
     if (d.reason && !REASONS.has(d.reason)) { res.rejected.push({ d, why: `unknown reason code ${d.reason}` }); continue; }
+    if (!fresh) { res.rejected.push({ ids: d.ids, why: 'stale queue: cover or census inputs changed since the baseline; re-run tools/perfect-shelf-baseline.mjs and review again' }); continue; }
+    const browserLoaded = fromGallery ? probe[d.unit] === 'ok' : undefined;
     for (const id of d.ids || []) {
       const cur = current.get(id);
-      if (!cur) { res.rejected.push({ id, why: 'not an INCLUDED identity in the current baseline' }); continue; }
-      const sameArt = d.sha256 ? cur.sha256 === d.sha256 : cur.url === d.url;
-      if (!sameArt) { res.rejected.push({ id, title: cur.title, why: 'stale: identity no longer displays the reviewed image' }); continue; }
-      if (decision === 'APPROVE' && !cur.url) { res.rejected.push({ id, title: cur.title, why: 'nothing to approve (no real cover)' }); continue; }
+      if (decision === 'APPROVE' && cur?.url && !fetched.has(cur.url)) fetched.set(cur.url, await fetchFingerprint(cur.url));
+      const why = decisionProblem({ ...d, decision, browserLoaded }, cur, cur?.url ? fetched.get(cur.url) : null);
+      if (why) { res.rejected.push({ id, title: cur?.title, why }); continue; }
       const entry = {
         id, title: cur.title, decision, url: cur.url, sha256: cur.sha256 || null,
         reason: d.reason || null, note: d.note || null, replacementUrl: d.replacementUrl || null,
         decidedBy: d.decidedBy || opt('--by') || 'owner', decidedAt: d.decidedAt || new Date().toISOString().slice(0, 10),
         evidence: d.evidence || null, unit: cur.unit,
+        ...(decision === 'APPROVE' ? { verifiedAt: new Date().toISOString() } : {}),
       };
       const prev = byId.get(id);
       if (prev && prev.decision === entry.decision && prev.sha256 === entry.sha256 && prev.url === entry.url && prev.note === entry.note && prev.reason === entry.reason) { res.unchanged++; continue; }
@@ -80,6 +96,11 @@ if (cmd === 'apply') {
   process.exit(res.rejected.length ? 1 : 0);
 } else if (cmd === 'check') {
   const problems = [], changed = [];
+  if (queue && queue.coverInputsHash !== coverInputsHash()) problems.push('review queue is stale: cover or census inputs changed since the baseline');
+  if ([file, ...rest].includes('--fetch')) for (const e of ledger.entries.filter((x) => x.decision === 'APPROVE')) {
+    const f = await fetchFingerprint(e.url);
+    if (f.error || f.sha256 !== e.sha256) changed.push({ id: e.id, title: e.title, why: f.error ? `approved image unreachable: ${f.error}` : 'approved URL now serves different bytes' });
+  }
   const seen = new Set();
   for (const e of ledger.entries) {
     if (seen.has(e.id)) problems.push(`duplicate entry for id ${e.id}`); seen.add(e.id);
