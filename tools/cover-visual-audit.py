@@ -10,6 +10,12 @@ OUT=os.path.join(OUTDIR,'cover-visual-audit.json')
 RUNTIME=os.path.join(OUTDIR,'cover-runtime-qa.json')
 QUEUE_CSV=os.path.join(OUTDIR,'cover-review-queue.csv')
 MANUAL='audit-out/cover-manual-qa.json'
+# Owner-approved covers (cover-perfect-shelf.js): the owner's visual ACCEPT outranks the banner heuristic,
+# but only while the image still has the exact sha256 the owner reviewed.
+OWNER_SHA={}
+if os.path.exists('cover-perfect-shelf.js'):
+    _m=re.search(r'window\.SHELFCHECK_PERFECT_SHELF_META=(\{.*?\});\n',open('cover-perfect-shelf.js',encoding='utf-8').read(),re.S)
+    if _m: OWNER_SHA={v['url']:v['sha256'] for v in json.loads(_m.group(1)).values()}
 with open(SRC,'r',encoding='utf-8') as f: data=json.load(f)
 
 def norm_title(s):
@@ -122,6 +128,13 @@ def audit_row(r):
         quality='REVIEW'; reason='digital_store_art'; physical='VERIFY'
     elif source=='LEGACY_IGDB':
         quality='REVIEW'; reason='key_art_only'; physical='VERIFY'
+    elif source=='OWNER_APPROVED':
+        a_quality,a_reason,physical,span,ratio,err=audit_image(url,'CURATED_TITLE')
+        got=(FINGERPRINTS.get(url) or {}).get('sha256')
+        if got and got==OWNER_SHA.get(url):
+            quality='GOOD'; reason='owner_approved_front'; physical='CONFIRMED'
+        else:
+            quality='REVIEW' if got else 'WATCH'; reason='owner_approval_stale' if got else 'image_fetch_failed'; physical='VERIFY'
     elif source=='LAUNCHBOX_BOX_FRONT':
         # The recovery layer is constrained upstream to Sony PlayStation 4 records whose
         # LaunchBox media type is exactly "Box - Front". That semantic classification is

@@ -13,6 +13,8 @@ const afterOverrides=evalFile('cover-overrides.js',{SHELFCHECK_COVERS:manifest.S
 let gameye={};
 if(fs.existsSync('cover-gameye-retail.js')) gameye=evalFile('cover-gameye-retail.js').SHELFCHECK_GAMEYE_RETAIL||{};
 else {const retailUrl='https://raw.githubusercontent.com/Blade1090/the-josh-set/e8d33ecbe32f8ad22ad8431a6c14491e91d6dabe/cover-gameye-retail.js';const res=await fetch(retailUrl);if(!res.ok)throw new Error(`Unable to fetch production GameEye retail layer: ${res.status}`);gameye=evalText(await res.text(),'cover-gameye-retail.remote.js').SHELFCHECK_GAMEYE_RETAIL||{}}
+let perfectShelf={};
+if(fs.existsSync('cover-perfect-shelf.js')) perfectShelf=evalFile('cover-perfect-shelf.js').SHELFCHECK_PERFECT_SHELF_COVERS||{};
 let launchbox={},launchboxTitles={};
 if(fs.existsSync('cover-launchbox-retail.js')){const lb=evalFile('cover-launchbox-retail.js');launchbox=lb.SHELFCHECK_LAUNCHBOX_COVERS||{};launchboxTitles=lb.SHELFCHECK_LAUNCHBOX_TITLES||{}}
 let pricecharting={};
@@ -24,7 +26,8 @@ const base=manifest.SHELFCHECK_COVERS||{},final=afterOverrides.SHELFCHECK_COVERS
 const rows=[];
 for(const x of items.filter(v=>v.set==='INCLUDED').sort((a,b)=>a.title.localeCompare(b.title))){
   const key=norm(x.title);let source,url;
-  if(launchbox[x.id]||launchboxTitles[key]){source='LAUNCHBOX_BOX_FRONT';url=launchbox[x.id]||launchboxTitles[key]}
+  if(Object.hasOwn(perfectShelf,key)){source='OWNER_APPROVED';url=perfectShelf[key]}
+  else if(launchbox[x.id]||launchboxTitles[key]){source='LAUNCHBOX_BOX_FRONT';url=launchbox[x.id]||launchboxTitles[key]}
   else if(pricecharting[key]){source='PRICECHARTING_BOX_FRONT';url=pricecharting[key]}
   else if(productInherit[key]){source='PRODUCT_BOX_FRONT';url=productInherit[key]}
   else if(titleMap[key]){source='CURATED_TITLE';url=titleMap[key]}

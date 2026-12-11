@@ -285,7 +285,23 @@ A recovery campaign works only on the owner's TWEAK/REPLACE decisions in the led
    - **Defer**.
 
    Export the decisions, then run `node tools/perfect-shelf-recovery-accept.mjs <export.json> --dry-run`, followed by the same command without `--dry-run`. The tool re-downloads every accepted image and rejects it if the bytes changed. For a tweak it also rejects the decision if the source image changed. It writes `recovery/<batch>-owner-decisions.json`.
-4. **Promotion** of accepted images into the runtime cover layers is a separate, reviewed change. Accepted tweaks become repo-hosted trims under `covers/ps4/<id>.jpg` with `covers/ps4/SOURCES.json` provenance, as in commit 6009c1d. Accepted new sources go into the existing cover maps. Verify the result with the cover regression gate, and deploy only with owner approval.
+4. **Promotion** of accepted images is a separate, reviewed change. Run `node tools/perfect-shelf-promote.mjs 001 --dry-run`, then run it again without `--dry-run`. Before writing anything it re-verifies every ACCEPT:
+   - the identity is INCLUDED and its title is unique;
+   - a replacement URL still serves the reviewed sha256, and a crop's bytes equal the reviewed preview;
+   - a package match still belongs to that physical package in the runtime census;
+   - shared artwork appears only within one physical package.
+
+   Any failure aborts the run with nothing written. It writes:
+   - `cover-perfect-shelf.js`: the owner-approved layer, title-keyed like the other recovery layers and loaded **last** by `maint-menu-v001.js`, so it wins over every other source. Its META records the sha256, batch, export and source of each image.
+   - accepted crops as `covers/ps4/<id>.jpg`, with provenance in `covers/ps4/SOURCES.json` (source URL and sha256, crop box). Only the cropped file is stored.
+   - `audit-out/perfect-shelf/decisions/promote-001-ledger-approvals.json`.
+
+   DEFER and NONE_SUITABLE decisions are never promoted. Then:
+   1. `node tools/cover-source-audit.mjs`, then `python tools/cover-visual-audit.py`. Source `OWNER_APPROVED` is GOOD (`owner_approved_front`) only while the fetched bytes match the approved sha256. Otherwise it is REVIEW (`owner_approval_stale`) and hidden.
+   2. Rerun the three baseline steps above.
+   3. `node tools/cover-approval-ledger.mjs apply audit-out/perfect-shelf/decisions/promote-001-ledger-approvals.json`. Each ACCEPT becomes an APPROVE of the promoted bytes, and the original REPLACE stays in `history`.
+   4. Rerun the baseline.
+   5. Compare with an audit of the pre-promotion head: no other identity may change.
 
 Tests: `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`.
 

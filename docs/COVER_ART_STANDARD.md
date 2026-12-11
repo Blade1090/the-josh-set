@@ -70,3 +70,9 @@ The automated audit (`tools/cover-visual-audit.py`) only checks that an image lo
 - **TWEAK_CURRENT**: the current image is that front, but the presentation is messy (padding, border or case edges, loose crop, slight tilt, art too small in its frame). The fix is a crop of the same pixels, never new or invented content.
 - **REPLACE_SOURCE**: the image is broken, wrong (edition, platform or region), key art only, a mockup or 3D render, a table or case photo, heavily angled, low resolution, or otherwise cannot become a clean front. Replace means upgrade: usable current art stays until a better verified front has been approved.
 - **DEFER**: decide later.
+
+## Owner-approved layer
+
+Covers that the owner ACCEPTed in a recovery gallery are promoted into `cover-perfect-shelf.js` by `tools/perfect-shelf-promote.mjs`. This layer outranks every automated source.
+
+The owner's visual approval outranks the banner heuristic, but only for the exact bytes reviewed. If the image's sha256 changes, the audit marks it `owner_approval_stale` and the app hides it until it is reviewed again. Stored crops keep their source pixels: no resizing, no generated content, and the whole PS4 banner. Provenance is recorded in `covers/ps4/SOURCES.json`.

@@ -145,7 +145,16 @@ print(json.dumps({'diablo':r('Diablo IV'),'ghost':r('The Outbound Ghost'),'dead'
 
 // ---- committed campaign files ------------------------------------------------------------------------
 const C = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/replace-001-candidates.json', 'utf8'));
-const ledger = new Map(JSON.parse(fs.readFileSync('audit-out/cover-approval-ledger.json', 'utf8')).entries.map((e) => [e.id, e]));
+const LEDGER = JSON.parse(fs.readFileSync('audit-out/cover-approval-ledger.json', 'utf8'));
+// The batches were built from the owner's REPLACE decisions. A promoted ACCEPT later supersedes that
+// decision with an APPROVE (the REPLACE moves to history), so the batch checks read the decision the
+// batch was built from.
+const PROMOTED_EVIDENCE = /owner ACCEPT .*promoted by tools\/perfect-shelf-promote\.mjs/;
+const ledger = new Map(LEDGER.entries.map((e) => {
+  if (e.decision !== 'APPROVE' || !PROMOTED_EVIDENCE.test(e.evidence || '')) return [e.id, e];
+  const prior = (LEDGER.history || []).filter((h) => h.id === e.id).at(-1);
+  return [e.id, prior || e];
+}));
 const TW = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/tweak-001-candidates.json', 'utf8'));
 const CL = new Map(JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/replace-classification.json', 'utf8')).entries.map((e) => [e.id, e]));
 const REPLACE_TYPES = ['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'];
@@ -215,6 +224,67 @@ await test('batch 001: research log records an outcome for every target and sour
   const have = new Set(L.map((e) => `${e.id}|${e.source}`));
   for (const u of C.units) for (const s of ['estarland', 'limitedrun', 'pricecharting', 'gameye'])
     assert.ok(have.has(`${u.id}|${s}`) || u.candidates.some((c) => c.source === s), `${u.id} ${s}`);
+});
+
+// ---- promotion of owner-ACCEPTed candidates (tools/perfect-shelf-promote.mjs) ------------------------
+const layerSrc = fs.readFileSync('cover-perfect-shelf.js', 'utf8');
+const layerWin = {}; vm.runInNewContext(layerSrc, { window: layerWin });
+const META = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_META)), LCOVERS = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_COVERS));
+const ownerList = (f) => { const e = JSON.parse(fs.readFileSync(f, 'utf8')).entries; return Array.isArray(e) ? e : Object.values(e); };
+const ACCEPTS = [...ownerList('audit-out/perfect-shelf/recovery/tweak-001-owner-decisions.json'), ...ownerList('audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json')].filter((d) => d.decision === 'ACCEPT');
+await test('promotion: the layer holds exactly the owner ACCEPTs, each bound to the reviewed sha256', () => {
+  assert.deepEqual(Object.keys(META).map(Number).sort((a, b) => a - b), ACCEPTS.map((d) => d.id).sort((a, b) => a - b));
+  for (const d of ACCEPTS) assert.equal(META[d.id].sha256, d.sha256, `${d.id}`);
+  assert.deepEqual(Object.values(LCOVERS).sort(), Object.values(META).map((m) => m.url).sort(), 'title map and meta agree');
+});
+await test('promotion: stored crops are the reviewed bytes, with provenance, and only crops are stored', () => {
+  const src = JSON.parse(fs.readFileSync('covers/ps4/SOURCES.json', 'utf8')).covers;
+  for (const [id, m] of Object.entries(META)) {
+    if (!m.url.startsWith('covers/')) { assert.match(m.url, /^https:\/\//); continue; }
+    assert.equal(m.url, `covers/ps4/${id}.jpg`); assert.equal(sha256(fs.readFileSync(m.url)), m.sha256, `${id} bytes`);
+    assert.equal(src[id].sha256, m.sha256); assert.equal(src[id].originalSha256, m.derivedFrom.sha256); assert.deepEqual(src[id].cropBox, m.derivedFrom.box);
+    assert.match(src[id].original, /^https?:\/\//, `${id} names its source`);
+  }
+});
+await test('promotion: the owner layer loads last in the app and wins in every audit and resolver', () => {
+  const menu = fs.readFileSync('maint-menu-v001.js', 'utf8');
+  assert.ok(menu.indexOf("'cover-perfect-shelf.js") > menu.indexOf("'cover-launchbox-retail.js"), 'loaded after LaunchBox');
+  assert.match(menu, /s\.src='cover-perfect-shelf\.js\?v=1';/);
+  const sa = fs.readFileSync('tools/cover-source-audit.mjs', 'utf8');
+  assert.ok(sa.indexOf("Object.hasOwn(perfectShelf,key)") < sa.indexOf("source='LAUNCHBOX_BOX_FRONT'"), 'first source, own keys only');
+  assert.match(fs.readFileSync('tools/lib/perfect-shelf.mjs', 'utf8'), /'cover-perfect-shelf\.js', 'cover-quality-v001\.js'/);
+});
+await test('promotion: a title like "Constructor" never matches an inherited object property', async () => {
+  const rows = JSON.parse(fs.readFileSync('audit-out/cover-source-audit.json', 'utf8')).rows;
+  const owner = rows.filter((r) => r.source === 'OWNER_APPROVED');
+  assert.deepEqual(owner.map((r) => r.id).sort((a, b) => a - b), Object.keys(META).map(Number).sort((a, b) => a - b));
+  for (const r of owner) assert.equal(r.url, META[r.id].url);
+});
+await test('promotion: every promoted identity is GOOD as owner-approved, displayed, and never replaced by a recreated cover', () => {
+  const rows = new Map(JSON.parse(fs.readFileSync('audit-out/cover-visual-audit.json', 'utf8')).rows.map((r) => [r.id, r]));
+  for (const id of Object.keys(META).map(Number)) {
+    const r = rows.get(id); assert.equal(r.qualityState, 'GOOD', `${id}`); assert.equal(r.reasonCode, 'owner_approved_front'); assert.equal(r.sha256, META[id].sha256); assert.equal(r.displayTier, 'GOOD');
+  }
+  const py = fs.readFileSync('tools/cover-visual-audit.py', 'utf8');
+  assert.match(py, /if got and got==OWNER_SHA\.get\(url\):/, 'owner approval only holds for the reviewed bytes');
+  assert.match(py, /reason='owner_approval_stale'/);
+});
+await test('promotion: the ledger records each ACCEPT as an APPROVE of the promoted bytes and keeps the REPLACE in history', () => {
+  const cur = new Map(LEDGER.entries.map((e) => [e.id, e]));
+  for (const [id, m] of Object.entries(META)) {
+    const e = cur.get(Number(id)); assert.equal(e.decision, 'APPROVE', id); assert.equal(e.sha256, m.sha256); assert.equal(e.url, m.url); assert.match(e.evidence, PROMOTED_EVIDENCE);
+    assert.ok((LEDGER.history || []).some((h) => h.id === Number(id) && ['REPLACE', 'REPLACE_SOURCE'].includes(h.decision)), `${id} original decision kept`);
+  }
+});
+await test('promotion: DEFER and NONE_SUITABLE decisions are not promoted and keep their original ledger decision', () => {
+  for (const d of ownerList('audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json').filter((x) => x.decision !== 'ACCEPT')) {
+    assert.equal(META[d.id], undefined, `${d.id}`); assert.ok(REPLACE_TYPES.includes(LEDGER.entries.find((e) => e.id === d.id).decision), `${d.id}`);
+  }
+});
+await test('promotion: shared artwork only within one verified physical package', () => {
+  const bySha = {}; for (const [id, m] of Object.entries(META)) (bySha[m.sha256] ||= []).push(Number(id));
+  const shared = Object.values(bySha).filter((ids) => ids.length > 1);
+  assert.deepEqual(shared, [[2105, 2106, 2107]], 'only the Spyro Reignited Trilogy package is shared');
 });
 
 console.log(`\n${passed} passed${process.exitCode ? ', some FAILED' : ''}`);
