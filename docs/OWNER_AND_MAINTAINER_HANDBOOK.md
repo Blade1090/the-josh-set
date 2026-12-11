@@ -303,6 +303,12 @@ A recovery campaign works only on the owner's TWEAK/REPLACE decisions in the led
    4. Rerun the baseline.
    5. Compare with an audit of the pre-promotion head: no other identity may change.
 
+5. **Correction pilot (experimental).** `python tools/perfect-shelf-tweak.py 001 --rectify <ids>` makes corrected versions of images already in the replacement batch:
+   - perspective correction of slightly angled case renders (front face only, spine and background removed, PS4 case proportions, real pixels resampled, nothing generated);
+   - otherwise, the flat-front crop.
+
+   Outlines that are not a clean case are refused, as are cut banners. Each version names its source image and sha256, and the owner's verdict on that image. Review it with `tools/open-cover-review.cmd rectify`. Nothing is promoted without a separate, reviewed change. See `docs/maintenance/2026-12-11-perfect-shelf-correction-pilot-001.md`.
+
 Tests: `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`.
 
 #### Outstanding cover queue

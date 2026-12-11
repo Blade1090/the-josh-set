@@ -23,6 +23,11 @@
    Output: audit-out/perfect-shelf/recovery/tweak-<n>-candidates.json (owner approval in
    tools/cover-candidate-gallery.html#batch=tweak-<n>).
 Straightening (rotation) is not automated: such covers are listed with the check that failed.
+
+3. --rectify <id,id,...> (pilot): corrected versions of images already in the replacement batch:
+   perspective correction of case renders (front face only, spine and background removed, PS4 case
+   proportions) or the flat-front crop. Writes recovery/rectify-<n>-candidates.json for owner review in
+   the candidate gallery. Nothing is promoted. See main_rectify().
 """
 import hashlib, importlib.util, io, json, os, sys, urllib.parse
 from datetime import datetime, timezone
@@ -136,6 +141,221 @@ def attribution_for(url, sha, box):
     return f'ShelfCheck tweak of {url} (sha256 {sha}); crop box {list(box)}; pixels unchanged, not resized'
 
 
+# ---------------------------------------------------------------------------------------------------------
+# Perspective correction of publisher case renders (python tools/perfect-shelf-tweak.py 001 --rectify ...).
+# A Limited Run style render is a transparent PNG of a PS4 case seen slightly from the left: spine on the
+# left, front face on the right. From the alpha silhouette we fit the top, bottom and right edges of the
+# front face and find the spine/front crease where the top and bottom outlines change slope. The four
+# front-face corners are mapped onto a rectangle with the PS4 case front's proportions. This resamples the
+# real pixels (bicubic); nothing is generated or filled in. A render is refused when its outline is not a
+# clean case (collector's boxes, publisher watermarks over the case, cut-off corners), when the corrected
+# front fails the PS4 banner check, or when any corner would need pixels that are not in the image.
+PS4_FRONT_ASPECT = 0.794  # PS4 retail case front, 135 x 170 mm
+
+def _fit(points):
+    """Least-squares line v = a*u + b; returns (a, b, max abs residual)."""
+    n = len(points); su = sum(u for u, _ in points); sv = sum(v for _, v in points)
+    suu = sum(u * u for u, _ in points); suv = sum(u * v for u, v in points)
+    den = n * suu - su * su
+    a = (n * suv - su * sv) / den if den else 0.0; b = (sv - a * su) / n
+    return a, b, max(abs(v - (a * u + b)) for u, v in points)
+
+def _solve(A, y):
+    """Gaussian elimination with partial pivoting (no numpy dependency)."""
+    n = len(y); M = [row[:] + [y[i]] for i, row in enumerate(A)]
+    for c in range(n):
+        piv = max(range(c, n), key=lambda r: abs(M[r][c])); M[c], M[piv] = M[piv], M[c]
+        if abs(M[c][c]) < 1e-12: raise ValueError('singular perspective system')
+        for r in range(n):
+            if r != c:
+                f = M[r][c] / M[c][c]
+                for k in range(c, n + 1): M[r][k] -= f * M[c][k]
+    return [M[i][n] / M[i][i] for i in range(n)]
+
+def perspective_coeffs(dst, src):
+    """PIL PERSPECTIVE coefficients mapping output points dst[i] to input points src[i]."""
+    A, y = [], []
+    for (x, yy), (u, v) in zip(dst, src):
+        A.append([x, yy, 1, 0, 0, 0, -u * x, -u * yy]); y.append(u)
+        A.append([0, 0, 0, x, yy, 1, -v * x, -v * yy]); y.append(v)
+    return _solve(A, y)
+
+def silhouette(im):
+    """Case mask: the alpha channel of a transparent render, or everything that differs from a plain
+    background colour (all four corners the same colour). Returns (mask, kind) or (None, reason)."""
+    a = im.getchannel('A')
+    if a.getextrema()[0] <= 200: return a.point(lambda v: 255 if v > 128 else 0), 'transparent'
+    rgb = im.convert('RGB'); w, h = rgb.size
+    corners = [rgb.getpixel(p) for p in ((1, 1), (w - 2, 1), (1, h - 2), (w - 2, h - 2))]
+    bg = tuple(sorted(c[i] for c in corners)[1] for i in range(3))
+    if max(abs(c[i] - bg[i]) for c in corners for i in range(3)) > 24: return None, 'no plain background: photo or full-bleed image'
+    diff = ImageChops.difference(rgb, Image.new('RGB', rgb.size, bg)).convert('L')
+    return diff.point(lambda v: 255 if v > 40 else 0), f'plain rgb{bg}'
+
+def rectify_front(im):
+    """im: RGBA render. Returns (quad TL,TR,BR,BL in source pixels, problems, metrics)."""
+    problems, metrics = [], {}
+    mask, kind = silhouette(im)
+    if mask is None: return None, [kind], metrics
+    metrics['background'] = kind
+    box = mask.getbbox()
+    if not box: return None, ['empty image'], metrics
+    x0, y0, x1, y1 = box; W, H = x1 - x0, y1 - y0
+    px = mask.load()
+    def top(x): return next((y for y in range(y0, y1) if px[x, y]), None)
+    def bot(x): return next((y for y in range(y1 - 1, y0 - 1, -1) if px[x, y]), None)
+    def right(y): return next((x for x in range(x1 - 1, x0 - 1, -1) if px[x, y]), None)
+    step = max(1, W // 300)
+    xs = list(range(x0 + 2, x1 - 2, step))
+    T = [(x, top(x)) for x in xs]; B = [(x, bot(x)) for x in xs]
+    if sum(v is None for _, v in T) > 0.02 * len(xs): return None, ['outline has gaps: not one solid case shape'], metrics
+    T = [p for p in T if p[1] is not None]; B = [p for p in B if p[1] is not None]
+    # Crease: the breakpoint where a two-segment fit of the top and bottom outlines is best (searched in the
+    # left 30%, away from the rounded corners).
+    def seg_err(pts, k):
+        l, r = pts[2:k], pts[k:-3]
+        if len(l) < 3 or len(r) < 10: return float('inf'), None
+        return _fit(l)[2] + _fit(r)[2], (_fit(l), _fit(r))
+    lim = int(len(T) * 0.30)
+    bestT = min(((seg_err(T, k)[0], k) for k in range(5, lim)), default=(float('inf'), None))
+    bestB = min(((seg_err(B, k)[0], k) for k in range(5, lim)), default=(float('inf'), None))
+    if bestT[1] is None or bestB[1] is None: return None, ['outline too small to analyse'], metrics
+    kt, kb = bestT[1], bestB[1]
+    xct, xcb = T[kt][0], B[kb][0]
+    # Front-face edge lines, fitted away from the rounded case corners.
+    inner = lambda pts, k: pts[k + max(3, (len(pts) - k) // 12): len(pts) - max(3, (len(pts) - k) // 12)]
+    ta, tb, terr = _fit(inner(T, kt)); ba, bb, berr = _fit(inner(B, kb))
+    ys = list(range(y0 + H // 8, y1 - H // 8, max(1, H // 300)))
+    R = [(y, x) for y in ys if (x := right(y)) is not None]
+    ra, rb, rerr = _fit(R)                    # x = ra*y + rb
+    spineFrac = ((xct + xcb) / 2 - x0) / W
+    metrics.update(spineFraction=round(spineFrac, 4), edgeResidualPx={'top': round(terr, 1), 'bottom': round(berr, 1), 'right': round(rerr, 1)})
+    tol = max(3.0, 0.006 * H)
+    if max(terr, berr, rerr) > tol:
+        problems.append(f'outline is not a clean case edge (residual {max(terr, berr, rerr):.1f}px > {tol:.1f}px): collector box, watermark or overlapping object')
+    if not (0.01 <= spineFrac <= 0.20): problems.append(f'no clear spine/front crease (spine fraction {spineFrac:.3f})')
+    def meet(la, lb):                          # y = la*x + lb  with  x = ra*y + rb
+        y = (la * rb + lb) / (1 - la * ra); return (ra * y + rb, y)
+    TL, BL = (xct, ta * xct + tb), (xcb, ba * xcb + bb)
+    TR, BR = meet(ta, tb), meet(ba, bb)
+    quad = [TL, TR, BR, BL]
+        # Corners are line intersections, so on a rounded case they sit just beyond the silhouette; allow that
+    # (1.5% of the height) but nothing further.
+    slack = 0.015 * H
+    for name, (qx, qy) in zip(('top-left', 'top-right', 'bottom-right', 'bottom-left'), quad):
+        if not (x0 - slack <= qx <= x1 + slack and y0 - slack <= qy <= y1 + slack): problems.append(f'{name} corner falls outside the image')
+    return [(round(x, 2), round(y, 2)) for x, y in quad], problems, metrics
+
+def render_rectified(raw, quad, attribution=''):
+    """Warp the front face onto a PS4-front rectangle at the face's own resolution (no upscaling)."""
+    src = Image.open(io.BytesIO(raw)).convert('RGBA')
+    flat = Image.new('RGBA', src.size, (255, 255, 255, 255)); flat.alpha_composite(src); flat = flat.convert('RGB')
+    (tlx, tly), (trx, try_), (brx, bry), (blx, bly) = quad
+    h = round(max(((blx - tlx) ** 2 + (bly - tly) ** 2) ** 0.5, ((brx - trx) ** 2 + (bry - try_) ** 2) ** 0.5))
+    w = round(h * PS4_FRONT_ASPECT)
+    # Inset by 0.4% so anti-aliased silhouette edges are not sampled.
+    ix, iy = w * 0.004, h * 0.004
+    dst = [(-ix, -iy), (w + ix, -iy), (w + ix, h + iy), (-ix, h + iy)]
+    out = flat.transform((w, h), Image.PERSPECTIVE, perspective_coeffs(dst, quad), Image.BICUBIC)
+    buf = io.BytesIO(); out.save(buf, 'JPEG', quality=92, optimize=True, subsampling=0, comment=attribution.encode('utf-8'))
+    return buf.getvalue(), out
+
+def banner_full_width(im):
+    """Fraction of columns in the top 12% that contain PS4-banner blue (1.0 = banner edge to edge)."""
+    w, h = im.size; band = im.crop((0, 0, w, max(4, int(h * 0.12)))).resize((min(w, 300), 24))
+    return sum(1 for x in range(band.size[0]) if sum(is_blue(band.getpixel((x, y))) for y in range(24)) >= 6) / band.size[0]
+
+# Curator notes on pilot source images, keyed by source sha256 prefix; shown on the card. Recorded from
+# visual inspection of the sources, not inferred.
+PILOT_SOURCE_NOTES = {
+    '54a2ba6779dc8623': 'Source is PAL art carrying a PEGI "PROVISIONAL" rating mark (pre-release artwork).',
+    '7b743627a4e255c0': 'Source is the PAL (PEGI 16) edition.',
+    'b9621de668bdf370': 'Source is a different product: Uncharted: The Nathan Drake Collection (PlayStation Hits, PAL), not the standalone remaster.',
+}
+
+def main_rectify(ids):
+    """Pilot: corrected versions of images already in the replacement batch (no new research).
+    Sources per identity: after an owner NONE_SUITABLE, the candidates the owner rejected; otherwise
+    (DEFER or undecided) every candidate. Each source gets perspective correction (case renders) or,
+    failing that, the flat-front crop used for tweaks. Output: recovery/rectify-<n>-candidates.json,
+    previews in the gitignored work/rectify-<n>/. A corrected version records the exact source image
+    and the owner's verdict on it, so it is never confused with the rejected original."""
+    out_batch = f'rectify-{BATCH}'
+    work = f'audit-out/perfect-shelf/work/{out_batch}'
+    rep = json.load(open(f'{REC}/replace-{BATCH}-candidates.json', encoding='utf-8'))
+    dpath = f'{REC}/replace-{BATCH}-owner-decisions.json'
+    dec = json.load(open(dpath, encoding='utf-8'))['entries'] if os.path.exists(dpath) else []
+    dec = {d['id']: d for d in (dec if isinstance(dec, list) else dec.values())}
+    os.makedirs(work, exist_ok=True)
+    units, results = [], []
+    for u in rep['units']:
+        if u['id'] not in ids: continue
+        d = dec.get(u['id']) or {}
+        rejected = set(d.get('rejectedSha256') or [])
+        sources = [c for c in u['candidates'] if c['sha256'] in rejected] if d.get('decision') == 'NONE_SUITABLE' else list(u['candidates'])
+        verdict = 'rejected by owner' if d.get('decision') == 'NONE_SUITABLE' else ('deferred by owner' if d.get('decision') == 'DEFER' else 'not yet reviewed')
+        cands = []
+        for c in sources:
+            rec = {'id': u['id'], 'title': u['title'], 'sourceUrl': c['imageUrl'], 'sourceSource': c['source']}
+            try: raw = R.fetch(c['imageUrl'])
+            except Exception as err: results.append({**rec, 'result': 'unavailable', 'why': [str(err)[:120]]}); continue
+            if hashlib.sha256(raw).hexdigest() != c['sha256']: results.append({**rec, 'result': 'refused', 'why': ['source image changed since screening']}); continue
+            im = Image.open(io.BytesIO(raw)).convert('RGBA')
+            method, data, rim, metrics, recipe, why = None, None, None, {}, None, []
+            quad, problems, metrics = rectify_front(im)
+            if quad and not problems:
+                attr = f"ShelfCheck perspective correction of {c['imageUrl']} (sha256 {c['sha256']}); front-face corners {quad}; bicubic resample, nothing generated"
+                data, rim = render_rectified(raw, quad, attr)
+                span, ratio = R.ps4_banner_score(rim); full = banner_full_width(rim)
+                metrics.update(bannerColumnSpan=round(span, 4), bannerPixelRatio=round(ratio, 4), bannerFullWidth=round(full, 4))
+                if not (span >= 0.72 and ratio >= 0.08): problems.append(f'corrected front fails the PS4 banner check ({span:.2f}/{ratio:.2f})')
+                if full < 0.95: problems.append(f'banner does not run edge to edge ({full:.2f}): spine left in or banner cut')
+                if min(rim.size) < 300: problems.append('corrected front is below 300 px')
+                if not problems:
+                    method = 'perspective'
+                    recipe = {'sourceUrl': c['imageUrl'], 'sourceSha256': c['sha256'], 'method': method, 'quad': quad, 'aspect': PS4_FRONT_ASPECT,
+                              'transform': 'perspective, bicubic, 0.4% inset', 'encode': 'JPEG q92 optimize subsampling=0, Pillow ' + Image.__version__}
+            why += [f'perspective: {p}' for p in problems]
+            if not method:   # flat front on padding/background: the tweak crop (same pixels, no resampling)
+                flat = Image.new('RGBA', im.size, (255, 255, 255, 255)); flat.alpha_composite(im); flat = flat.convert('RGB')
+                box, steps, cproblems = derive_crop(flat)
+                if box and not cproblems:
+                    attr = attribution_for(c['imageUrl'], c['sha256'], box)
+                    buf = io.BytesIO(); flat.save(buf, 'PNG'); data, rim = render(buf.getvalue(), box, attr)
+                    method = 'crop'; metrics = {'steps': steps}
+                    recipe = {'sourceUrl': c['imageUrl'], 'sourceSha256': c['sha256'], 'method': method, 'box': list(box), 'steps': steps,
+                              'flatten': 'alpha over white', 'encode': 'JPEG q92 optimize subsampling=0, Pillow ' + Image.__version__}
+                else: why += [f'crop: {p}' for p in cproblems]
+            if not method: results.append({**rec, 'result': 'refused', 'why': why, **metrics}); continue
+            path = f"{work}/{u['id']}-{c['sha256'][:10]}.jpg"; open(path, 'wb').write(data)
+            results.append({**rec, 'result': method, 'preview': path})
+            sp, sr = R.ps4_banner_score(rim)
+            cands.append({'source': f'corrected_{c["source"]}', 'match': c.get('match'), 'imageUrl': path, 'sha256': hashlib.sha256(data).hexdigest(),
+                          'width': rim.size[0], 'height': rim.size[1], 'screen': 'PASS' if sp >= 0.72 and sr >= 0.08 else 'FLAG', 'screenFlags': [] if sp >= 0.72 and sr >= 0.08 else ['weak_ps4_banner'],
+                          'bannerColumnSpan': round(sp, 4), 'bannerPixelRatio': round(sr, 4), 'sourcePage': c.get('sourcePage'),
+                          'note': ('Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions'
+                                   if method == 'perspective' else 'Cropped: padding and case edges removed, same pixels') + f'. Derived from an image {verdict}.',
+                          'upgradeNotes': [n for k, n in PILOT_SOURCE_NOTES.items() if c['sha256'].startswith(k)],
+                          'derivedFrom': {'imageUrl': c['imageUrl'], 'sha256': c['sha256'], 'source': c['source'], 'ownerVerdict': verdict},
+                          'shape': metrics, 'recipe': recipe,
+                          'attribution': {'sourceUrl': c['imageUrl'], 'sourceHost': urllib.parse.urlsplit(c['imageUrl']).hostname, 'sourcePage': c.get('sourcePage'), 'sourceSha256': c['sha256'],
+                                          'embedded': attr}})
+        units.append({**{k: u[k] for k in ('id', 'title', 'priority', 'reason', 'bucket', 'current', 'packages')}, 'unit': f"rectify:{u['id']}",
+                      'status': 'candidate_ready' if any(x['screen'] == 'PASS' for x in cands) else ('flagged_only' if cands else 'no_candidate'),
+                      'ownerDecision': {k: d.get(k) for k in ('decision', 'note', 'rejectedSha256', 'export')} if d else None,
+                      'ownerLookup': [], 'candidates': cands})
+    st = ('candidate_ready', 'flagged_only', 'no_candidate')
+    summary = {'campaign': out_batch, 'generatedAt': NOW, 'targets': len(units), 'pilotIds': sorted(ids), 'candidates': sum(len(u['candidates']) for u in units),
+               'status': {k: sum(u['status'] == k for u in units) for k in st},
+               'attempted': len(results), 'perspective': sum(r['result'] == 'perspective' for r in results), 'crop': sum(r['result'] == 'crop' for r in results),
+               'refused': sum(r['result'] in ('refused', 'unavailable') for r in results)}
+    json.dump({'summary': summary, 'coverInputsHash': rep.get('coverInputsHash'),
+               'standard': 'Experimental corrected versions of existing candidate images (pilot). Perspective correction resamples real pixels onto PS4 case proportions; nothing is generated or reconstructed. Each version names its source image and the owner\'s verdict on it. Screening is not approval.',
+               'units': units, 'attempts': results}, open(f'{REC}/{out_batch}-candidates.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    print(json.dumps(summary, indent=1))
+    for r in results: print(r['result'].ljust(11), r['id'], r['title'][:28].ljust(28), r['sourceSource'].ljust(13), '; '.join(r.get('why', []))[:150])
+
+
 def main():
     ledger = json.load(open('audit-out/cover-approval-ledger.json', encoding='utf-8'))
     queue = json.load(open('audit-out/perfect-shelf/review-queue.json', encoding='utf-8'))
@@ -192,4 +412,8 @@ def main():
                       'replaceSourceRules': __import__('collections').Counter(c['rule'].split(':')[0].split(' (')[0] for c in classes if c['path'] == 'REPLACE_SOURCE').most_common()}, indent=1))
 
 if __name__ == '__main__':
-    main()
+    if '--rectify' in sys.argv:
+        i = sys.argv.index('--rectify')
+        main_rectify({int(x) for x in sys.argv[i + 1].split(',')})
+    else:
+        main()

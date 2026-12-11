@@ -287,4 +287,76 @@ await test('promotion: shared artwork only within one verified physical package'
   assert.deepEqual(shared, [[2105, 2106, 2107]], 'only the Spyro Reignited Trilogy package is shared');
 });
 
+// ---- correction pilot (python tools/perfect-shelf-tweak.py 001 --rectify ...) ---------------------------
+const RX = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/rectify-001-candidates.json', 'utf8'));
+const RC = new Map(C.units.map((u) => [u.id, u]));
+const RDEC = new Map(ownerList('audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json').map((d) => [d.id, d]));
+await test('pilot: covers the six tweak-noted None suitable decisions plus PONG Quest and Shadow Man Remastered', () => {
+  const tweakNoted = [...RDEC.values()].filter((d) => d.decision === 'NONE_SUITABLE' && /tweak/i.test(d.note || '')).map((d) => d.id);
+  assert.equal(tweakNoted.length, 6);
+  assert.deepEqual(RX.summary.pilotIds, [...tweakNoted, 3175, 3177].sort((a, b) => a - b));
+});
+await test('pilot: every corrected version names its exact source image and the owner verdict on it, and is a new image', () => {
+  for (const u of RX.units) {
+    const d = RDEC.get(u.id), offered = new Set(RC.get(u.id).candidates.map((c) => c.sha256));
+    for (const c of u.candidates) {
+      const f = c.derivedFrom; assert.ok(offered.has(f.sha256), `${u.id} source was a screened candidate (no new research)`);
+      assert.notEqual(c.sha256, f.sha256); assert.equal(c.recipe.sourceSha256, f.sha256); assert.equal(c.attribution.sourceSha256, f.sha256);
+      if (d?.decision === 'NONE_SUITABLE') { assert.ok(d.rejectedSha256.includes(f.sha256), `${u.id}`); assert.equal(f.ownerVerdict, 'rejected by owner'); }
+      if (d?.decision === 'DEFER') assert.equal(f.ownerVerdict, 'deferred by owner');
+      assert.match(c.note, /Derived from an image (rejected|deferred) by owner|not yet reviewed/);
+    }
+  }
+});
+await test('pilot: perspective outputs are PS4-front shaped with the banner edge to edge, and nothing is promoted', () => {
+  for (const u of RX.units) for (const c of u.candidates) {
+    if (c.recipe.method !== 'perspective') continue;
+    assert.ok(Math.abs(c.width / c.height - 0.794) < 0.01, `${u.id} aspect`); assert.ok(c.shape.bannerFullWidth >= 0.95, `${u.id} banner`);
+    assert.equal(c.recipe.quad.length, 4); assert.match(c.imageUrl, /^audit-out\/perfect-shelf\/work\/rectify-001\//);
+  }
+  for (const id of RX.summary.pilotIds) assert.equal(META[id], undefined, `${id} must not be in the owner-approved layer`);
+});
+await test('pilot: perspective correction recovers a known tilted case on transparent and on plain backgrounds', async () => {
+  const py = `
+import importlib.util,json,sys
+sys.argv=['x'];s=importlib.util.spec_from_file_location('t','tools/perfect-shelf-tweak.py');T=importlib.util.module_from_spec(s);s.loader.exec_module(T)
+from PIL import Image,ImageDraw
+out=[]
+for bg in ((0,0,0,0),(255,255,255,255)):
+    im=Image.new('RGBA',(900,1000),bg);d=ImageDraw.Draw(im)
+    TL,TR,BR,BL=(160,120),(760,160),(760,880),(160,930)
+    d.polygon([(110,110),TL,BL,(110,920)],fill=(20,40,160,255))        # spine
+    d.polygon([TL,TR,BR,BL],fill=(200,60,40,255))                        # front face
+    d.polygon([TL,TR,(760,240),(160,205)],fill=(0,90,200,255))           # PS4 banner band
+    q,p,m=T.rectify_front(im); out.append([q,p])
+print(json.dumps(out))`;
+  const r = JSON.parse((await run('python', ['-c', py], { cwd: ROOT })).stdout);
+  const want = [[160, 120], [760, 160], [760, 880], [160, 930]];
+  for (const [q, probs] of r) {
+    assert.deepEqual(probs, []);
+    q.forEach(([x, y], i) => assert.ok(Math.abs(x - want[i][0]) <= 6 && Math.abs(y - want[i][1]) <= 6, `corner ${i}: ${x},${y}`));
+  }
+});
+await test('pilot: corrected previews regenerate byte-for-byte from their recipes (network)', async () => {
+  const py = `
+import importlib.util,json,hashlib,sys
+sys.argv=['x'];s=importlib.util.spec_from_file_location('t','tools/perfect-shelf-tweak.py');T=importlib.util.module_from_spec(s);s.loader.exec_module(T)
+d=json.load(open('audit-out/perfect-shelf/recovery/rectify-001-candidates.json',encoding='utf-8'));out=[]
+for u in d['units']:
+    for c in u['candidates'][:1]:
+        if c['recipe']['method']!='perspective': continue
+        raw=T.R.fetch(c['recipe']['sourceUrl'])
+        out.append([u['id'],hashlib.sha256(raw).hexdigest()==c['recipe']['sourceSha256'],hashlib.sha256(T.render_rectified(raw,[tuple(p) for p in c['recipe']['quad']],c['attribution']['embedded'])[0]).hexdigest()==c['sha256']])
+    if len(out)>=3: break
+print(json.dumps(out))`;
+  let r; try { r = JSON.parse((await run('python', ['-c', py], { cwd: ROOT, timeout: 120000 })).stdout); } catch (e) { console.log('     (skipped: sources unreachable)'); return; }
+  assert.ok(r.length >= 1);
+  for (const [id, srcOk, outOk] of r) { assert.ok(srcOk, `${id} source changed`); assert.ok(outOk, `${id} preview not reproducible`); }
+});
+await test('pilot: gallery labels corrected versions and the accept tool takes rectify batches', () => {
+  assert.match(html, /Corrected version of \$\{esc\(c\.derivedFrom\.source\)\}/);
+  assert.match(html, /'Accept this corrected version'/);
+  assert.match(fs.readFileSync('tools/perfect-shelf-recovery-accept.mjs', 'utf8'), /\^\(tweak\|replace\|rectify\)-/);
+});
+
 console.log(`\n${passed} passed${process.exitCode ? ', some FAILED' : ''}`);

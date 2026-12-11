@@ -24,7 +24,7 @@ if (!file) { console.error('usage: node tools/perfect-shelf-recovery-accept.mjs 
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const exp = read(file);
 const batch = exp.batch || (exp.campaign ? `replace-${exp.campaign}` : null);
-if (!/^(tweak|replace)-[\w-]+$/.test(batch || '')) { console.error('export names no tweak-/replace- batch'); process.exit(2); }
+if (!/^(tweak|replace|rectify)-[\w-]+$/.test(batch || '')) { console.error('export names no tweak-/replace-/rectify- batch'); process.exit(2); }
 const REC = 'audit-out/perfect-shelf/recovery';
 const cand = read(`${REC}/${batch}-candidates.json`);
 const ledger = read('audit-out/cover-approval-ledger.json');
