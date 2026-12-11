@@ -73,6 +73,16 @@ The automated audit (`tools/cover-visual-audit.py`) only checks that an image lo
 
 ## Owner-approved layer
 
-Covers that the owner ACCEPTed in a recovery gallery are promoted into `cover-perfect-shelf.js` by `tools/perfect-shelf-promote.mjs`. This layer outranks every automated source.
+Covers that the owner ACCEPTed in a recovery gallery are promoted into `cover-perfect-shelf.js` by `tools/perfect-shelf-promote.mjs`. This layer outranks every automated source, and it is cumulative: each promotion carries every earlier approval forward.
 
-The owner's visual approval outranks the banner heuristic, but only for the exact bytes reviewed. If the image's sha256 changes, the audit marks it `owner_approval_stale` and the app hides it until it is reviewed again. Stored crops keep their source pixels: no resizing, no generated content, and the whole PS4 banner. Provenance is recorded in `covers/ps4/SOURCES.json`.
+The owner's visual approval outranks the banner heuristic, but only for the exact bytes reviewed.
+
+**When a changed image is detected.** A changed image is detected only when the visual audit runs (`tools/cover-visual-audit.py`, locally or in the "ShelfCheck Cover Visual Audit" workflow), not continuously in the browser. The audit re-downloads each approved image. If its sha256 differs from the approved one, the identity becomes REVIEW (`owner_approval_stale`) in `audit-out/cover-runtime-qa.json`.
+
+**What the app does with it.** The app's quality gate (`cover-quality-v001.js`) reads that published file and never fingerprints images itself. For a REVIEW title it shows the recreated cover if one exists, otherwise COVER NEEDED, and never the stale image.
+
+**When the app changes.** The app's display changes only once the updated runtime file is deployed. While `audit-out/perfect-shelf/READ_ONLY_PHASE` exists, the workflow uploads its results but does not commit them, so that takes a reviewed commit. The workflow runs on pushes that touch the cover layers (including `cover-perfect-shelf.js` and `covers/ps4/`) and on manual dispatch. It has no schedule.
+
+**Images already cached in a browser.** The service worker caches cross-origin cover images cache-first, by URL. A browser that already holds an approved remote image keeps showing the cached bytes, which are the approved ones, until the gate hides that title.
+
+**Stored crops.** These keep their source pixels: no resizing, no generated content, and the whole PS4 banner. Provenance is recorded in `covers/ps4/SOURCES.json`.

@@ -53,3 +53,19 @@ The audit outputs (`audit-out/cover-*.json`, `cover-review-queue.csv`) are regen
 
 - **Perspective-correction pilot** (Limited Run renders, the six tweak-noted None suitable decisions, PONG Quest and Shadow Man Remastered): this is on a separate branch for owner review and promotes nothing.
 - **Compilation product card:** the "Spyro Reignited Trilogy" product card still shows its own product cover. Product covers were not part of the owner decisions.
+
+## Review fixes (PR #152)
+
+- **Cumulative promotion.** `perfect-shelf-promote.mjs` carries every approval already in `cover-perfect-shelf.js` forward, and re-checks it: still INCLUDED, unique title, stored file still has its approved bytes. A new ACCEPT for the same identity replaces only that entry and records `supersedes`. Already-promoted ACCEPTs are skipped, so rerunning batch 001 now writes nothing; the 90 approvals are unchanged. The ledger input is named after the batches it promotes (`promote-<batches>-ledger-approvals.json`), so earlier inputs are never overwritten. A regression test promotes three sequential campaigns on a temporary copy of the real census. It also confirms that a bad ACCEPT, a stale baseline or a changed stored file aborts with nothing written.
+- **Baseline hash enforced.**
+  - The accept tool refuses an export whose hash differs from its batch file.
+  - When the repository's inputs have moved on since the batch was built, it requires a fresh baseline, and accepts a decision only if that identity still displays exactly the image (URL and sha256) the batch showed.
+  - It writes nothing if any decision fails, and stamps every recorded decision with the live hash it was verified against. The batch 001 records gained this hash (`5e6adcb1…`, equal to both exports and both batch files), with no other change.
+  - Promotion accepts only ACCEPTs verified against the live hash, and checks everything before writing anything.
+- **Versions.** `maint-menu-v001.js` (which now loads the owner-approved layer) is bumped from v4 to v5 in both `index.html` and the `sw.js` precache list, and the cache is renamed from `shelfcheck-v229` to `shelfcheck-v230`. The precache consistency test passes. The cover audit workflow now also runs when `cover-perfect-shelf.js` or `covers/ps4/**` changes.
+- **Stale approved images.** A changed image is detected only when the visual audit runs, not by the browser; see `docs/COVER_ART_STANDARD.md`. While `READ_ONLY_PHASE` exists, the audit's result reaches the app only through a reviewed commit of `audit-out/cover-runtime-qa.json`. A test runs the real visual audit and the real `cover-quality-v001.js` gate on a stale approved image:
+  - with a recreated cover available: REVIEW `owner_approval_stale`, and the recreated cover is shown;
+  - without one: REVIEW, and COVER NEEDED is shown;
+  - in neither case is the stale image shown, while an unchanged approval stays displayed.
+
+Tests: recovery 40, integrity 31, PWA precache consistency, census determinism and random cover stability all pass.
