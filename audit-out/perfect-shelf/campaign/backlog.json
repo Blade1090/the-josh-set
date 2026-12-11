@@ -1,6 +1,6 @@
 {
  "about": "Identities still without owner-approved art, with the next step for each. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-11T23:08:31+00:00",
+ "generatedAt": "2026-12-11T23:22:12+00:00",
  "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
  "total": 175,
  "byPriority": {
@@ -10,10 +10,9 @@
   "other": 8
  },
  "byNextStep": {
-  "RETRY_RETAINED": 50,
+  "AWAITING_REVIEW": 83,
+  "NEW_SOURCE_NEEDED": 72,
   "OWNER_DEFERRED": 13,
-  "NEW_SOURCE_NEEDED": 39,
-  "AWAITING_REVIEW": 66,
   "NEVER_RESEARCHED": 7
  },
  "identities": [
@@ -24,16 +23,17 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 3159,
@@ -42,14 +42,13 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -114,14 +113,13 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -132,16 +130,17 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "rectify-003"
+   ]
   },
   {
    "id": 3112,
@@ -150,16 +149,17 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 3139,
@@ -188,16 +188,17 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "rectify-003"
+   ]
   },
   {
    "id": 3144,
@@ -206,14 +207,13 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -224,14 +224,13 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -242,14 +241,13 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -280,14 +278,13 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -298,16 +295,17 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
+   "settledSources": [
     "estarland",
+    "gameye",
+    "limitedrun",
     "pricecharting"
    ],
-   "settledSources": [
-    "gameye",
-    "limitedrun"
-   ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 3185,
@@ -316,16 +314,17 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
+   "settledSources": [
     "estarland",
+    "gameye",
+    "limitedrun",
     "pricecharting"
    ],
-   "settledSources": [
-    "gameye",
-    "limitedrun"
-   ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "rectify-003"
+   ]
   },
   {
    "id": 3204,
@@ -334,14 +333,13 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -352,16 +350,17 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 3206,
@@ -370,14 +369,13 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "estarland",
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
+    "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -388,14 +386,13 @@
    "auto": "REVIEW",
    "autoReason": "missing_cover",
    "priority": "missing cover",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "estarland",
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
+    "estarland",
     "gameye",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -508,15 +505,14 @@
    "auto": "WATCH",
    "autoReason": "image_fetch_failed",
    "priority": "broken link",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -545,15 +541,14 @@
    "auto": "WATCH",
    "autoReason": "image_fetch_failed",
    "priority": "broken link",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -657,15 +652,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -676,11 +670,10 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "estarland"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
+    "estarland",
     "gameye",
     "launchbox",
     "limitedrun",
@@ -695,15 +688,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -768,17 +760,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 1582,
@@ -824,15 +817,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -861,15 +853,14 @@
    "auto": "REVIEW",
    "autoReason": "missing_ps4_banner",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -880,15 +871,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -1012,15 +1002,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -1090,15 +1079,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -1169,15 +1157,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -1261,15 +1248,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -1300,15 +1286,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -1319,17 +1304,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 2420,
@@ -1338,17 +1324,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 1631,
@@ -1397,15 +1384,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -1434,15 +1420,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -1610,11 +1595,10 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "estarland"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
+    "estarland",
     "gameye",
     "launchbox",
     "limitedrun",
@@ -1629,17 +1613,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 2095,
@@ -1765,17 +1750,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 1679,
@@ -1824,17 +1810,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "rectify-003"
+   ]
   },
   {
    "id": 1826,
@@ -1863,17 +1850,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 1686,
@@ -1882,11 +1870,10 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "estarland"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
+    "estarland",
     "gameye",
     "launchbox",
     "limitedrun",
@@ -2170,15 +2157,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -2331,15 +2317,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -2442,15 +2427,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -2499,15 +2483,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -2735,17 +2718,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 1746,
@@ -2794,15 +2778,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -3009,17 +2992,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "rectify-003"
+   ]
   },
   {
    "id": 2098,
@@ -3046,17 +3030,18 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "AWAITING_REVIEW",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-002"
+   ]
   },
   {
    "id": 1781,
@@ -3101,15 +3086,14 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "pricecharting"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
     "estarland",
     "gameye",
     "launchbox",
-    "limitedrun"
+    "limitedrun",
+    "pricecharting"
    ],
    "awaitingIn": []
   },
@@ -3226,11 +3210,10 @@
    "auto": "FALLBACK",
    "autoReason": "wrong_region_or_edition",
    "priority": "other",
-   "nextStep": "RETRY_RETAINED",
-   "retrySources": [
-    "estarland"
-   ],
+   "nextStep": "NEW_SOURCE_NEEDED",
+   "retrySources": [],
    "settledSources": [
+    "estarland",
     "gameye",
     "launchbox",
     "limitedrun",

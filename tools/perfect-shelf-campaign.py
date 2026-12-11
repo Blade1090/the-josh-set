@@ -12,7 +12,15 @@ python tools/perfect-shelf-campaign.py ledger
       RETRY_RETAINED        earlier research ended without a final outcome (fetch error, not targeted, image URL unknown)
       NEW_SOURCE_NEEDED     every retained source is exhausted; needs a source not tried yet
       NEVER_RESEARCHED      no research recorded
-Ordered missing covers first, then broken links, then synthetic/key art, then the rest.
+python tools/perfect-shelf-campaign.py round <n> pricecharting [--limit N]
+    Research round n for the RETRY_RETAINED identities whose PriceCharting outcome is not final (missing covers
+    first): exact-title PS4 product search on PriceCharting (normalized or compact exact match, US then PAL /
+    Asian English / JP), box-front image screened with tools/perfect-shelf-recovery.py screen(). Polite pace
+    (3 s between requests, 60 s back-off on HTTP 429; persistent 429 stops the round with a resumable log).
+    Skips any image already offered in a gallery or displayed now. eStarland "image URL unknown" entries are
+    closed as owner-assisted lookups (product pages are bot-challenged and are never fetched).
+    Writes recovery/replace-<n>-candidates.json (gallery batch) and campaign/research-log-<n>.json.
+Backlog is ordered missing covers first, then broken links, then synthetic/key art, then the rest.
 Nothing here changes census identities, ownership, pricing, collection data or production artwork.
 """
 import json, os, re, sys, glob, collections
@@ -108,7 +116,107 @@ def build_backlog(ledger):
             'byNextStep': dict(collections.Counter(r['nextStep'] for r in rows)), 'identities': rows}
 
 
+def _module(name, path):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(name, path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+
+def research_round(n, limit=None):
+    import time, urllib.parse, hashlib
+    sys.argv = [sys.argv[0], n]                      # the engines read their campaign number from argv
+    PC = _module('pc', 'tools/pricecharting-cover-recovery.py')
+    R = _module('rec', 'tools/perfect-shelf-recovery.py')
+    L = build_ledger(); B = build_backlog(L)
+    q = load(f'{PS}/review-queue.json')
+    live = {x['id']: {'url': x['url'], 'sha256': u['sha256'] if x['url'] else None, 'source': u.get('source'), 'display': u.get('display'),
+                      'auto': u.get('auto'), 'autoReason': u.get('autoReason'), 'width': u.get('width'), 'height': u.get('height')}
+            for u in q['units'] for x in u['identities']}
+    offered = {o['sha256'] for v in L['identities'].values() for o in v['offered']}
+    logp = f'{OUT}/research-log-{n}.json'
+    log = load(logp) if os.path.exists(logp) else {'about': f'Perfect Shelf campaign research log, round {n}.', 'entries': []}
+    done = {(e['id'], e['source']) for e in log['entries'] if e.get('final')}
+    prio = {'missing cover': 1, 'broken link': 2, 'synthetic / key art': 3, 'other': 3}
+    targets = [r for r in B['identities'] if r['nextStep'] == 'RETRY_RETAINED']
+    def add(e): log['entries'].append({**e, 'campaign': n, 'at': datetime.now(timezone.utc).isoformat(timespec='seconds')})
+    for r in targets:                                 # eStarland: owner-assisted only
+        if 'estarland' in r['retrySources'] and (r['id'], 'estarland') not in done:
+            add({'id': r['id'], 'title': r['title'], 'source': 'estarland', 'result': 'owner_lookup_needed', 'final': True,
+                 'detail': 'image name is published only on the bot-challenged product page; not fetched (owner-assisted lookup)'})
+    pcs = [r for r in targets if 'pricecharting' in r['retrySources'] and (r['id'], 'pricecharting') not in done][:limit]
+    last = [0.0]
+    def get(url):
+        for attempt in range(4):
+            wait = 3.0 - (time.time() - last[0])
+            if wait > 0: time.sleep(wait)
+            last[0] = time.time()
+            try: return PC.request(url, retries=1)
+            except Exception as e:
+                if '429' in str(e) and attempt < 3: time.sleep(60); continue
+                raise
+    units, stopped = [], None
+    for k, r in enumerate(pcs, 1):
+        t = {'id': r['id'], 'title': r['title']}
+        try:
+            final, raw = get(PC.SEARCH + urllib.parse.quote(r['title'] + ' Playstation 4'))
+            cands = PC.parse_candidates(final, raw)
+            exact = [c for c in cands if PC.norm(c['title']) == PC.norm(r['title'])]
+            if not exact:
+                cm = [c for c in cands if PC.compact(c['title']) == PC.compact(r['title'])]
+                exact = cm if len(cm) == 1 else []
+            if not exact:
+                add({**t, 'source': 'pricecharting', 'result': 'no_match', 'final': True,
+                     'detail': f'no exact PS4 product; search showed: {"; ".join(c["title"] for c in cands[:6])}'[:300]}); continue
+            exact.sort(key=lambda c: (c['regionRank'], c['url']))
+            found = []
+            for c in exact[:2]:
+                img = c.get('image')
+                if not img:
+                    try:
+                        fu, fr = get(c['url']); img = PC.parse_candidates(fu, fr)[0].get('image') if PC.parse_candidates(fu, fr) else None
+                    except Exception: img = None
+                if not img:
+                    add({**t, 'source': 'pricecharting', 'result': 'no_product_image', 'final': True, 'detail': c['url']}); continue
+                last[0] = time.time()
+                res = R.screen(img)
+                if 'error' in res:
+                    add({**t, 'source': 'pricecharting', 'result': 'image_unavailable', 'final': False, 'detail': f"{img}: {res['error']}"}); continue
+                if res['sha256'] in offered or res['sha256'] == live.get(r['id'], {}).get('sha256'):
+                    add({**t, 'source': 'pricecharting', 'result': 'already_offered_or_shown', 'final': True, 'detail': img}); continue
+                offered.add(res['sha256'])
+                found.append({'source': 'pricecharting', 'match': f"{c['region']} product page", 'sourcePage': c['url'], 'region': c['region'], **res, 'imageUrl': res['url'],
+                              'upgradeNotes': ([] if c['region'] == 'US/NTSC' else [f"Source is the {c['region']} edition."])})
+                add({**t, 'source': 'pricecharting', 'result': 'candidate_' + res['screen'].lower(), 'final': True, 'detail': img})
+            if found:
+                found.sort(key=lambda c: (c['screen'] != 'PASS', -c['width'] * c['height']))
+                units.append({'unit': f"target:{r['id']}", 'identities': [t], 'id': r['id'], 'title': r['title'], 'priority': prio[r['priority']],
+                              'reason': r['autoReason'], 'bucket': r['priority'], 'current': live.get(r['id']), 'packages': [], 'ownerLookup': [],
+                              'status': 'candidate_ready' if any(c['screen'] == 'PASS' for c in found) else 'flagged_only', 'candidates': found})
+        except Exception as e:
+            add({**t, 'source': 'pricecharting', 'result': 'error', 'final': False, 'detail': str(e)[:200]})
+            if '429' in str(e): stopped = f'stopped at {k}/{len(pcs)}: PriceCharting rate limit persists; rerun the same command later to resume'; break
+        if k % 10 == 0: print(f'{k}/{len(pcs)} candidates so far: {sum(len(u["candidates"]) for u in units)}', flush=True)
+    # merge with an earlier partial run of this round
+    outp = f'{REC}/replace-{n}-candidates.json'
+    if os.path.exists(outp):
+        prev = {u['id']: u for u in load(outp)['units']}
+        for u in units: prev[u['id']] = u
+        units = list(prev.values())
+    units.sort(key=lambda u: (u['priority'], u['title'].lower()))
+    summary = {'campaign': f'replace-{n}', 'generatedAt': NOW, 'round': 'RETRY_RETAINED via PriceCharting', 'targets': len(pcs), 'units': len(units),
+               'candidates': sum(len(u['candidates']) for u in units), 'pass': sum(c['screen'] == 'PASS' for u in units for c in u['candidates']),
+               'byPriority': dict(collections.Counter(u['bucket'] for u in units)), 'stopped': stopped}
+    json.dump({'summary': summary, 'coverInputsHash': q['coverInputsHash'],
+               'standard': 'Authentic, readable, straight-on PS4 retail front with the genuine blue PS4 banner; minor plastic case framing acceptable. Screening is not approval.',
+               'units': units}, open(outp, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    log['updatedAt'] = NOW
+    json.dump(log, open(logp, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    print(json.dumps({**summary, 'logged': collections.Counter(e['result'] for e in log['entries'])}, indent=1))
+
+
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['round'] and len(sys.argv) >= 4 and sys.argv[3] == 'pricecharting':
+        lim = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else None
+        research_round(sys.argv[2], lim); sys.exit(0)
     if sys.argv[1:2] != ['ledger']: sys.exit(__doc__)
     os.makedirs(OUT, exist_ok=True)
     L = build_ledger(); B = build_backlog(L)

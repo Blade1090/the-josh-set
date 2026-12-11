@@ -1,0 +1,683 @@
+{
+ "summary": {
+  "campaign": "replace-002",
+  "generatedAt": "2026-12-11T23:17:53+00:00",
+  "round": "RETRY_RETAINED via PriceCharting",
+  "targets": 43,
+  "units": 12,
+  "candidates": 14,
+  "pass": 8,
+  "byPriority": {
+   "missing cover": 9,
+   "synthetic / key art": 20
+  },
+  "stopped": null,
+  "visualReview": "19 candidates removed after visual review or superseded by corrected versions (see campaign/research-log-002.json)"
+ },
+ "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+ "standard": "Authentic, readable, straight-on PS4 retail front with the genuine blue PS4 banner; minor plastic case framing acceptable. Screening is not approval.",
+ "units": [
+  {
+   "unit": "target:3153",
+   "identities": [
+    {
+     "id": 3153,
+     "title": "Chaos on Deponia"
+    }
+   ],
+   "id": 3153,
+   "title": "Chaos on Deponia",
+   "priority": 1,
+   "reason": "missing_cover",
+   "bucket": "missing cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "flagged_only",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/chaos-on-deponia?q=chaos+on+deponia+playstation+4",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/35b0e468e28601254c1bb44d8e44ab7b8d0d5646455eb6bf3092c6ccd649db8d/1600.jpg",
+     "sha256": "4f25f2a370cb4c0b304de60903878892d570805d39b9d1c3ffa48bc41c9b0303",
+     "dhash": "c2e30c183933934b",
+     "width": 1298,
+     "height": 1600,
+     "bytes": 465620,
+     "bannerColumnSpan": 0.6167,
+     "bannerPixelRatio": 0.2776,
+     "padFrac": 0.0,
+     "contentAspect": 0.8113,
+     "screen": "FLAGGED",
+     "screenFlags": [
+      "weak_ps4_banner"
+     ],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/35b0e468e28601254c1bb44d8e44ab7b8d0d5646455eb6bf3092c6ccd649db8d/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:3112",
+   "identities": [
+    {
+     "id": 3112,
+     "title": "Monopoly Madness"
+    }
+   ],
+   "id": 3112,
+   "title": "Monopoly Madness",
+   "priority": 1,
+   "reason": "missing_cover",
+   "bucket": "missing cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/monopoly-madness",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/6b0109963bac5e728d1fe95e55bdf931f8ab0af543019e55615a6ac0d1a7cd5e/1600.jpg",
+     "sha256": "a38e33ba2fff1079836acb6b4871e06122b02e8a1830217d0002c689cd975c1a",
+     "dhash": "d136b19371d3d9cd",
+     "width": 457,
+     "height": 640,
+     "bytes": 66624,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6457,
+     "padFrac": 0.1188,
+     "contentAspect": 0.8103,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/6b0109963bac5e728d1fe95e55bdf931f8ab0af543019e55615a6ac0d1a7cd5e/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:3184",
+   "identities": [
+    {
+     "id": 3184,
+     "title": "Super Robot Wars V"
+    }
+   ],
+   "id": 3184,
+   "title": "Super Robot Wars V",
+   "priority": 1,
+   "reason": "missing_cover",
+   "bucket": "missing cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "Asian English product page",
+     "sourcePage": "https://www.pricecharting.com/game/asian-english-playstation-4/super-robot-wars-v",
+     "region": "Asian English",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/81cef90cdecf3f45c5cf2a395f312bf45e3ab6210cddd60a93180ef8d7d886e5/1600.jpg",
+     "sha256": "82cc641cd7c92d1e04d4211bbd8acd85f2210bc37326972fd6c09343e6bc2b8f",
+     "dhash": "dad2b2d0c58747c5",
+     "width": 648,
+     "height": 800,
+     "bytes": 132180,
+     "bannerColumnSpan": 0.9028,
+     "bannerPixelRatio": 0.3236,
+     "padFrac": 0.0081,
+     "contentAspect": 0.8116,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/81cef90cdecf3f45c5cf2a395f312bf45e3ab6210cddd60a93180ef8d7d886e5/1600.jpg",
+     "upgradeNotes": [
+      "Source is the Asian English edition."
+     ]
+    },
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/super-robot-wars-v",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/ca38e644efb73b12e1a82cf45b37a6928927fac5609ce6f69c4efa74370250eb/1600.jpg",
+     "sha256": "e6f842d5356214a2c50ef555b22d59c38ab9b7c2c32a3de534dd9745d9e68c86",
+     "dhash": "da533190404d0344",
+     "width": 508,
+     "height": 640,
+     "bytes": 87517,
+     "bannerColumnSpan": 0.9806,
+     "bannerPixelRatio": 0.3367,
+     "padFrac": 0.0,
+     "contentAspect": 0.7937,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/ca38e644efb73b12e1a82cf45b37a6928927fac5609ce6f69c4efa74370250eb/1600.jpg",
+     "upgradeNotes": []
+    }
+   ]
+  },
+  {
+   "unit": "target:3189",
+   "identities": [
+    {
+     "id": 3189,
+     "title": "TSUKIHIME -A piece of blue glass moon-"
+    }
+   ],
+   "id": 3189,
+   "title": "TSUKIHIME -A piece of blue glass moon-",
+   "priority": 1,
+   "reason": "missing_cover",
+   "bucket": "missing cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "JP product page",
+     "sourcePage": "https://www.pricecharting.com/game/jp-playstation-4/tsukihime-a-piece-of-blue-glass-moon",
+     "region": "JP",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/204c20adeb081232790a4bd2157e8b5b61e255ffdb691ac74e138085587aad28/1600.jpg",
+     "sha256": "8eb18a14214617bcd2117f37d6fa396459d1be4d5f5c9678291acc602b455d99",
+     "dhash": "d38b4d4ccccd2db9",
+     "width": 1184,
+     "height": 1500,
+     "bytes": 212365,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.7046,
+     "padFrac": 0.0,
+     "contentAspect": 0.7893,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/204c20adeb081232790a4bd2157e8b5b61e255ffdb691ac74e138085587aad28/1600.jpg",
+     "upgradeNotes": [
+      "Source is the JP edition."
+     ]
+    },
+    {
+     "source": "pricecharting",
+     "match": "Asian English product page",
+     "sourcePage": "https://www.pricecharting.com/game/asian-english-playstation-4/tsukihime-a-piece-of-blue-glass-moon",
+     "region": "Asian English",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/qq4jt4rgvnzjuudy/1600.jpg",
+     "sha256": "97ffaf0b5d6fc287e47c31ae806cbe29297b2aaa19dcb43b5ec3c7bacea5521f",
+     "dhash": "db8b4d4cccdd33b9",
+     "width": 1062,
+     "height": 1330,
+     "bytes": 267069,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4675,
+     "padFrac": 0.0,
+     "contentAspect": 0.7985,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/qq4jt4rgvnzjuudy/1600.jpg",
+     "upgradeNotes": [
+      "Source is the Asian English edition."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:2533",
+   "identities": [
+    {
+     "id": 2533,
+     "title": "Bounty Battle"
+    }
+   ],
+   "id": 2533,
+   "title": "Bounty Battle",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20yg.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "flagged_only",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/bounty-battle?q=bounty+battle+playstation+4",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/87d40f086c127f453155bb301e3dcf4e65b7cc7e8ddb7c98c3e3997b5cacb509/1600.jpg",
+     "sha256": "6e3edd0c824e9a97e88b0d0829797c69079019351b76bb1c16595d966f0fa27c",
+     "dhash": "c8ccceaecc8eccce",
+     "width": 660,
+     "height": 650,
+     "bytes": 68121,
+     "bannerColumnSpan": 0.7806,
+     "bannerPixelRatio": 0.4156,
+     "padFrac": 0.2136,
+     "contentAspect": 0.7985,
+     "screen": "FLAGGED",
+     "screenFlags": [
+      "padded_or_mockup"
+     ],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/87d40f086c127f453155bb301e3dcf4e65b7cc7e8ddb7c98c3e3997b5cacb509/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:1866",
+   "identities": [
+    {
+     "id": 1866,
+     "title": "Godstrike"
+    }
+   ],
+   "id": 1866,
+   "title": "Godstrike",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4j9b.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/godstrike?q=godstrike+playstation+4",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/e37979bfa2be9b4706e5ed2118797039503b8d93df5f9f48955099232bc423f1/1600.jpg",
+     "sha256": "d34158bb2d6c49069c91c79bea167e9008f003d39d7328b95d585f3137b8fd2b",
+     "dhash": "c2b2f2b2b0b0c8cc",
+     "width": 433,
+     "height": 500,
+     "bytes": 47240,
+     "bannerColumnSpan": 0.8556,
+     "bannerPixelRatio": 0.4782,
+     "padFrac": 0.0254,
+     "contentAspect": 0.844,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/e37979bfa2be9b4706e5ed2118797039503b8d93df5f9f48955099232bc423f1/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:2420",
+   "identities": [
+    {
+     "id": 2420,
+     "title": "Grave Danger"
+    }
+   ],
+   "id": 2420,
+   "title": "Grave Danger",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ta6vyxj9igahbewyklib.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/grave-danger?q=grave+danger+playstation+4",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/37ea9660da1af1e780461fb910b70421dc2a6fb4d2fdfcaf7264804454b09376/1600.jpg",
+     "sha256": "24f7d8545651dc2421a306656bbb6f152bd54024f994583bb6b4545abb9da42d",
+     "dhash": "c1470f27ecd979ce",
+     "width": 424,
+     "height": 500,
+     "bytes": 43021,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6749,
+     "padFrac": 0.0,
+     "contentAspect": 0.848,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/37ea9660da1af1e780461fb910b70421dc2a6fb4d2fdfcaf7264804454b09376/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:1923",
+   "identities": [
+    {
+     "id": 1923,
+     "title": "Monster Prom XXL"
+    }
+   ],
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2t2g.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "flagged_only",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/monster-prom-xxl?q=monster+prom+xxl+playstation+4",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/togo3lyvpujf7uw5/1600.jpg",
+     "sha256": "8ad0f895657fde005e606e58b8cf1a193d76c52dcaff0e4f022d2f4b81f3e8d0",
+     "dhash": "d88e0703319c93cd",
+     "width": 700,
+     "height": 869,
+     "bytes": 133818,
+     "bannerColumnSpan": 0.7083,
+     "bannerPixelRatio": 0.3068,
+     "padFrac": 0.0,
+     "contentAspect": 0.8055,
+     "screen": "FLAGGED",
+     "screenFlags": [
+      "weak_ps4_banner"
+     ],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/togo3lyvpujf7uw5/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:2657",
+   "identities": [
+    {
+     "id": 2657,
+     "title": "Naught: Extended Edition"
+    }
+   ],
+   "id": 2657,
+   "title": "Naught: Extended Edition",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co31ul.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "flagged_only",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/naught-extended-edition?q=naught%3A+extended+edition+playstation+4",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/072cb1633585e503a96a7707ac4102f1c411af7814a10a37ce816d991c43c482/1600.jpg",
+     "sha256": "df22d3e8f93e2789a3dd7fb9cb22f14d89c2761dfe6cb6f883ea62fbdc51d1d9",
+     "dhash": "f1b3b72c2c1ec7ff",
+     "width": 179,
+     "height": 225,
+     "bytes": 9323,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.504,
+     "padFrac": 0.0,
+     "contentAspect": 0.7956,
+     "screen": "FLAGGED",
+     "screenFlags": [
+      "low_res"
+     ],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/072cb1633585e503a96a7707ac4102f1c411af7814a10a37ce816d991c43c482/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:2666",
+   "identities": [
+    {
+     "id": 2666,
+     "title": "Octopath Traveler 0"
+    }
+   ],
+   "id": 2666,
+   "title": "Octopath Traveler 0",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7is.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "flagged_only",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "JP product page",
+     "sourcePage": "https://www.pricecharting.com/game/jp-playstation-4/octopath-traveler-0?q=octopath+traveler+0+playstation+4",
+     "region": "JP",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/65muv7gd3dybxkxf/1600.jpg",
+     "sha256": "66f71d35a0ea96380d01499c94a215e8840ad56278d6d206c8722d8aa2388f26",
+     "dhash": "d09e8e9a9a8e16cc",
+     "width": 198,
+     "height": 254,
+     "bytes": 20196,
+     "bannerColumnSpan": 0.9949,
+     "bannerPixelRatio": 0.6601,
+     "padFrac": 0.0,
+     "contentAspect": 0.7795,
+     "screen": "FLAGGED",
+     "screenFlags": [
+      "low_res"
+     ],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/65muv7gd3dybxkxf/1600.jpg",
+     "upgradeNotes": [
+      "Source is the JP edition."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:1203",
+   "identities": [
+    {
+     "id": 1203,
+     "title": "Tamashii"
+    }
+   ],
+   "id": 1203,
+   "title": "Tamashii",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24dr.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/tamashii?q=tamashii+playstation+4",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/2fd74cc72738a1604ee45cfb0eff8a04e8a50dda822ad610b9b40ff037b9b6c3/1600.jpg",
+     "sha256": "7d4a6619cac42a4d76f4b7f0cb6576bbc0713eaaf053e9eb368dc341cc287f85",
+     "dhash": "9290c492b6b2cad8",
+     "width": 800,
+     "height": 966,
+     "bytes": 167633,
+     "bannerColumnSpan": 0.9028,
+     "bannerPixelRatio": 0.5585,
+     "padFrac": 0.065,
+     "contentAspect": 0.7889,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/2fd74cc72738a1604ee45cfb0eff8a04e8a50dda822ad610b9b40ff037b9b6c3/1600.jpg",
+     "upgradeNotes": []
+    }
+   ]
+  },
+  {
+   "unit": "target:1402",
+   "identities": [
+    {
+     "id": 1402,
+     "title": "VESTA"
+    }
+   ],
+   "id": 1402,
+   "title": "VESTA",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5rmv.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "flagged_only",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/vesta?q=vesta+playstation+4",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/dc721463656a0b04953f48f3af921dd049918300753b937fcc1292b92487de01/1600.jpg",
+     "sha256": "2bc6288df57e3b5a0489a1a02a65a3867bc81748d73571fcb40dd47d3849cd0d",
+     "dhash": "4c170f0f1737964f",
+     "width": 700,
+     "height": 890,
+     "bytes": 89282,
+     "bannerColumnSpan": 0.6861,
+     "bannerPixelRatio": 0.3628,
+     "padFrac": 0.0,
+     "contentAspect": 0.7865,
+     "screen": "FLAGGED",
+     "screenFlags": [
+      "weak_ps4_banner"
+     ],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/dc721463656a0b04953f48f3af921dd049918300753b937fcc1292b92487de01/1600.jpg",
+     "upgradeNotes": []
+    }
+   ]
+  }
+ ]
+}
