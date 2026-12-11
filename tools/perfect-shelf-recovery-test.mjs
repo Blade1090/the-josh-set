@@ -256,18 +256,21 @@ const layerSrc = fs.readFileSync('cover-perfect-shelf.js', 'utf8');
 const layerWin = {}; vm.runInNewContext(layerSrc, { window: layerWin });
 const META = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_META)), LCOVERS = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_COVERS));
 const ownerList = (f) => { const e = JSON.parse(fs.readFileSync(f, 'utf8')).entries; return Array.isArray(e) ? e : Object.values(e); };
-const ACCEPTS = [...ownerList('audit-out/perfect-shelf/recovery/tweak-001-owner-decisions.json'), ...ownerList('audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json')].filter((d) => d.decision === 'ACCEPT');
+const DECISION_BATCHES = fs.readdirSync('audit-out/perfect-shelf/recovery').filter((f) => /^(tweak|replace|rectify)-\d+-owner-decisions\.json$/.test(f))
+  .map((f) => ({ batch: f.replace('-owner-decisions.json', ''), entries: ownerList(`audit-out/perfect-shelf/recovery/${f}`) }));
+const ACCEPTS = DECISION_BATCHES.flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT').map((d) => ({ ...d, batch: b.batch })));
 await test('promotion: the layer holds exactly the owner ACCEPTs, each bound to the reviewed sha256', () => {
   assert.deepEqual(Object.keys(META).map(Number).sort((a, b) => a - b), ACCEPTS.map((d) => d.id).sort((a, b) => a - b));
   for (const d of ACCEPTS) assert.equal(META[d.id].sha256, d.sha256, `${d.id}`);
   assert.deepEqual(Object.values(LCOVERS).sort(), Object.values(META).map((m) => m.url).sort(), 'title map and meta agree');
 });
-await test('promotion: stored crops are the reviewed bytes, with provenance, and only crops are stored', () => {
+await test('promotion: stored derived images (crops and perspective corrections) are the reviewed bytes, with provenance', () => {
   const src = JSON.parse(fs.readFileSync('covers/ps4/SOURCES.json', 'utf8')).covers;
   for (const [id, m] of Object.entries(META)) {
     if (!m.url.startsWith('covers/')) { assert.match(m.url, /^https:\/\//); continue; }
     assert.equal(m.url, `covers/ps4/${id}.jpg`); assert.equal(sha256(fs.readFileSync(m.url)), m.sha256, `${id} bytes`);
-    assert.equal(src[id].sha256, m.sha256); assert.equal(src[id].originalSha256, m.derivedFrom.sha256); assert.deepEqual(src[id].cropBox, m.derivedFrom.box);
+    assert.equal(src[id].sha256, m.sha256); assert.equal(src[id].originalSha256, m.derivedFrom.sha256);
+    if (m.derivedFrom.quad) assert.deepEqual(src[id].quad, m.derivedFrom.quad); else assert.deepEqual(src[id].cropBox, m.derivedFrom.box);
     assert.match(src[id].original, /^https?:\/\//, `${id} names its source`);
   }
 });
@@ -302,7 +305,14 @@ await test('promotion: the ledger records each ACCEPT as an APPROVE of the promo
   }
 });
 await test('promotion: DEFER and NONE_SUITABLE decisions are not promoted and keep their original ledger decision', () => {
-  for (const d of ownerList('audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json').filter((x) => x.decision !== 'ACCEPT')) {
+  const accepted = new Map(ACCEPTS.map((d) => [d.id, d]));
+  for (const b of DECISION_BATCHES) for (const d of b.entries.filter((x) => x.decision !== 'ACCEPT')) {
+    const later = accepted.get(d.id);
+    if (later) {   // e.g. a rejected original whose corrected version the owner accepted in another batch
+      assert.notEqual(later.batch, b.batch); assert.equal(META[d.id].batch, later.batch, `${d.id}`);
+      assert.ok(!(d.rejectedSha256 || []).includes(META[d.id].sha256), `${d.id}: a rejected image is never promoted`);
+      continue;
+    }
     assert.equal(META[d.id], undefined, `${d.id}`); assert.ok(REPLACE_TYPES.includes(LEDGER.entries.find((e) => e.id === d.id).decision), `${d.id}`);
   }
 });
@@ -333,13 +343,22 @@ await test('pilot: every corrected version names its exact source image and the 
     }
   }
 });
-await test('pilot: perspective outputs are PS4-front shaped with the banner edge to edge, and nothing is promoted', () => {
+await test('pilot: perspective outputs are PS4-front shaped with the banner edge to edge; only owner ACCEPTs are promoted', () => {
   for (const u of RX.units) for (const c of u.candidates) {
     if (c.recipe.method !== 'perspective') continue;
     assert.ok(Math.abs(c.width / c.height - 0.794) < 0.01, `${u.id} aspect`); assert.ok(c.shape.bannerFullWidth >= 0.95, `${u.id} banner`);
     assert.equal(c.recipe.quad.length, 4); assert.match(c.imageUrl, /^audit-out\/perfect-shelf\/work\/rectify-001\//);
   }
-  for (const id of RX.summary.pilotIds) assert.equal(META[id], undefined, `${id} must not be in the owner-approved layer`);
+  const RACC = new Map(ownerList('audit-out/perfect-shelf/recovery/rectify-001-owner-decisions.json').filter((d) => d.decision === 'ACCEPT').map((d) => [d.id, d]));
+  assert.equal(RACC.size, 7);
+  for (const id of RX.summary.pilotIds) {
+    const a = RACC.get(id);
+    if (!a) { assert.equal(META[id], undefined, `${id} was not accepted and must not be in the owner-approved layer`); continue; }
+    const c = RX.units.find((u) => u.id === id).candidates.find((x) => x.sha256 === a.sha256);
+    assert.ok(c, `${id} accepted version was offered`); assert.equal(META[id].sha256, a.sha256); assert.equal(META[id].url, `covers/ps4/${id}.jpg`);
+    assert.equal(sha256(fs.readFileSync(`covers/ps4/${id}.jpg`)), a.sha256, `${id} stored bytes are the reviewed preview`);
+    const src = JSON.parse(fs.readFileSync("covers/ps4/SOURCES.json", "utf8")).covers[id]; assert.deepEqual(src.quad, c.recipe.quad); assert.equal(src.originalSha256, c.derivedFrom.sha256); assert.equal(src.original, c.derivedFrom.imageUrl);
+  }
 });
 await test('pilot: perspective correction recovers a known tilted case on transparent and on plain backgrounds', async () => {
   const py = `
@@ -382,6 +401,7 @@ await test('pilot: gallery labels corrected versions and the accept tool takes r
   assert.match(html, /Corrected version of \$\{esc\(c\.derivedFrom\.source\)\}/);
   assert.match(html, /'Accept this corrected version'/);
   assert.match(fs.readFileSync('tools/perfect-shelf-recovery-accept.mjs', 'utf8'), /\^\(tweak\|replace\|rectify\)-/);
+});
 
 // ---- promotion engine end to end: sequential campaigns on a temp copy of the real census ----------------
 {

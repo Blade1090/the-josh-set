@@ -61,3 +61,22 @@ Tests: the 6 pilot tests in `tools/perfect-shelf-recovery-test.mjs` cover:
 - that nothing is promoted;
 - geometry recovery on synthetic tilted cases with transparent and white backgrounds;
 - byte-for-byte reproducibility.
+
+## Owner review and promotion
+
+The owner reviewed the pilot gallery: export `audit-out/perfect-shelf/decisions/2026-12-11-candidates-rectify-001.json`, made against batch state `5e6adcb1…`.
+
+**Decisions.** 7 ACCEPT and 1 DEFER:
+- **Accepted:** PONG Quest, Shadow Man Remastered, Sword of the Vagrant, Turok, Zapling Bygone, The Rumble Fish 2, and Uncharted 2: Among Thieves Remastered. In each case the accepted version is the first one offered.
+- **Deferred:** Regions of Ruin. The owner's note says "fix this one like the others"; it is revisited in rectify-002.
+
+**Baseline check.** The repository's cover inputs had moved on since the batch was built (to `e4fdfb51…`, the maint-menu v5 / sw v230 bump). So `perfect-shelf-recovery-accept.mjs` used its identity-level baseline: it required a fresh baseline, and checked that each of the 8 identities still displays the image its batch unit recorded. All 8 passed, and nothing was rejected.
+
+**Promotion.** `perfect-shelf-promote.mjs 001` promoted the 7 (batch rectify-001) and carried forward the 90 earlier approvals unchanged, for 97 in total.
+
+**What was stored.** Each corrected image is stored as `covers/ps4/<id>.jpg`, with the perspective corners, the source URL and the source sha256 in `covers/ps4/SOURCES.json`. The rejected originals stay recorded as rejected: the replace-001 NONE_SUITABLE entries keep their `rejectedSha256`, and the original image is never promoted. Only the corrected derivative is.
+
+**Audit.**
+- All 7 are GOOD `owner_approved_front`. That is 3175 and 3177 from BLANK, 1873, 2001 and 2443 from SYNTHETIC, and 2808 and 2109 from a GOOD PriceCharting image to the owner-approved correction.
+- No other identity changed.
+- The ledger now has 235 APPROVE (228 + 7) and 285 REPLACE, with no problems.
