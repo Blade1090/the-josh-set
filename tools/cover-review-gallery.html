@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShelfCheck cover-art review gallery</title>
+<!--
+  ShelfCheck cover-art review gallery (maintenance tool; not part of the app, not precached).
+
+  Shows the exact artwork ShelfCheck displays for a list of census IDs. It loads the app in a
+  hidden same-origin iframe and asks the app's own cover policy (SHELFCHECK_COVER_POLICY
+  .displayCoverFor, i.e. coverFor + the REVIEW/WATCH quality gate), then test-loads each URL,
+  because a URL that fails to load renders as COVER NEEDED in the app.
+
+  Live use (from the repo root, with the static server running):
+    http://localhost:8123/tools/cover-review-gallery.html#title=Batch%20003&New%20identities=3208-3215&Replaced%20covers=12,40
+  Hash parameters: title=<heading>; every other key is a section name, its value a list of IDs
+  and ID ranges (a-b). Sections keep their order.
+
+  Standalone snapshot for a batch handoff: tools/cover-review-gallery-snapshot.mjs
+-->
+<style>
+  :root{color-scheme:light dark;--bg:#111317;--card:#1b1e24;--ink:#eef0f3;--muted:#9aa3ad;--line:#2c313a;--warn:#f0b429;--bad:#e5534b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+  header{padding:20px 24px 8px}
+  h1{margin:0 0 4px;font-size:22px}
+  h2{margin:28px 24px 10px;font-size:17px;border-bottom:1px solid var(--line);padding-bottom:6px}
+  .meta{color:var(--muted);font-size:13px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;padding:0 24px}
+  figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;display:flex;flex-direction:column}
+  figure a.art{display:flex;align-items:center;justify-content:center;height:240px;background:#0b0c0f;border-radius:4px;cursor:zoom-in}
+  figure img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+  figcaption{margin-top:8px;font-size:12.5px}
+  figcaption b{display:block;font-size:13.5px;margin-bottom:2px}
+  .id{color:var(--muted)}
+  .src{display:inline-block;margin-top:3px;padding:1px 6px;border-radius:3px;background:#2a3340;font-size:11px;letter-spacing:.03em}
+  .dims{color:var(--muted);font-size:11px}
+  .shared{color:var(--warn);font-size:11px;display:block;margin-top:2px}
+  table{border-collapse:collapse;margin:0 24px;font-size:13px;width:calc(100% - 48px)}
+  th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600}
+  td.why{color:var(--muted)}
+  td code{font-size:11px;word-break:break-all;color:var(--bad)}
+  #lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;flex-direction:column;cursor:zoom-out;z-index:9}
+  #lb.on{display:flex}
+  #lb img{max-width:96vw;max-height:88vh;object-fit:contain}
+  #lb p{color:#ddd;margin:10px 0 0;font-size:13px;text-align:center}
+  #lb a{color:#9cc8ff}
+  #status{padding:0 24px;color:var(--warn)}
+</style>
+</head>
+<body>
+<header><h1 id="title">ShelfCheck cover-art review gallery</h1><div class="meta" id="meta"></div></header>
+<p id="status">Loading ShelfCheck…</p>
+<main id="out"></main>
+<div id="lb" role="dialog" aria-label="Full-size cover"><img alt=""><p></p></div>
+<script>
+(()=>{
+  const lb=document.getElementById('lb');
+  const openLb=(url,cap)=>{lb.querySelector('img').src=url;lb.querySelector('p').innerHTML=cap+' · <a href="'+url+'" target="_blank" rel="noopener">open original</a>';lb.classList.add('on')};
+  document.addEventListener('click',e=>{const a=e.target.closest('a.art');if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();openLb(a.href,a.dataset.cap)}else if(e.target===lb||e.target===lb.querySelector('img'))lb.classList.remove('on')});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+  if(document.body.dataset.snapshot)return; // static snapshot: already rendered
+
+  const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const params=new URLSearchParams(location.hash.slice(1));
+  const title=params.get('title');if(title){document.getElementById('title').textContent=title;document.title=title}
+  const sections=[...params].filter(([k])=>k!=='title').map(([name,v])=>({name,ids:v.split(',').flatMap(p=>{const [a,b]=p.split('-').map(Number);return b?Array.from({length:b-a+1},(_,i)=>a+i):[a]}).filter(Number.isFinite)}));
+  const status=document.getElementById('status');
+  if(!sections.length){status.textContent='No IDs given. Add sections to the URL hash, e.g. #New%20identities=3203-3207';return}
+
+  const SRC={LAUNCHBOX:'LaunchBox box front',PRICECHARTING:'PriceCharting product image',PRODUCT_INHERIT:'Package front (shared by a compilation)',TITLE_MAP:'Curated title cover map',GAMEYE:'GameEye retail (pinned)',IGDB:'IGDB manifest',SYNTHETIC:'Synthetic reconstruction',OTHER:'Other'};
+  const frame=document.createElement('iframe');frame.style.display='none';frame.src='../index.html';document.body.appendChild(frame);
+  frame.onload=async()=>{
+    const W=frame.contentWindow,sleep=ms=>new Promise(r=>setTimeout(r,ms));
+    for(let i=0;i<120&&!(W.SHELFCHECK_COVER_POLICY?.state?.ready&&W.eval('typeof byId!=="undefined"&&byId.size'));i++)await sleep(250);
+    const P=W.SHELFCHECK_COVER_POLICY;
+    if(!P?.state?.ready){status.textContent='ShelfCheck cover policy did not become ready.';return}
+    const n=s=>String(s??'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[’'`]/g,'').replaceAll('&',' and ').match(/[a-z0-9]+/g)?.join(' ')||'';
+    const source=(x,url)=>{const k=n(x.title);
+      if(/ps4-synthetic/.test(url))return 'SYNTHETIC';
+      if(W.SHELFCHECK_PRODUCT_INHERIT_COVERS?.[k]===url)return 'PRODUCT_INHERIT';
+      if(W.SHELFCHECK_LAUNCHBOX_TITLES?.[k]===url||W.SHELFCHECK_LAUNCHBOX_COVERS?.[x.id]===url)return 'LAUNCHBOX';
+      if(W.SHELFCHECK_PRICECHARTING_COVERS?.[k]===url)return 'PRICECHARTING';
+      if(W.SHELFCHECK_TITLE_COVERS?.[k]===url)return 'TITLE_MAP';
+      if(W.SHELFCHECK_GAMEYE_RETAIL?.[x.id]===url)return 'GAMEYE';
+      if(W.SHELFCHECK_COVERS?.[x.id]===url)return 'IGDB';
+      return 'OTHER'};
+    const probe=u=>new Promise(r=>{const i=new Image(),t=setTimeout(()=>r(null),20000);i.onload=()=>{clearTimeout(t);r(i.naturalWidth?[i.naturalWidth,i.naturalHeight]:null)};i.onerror=()=>{clearTimeout(t);r(null)};i.src=u});
+    const rows=[];
+    for(const s of sections)for(const id of s.ids){const x=W.eval('byId').get(id);
+      if(!x){rows.push({id,section:s.name,title:'(not in census)',missing:'ID not in the runtime census'});continue}
+      const d=P.displayCoverFor(x),raw=W.SHELFCHECK_COVER_ART?.coverFor?.(x),q=P.qualityForTitle(x.title);
+      rows.push({id,section:s.name,title:x.title,url:d.url,src:d.url?source(x,d.url):null,raw,q})}
+    await Promise.all(rows.filter(r=>r.url).map(async r=>{r.dims=await probe(r.url);if(!r.dims){r.missing='Image fails to load, so the app shows COVER NEEDED';r.broken=r.url}}));
+    for(const r of rows)if(!r.url&&!r.missing)r.missing=r.raw?('Hidden by the quality gate'+(r.q?.reason?': '+(r.q.reason.reason||r.q.reason.code||JSON.stringify(r.q.reason)):'')):'No cover on file';
+    const useCount=new Map();for(const r of rows)if(r.url&&!r.missing)useCount.set(r.url,(useCount.get(r.url)||0)+1);
+    let html='';
+    for(const s of sections){const shown=rows.filter(r=>r.section===s.name&&!r.missing);
+      html+=`<h2>${esc(s.name)} — ${shown.length} shown of ${s.ids.length}</h2><div class="grid">`+shown.map(r=>{const cap=`${esc(r.title)} · ID ${r.id} · ${esc(SRC[r.src])}`;
+        return `<figure><a class="art" href="${esc(r.url)}" target="_blank" rel="noopener" data-cap="${cap}"><img loading="lazy" src="${esc(r.url)}" alt="${esc(r.title)} cover"></a><figcaption><b>${esc(r.title)}</b><span class="id">Census ID ${r.id}</span><br><span class="src">${esc(SRC[r.src])}</span> <span class="dims">${r.dims[0]}×${r.dims[1]}</span>${useCount.get(r.url)>1?`<span class="shared">Same image as ${useCount.get(r.url)-1} other title(s) here</span>`:''}</figcaption></figure>`}).join('')+'</div>'}
+    const miss=rows.filter(r=>r.missing);
+    html+=`<h2>Missing covers (shown as COVER NEEDED) — ${miss.length}</h2>`+(miss.length?`<table><thead><tr><th>ID</th><th>Title</th><th>Section</th><th>Why</th></tr></thead><tbody>`+miss.map(r=>`<tr><td>${r.id}</td><td>${esc(r.title)}</td><td>${esc(r.section)}</td><td class="why">${esc(r.missing)}${r.broken?`<br><code>${esc(r.broken)}</code>`:''}</td></tr>`).join('')+'</tbody></table>':'<p style="padding:0 24px">None.</p>');
+    document.getElementById('out').innerHTML=html;
+    const total=rows.length,ok=total-miss.length;
+    document.getElementById('meta').textContent=`${ok} of ${total} identities show artwork; ${miss.length} show COVER NEEDED. Resolved ${new Date().toISOString().slice(0,16).replace('T',' ')} UTC from the app's own cover policy. Click any cover for full size.`;
+    status.remove();frame.remove();document.body.dataset.snapshot='1';document.body.dataset.ready='1';
+  };
+})();
+</script>
+</body>
+</html>
