@@ -1,12 +1,10 @@
-name: Build ShelfCheck Cover Manifest
+# Preserved for possible future use; NOT part of routine retail cover recovery.
+# IGDB art is graded REVIEW / key_art_only by tools/cover-visual-audit.py, and this job rebuilds
+# the whole covers-manifest.js. Read docs/OWNER_AND_MAINTAINER_HANDBOOK.md, section 5,
+# "IGDB cover engine (preserved, not routine)", before running.
+name: Build ShelfCheck Cover Manifest (IGDB, manual only)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/fetch-covers.yml'
-      - 'tools/fetch-covers.mjs'
-    branches:
-      - main
 permissions:
   contents: write
 jobs:

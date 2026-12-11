@@ -117,6 +117,40 @@ Run affected tests and inspect their exit status and output; do not claim succes
 
 For cover and HLTB quality gates, follow [the pipeline guide](MULTI_SYSTEM_PIPELINE.md) and [the cover standard](COVER_ART_STANDARD.md). Preserve previously verified results by ID, not merely a favorable total count. Keep before/after audit snapshots privately or in the repository only where appropriate.
 
+### Cover art recovery
+
+#### Routine retail cover recovery
+The routine engines look only for real physical PS4 fronts:
+
+| Engine | Workflow | Source |
+|---|---|---|
+| `tools/launchbox-cover-recovery.py` | `launchbox-cover-recovery.yml` | LaunchBox Games Database, PS4 "Box - Front" only |
+| `tools/pricecharting-cover-recovery.py` | `pricecharting-cover-recovery.yml` | PriceCharting PS4/PAL/JP product images, behind the straight-front PS4-banner gate |
+| `tools/pricecharting-alias-cover-recovery.py`, `tools/pricecharting-vetted-edition-recovery.py`, `tools/compilation-pricecharting-cover-recovery.py` | matching workflows | PriceCharting aliases, vetted editions, compilations |
+| `tools/product-cover-inherit-recovery.py` | `product-cover-inherit-recovery.yml` | Member covers of an already-covered physical product |
+
+Every accepted cover must also pass manual visual review against [the cover standard](COVER_ART_STANDARD.md). Angled shots, case photos, mockups and store or key art are not accepted. An identity with no qualifying front stays **COVER NEEDED** and remains queued for future recovery. Temporary mockups are not used.
+
+To recover a few specific titles, run an engine against a scratch target list rather than regenerating its whole output file, then merge only the reviewed additions. This keeps existing approved artwork untouched.
+
+#### IGDB cover engine (preserved, not routine)
+`tools/fetch-covers.mjs`, run by `.github/workflows/fetch-covers.yml`, is kept for possible future use. It is **not** part of routine retail cover recovery: as of 2026-12-11 the workflow runs only on manual dispatch, and its former trigger on pushes to `main` was removed.
+
+**Credentials.** The engine reads `IGDB_CLIENT_ID` and `IGDB_CLIENT_SECRET` (Twitch application credentials; IGDB access is free). They are configured as GitHub Actions repository secrets and passed to the job as environment variables. They are not stored in the repository or set on local machines, so the engine cannot run locally without them. Never print, commit or copy them out of Actions.
+
+**Why IGDB art does not meet the retail cover standard.** IGDB stores one cover per game, usually platform-neutral key art or a digital storefront image, not a straight scan of the physical PS4 case. `tools/cover-visual-audit.py` therefore grades every `LEGACY_IGDB` cover as `REVIEW` / `key_art_only` with physical status `VERIFY`, and REVIEW art is hidden in the app (the identity shows COVER NEEDED). In the 2026-12-11 audit, all 223 identities whose displayed cover came from IGDB were REVIEW and none was GOOD. An IGDB match therefore never yields an approved shelf cover on its own. IGDB art is used only as source material for the separate, clearly marked synthetic ("Recreated cover") tier built by `tools/synthetic-cover-build.py`.
+
+**Why regenerating the whole manifest is undesirable.** The workflow queries IGDB for every INCLUDED identity and every product, then rewrites all of `covers-manifest.js` (plus `cover-audit.json` and `audit-out/cover-curator-queue.json`). It commits the result straight to the dispatching branch after a `git reset --hard` to that branch. It has no option to target specific identities. A full run:
+- can replace or drop manifest entries that existing QA, synthetic covers and product-cover inheritance were reviewed against, because IGDB matches change as IGDB data changes;
+- triggers `cover-visual-audit.yml` (it watches `covers-manifest.js`) and churns QA output for the whole census;
+- produces a large diff whose cover changes cannot be reviewed title by title before they land;
+- adds nothing displayable, because the new art is graded REVIEW anyway.
+
+**If the engine is ever needed again**, for example to feed the synthetic tier, first add a targeted mode: a list of identity IDs, add-only writes that never overwrite existing manifest entries, and no `reset --hard`. Then dispatch it manually on a working branch, not `main`, and review the diff before merging.
+
+#### Outstanding cover queue
+As of Data batch 001 (PR #142, 2026-12-11), 27 covers are queued for future recovery: 24 new identities and 3 existing identities whose GameEye or Gamereactor images now return HTTP 403 (DioField Chronicle, Fatal Fury: Battle Archives Volume 2, Black Desert). These sources were already tried and are exhausted or unsuitable: LaunchBox, PriceCharting, Wikipedia (original-platform key art) and GameFAQs (blocks automated requests). See `docs/maintenance/2026-12-11-data-omissions-handoff.md` and `covers.coverNeeded` in `audit-out/data-handoff-2026-12-11-ledger.json` on that branch.
+
 ## 6. Adding a missing physical game
 
 A scout report is a lead, not authority to modify the production catalog. For each candidate:
@@ -157,6 +191,7 @@ Open work after this initial guide:
 - Record exact supported Node/Python versions and dependencies based on successful clean-environment runs, rather than guessing.
 - Consider adding a machine-checked backup/restore regression, a dependency manifest where needed, and a release checklist that requires documentation updates.
 - Maintain a private off-device backup routine and a known-good deployment reference.
+- Recover the 27 queued covers from Data batch 001 (see *Outstanding cover queue* in section 5) when a new qualifying retail-front source becomes available.
 
 ## 9. Decision log
 
@@ -165,5 +200,7 @@ Open work after this initial guide:
 | 2026-12-10 | Establish a human-oriented owner/maintainer handbook alongside the existing pipeline and art guides. | ShelfCheck must remain usable and repairable even if the original AI assistance disappears. |
 | 2026-12-10 | Treat code backups and personal-state backups as separate assets. | Browser-local collection state is not guaranteed to be recoverable from Git history. |
 | 2026-12-10 | Require evidence, focused changes, regression checks and documented recovery implications. | Reduce AI-generated maintenance debt without destabilizing the existing application. |
+| 2026-12-11 | Keep covers with no qualifying retail front as COVER NEEDED; do not use temporary mockups or product renders. | Preserves the retail cover standard. 27 Data batch 001 covers stay queued for future recovery. |
+| 2026-12-11 | Preserve the IGDB cover engine but remove it from routine retail cover recovery; `fetch-covers.yml` is manual-dispatch only. | IGDB art is graded REVIEW / key_art_only and the job rewrites the whole cover manifest. Rollback: restore the push trigger in `fetch-covers.yml`. |
 
 Future decisions should record date, reason, alternatives considered, affected files/behavior, verification and rollback implications. Do not mistake this policy for an automated enforcement mechanism; it is the maintenance standard until a gate is implemented.
