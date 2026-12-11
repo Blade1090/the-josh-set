@@ -1,0 +1,236 @@
+{
+ "generated": "2026-12-11",
+ "source": "shelf-check-batch-002-2026-12-11.csv (Data Batch 002; Shelf Check scout; verification cutoff 2026-12-11 11:00 ET)",
+ "censusCommit": "4befe7b (origin/main, Batch 001 deployment)",
+ "csvCensusCommit": "48dbe0d2e5032fd75cd27294ff3dc1dc8b828de2",
+ "preflight": {
+  "finalizedIncludedBefore": 2750,
+  "rowsBefore": 3127,
+  "maxIdBefore": 3202,
+  "nextId": 3203,
+  "overlap": "No identity, alias, exclusion or product row matched Kizuna AI / Touch the Beat, Super Stardust, Great Ace Attorney / Dai Gyakuten Saiban, or Zombi / ZombiU (runtime census via tools/lib/runtime-census.mjs). Ketsui Deathtiny: Kizuna Jigoku Tachi (2387) is unrelated."
+ },
+ "totals": {
+  "proposedIdentities": 5,
+  "proposedPackages": 4,
+  "added": 5,
+  "held": 0,
+  "rejected": 0,
+  "includedAfter": 2755
+ },
+ "decisions": [
+  {
+   "census_id": 3203,
+   "title": "Kizuna AI - Touch the Beat!",
+   "package": "Kizuna AI - Touch the Beat!",
+   "region": "Japan",
+   "disposition": "ADDED",
+   "identifiers": {
+    "serial": "PLJM-17176",
+    "cusa": "CUSA-33094",
+    "jan": "4570045990094",
+    "janNote": "CDJapan lists 4570045990094 for catalog no. PLJM-17176; Redump 121689 lists barcodes 4570045990094 and 4570045990100 and labels 4570045990094 the Genteiban (GDGP-00004) barcode. Unresolved which JAN is the standard edition; same disc either way."
+   },
+   "releaseDate": "2023-05-25",
+   "releaseDateEvidence": "CDJapan PLJM-17176 and Gemdrops PS4 release note; PriceCharting shows June 1, 2023 (not used)",
+   "eligibility": "PSVR supported but optional; JP PlayStation Store documents a non-VR mode.",
+   "evidence_urls": [
+    "https://redump.info/disc/121689",
+    "https://www.cdjapan.co.jp/product/PLJM-17176",
+    "https://www.gemdrops.co.jp/games.html",
+    "https://www.play-asia.com/en/kizuna-ai-touch-the-beat-multi-language/13/70hikt",
+    "https://www.pricecharting.com/game/jp-playstation-4/kizuna-ai-touch-the-beat"
+   ]
+  },
+  {
+   "census_id": 3204,
+   "title": "Super Stardust Ultra",
+   "package": "Super Stardust Ultra VR",
+   "region": "Europe",
+   "disposition": "ADDED",
+   "identifiers": {
+    "cusa": "CUSA-05951",
+    "ean": "711719857952"
+   },
+   "releaseDate": null,
+   "releaseDateEvidence": "Not independently confirmed for the boxed disc. PlayStation Store lists 13/10/2016 (another regional store lists 24/1/2017); CSV gave 2016-10-13.",
+   "eligibility": "Complete non-VR base game on disc (DoesItPlay PEGI PS4 Pro test); VR content not counted separately.",
+   "evidence_urls": [
+    "https://redump.info/disc/100101",
+    "https://www.doesitplay.org/game/Super%20Stardust%20Ultra%20VR/ps4/PS4%20Pro?region=PEGI&version=Standard",
+    "https://www.pricecharting.com/game/pal-playstation-4/super-stardust-ultra-vr"
+   ]
+  },
+  {
+   "census_id": 3205,
+   "title": "The Great Ace Attorney: Adventures",
+   "package": "The Great Ace Attorney Chronicles",
+   "region": "Japan",
+   "disposition": "ADDED",
+   "identifiers": {
+    "serial": "PLJM-16855",
+    "cusa": "CUSA-17886",
+    "jan": "4976219118460",
+    "janNote": "4976219118477 is the separate Naruhodo Legends Collection bundle SKU (CPCS-01172); not mapped."
+   },
+   "releaseDate": "2021-07-29",
+   "releaseDateEvidence": "CDJapan PLJM-16855 and PriceCharting",
+   "eligibility": "One of two full games on one disc; English and Japanese on the disc.",
+   "evidence_urls": [
+    "https://redump.info/disc/128675",
+    "https://www.cdjapan.co.jp/product/PLJM-16855",
+    "https://www.play-asia.com/en/the-great-ace-attorney-chronicles-multi-language/13/70eed1",
+    "https://www.pricecharting.com/game/jp-playstation-4/the-great-ace-attorney-chronicles"
+   ]
+  },
+  {
+   "census_id": 3206,
+   "title": "The Great Ace Attorney 2: Resolve",
+   "package": "The Great Ace Attorney Chronicles",
+   "region": "Japan",
+   "disposition": "ADDED",
+   "identifiers": {
+    "serial": "PLJM-16855",
+    "cusa": "CUSA-17886",
+    "jan": "4976219118460"
+   },
+   "releaseDate": "2021-07-29",
+   "releaseDateEvidence": "CDJapan PLJM-16855 and PriceCharting",
+   "eligibility": "Second of two full games on one disc.",
+   "evidence_urls": [
+    "https://redump.info/disc/128675",
+    "https://www.cdjapan.co.jp/product/PLJM-16855",
+    "https://www.pricecharting.com/game/jp-playstation-4/the-great-ace-attorney-chronicles"
+   ]
+  },
+  {
+   "census_id": 3207,
+   "title": "ZOMBI",
+   "package": "Zombi",
+   "region": "Europe",
+   "disposition": "ADDED",
+   "identifiers": {
+    "cusa": "CUSA-03535",
+    "ean": "3307215937303"
+   },
+   "releaseDate": "2016-01-21",
+   "releaseDateEvidence": "Boxed EU release reported by Push Square and PlayStation LifeStyle; PriceCharting's August 18, 2015 is the digital launch",
+   "eligibility": "Redump 112127 verified dump with English; DoesItPlay CUSA-03535 test: online prompt can be dismissed.",
+   "evidence_urls": [
+    "https://redump.info/disc/112127",
+    "https://www.doesitplay.org/game/Zombi/ps4/PS5%20BC?region=PEGI&version=Standard",
+    "https://pushsquare.com/news/2015/11/weirdness_zombi_rises_again_for_retail_on_ps4",
+    "https://www.pricecharting.com/game/pal-playstation-4/zombi"
+   ]
+  }
+ ],
+ "packages": [
+  {
+   "title": "The Great Ace Attorney Chronicles",
+   "ids": [
+    3205,
+    3206
+   ],
+   "countsAs": 2
+  },
+  {
+   "title": "Super Stardust Ultra VR",
+   "ids": [
+    3204
+   ],
+   "countsAs": 1
+  }
+ ],
+ "pricing": {
+  "direct": [
+   {
+    "id": 3203,
+    "cib": 52.8,
+    "source": "PriceCharting JP"
+   },
+   {
+    "id": 3204,
+    "cib": 10.31,
+    "source": "PriceCharting PAL (Super Stardust Ultra VR)"
+   },
+   {
+    "id": 3207,
+    "cib": 12.9,
+    "source": "PriceCharting PAL"
+   }
+  ],
+  "productLevel": [
+   {
+    "product": "The Great Ace Attorney Chronicles",
+    "cib": 40.73,
+    "source": "PriceCharting JP",
+    "note": "Model A product price; not copied per game"
+   }
+  ],
+  "retrieved": "2026-12-11"
+ },
+ "covers": {
+  "accepted": [
+   {
+    "id": 3207,
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "region": "Europe",
+    "url": "https://images.launchbox-app.com/r2_34accf0b-3f38-4366-b7c9-c8f31f9541f4.jpg",
+    "review": "flat PS4 retail front"
+   }
+  ],
+  "coverNeeded": [
+   {
+    "id": 3203,
+    "reason": "photo_of_case",
+    "note": "PriceCharting image passed the automated gate; rejected on manual review (shrink-wrapped case photographed on fabric). No LaunchBox match."
+   },
+   {
+    "id": 3204,
+    "reason": "mockup_or_promo",
+    "note": "PriceCharting Super Stardust Ultra VR image passed the gate but carries a PEGI PROVISIONAL badge (pre-release packshot). LaunchBox has the game but no PS4 box front."
+   },
+   {
+    "id": 3205,
+    "reason": "blurry_or_low_res",
+    "note": "Only PriceCharting Chronicles image is 284x360 with case edges visible; passed the gate, rejected on review. No LaunchBox match."
+   },
+   {
+    "id": 3206,
+    "reason": "blurry_or_low_res",
+    "note": "Same package image as 3205."
+   }
+  ],
+  "method": "tools/launchbox-cover-recovery.py and tools/pricecharting-cover-recovery.py run on a 5-identity scratch target list (no output regeneration); package images for 3204/3205/3206 checked with the PriceCharting engine's validate_image gate; manual visual review against docs/COVER_ART_STANDARD.md. No IGDB."
+ },
+ "hltb": {
+  "added": [
+   {
+    "id": 3203,
+    "main": 1.27,
+    "gameyeIds": [
+     129562,
+     142696
+    ]
+   },
+   {
+    "id": 3204,
+    "main": 1.79,
+    "extras": 3.54,
+    "completionist": 9.06,
+    "gameyeId": 53758
+   }
+  ],
+  "noVerifiedMatch": [
+   3205,
+   3206,
+   3207
+  ],
+  "method": "tools/gameye-hltb-title-fetch.mjs on a scratch 5-identity input; decisions appended in tools/hltb-research-build.mjs format without rebuilding (the committed hltb-runtime-qa.json predates Batch 001 IDs, so a full rebuild would drop their timings)."
+ },
+ "dossiers": {
+  "file": "dossier-overrides-91.js",
+  "count": 5,
+  "validation": "tools/dossier-generate.mjs validate() PASS; exact census titles"
+ }
+}
