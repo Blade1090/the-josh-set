@@ -16,10 +16,11 @@
    "packages": 75
   },
   "added": {
-   "identities": 81,
-   "packages": 63,
+   "identities": 90,
+   "packages": 72,
    "batchA": 36,
-   "batchB": 45
+   "batchB": 45,
+   "batchC": 9
   },
   "alreadyPresent": {
    "identities": 0,
@@ -30,8 +31,14 @@
    "packages": 0
   },
   "held": {
-   "identities": 12,
-   "packages": 12
+   "identities": 3,
+   "packages": 3
+  },
+  "reReview": {
+   "date": "2026-12-11",
+   "reviewed": 12,
+   "approved": 9,
+   "stillHeld": 3
   }
  },
  "decisions": [
@@ -201,8 +208,37 @@
    "package_id": "sc-ps4-case-asia-en-fatal-frame-maiden-of-black-water",
    "package": "FATAL FRAME: Maiden of Black Water",
    "handoff_status": "CORROBORATED_DISC_AND_ENGLISH",
-   "disposition": "HELD",
-   "reason": "Asian-English disc exists (PriceCharting; PLAS-11044 per handoff), but whether English requires a day-one patch is unresolved under the current language-accessibility rule. Curator decision."
+   "disposition": "ADDED",
+   "first_pass_reason": "Asian-English disc exists (PriceCharting; PLAS-11044 per handoff), but whether English requires a day-one patch is unresolved under the current language-accessibility rule. Curator decision.",
+   "batch": "C",
+   "census_id": 3194,
+   "aliases": [
+    "Project Zero: Maiden of Black Water",
+    "Fatal Frame Maiden of Black Water"
+   ],
+   "evidence_url": "https://redump.info/disc/97290",
+   "supporting_urls": [
+    "https://redump.info/disc/97290",
+    "https://www.pricecharting.com/game/playstation-4/fatal-frame-maiden-of-black-water"
+   ],
+   "pricecharting": {
+    "title": "Fatal Frame: Maiden Of Black Water",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "November 30, 2021",
+    "publisher": "Koei Tecmo",
+    "pcid": "2909850",
+    "cib": 49.99,
+    "loose": 42.38
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/playstation-4/fatal-frame-maiden-of-black-water",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 97290 (Verified dump): Asian PS4 BD-25, PLAS-11044 / CUSA-28987, barcodes 4710782158481 and 4710782158504, dump languages En,Zh, voices English/Japanese; full 12.2 GB game image on disc. English text is on the disc itself, so no download-code dependency. PriceCharting playstation-4/fatal-frame-maiden-of-black-water: 1 game disc, released November 30, 2021, Koei Tecmo, \"Unrated, multi-region game\"."
+   }
   },
   {
    "handoff_id": "sc-ps4-game-five-nights-at-freddys",
@@ -1349,8 +1385,35 @@
    "package_id": "sc-ps4-case-na-felix-the-cat",
    "package": "Felix the Cat",
    "handoff_status": "PARTIAL_EVIDENCE",
-   "disposition": "HELD",
-   "reason": "No PS4 physical product found (PriceCharting lists Switch and PS5 only); LRG PS4 disc not shown shipped. Also needs curator confirmation of the one-identity port rule."
+   "disposition": "ADDED",
+   "first_pass_reason": "No PS4 physical product found (PriceCharting lists Switch and PS5 only); LRG PS4 disc not shown shipped. Also needs curator confirmation of the one-identity port rule.",
+   "batch": "C",
+   "census_id": 3195,
+   "aliases": [],
+   "evidence_url": "https://www.doesitplay.org/game/Felix%20The%20Cat/ps4/PS4%20Pro?region=ESRB&version=Limited+Run+Games",
+   "supporting_urls": [
+    "https://www.doesitplay.org/game/Felix%20The%20Cat/ps4/PS4%20Pro?region=ESRB&version=Limited+Run+Games",
+    "https://limitedrungames.com/products/limited-run-526-felix-the-cat-ps4",
+    "https://www.pricecharting.com/game/playstation-4/felix-the-cat"
+   ],
+   "pricecharting": {
+    "title": "Felix the Cat",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "October 1, 2024",
+    "publisher": "Limited Run Games",
+    "pcid": "7747442",
+    "cib": 34.52,
+    "loose": 34.52
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/playstation-4/felix-the-cat",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Limited Run Games #526 PS4 disc. DoesItPlay PS4 Pro test of the ESRB Limited Run Games disc: offline play yes, download required no, v1.01 on disc, disc includes NA NES, Japanese Famicom and Game Boy versions (counted as one identity under the port rule; no wrapper identity). PriceCharting playstation-4/felix-the-cat: 1 game disc, Limited Run Games, released October 1, 2024."
+   }
   },
   {
    "handoff_id": "sc-ps4-game-fuga-melodies-of-steel",
@@ -1359,7 +1422,16 @@
    "package": "Fuga: Melodies of Steel",
    "handoff_status": "SHIPPING_CONFIRMED_RECEIPT_PENDING",
    "disposition": "HELD",
-   "reason": "No PS4 physical product found (PriceCharting lists PS5/Switch only). Publisher \"now shipping\" status alone is not receipt evidence."
+   "reason": "Re-reviewed 2026-12-11: Limited Run's standard-edition page shows a page-level \"Now Shipping\" banner with PS4 sold out, but no independent fulfillment record (Redump dump, DoesItPlay test, PriceCharting PS4 listing, retailer stock or owner photo) was found. Held until independent receipt evidence exists.",
+   "first_pass_reason": "No PS4 physical product found (PriceCharting lists PS5/Switch only). Publisher \"now shipping\" status alone is not receipt evidence.",
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "STILL_HELD",
+    "checked": [
+     "https://limitedrungames.com/products/fuga-melodies-of-steel-standard-edition-switch-ps5-ps4-xbox",
+     "web search: PS4 unboxing / Redump / PriceCharting"
+    ]
+   }
   },
   {
    "handoff_id": "sc-ps4-game-fuga-melodies-of-steel-2",
@@ -1368,7 +1440,16 @@
    "package": "Fuga: Melodies of Steel 2",
    "handoff_status": "SHIPPING_CONFIRMED_RECEIPT_PENDING",
    "disposition": "HELD",
-   "reason": "No PS4 physical product found (PriceCharting lists PS5/Switch only). Publisher \"now shipping\" status alone is not receipt evidence."
+   "reason": "Re-reviewed 2026-12-11: Limited Run's standard-edition page shows a page-level \"Now Shipping\" banner with PS4 sold out, but no independent fulfillment record (Redump dump, DoesItPlay test, PriceCharting PS4 listing, retailer stock or owner photo) was found. Held until independent receipt evidence exists.",
+   "first_pass_reason": "No PS4 physical product found (PriceCharting lists PS5/Switch only). Publisher \"now shipping\" status alone is not receipt evidence.",
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "STILL_HELD",
+    "checked": [
+     "https://limitedrungames.com/products/fuga-melodies-of-steel-standard-edition-switch-ps5-ps4-xbox",
+     "web search: PS4 unboxing / Redump / PriceCharting"
+    ]
+   }
   },
   {
    "handoff_id": "sc-ps4-game-fuga-melodies-of-steel-3",
@@ -1377,7 +1458,16 @@
    "package": "Fuga: Melodies of Steel 3",
    "handoff_status": "SHIPPING_CONFIRMED_RECEIPT_PENDING",
    "disposition": "HELD",
-   "reason": "No PS4 physical product found (PriceCharting lists PS5/Switch only). Publisher \"now shipping\" status alone is not receipt evidence."
+   "reason": "Re-reviewed 2026-12-11: Limited Run's standard-edition page shows a page-level \"Now Shipping\" banner with PS4 sold out, but no independent fulfillment record (Redump dump, DoesItPlay test, PriceCharting PS4 listing, retailer stock or owner photo) was found. Held until independent receipt evidence exists.",
+   "first_pass_reason": "No PS4 physical product found (PriceCharting lists PS5/Switch only). Publisher \"now shipping\" status alone is not receipt evidence.",
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "STILL_HELD",
+    "checked": [
+     "https://limitedrungames.com/products/fuga-melodies-of-steel-standard-edition-switch-ps5-ps4-xbox",
+     "web search: PS4 unboxing / Redump / PriceCharting"
+    ]
+   }
   },
   {
    "handoff_id": "sc-ps4-game-get-even",
@@ -1510,8 +1600,35 @@
    "package_id": "sc-ps4-case-jp-manifold-garden",
    "package": "Manifold Garden",
    "handoff_status": "PARTIAL_EVIDENCE",
-   "disposition": "HELD",
-   "reason": "Japanese PLAYISM disc exists (PLJM-16835); English on that disc not independently confirmed (the Asian store build lists English)."
+   "disposition": "ADDED",
+   "first_pass_reason": "Japanese PLAYISM disc exists (PLJM-16835); English on that disc not independently confirmed (the Asian store build lists English).",
+   "batch": "C",
+   "census_id": 3196,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/123944",
+   "supporting_urls": [
+    "https://redump.info/disc/123944",
+    "https://www.play-asia.com/en/manifold-garden-english/13/70e7j5",
+    "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden"
+   ],
+   "pricecharting": {
+    "title": "Manifold Garden",
+    "discs": "1 game disc",
+    "model": "PLJM-16835",
+    "upc": null,
+    "release": null,
+    "publisher": "Playism",
+    "pcid": "3964427",
+    "cib": 38.58,
+    "loose": 37.99
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 123944 (Verified dump): Japanese PS4 BD-25, PLJM-16835 / CUSA-27129, barcode 4589794580166. Play-Asia product \"Manifold Garden (English)\" for this Japanese PS4 SKU lists languages including English; official release 20 May 2021. PriceCharting jp-playstation-4/manifold-garden: 1 game disc, Playism, #PLJM-16835."
+   }
   },
   {
    "handoff_id": "sc-ps4-game-mantis-burn-racing",
@@ -1519,8 +1636,34 @@
    "package_id": "sc-ps4-case-jp-mantis-burn-racing",
    "package": "Mantis Burn Racing",
    "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
-   "disposition": "HELD",
-   "reason": "Japanese Flyhigh Works disc exists (PLJM-16321, JAN 4589886950075); English on that disc is supported only by one retailer label. Confirm from case back or in-game options."
+   "disposition": "ADDED",
+   "first_pass_reason": "Japanese Flyhigh Works disc exists (PLJM-16321, JAN 4589886950075); English on that disc is supported only by one retailer label. Confirm from case back or in-game options.",
+   "batch": "C",
+   "census_id": 3197,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/112672",
+   "supporting_urls": [
+    "https://redump.info/disc/112672",
+    "https://www.pricecharting.com/game/jp-playstation-4/mantis-burn-racing"
+   ],
+   "pricecharting": {
+    "title": "Mantis Burn Racing",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4589886950075",
+    "release": "December 6, 2018",
+    "publisher": "Flyhigh Works",
+    "pcid": "4046763",
+    "cib": 60.97,
+    "loose": 60.97
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/jp-playstation-4/mantis-burn-racing",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 112672: Japanese PS4 BD-25, PLJM-16321 / CUSA-12166, barcode 4589886950075, dump title \"Mantis Burn Racing (Japan) (En,Ja,Fr,De,Es,It,Nl,Pt,Ru)\" (English listed as a disc language); full 25 GB image. Non-annual racer. Battle Cars DLC not counted; cancelled NA physical run not used. PriceCharting jp-playstation-4/mantis-burn-racing: 1 game disc, Flyhigh Works, released December 6, 2018."
+   }
   },
   {
    "handoff_id": "sc-ps4-game-might-and-magic-clash-of-heroes-definitive-edition",
@@ -1605,8 +1748,38 @@
    "package_id": "sc-ps4-case-jp-my-girlfriend-is-a-mermaid-refine",
    "package": "My Girlfriend is a Mermaid!? Refine",
    "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
-   "disposition": "HELD",
-   "reason": "Japanese PS4 disc exists (PriceCharting, JAN 4580567440403) and the PS4 game supports English text, but English on the Japanese disc build is not independently confirmed; the English release was otherwise digital-only."
+   "disposition": "ADDED",
+   "first_pass_reason": "Japanese PS4 disc exists (PriceCharting, JAN 4580567440403) and the PS4 game supports English text, but English on the Japanese disc build is not independently confirmed; the English release was otherwise digital-only.",
+   "batch": "C",
+   "census_id": 3198,
+   "aliases": [
+    "Boku no Kanojo wa Ningyohime!? Refine",
+    "My Girlfriend is a Mermaid Refine"
+   ],
+   "evidence_url": "https://redump.info/disc/131103",
+   "supporting_urls": [
+    "https://redump.info/disc/131103",
+    "https://play.asia/blog/2022/06/01/my-girlfriend-is-a-mermaid-refine-for-ps4-with-english-support-launches-on-july-7-pre-order-now/",
+    "https://www.pricecharting.com/game/jp-playstation-4/my-girlfriend-is-a-mermaid-refine"
+   ],
+   "pricecharting": {
+    "title": "My Girlfriend is a Mermaid!? Refine",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4580567440403",
+    "release": "July 7, 2022",
+    "publisher": null,
+    "pcid": "5954491",
+    "cib": 32.31,
+    "loose": 32.31
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/jp-playstation-4/my-girlfriend-is-a-mermaid-refine",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 131103: Japanese PS4 BD-25, PLJM-16915 / CUSA-28944, barcode 4580567440403, 8.0 GB game image. Play-Asia (1 June 2022): the Japanese PS4 physical release has English, Japanese, Korean and Traditional Chinese language options, released July 7 2022. Full visual novel, not DLC. PriceCharting jp-playstation-4/my-girlfriend-is-a-mermaid-refine: 1 game disc."
+   }
   },
   {
    "handoff_id": "sc-ps4-game-nickelodeon-kart-racers-3-slime-speedway",
@@ -1739,8 +1912,35 @@
    "package_id": "sc-ps4-case-eu-powerwash-simulator",
    "package": "PowerWash Simulator",
    "handoff_status": "HOLD",
-   "disposition": "HELD",
-   "reason": "Kept on HOLD as handed off: PriceCharting lists NA and PAL PS4 boxes, but code-in-box versus disc is not resolved for every SKU. Needs disc photo or offline play test."
+   "disposition": "ADDED",
+   "first_pass_reason": "Kept on HOLD as handed off: PriceCharting lists NA and PAL PS4 boxes, but code-in-box versus disc is not resolved for every SKU. Needs disc photo or offline play test.",
+   "batch": "C",
+   "census_id": 3199,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/135072",
+   "supporting_urls": [
+    "https://redump.info/disc/135072",
+    "https://www.consollection.com/comparateur-jeu-video/5021290096370.php",
+    "https://www.pricecharting.com/game/pal-playstation-4/powerwash-simulator"
+   ],
+   "pricecharting": {
+    "title": "Powerwash Simulator",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": null,
+    "release": "June 13, 2023",
+    "publisher": null,
+    "pcid": "5977622",
+    "cib": 14.88,
+    "loose": 11.43
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/pal-playstation-4/powerwash-simulator",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 135072: European PS4 BD-25, CUSA-29984, barcode 5021290096370 (Square Enix cover PPOWS4FE01, disc MPOWS4MB01), 4.1 GB game image on the disc. The boxed-release download-code wording applies to Switch per curator note (Square Enix German announcement); this EU PS4 SKU carries the game on disc. Only this disc SKU is relied on. PriceCharting pal-playstation-4/powerwash-simulator: 1 game disc, released June 13, 2023."
+   }
   },
   {
    "handoff_id": "sc-ps4-game-quake",
@@ -1748,8 +1948,35 @@
    "package_id": "sc-ps4-case-na-quake",
    "package": "Quake",
    "handoff_status": "PARTIAL_EVIDENCE",
-   "disposition": "HELD",
-   "reason": "Standalone LRG PS4 disc not shown shipped (PriceCharting lists PS5/Switch standalone only). A PAL PS4 \"Action Pack: Quake + DOOM Slayers Collection\" exists (EAN 5055856429425) but that is a different package and needs a curator decision on its contents."
+   "disposition": "ADDED",
+   "first_pass_reason": "Standalone LRG PS4 disc not shown shipped (PriceCharting lists PS5/Switch standalone only). A PAL PS4 \"Action Pack: Quake + DOOM Slayers Collection\" exists (EAN 5055856429425) but that is a different package and needs a curator decision on its contents.",
+   "batch": "C",
+   "census_id": 3200,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/106550",
+   "supporting_urls": [
+    "https://redump.info/disc/106550",
+    "https://limitedrungames.com/products/limited-run-419-quake-ps4",
+    "https://www.pricecharting.com/game/playstation-4/quake"
+   ],
+   "pricecharting": {
+    "title": "Quake",
+    "discs": "1 game disc",
+    "model": "LR-P299",
+    "upc": "819976027160",
+    "release": "August 19, 2021",
+    "publisher": "Limited Run Games",
+    "pcid": "3105054",
+    "cib": 29.99,
+    "loose": 24.99
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/playstation-4/quake",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Limited Run Games #419. Redump 106550 (Verified dump): USA PS4 BD-25, CUSA-24593, barcode 819976027160, additional serials MRLR-0419-DSC / MRLR-0419-CVR, languages En,Fr,De,Es,It,Ru; full 25 GB image. Original enhanced Quake, not Quake II; expansions not counted. PriceCharting playstation-4/quake: 1 game disc, Limited Run Games, UPC 819976027160, released August 19, 2021."
+   }
   },
   {
    "handoff_id": "sc-ps4-game-road-to-guangdong",
@@ -1832,8 +2059,35 @@
    "package_id": "sc-ps4-case-eu-silence",
    "package": "Silence",
    "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
-   "disposition": "HELD",
-   "reason": "Only marketplace evidence (eBay EAN 4250181201918, spong Blu-ray listing); no collector-database product found. Likely a real Daedalic boxed release; confirm the EAN before adding."
+   "disposition": "ADDED",
+   "first_pass_reason": "Only marketplace evidence (eBay EAN 4250181201918, spong Blu-ray listing); no collector-database product found. Likely a real Daedalic boxed release; confirm the EAN before adding.",
+   "batch": "C",
+   "census_id": 3201,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/132120",
+   "supporting_urls": [
+    "https://redump.info/disc/132120",
+    "https://www.pricecharting.com/game/pal-playstation-4/silence",
+    "https://store.playstation.com/en-gb/product/EP8923-CUSA03174_00-DAEDASILENCE0001"
+   ],
+   "pricecharting": {
+    "title": "Silence",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "4260252080519",
+    "release": "May 12, 2017",
+    "publisher": "Daedalic Entertainment",
+    "pcid": "63628",
+    "cib": 13.19,
+    "loose": 11.52
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/pal-playstation-4/silence",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 132120: European PS4 BD-25, CUSA-03174, barcode 4260252080519, 5.6 GB game image (Daedalic Entertainment). English: same EU CUSA on PS Store lists English. Not Fade to Silence. PriceCharting pal-playstation-4/silence: 1 game disc, Daedalic Entertainment, EAN 4260252080519, released May 12, 2017."
+   }
   },
   {
    "handoff_id": "sc-ps4-game-sonic-racing-crossworlds",
@@ -2232,8 +2486,35 @@
    "package_id": "sc-ps4-case-eu-world-of-warriors",
    "package": "World of Warriors",
    "handoff_status": "PENDING_INDEPENDENT_SOURCE_REVIEW",
-   "disposition": "HELD",
-   "reason": "PAL disc exists (Sony, 2018) but the game launched as free-to-play online; whether the disc is playable offline today is unverified. Needs live-service/dead-disc review."
+   "disposition": "ADDED",
+   "first_pass_reason": "PAL disc exists (Sony, 2018) but the game launched as free-to-play online; whether the disc is playable offline today is unverified. Needs live-service/dead-disc review.",
+   "batch": "C",
+   "census_id": 3202,
+   "aliases": [],
+   "evidence_url": "https://redump.info/disc/76149",
+   "supporting_urls": [
+    "https://redump.info/disc/76149",
+    "https://store.playstation.com/en-gb/concept/220257",
+    "https://www.pricecharting.com/game/pal-playstation-4/world-of-warriors"
+   ],
+   "pricecharting": {
+    "title": "World of Warriors",
+    "discs": "1 game disc",
+    "model": null,
+    "upc": "711719864950",
+    "release": "March 21, 2018",
+    "publisher": "Sony Interactive Entertainment",
+    "pcid": "70352",
+    "cib": 4.76,
+    "loose": 4.76
+   },
+   "pricecharting_url": "https://www.pricecharting.com/game/pal-playstation-4/world-of-warriors",
+   "linked_existing": [],
+   "re_review": {
+    "date": "2026-12-11",
+    "outcome": "APPROVED",
+    "basis": "Redump 76149: European PS4 BD-25, CUSA-04098, 3.7 GB game image (Redump barcode 711719863854; Data cited 711719864059 and PriceCharting 711719864950 — barcode varies by pressing). PS Store: 1-4 players, local co-op and 2v2 local versus; online play optional, so the disc is playable offline. PriceCharting pal-playstation-4/world-of-warriors: 1 game disc, Sony Interactive Entertainment, released March 21, 2018."
+   }
   }
  ],
  "pricing": {
@@ -2246,12 +2527,13 @@
     "package": "We Love Katamari REROLL+ Royal Reverie",
     "reason": "No CIB price on the evidence product page; loose is never used as CIB"
    }
-  ]
+  ],
+  "directC": 9
  },
  "covers": {
   "method": "Evidence product page image via tools/pricecharting-cover-recovery.py image_from_product + validate_image (PS4 header gate), then manual visual review of every passing image against docs/COVER_ART_STANDARD.md",
-  "acceptedIdentities": 45,
-  "addedToPricechartingRetail": 23,
+  "acceptedIdentities": 49,
+  "addedToPricechartingRetail": 27,
   "addedToProductInherit": 22,
   "coverNeeded": [
    {
@@ -2865,8 +3147,94 @@
      "bannerPixelRatio": 0.2043
     },
     "note": "failed tools/pricecharting-cover-recovery.py retail-front gate (non-portrait product image, aspect 1)"
+   },
+   {
+    "id": 3195,
+    "title": "Felix the Cat",
+    "package": "Felix the Cat",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/felix-the-cat",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/4ocxgcwhbipmsivl/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 650,
+     "height": 722,
+     "aspect": 0.9003,
+     "bannerColumnSpan": 0.6083,
+     "bannerPixelRatio": 0.2992
+    },
+    "note": "failed automated PS4 retail-front gate (non-standard aspect or banner metrics); left COVER NEEDED rather than forced"
+   },
+   {
+    "id": 3196,
+    "title": "Manifold Garden",
+    "package": "Manifold Garden",
+    "productUrl": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/ef81d657eaf60a7c64d97cf0150d1dc1bb1026e9eab2879dbf3aec927532ced2/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 1500,
+     "height": 1500,
+     "aspect": 1,
+     "bannerColumnSpan": 0.7944,
+     "bannerPixelRatio": 0.4148
+    },
+    "note": "failed automated PS4 retail-front gate (non-standard aspect or banner metrics); left COVER NEEDED rather than forced"
+   },
+   {
+    "id": 3197,
+    "title": "Mantis Burn Racing",
+    "package": "Mantis Burn Racing",
+    "productUrl": "https://www.pricecharting.com/game/jp-playstation-4/mantis-burn-racing",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/5b10c8d057356e5d259d4553130501175980b15761ccd31acaeccaa3d70d76e9/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 466,
+     "height": 466,
+     "aspect": 1,
+     "bannerColumnSpan": 0.7889,
+     "bannerPixelRatio": 0.4004
+    },
+    "note": "failed automated PS4 retail-front gate (non-standard aspect or banner metrics); left COVER NEEDED rather than forced"
+   },
+   {
+    "id": 3200,
+    "title": "Quake",
+    "package": "Quake",
+    "productUrl": "https://www.pricecharting.com/game/playstation-4/quake",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/e075e47f963a9fb1fd661c81ec0fc5a2a77dcd769dcd93e14ba0f5be071bc7bb/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 720,
+     "height": 800,
+     "aspect": 0.9,
+     "bannerColumnSpan": 0.575,
+     "bannerPixelRatio": 0.2554
+    },
+    "note": "failed automated PS4 retail-front gate (non-standard aspect or banner metrics); left COVER NEEDED rather than forced"
+   },
+   {
+    "id": 3202,
+    "title": "World of Warriors",
+    "package": "World of Warriors",
+    "productUrl": "https://www.pricecharting.com/game/pal-playstation-4/world-of-warriors",
+    "image": "https://storage.googleapis.com/images.pricecharting.com/1669fe36f94da99f33c5b61281e96b9d1cf44e2d592c6a87aa94681eb77e17f8/1600.jpg",
+    "reason": "manual_review",
+    "gate": "FAIL",
+    "metrics": {
+     "width": 300,
+     "height": 300,
+     "aspect": 1,
+     "bannerColumnSpan": 0.81,
+     "bannerPixelRatio": 0.4109
+    },
+    "note": "failed automated PS4 retail-front gate (non-standard aspect or banner metrics); left COVER NEEDED rather than forced"
    }
   ],
   "reasonCodes": "docs/COVER_ART_STANDARD.md"
- }
+ },
+ "reReviewMethod": "Batch C (2026-12-11): the 12 first-pass holds were re-checked against Data's original evidence URLs rather than PriceCharting alone. Accepted evidence: Redump disc records (serial, barcode, game image size, dump languages), DoesItPlay offline disc tests, Play-Asia language listings for the exact Japanese SKU, plus PriceCharting for disc count and price. An English patch requirement is not treated as download-code-only when the disc carries the full game. Fuga 1-3 stay held without independent fulfillment evidence."
 }
