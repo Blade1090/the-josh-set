@@ -1,130 +1,181 @@
-// Operation Perfect Shelf (#147): promote owner-ACCEPTED recovery candidates into the app.
+// Operation Perfect Shelf (#147): promote owner-ACCEPTed recovery candidates into the app.
 //
-//   node tools/perfect-shelf-promote.mjs 001 [--dry-run]
+//   node tools/perfect-shelf-promote.mjs <batch number, e.g. 001> [--dry-run]
 //
-// Inputs (written by tools/perfect-shelf-recovery-accept.mjs from the owner's gallery exports):
-//   audit-out/perfect-shelf/recovery/tweak-<n>-owner-decisions.json    ACCEPTed crops of current art
-//   audit-out/perfect-shelf/recovery/replace-<n>-owner-decisions.json  ACCEPTed replacement sources
+// Inputs (written by tools/perfect-shelf-recovery-accept.mjs from the owner's gallery exports), for each
+// batch kind that has them: audit-out/perfect-shelf/recovery/{tweak,replace,rectify}-<n>-candidates.json
+// and ...-owner-decisions.json.
 // Outputs:
 //   cover-perfect-shelf.js   owner-approved runtime layer, loaded LAST by maint-menu-v001.js so it wins
-//                            over every other cover source (title-keyed, like the other recovery layers)
-//   covers/ps4/<id>.jpg      accepted tweak crops (the cropped file only; originals are never stored)
-//   covers/ps4/SOURCES.json  provenance for each stored crop (source URL, source sha256, crop box)
+//                            over every other cover source (title-keyed, like the other recovery layers).
+//                            CUMULATIVE: every approval already in the layer is carried forward; a new
+//                            ACCEPT for the same identity replaces only that identity's entry.
+//   covers/ps4/<id>.jpg      accepted crops / corrected versions (the derived file only; originals are
+//                            never stored), with provenance in covers/ps4/SOURCES.json
+//   audit-out/perfect-shelf/decisions/promote-<batches>-ledger-approvals.json   input for the approval ledger
 //
-// Every ACCEPT is re-verified before it is written: the identity is INCLUDED and its title is unique
-// among INCLUDED identities (the layer is title-keyed); the image is fetched (or read, for a crop) and
-// must have exactly the sha256 the owner reviewed; a crop's bytes must equal the reviewed preview; a
-// candidate matched through a physical package must still belong to that package in the runtime census.
-// DEFER and NONE_SUITABLE decisions are left where they are: the ledger keeps the original review.
-// Any failure aborts without writing anything.
+// Verification happens before anything is written; any problem aborts with nothing written:
+//   - baseline: every ACCEPT to promote was verified by tools/perfect-shelf-recovery-accept.mjs against the
+//     repository's live cover inputs (its recorded coverInputsHash equals the live hash); ACCEPTs already in
+//     the layer with the same sha256 are already promoted and are carried forward, not re-promoted;
+//   - each new ACCEPT: INCLUDED identity, title unique among INCLUDED identities (the layer is
+//     title-keyed), image re-fetched (or, for a derived file, read) with exactly the reviewed sha256,
+//     package matches still in that physical package in the runtime census;
+//   - each carried-forward approval: still an INCLUDED identity with a unique title; a stored file still
+//     has its approved bytes (remote images are re-checked by the visual audit, not here);
+//   - shared artwork only within one physical package; no unrelated covers/ps4 file is overwritten.
+// DEFER and NONE_SUITABLE decisions are never promoted; the ledger keeps the original reviews.
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 import { loadRuntimeCensus } from './lib/runtime-census.mjs';
-import { fetchFingerprint, sha256 } from './lib/perfect-shelf.mjs';
+import { coverInputsHash, fetchFingerprint, sha256 } from './lib/perfect-shelf.mjs';
 
-const BATCH = process.argv[2] || '001';
+const BATCH = process.argv[2];
 const DRY = process.argv.includes('--dry-run');
+if (!/^\d+$/.test(BATCH || '')) { console.error('usage: node tools/perfect-shelf-promote.mjs <batch number> [--dry-run]'); process.exit(2); }
 const REC = 'audit-out/perfect-shelf/recovery';
 const LAYER = 'cover-perfect-shelf.js';
 const SOURCES = 'covers/ps4/SOURCES.json';
+const KINDS = ['tweak', 'replace', 'rectify'];
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const list = (f) => { const e = read(f).entries; return Array.isArray(e) ? e : Object.values(e); };
+const isLocal = (u) => !/^https?:\/\//.test(u);
+
+const problems = [];
+const fail = (d, why) => problems.push({ id: d.id, title: d.title, why });
+
+// ---- baseline ---------------------------------------------------------------------------------------
+const liveHash = coverInputsHash();
+const batches = KINDS.map((k) => `${k}-${BATCH}`).filter((b) => fs.existsSync(`${REC}/${b}-owner-decisions.json`));
+if (!batches.length) { console.error(`no owner decisions for batch ${BATCH}`); process.exit(2); }
+const cands = new Map();
+for (const b of batches) cands.set(b, new Map(read(`${REC}/${b}-candidates.json`).units.map((u) => [u.id, u])));
 
 const census = await loadRuntimeCensus();
 const titleCount = new Map();
 for (const x of census.included) titleCount.set(census.norm(x.title), (titleCount.get(census.norm(x.title)) || 0) + 1);
 const packages = [...census.ctx.productMap.values()];
-
-const problems = [], promoted = [];
-const tweakCands = new Map(read(`${REC}/tweak-${BATCH}-candidates.json`).units.map((u) => [u.id, u]));
-const replCands = new Map(read(`${REC}/replace-${BATCH}-candidates.json`).units.map((u) => [u.id, u]));
-const accepted = [
-  ...list(`${REC}/tweak-${BATCH}-owner-decisions.json`).filter((d) => d.decision === 'ACCEPT').map((d) => ({ ...d, batch: `tweak-${BATCH}` })),
-  ...list(`${REC}/replace-${BATCH}-owner-decisions.json`).filter((d) => d.decision === 'ACCEPT').map((d) => ({ ...d, batch: `replace-${BATCH}` })),
-];
-const seen = new Set();
-for (const d of accepted) {
-  const fail = (why) => problems.push({ id: d.id, title: d.title, why });
-  if (seen.has(d.id)) { fail('accepted twice'); continue; }
-  seen.add(d.id);
+const identity = (d) => {
   const x = census.byId.get(d.id);
-  if (!x || x.set !== 'INCLUDED') { fail('not an INCLUDED census identity'); continue; }
+  if (!x || x.set !== 'INCLUDED') { fail(d, 'not an INCLUDED census identity'); return null; }
   const key = census.norm(x.title);
-  if (titleCount.get(key) !== 1) { fail(`title "${x.title}" is not unique among INCLUDED identities`); continue; }
-  const isTweak = d.batch.startsWith('tweak');
-  const unit = (isTweak ? tweakCands : replCands).get(d.id);
-  const cand = unit?.candidates.find((c) => c.sha256 === d.sha256);
-  if (!cand) { fail('accepted image is not a candidate in the batch file'); continue; }
-  let url, bytes = null;
-  if (isTweak) {
-    if (!fs.existsSync(d.imageUrl)) { fail(`crop preview ${d.imageUrl} missing: run python tools/perfect-shelf-tweak.py ${BATCH}`); continue; }
-    bytes = fs.readFileSync(d.imageUrl);
-    if (sha256(bytes) !== d.sha256) { fail('crop preview no longer matches the reviewed bytes'); continue; }
-    url = `covers/ps4/${d.id}.jpg`;
-  } else {
-    url = d.imageUrl;
-    const fp = await fetchFingerprint(url);
-    if (fp.error) { fail(`fetch failed: ${fp.error}`); continue; }
-    if (fp.sha256 !== d.sha256) { fail('image URL now serves different bytes than were reviewed'); continue; }
+  if (titleCount.get(key) !== 1) { fail(d, `title "${x.title}" is not unique among INCLUDED identities`); return null; }
+  return { title: x.title, key };
+};
+
+// ---- new ACCEPTs ------------------------------------------------------------------------------------
+let prior = {};
+if (fs.existsSync(LAYER)) {
+  const w = {}; vm.runInNewContext(fs.readFileSync(LAYER, 'utf8'), { window: w });
+  prior = JSON.parse(JSON.stringify(w.SHELFCHECK_PERFECT_SHELF_META || {}));
+}
+const fresh = [];
+const seen = new Set();
+for (const b of batches) {
+  for (const d of list(`${REC}/${b}-owner-decisions.json`).filter((x) => x.decision === 'ACCEPT')) {
+    if (prior[d.id]?.sha256 === d.sha256) continue;   // already promoted: carried forward below
+    if (seen.has(d.id)) { fail(d, 'accepted in two batches of this campaign'); continue; }
+    seen.add(d.id);
+    if (d.coverInputsHash !== liveHash) { fail(d, `ACCEPT was verified against cover inputs ${(d.coverInputsHash || 'none').slice(0, 12)}, repository is now ${liveHash.slice(0, 12)}: re-record it with tools/perfect-shelf-recovery-accept.mjs`); continue; }
+    const who = identity(d); if (!who) continue;
+    const cand = cands.get(b).get(d.id)?.candidates.find((c) => c.sha256 === d.sha256);
+    if (!cand) { fail(d, 'accepted image is not a candidate in the batch file'); continue; }
+    let url = d.imageUrl, bytes = null;
+    if (isLocal(d.imageUrl)) {
+      if (!fs.existsSync(d.imageUrl)) { fail(d, `derived preview ${d.imageUrl} missing: regenerate it with tools/perfect-shelf-tweak.py`); continue; }
+      bytes = fs.readFileSync(d.imageUrl);
+      if (sha256(bytes) !== d.sha256) { fail(d, 'derived preview no longer matches the reviewed bytes'); continue; }
+      if (!d.recipe) { fail(d, 'derived image has no recipe (source URL and sha256)'); continue; }
+      url = `covers/ps4/${d.id}.jpg`;
+    } else {
+      const fp = await fetchFingerprint(url);
+      if (fp.error) { fail(d, `fetch failed: ${fp.error}`); continue; }
+      if (fp.sha256 !== d.sha256) { fail(d, 'image URL now serves different bytes than were reviewed'); continue; }
+    }
+    if (cand.match === 'exact_via_package' && !packages.some((p) => p.title === cand.package && (p.ids || []).includes(d.id))) {
+      fail(d, `package "${cand.package}" no longer contains this identity in the runtime census`); continue;
+    }
+    fresh.push({ id: d.id, ...who, url, bytes, d, cand, batch: b });
   }
-  if (cand.match === 'exact_via_package') {
-    const pk = packages.find((p) => p.title === cand.package && (p.ids || []).includes(d.id));
-    if (!pk) { fail(`package "${cand.package}" no longer contains this identity in the runtime census`); continue; }
-  }
-  promoted.push({ id: d.id, title: x.title, key, url, bytes, d, cand, batch: d.batch });
 }
 
-// Same artwork for several identities is expected only for a shared physical package.
+// ---- carried-forward approvals ----------------------------------------------------------------------
+const freshIds = new Set(fresh.map((p) => p.id));
+const carried = [];
+for (const [id, m] of Object.entries(prior)) {
+  if (freshIds.has(Number(id))) continue;   // superseded by a new owner ACCEPT for the same identity
+  const d = { id: Number(id), title: m.title };
+  const who = identity(d); if (!who) continue;
+  if (isLocal(m.url) && (!fs.existsSync(m.url) || sha256(fs.readFileSync(m.url)) !== m.sha256)) { fail(d, `stored approved file ${m.url} is missing or changed`); continue; }
+  carried.push({ id: d.id, ...who, url: m.url, meta: m });
+}
+
+// ---- whole-layer checks -----------------------------------------------------------------------------
+const all = [...carried.map((c) => ({ id: c.id, title: c.title, sha: c.meta.sha256 })), ...fresh.map((p) => ({ id: p.id, title: p.title, sha: p.d.sha256 }))];
 const bySha = new Map();
-for (const p of promoted) { if (!bySha.has(p.d.sha256)) bySha.set(p.d.sha256, []); bySha.get(p.d.sha256).push(p); }
+for (const p of all) { if (!bySha.has(p.sha)) bySha.set(p.sha, []); bySha.get(p.sha).push(p); }
 const shared = [];
 for (const [sha, ps] of bySha) {
   if (ps.length < 2) continue;
   const pk = packages.find((k) => ps.every((p) => (k.ids || []).includes(p.id)));
   if (!pk) for (const p of ps) problems.push({ id: p.id, title: p.title, why: `shares image ${sha.slice(0, 12)} with ${ps.filter((q) => q !== p).map((q) => q.id).join(',')} but no physical package contains them all` });
-  else shared.push({ sha256: sha, package: pk.title, ids: ps.map((p) => p.id) });
+  else shared.push({ sha256: sha, package: pk.title, ids: ps.map((p) => p.id).sort((a, b) => a - b) });
+}
+const src = read(SOURCES);
+for (const p of fresh.filter((q) => q.bytes)) {
+  const dest = `covers/ps4/${p.id}.jpg`;
+  if (fs.existsSync(dest) && sha256(fs.readFileSync(dest)) !== p.d.sha256 && !src.covers[p.id]?.perfectShelf) fail(p.d, `refusing to overwrite unrelated ${dest}`);
 }
 
-const summary = { batch: BATCH, accepted: accepted.length, promoted: promoted.length, tweakCrops: promoted.filter((p) => p.bytes).length,
-  replacementSources: promoted.filter((p) => !p.bytes).length, sharedPackageArt: shared, problems, dryRun: DRY };
+if (!fresh.length && !problems.length) { console.log(JSON.stringify({ batch: BATCH, batches, newAccepts: 0, note: 'nothing new to promote; nothing written' }, null, 2)); process.exit(0); }
+const freshBatches = [...new Set(fresh.map((p) => p.batch))].sort();
+const LEDGER_INPUT = `audit-out/perfect-shelf/decisions/promote-${freshBatches.join('+')}-ledger-approvals.json`;
+const summary = { ledgerInput: LEDGER_INPUT, batch: BATCH, batches: freshBatches, coverInputsHash: liveHash, newAccepts: fresh.length, carriedForward: carried.length,
+  supersededPrior: fresh.filter((p) => prior[p.id]).map((p) => p.id), layerTotal: carried.length + fresh.length,
+  storedFiles: fresh.filter((p) => p.bytes).length, remoteSources: fresh.filter((p) => !p.bytes).length, sharedPackageArt: shared, problems, dryRun: DRY };
 if (problems.length) { console.log(JSON.stringify(summary, null, 2)); console.error('nothing written'); process.exit(1); }
 
-const covers = {}, meta = {};
-for (const p of promoted.sort((a, b) => a.id - b.id)) {
-  covers[p.key] = p.url;
+// ---- write (only after every check passed) ----------------------------------------------------------
+const meta = {};
+for (const c of carried) meta[c.id] = c.meta;
+for (const p of fresh) {
   meta[p.id] = { title: p.title, url: p.url, sha256: p.d.sha256, batch: p.batch, decidedAt: p.d.decidedAt, decidedBy: p.d.decidedBy || 'owner',
     export: p.d.export, source: p.d.source, sourcePage: p.d.sourcePage || null,
-    ...(p.bytes ? { derivedFrom: { url: p.d.recipe.sourceUrl, sha256: p.d.recipe.sourceSha256, box: p.d.recipe.box } } : {}) };
+    ...(p.bytes ? { derivedFrom: { url: p.d.recipe.sourceUrl, sha256: p.d.recipe.sourceSha256, ...(p.d.recipe.box ? { box: p.d.recipe.box } : { quad: p.d.recipe.quad }) } } : {}),
+    ...(prior[p.id] ? { supersedes: { sha256: prior[p.id].sha256, batch: prior[p.id].batch } } : {}) };
 }
+const ordered = Object.keys(meta).map(Number).sort((a, b) => a - b);
+const covers = {};
+for (const id of ordered) covers[census.norm(meta[id].title)] = meta[id].url;
+const metaOut = Object.fromEntries(ordered.map((id) => [id, meta[id]]));
 const layer = `// Generated by tools/perfect-shelf-promote.mjs. Operation Perfect Shelf (#147) owner-approved covers.
 // Every image here was ACCEPTed by the owner in tools/cover-candidate-gallery.html and re-verified by sha256.
-// Loaded last by maint-menu-v001.js, so it overrides every other cover source for these titles.
+// Cumulative across campaigns. Loaded last by maint-menu-v001.js, so it overrides every other cover source.
 window.SHELFCHECK_PERFECT_SHELF_COVERS=${JSON.stringify(covers)};
-window.SHELFCHECK_PERFECT_SHELF_META=${JSON.stringify(meta)};
+window.SHELFCHECK_PERFECT_SHELF_META=${JSON.stringify(metaOut)};
 if(typeof document!=='undefined'){(()=>{let n=0;const apply=()=>{n++;window.SHELFCHECK_TITLE_COVERS={...(window.SHELFCHECK_TITLE_COVERS||{}),...(window.SHELFCHECK_PERFECT_SHELF_COVERS||{})};if(window.SHELFCHECK_COVER_ART?.repaint)window.SHELFCHECK_COVER_ART.repaint();else if(n<80)setTimeout(apply,100)};if(document.readyState==='complete')apply();else window.addEventListener('load',apply,{once:true})})()}
 `;
 if (!DRY) {
-  const src = read(SOURCES);
-  for (const p of promoted.filter((q) => q.bytes)) {
-    const dest = path.join('covers/ps4', `${p.id}.jpg`);
-    if (fs.existsSync(dest) && sha256(fs.readFileSync(dest)) !== p.d.sha256 && !src.covers[p.id]?.perfectShelf) {
-      console.error(`refusing to overwrite unrelated ${dest}`); process.exit(1);
-    }
-    fs.writeFileSync(dest, p.bytes);
-    const a = p.cand.attribution || {};
-    src.covers[p.id] = { title: p.title, original: p.d.recipe.sourceUrl, originalSha256: p.d.recipe.sourceSha256, cropBox: p.d.recipe.box,
-      steps: p.d.recipe.steps, encode: p.d.recipe.encode, sha256: p.d.sha256, sourceHost: a.sourceHost || null, sourceLayer: a.sourceLayer || null,
+  for (const p of fresh.filter((q) => q.bytes)) {
+    fs.writeFileSync(path.join('covers/ps4', `${p.id}.jpg`), p.bytes);
+    const a = p.cand.attribution || {}, r = p.d.recipe;
+    src.covers[p.id] = { title: p.title, original: r.sourceUrl, originalSha256: r.sourceSha256,
+      ...(r.box ? { cropBox: r.box } : { quad: r.quad, transform: r.transform }), steps: r.steps || [r.method], encode: r.encode, sha256: p.d.sha256,
+      sourceHost: a.sourceHost || null, sourceLayer: a.sourceLayer || null,
       perfectShelf: `${p.batch} ACCEPT by owner ${p.d.decidedAt} (${p.d.export})`,
-      verified: 'crop of the identity\'s previous cover: pixels unchanged, not resized; whole PS4 banner kept; attribution embedded as JPEG comment' };
+      verified: r.quad ? 'perspective-corrected front face of the source image: real pixels resampled, nothing generated; attribution embedded as JPEG comment'
+        : 'crop of the identity\'s previous cover: pixels unchanged, not resized; whole PS4 banner kept; attribution embedded as JPEG comment' };
   }
   fs.writeFileSync(SOURCES, JSON.stringify(src, null, 1) + '\n');
   fs.writeFileSync(LAYER, layer);
   // Ledger input: once the baseline shows these images as displayed, tools/cover-approval-ledger.mjs apply
-  // records each ACCEPT as an APPROVE of the exact promoted bytes (the earlier REPLACE moves to history).
-  fs.writeFileSync(`audit-out/perfect-shelf/decisions/promote-${BATCH}-ledger-approvals.json`, JSON.stringify({
+  // records each ACCEPT as an APPROVE of the exact promoted bytes (the earlier decision moves to history).
+  fs.mkdirSync('audit-out/perfect-shelf/decisions', { recursive: true });
+  fs.writeFileSync(LEDGER_INPUT, JSON.stringify({
     about: `APPROVE entries derived from owner ACCEPTs in recovery batch ${BATCH}; apply after promotion and rebaseline.`,
-    decisions: promoted.map((p) => ({ decision: 'APPROVE', ids: [p.id], url: p.url, sha256: p.d.sha256, decidedBy: p.d.decidedBy || 'owner', decidedAt: p.d.decidedAt,
-      note: p.bytes ? 'Perfect Shelf tweak crop accepted' : 'Perfect Shelf replacement accepted',
+    decisions: fresh.map((p) => ({ decision: 'APPROVE', ids: [p.id], url: p.url, sha256: p.d.sha256, decidedBy: p.d.decidedBy || 'owner', decidedAt: p.d.decidedAt,
+      note: p.bytes ? 'Perfect Shelf derived image accepted' : 'Perfect Shelf replacement accepted',
       evidence: `${p.batch} owner ACCEPT (${p.d.export}); promoted by tools/perfect-shelf-promote.mjs` })),
   }, null, 1) + '\n');
 }
