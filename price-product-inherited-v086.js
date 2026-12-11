@@ -87,6 +87,18 @@
     // price). The other 2 are registered in DATA.p by curation pass #12 in the same commit.
     {productTitle:'Bayonetta & Vanquish',sourceTitle:'Bayonetta & Vanquish 10th Anniversary Bundle',m:28.81,c:'Playstation 4'}, // covers 149, 1779
     {productTitle:'Minecraft: Story Mode Complete Adventure',sourceTitle:'Minecraft: Story Mode Complete Adventure',m:79.99,c:'Playstation 4',verifiedSingleIdentityProduct:true}, // covers 783 only; Season Two is not a separate census identity
+{productTitle:"Ace Attorney Investigations Collection",sourceTitle:"Ace Attorney Investigations Collection",m:36.82,c:"JP Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Five Nights at Freddy's: Core Collection",sourceTitle:"Five Nights at Freddy's [Core Collection]",m:18.12,c:"Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Klonoa Phantasy Reverie Series",sourceTitle:"Klonoa Phantasy Reverie Series",m:23.6,c:"PAL Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Mass Effect Legendary Edition",sourceTitle:"Mass Effect [Legendary Edition]",m:68.07,c:"Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Mega Man Battle Network Legacy Collection",sourceTitle:"Mega Man Battle Network Legacy Collection",m:22.74,c:"Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Ray'z Arcade Chronology",sourceTitle:"Ray'z Arcade Chronology",m:54.95,c:"JP Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Rocket Knight Adventures: Re-Sparked",sourceTitle:"Rocket Knight Adventures: Re-Sparked",m:22,c:"Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Sonic X Shadow Generations",sourceTitle:"Sonic X Shadow Generations",m:25.47,c:"PAL Playstation 4"}, // Data handoff 2026-12-11 -- PAL standard retail; NA PriceCharting row ($130.65) tracks the Limited Run edition
+    {productTitle:"Space Elite Force 2 in 1",sourceTitle:"Space Elite Force 2 in 1",m:26.42,c:"PAL Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Commandos 2 & 3 HD Remaster Double Pack",sourceTitle:"Commandos 2 & 3 HD Remaster Double Pack",m:18.56,c:"PAL Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Star Hunter DX & Space Moth: Lunar Edition",sourceTitle:"Star Hunter DX & Space Moth: Lunar Edition",m:33.44,c:"PAL Playstation 4"}, // Data handoff 2026-12-11
+    {productTitle:"Unravel: Yarny Bundle",sourceTitle:"Unravel: Yarny Bundle",m:43.59,c:"PAL Playstation 4"}, // Data handoff 2026-12-11
   ];
 
   let tries=0;
