@@ -184,7 +184,8 @@ const LEDGER = JSON.parse(fs.readFileSync('audit-out/cover-approval-ledger.json'
 const PROMOTED_EVIDENCE = /owner ACCEPT .*promoted by tools\/perfect-shelf-promote\.mjs/;
 const ledger = new Map(LEDGER.entries.map((e) => {
   if (e.decision !== 'APPROVE' || !PROMOTED_EVIDENCE.test(e.evidence || '')) return [e.id, e];
-  const prior = (LEDGER.history || []).filter((h) => h.id === e.id).at(-1);
+  // skip earlier promoted APPROVEs (an approval later refined and superseded) back to the owner decision
+  const prior = (LEDGER.history || []).filter((h) => h.id === e.id && !(h.decision === 'APPROVE' && PROMOTED_EVIDENCE.test(h.evidence || ''))).at(-1);
   return [e.id, prior || e];
 }));
 const TW = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/tweak-001-candidates.json', 'utf8'));
@@ -265,7 +266,10 @@ const META = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_META)),
 const ownerList = (f) => { const e = JSON.parse(fs.readFileSync(f, 'utf8')).entries; return Array.isArray(e) ? e : Object.values(e); };
 const DECISION_BATCHES = fs.readdirSync('audit-out/perfect-shelf/recovery').filter((f) => /^(tweak|replace|rectify)-\d+-owner-decisions\.json$/.test(f))
   .map((f) => ({ batch: f.replace('-owner-decisions.json', ''), entries: ownerList(`audit-out/perfect-shelf/recovery/${f}`) }));
-const ACCEPTS = DECISION_BATCHES.flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT').map((d) => ({ ...d, batch: b.batch })));
+const batchOrder = (b) => { const [k, n] = b.split('-'); return Number(n) * 10 + (k === 'rectify' ? 1 : 0); };
+DECISION_BATCHES.sort((a, b) => batchOrder(a.batch) - batchOrder(b.batch));
+// The latest owner ACCEPT for an identity is the one in force (a later refinement supersedes an earlier approval).
+const ACCEPTS = [...new Map(DECISION_BATCHES.flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT').map((d) => [d.id, { ...d, batch: b.batch }]))).values()];
 await test('promotion: the layer holds exactly the owner ACCEPTs, each bound to the reviewed sha256', () => {
   assert.deepEqual(Object.keys(META).map(Number).sort((a, b) => a - b), ACCEPTS.map((d) => d.id).sort((a, b) => a - b));
   for (const d of ACCEPTS) assert.equal(META[d.id].sha256, d.sha256, `${d.id}`);
@@ -360,7 +364,8 @@ await test('pilot: perspective outputs are PS4-front shaped with the banner edge
   assert.equal(RACC.size, 7);
   for (const id of RX.summary.pilotIds) {
     const a = RACC.get(id);
-    if (!a) { assert.equal(META[id], undefined, `${id} was not accepted and must not be in the owner-approved layer`); continue; }
+    if (!a) { assert.ok(META[id] === undefined || META[id].batch !== 'rectify-001', `${id} was not accepted in the pilot`); continue; }
+    if (META[id].batch !== 'rectify-001') { assert.equal(META[id].supersedes.sha256, a.sha256, `${id} pilot approval superseded only by a later owner ACCEPT`); continue; }
     const c = RX.units.find((u) => u.id === id).candidates.find((x) => x.sha256 === a.sha256);
     assert.ok(c, `${id} accepted version was offered`); assert.equal(META[id].sha256, a.sha256); assert.equal(META[id].url, `covers/ps4/${id}.jpg`);
     assert.equal(sha256(fs.readFileSync(`covers/ps4/${id}.jpg`)), a.sha256, `${id} stored bytes are the reviewed preview`);
@@ -417,7 +422,7 @@ await test('pilot: gallery labels corrected versions and the accept tool takes r
   const exBlock = tweakSrc.slice(tweakSrc.indexOf('EXCLUDED_SOURCES = {'), tweakSrc.indexOf('\n}', tweakSrc.indexOf('EXCLUDED_SOURCES = {')));
   const excluded = [...exBlock.matchAll(/'([0-9a-f]{16})':/g)].map((m) => m[1]);
   await test('rectify-002: built on the live baseline, perspective corrections only, nothing excluded is offered', () => {
-    assert.equal(R2.coverInputsHash, JSON.parse(fs.readFileSync('audit-out/perfect-shelf/review-queue.json', 'utf8')).coverInputsHash);
+    assert.equal(R2.coverInputsHash, JSON.parse(fs.readFileSync('audit-out/perfect-shelf/decisions/2026-12-11-candidates-rectify-002.json', 'utf8')).coverInputsHash, 'owner reviewed exactly this batch state');
     assert.ok(excluded.length >= 6);
     for (const u of R2.units) {
       assert.ok(u.candidates.length, `${u.id} only units with a corrected candidate`);
@@ -433,9 +438,12 @@ await test('pilot: gallery labels corrected versions and the accept tool takes r
   });
   await test('rectify-002: approved covers are offered only as labelled refinements of the exact approved image', () => {
     for (const u of R2.units) {
-      if (!u.refinesApproved) { assert.equal(META[u.id], undefined, `${u.id} already has owner-approved art`); continue; }
-      assert.equal(u.refinesApproved.sha256, META[u.id].sha256);
-      for (const c of u.candidates) { assert.equal(c.derivedFrom.sha256, META[u.id].derivedFrom.sha256); assert.match(c.note, /^Refines the image you approved/); assert.notEqual(c.sha256, META[u.id].sha256); }
+      const m = META[u.id];   // promoted from this batch only by an owner ACCEPT of one of its candidates
+      if (m?.batch === 'rectify-002') assert.ok(u.candidates.some((c) => c.sha256 === m.sha256), `${u.id} promoted image was offered`);
+      if (!u.refinesApproved) { assert.ok(!m || m.batch === 'rectify-002', `${u.id} had no owner-approved art when offered`); continue; }
+      const was = m.batch === 'rectify-002' ? m.supersedes : m;
+      assert.equal(u.refinesApproved.sha256, was.sha256);
+      for (const c of u.candidates) { assert.equal(c.derivedFrom.sha256, m.derivedFrom.sha256); assert.match(c.note, /^Refines the image you approved/); assert.notEqual(c.sha256, was.sha256); }
     }
     assert.equal(R2.units.filter((u) => u.refinesApproved).length, R2.summary.refinementsOfApproved);
     assert.ok(R2.summary.refinementsOfApproved >= 6);
