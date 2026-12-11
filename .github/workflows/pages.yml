@@ -21,17 +21,17 @@ jobs:
     outputs:
       artifact_name: ${{ steps.artifact.outputs.name }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           # A manifest workflow can create a newer commit without triggering push workflows.
           ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
         with:
           enablement: true
       - name: Choose unique artifact name
         id: artifact
         run: echo "name=shelfcheck-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: .
           name: ${{ steps.artifact.outputs.name }}
@@ -49,7 +49,7 @@ jobs:
         run: sleep 15
       - name: Deploy
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
         continue-on-error: true
         with:
           artifact_name: ${{ needs.build.outputs.artifact_name }}
@@ -59,7 +59,7 @@ jobs:
       - name: Retry deployment
         id: retry1
         if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
         continue-on-error: true
         with:
           artifact_name: ${{ needs.build.outputs.artifact_name }}
@@ -69,6 +69,6 @@ jobs:
       - name: Final deployment attempt
         id: retry2
         if: steps.retry1.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
         with:
           artifact_name: ${{ needs.build.outputs.artifact_name }}
