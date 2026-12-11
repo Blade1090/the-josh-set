@@ -323,6 +323,8 @@ Tests: `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shel
 #### Outstanding cover queue
 As of Data batch 001 (PR #142, 2026-12-11), 27 covers are queued for future recovery: 24 new identities and 3 existing identities whose GameEye or Gamereactor images now return HTTP 403 (DioField Chronicle, Fatal Fury: Battle Archives Volume 2, Black Desert). These sources were already tried and are exhausted or unsuitable: LaunchBox, PriceCharting, Wikipedia (original-platform key art) and GameFAQs (blocks automated requests). See `docs/maintenance/2026-12-11-data-omissions-handoff.md` and `covers.coverNeeded` in `audit-out/data-handoff-2026-12-11-ledger.json` on that branch.
 
+   **Expanded run:** `python tools/perfect-shelf-tweak.py <n> --rectify auto --from <replace batch> --perspective-only`. This offers perspective corrections for every identity that still lacks approved art, ordered missing artwork first, and refinements of earlier approved corrections. `MANUAL_FRONT` records hand-placed boundaries and `EXCLUDED_SOURCES` records sources refused after visual review, each with its reason. Review every candidate by eye before opening the gallery (`open-cover-review.cmd rectify <n>`).
+
 ## 6. Adding a missing physical game
 
 A scout report is a lead, not authority to modify the production catalog. For each candidate:

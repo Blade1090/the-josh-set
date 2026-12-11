@@ -81,6 +81,13 @@ await test('accept: a loaded, offered, re-verified image is staged', async () =>
 await test('accept: an owner APPROVE in the ledger is never overridden', async () => {
   const r = await accept(repo(), [A(2)]); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /APPROVE, not a REPLACE-type/);
 });
+await test('accept: a refinement may replace only the exact approved image it names', async () => {
+  const set = (sha) => { const dir = repo(), f = path.join(dir, 'audit-out/perfect-shelf/recovery/replace-901-candidates.json'), j = JSON.parse(fs.readFileSync(f, 'utf8'));
+    const l = path.join(dir, 'audit-out/cover-approval-ledger.json'), L = JSON.parse(fs.readFileSync(l, 'utf8')); L.entries[1].sha256 = 'b'.repeat(64); fs.writeFileSync(l, JSON.stringify(L));
+    j.units[1].refinesApproved = { sha256: sha, batch: 'rectify-900' }; fs.writeFileSync(f, JSON.stringify(j)); return dir; };
+  let r = await accept(set('b'.repeat(64)), [A(2)]); assert.equal(r.code, 0); assert.equal(r.applied, 1);
+  r = await accept(set('c'.repeat(64)), [A(2)]); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /not the approved image this unit refines/);
+});
 await test('accept: an image that never loaded in the browser is rejected', async () => {
   const r = await accept(repo(), [A(1)], {}); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /never loaded/);
 });
@@ -402,6 +409,39 @@ await test('pilot: gallery labels corrected versions and the accept tool takes r
   assert.match(html, /'Accept this corrected version'/);
   assert.match(fs.readFileSync('tools/perfect-shelf-recovery-accept.mjs', 'utf8'), /\^\(tweak\|replace\|rectify\)-/);
 });
+
+// ---- expanded correction batch (python tools/perfect-shelf-tweak.py 002 --rectify auto --from 001 --perspective-only)
+{
+  const R2 = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/rectify-002-candidates.json', 'utf8'));
+  const tweakSrc = fs.readFileSync('tools/perfect-shelf-tweak.py', 'utf8');
+  const exBlock = tweakSrc.slice(tweakSrc.indexOf('EXCLUDED_SOURCES = {'), tweakSrc.indexOf('\n}', tweakSrc.indexOf('EXCLUDED_SOURCES = {')));
+  const excluded = [...exBlock.matchAll(/'([0-9a-f]{16})':/g)].map((m) => m[1]);
+  await test('rectify-002: built on the live baseline, perspective corrections only, nothing excluded is offered', () => {
+    assert.equal(R2.coverInputsHash, JSON.parse(fs.readFileSync('audit-out/perfect-shelf/review-queue.json', 'utf8')).coverInputsHash);
+    assert.ok(excluded.length >= 6);
+    for (const u of R2.units) {
+      assert.ok(u.candidates.length, `${u.id} only units with a corrected candidate`);
+      for (const c of u.candidates) {
+        assert.equal(c.recipe.method, 'perspective'); assert.equal(c.recipe.quad.length, 4); assert.match(c.imageUrl, /^audit-out\/perfect-shelf\/work\/rectify-002\//);
+        assert.ok(!excluded.some((k) => c.derivedFrom.sha256.startsWith(k)), `${u.id} offers an excluded source`);
+        assert.ok(Math.abs(c.width / c.height - 0.794) < 0.01); assert.ok(c.shape.bannerFullWidth >= 0.95);
+        if (c.recipe.boundary === 'manual') assert.ok(c.recipe.boundaryWhy.length > 20, 'manual boundary records its reason');
+      }
+    }
+    const order = R2.units.filter((u) => !u.refinesApproved).map((u) => ['missing artwork', 'key-art replacement', 'no PS4 banner', 'other'].indexOf(u.correctionPriority));
+    assert.deepEqual(order, [...order].sort((a, b) => a - b), 'missing artwork first, then key art');
+  });
+  await test('rectify-002: approved covers are offered only as labelled refinements of the exact approved image', () => {
+    for (const u of R2.units) {
+      if (!u.refinesApproved) { assert.equal(META[u.id], undefined, `${u.id} already has owner-approved art`); continue; }
+      assert.equal(u.refinesApproved.sha256, META[u.id].sha256);
+      for (const c of u.candidates) { assert.equal(c.derivedFrom.sha256, META[u.id].derivedFrom.sha256); assert.match(c.note, /^Refines the image you approved/); assert.notEqual(c.sha256, META[u.id].sha256); }
+    }
+    assert.equal(R2.units.filter((u) => u.refinesApproved).length, R2.summary.refinementsOfApproved);
+    assert.ok(R2.summary.refinementsOfApproved >= 6);
+    const rr = R2.units.find((u) => u.id === 970); assert.equal(rr.candidates[0].recipe.boundary, 'manual');
+  });
+}
 
 // ---- promotion engine end to end: sequential campaigns on a temp copy of the real census ----------------
 {
