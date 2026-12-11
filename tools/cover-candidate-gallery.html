@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perfect Shelf replacement candidates</title>
+<!--
+  Operation Perfect Shelf (issue #147): owner approval of exact replacement artwork.
+
+  Serve the repo root and open (same port as the review gallery, so both stay on one origin):
+    http://localhost:8124/tools/cover-candidate-gallery.html#batch=tweak-001     (clean-up of the current image)
+    http://localhost:8124/tools/cover-candidate-gallery.html#batch=replace-001   (new source artwork)
+  Launcher: tools/open-cover-review.cmd tweak | replace [batch number]
+
+  Each card is one census identity the owner marked for a tweak or a new source. It shows the artwork displayed today and every
+  screened candidate (exact image, source, fingerprint). Screening is a filter, not an approval.
+    Accept        this exact image replaces the current art (needs the image to have loaded here)
+    None suitable every candidate shown is rejected; later passes skip those exact images
+    Defer         decide later
+    Suggest URL   paste an image URL you found; the next research pass fingerprints and screens it
+  Filters: Status (Passing candidate / Flagged only / Unresolved) and Priority, combinable; also in the URL,
+  e.g. #batch=replace-001&status=passing&priority=1. 'Hide flagged images' shows only screen-passing images.
+  Progress stays in this browser (localStorage key shelfcheck-perfect-shelf-candidates-v1:<batch>). Export the
+  decisions and record them with: node tools/perfect-shelf-recovery-accept.mjs <export.json>
+  Nothing here changes production artwork.
+-->
+<style>
+  :root{color-scheme:dark;--bg:#111317;--card:#1b1e24;--ink:#eef0f3;--muted:#9aa3ad;--line:#2c313a;--warn:#f0b429;--bad:#e5534b;--ok:#3fb950}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+  header{padding:20px 24px 8px}h1{margin:0 0 4px;font-size:22px}.meta{color:var(--muted);font-size:13px}
+  .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 24px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  button,label.btn{background:#232833;color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:5px 10px;font:inherit;font-size:12.5px;cursor:pointer}
+  button:hover{border-color:#5a6577}button:disabled{opacity:.35;cursor:not-allowed}
+  .chip.on,button[aria-pressed=true]{background:#33507a;border-color:#4d79b8}
+  input[type=search],input[type=url],input[type=text]{background:#0b0c0f;color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:5px 8px}
+  .progress{flex:1 1 100%;height:6px;background:#2a2f38;border-radius:3px;overflow:hidden;display:flex}.progress i{display:block;height:100%}
+  #out{padding:12px 24px;display:flex;flex-direction:column;gap:14px}
+  section.target{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}
+  section.target[data-decision=ACCEPT]{border-color:var(--ok)}section.target[data-decision=NONE_SUITABLE]{border-color:var(--bad)}section.target[data-decision=DEFER]{border-color:var(--warn)}
+  .head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.head b{font-size:15px}
+  .row{display:flex;gap:12px;overflow-x:auto;padding-top:10px}
+  figure{margin:0;width:200px;flex:0 0 200px;display:flex;flex-direction:column;border:2px solid transparent;border-radius:6px;padding:6px;background:#15181d}
+  figure.current{background:#101215;border-style:dashed;border-color:var(--line)}
+  figure.chosen{border-color:var(--ok)}figure.rejected img{opacity:.35}
+  figure a.art{display:flex;align-items:center;justify-content:center;height:250px;background:#0b0c0f;border-radius:4px}
+  figure img{max-width:100%;max-height:100%;object-fit:contain}
+  figcaption{font-size:11.5px;margin-top:6px;color:var(--muted);word-break:break-word}figcaption b{color:var(--ink)}
+  .tag{display:inline-block;margin:2px 3px 0 0;padding:0 5px;border-radius:3px;font-size:10.5px;background:#2a3340;color:var(--ink)}
+  .tag.pass{background:#1f4a2b}.tag.flag{background:#5a2320}.tag.p1{background:#5a2320}.tag.p2{background:#4a3a14}.tag.p3{background:#2a3340}
+  .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}
+  .acts input[type=url]{flex:1 1 260px}.acts input[type=text]{flex:1 1 200px}
+  .lookup a{color:#9cc8ff;margin-right:10px;font-size:12.5px}
+  .placeholder{color:#7790b1;font-weight:900;letter-spacing:.08em;font-size:12px;text-align:center}
+  .pager{padding:8px 24px 24px;display:flex;gap:8px;align-items:center}
+  #status{padding:0 24px;color:var(--warn)}
+</style>
+</head>
+<body>
+<header><h1 id="title">Operation Perfect Shelf — replacement candidates</h1><div class="meta" id="meta">Loading…</div></header>
+<div id="status"></div>
+<div id="out"></div>
+<script>
+(()=>{
+  const STORE='shelfcheck-perfect-shelf-candidates-v1',PAGE=25;
+  const params=new URLSearchParams(location.hash.slice(1));
+  const batch=params.get('batch')||'replace-001';
+  const url=params.get('file')||`../audit-out/perfect-shelf/recovery/${batch}-candidates.json`;
+  const src=u=>/^https?:/.test(u)?u:'../'+u; // tweak previews are repo-relative files
+  const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  // ACCEPT needs a fingerprinted candidate whose exact image loaded in THIS page session.
+  const acceptable=(c,loaded)=>!!(c&&c.sha256&&c.imageUrl&&loaded); // @test acceptable
+  const loadedNow=new Set(); // sha256 of candidate images that loaded here
+  // One store per batch: an identity can move from the tweak batch to the replacement batch, and a decision
+  // made in one must never show up in the other.
+  const KEY=`${STORE}:${batch}`;
+  addEventListener('hashchange',()=>location.reload());
+  let store;try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch{store={}}
+  store.decisions??={};store.probe??={};
+  const save=()=>localStorage.setItem(KEY,JSON.stringify(store));
+  const status=document.getElementById('status'),out=document.getElementById('out');
+  // Filters live in the URL (#batch=replace-001&status=passing&priority=1) so a view can be bookmarked.
+  const STATUS={candidate_ready:'Passing candidate',flagged_only:'Flagged only',no_candidate:'Unresolved'};
+  const SLUG={candidate_ready:'passing',flagged_only:'flagged',no_candidate:'unresolved'},UNSLUG=Object.fromEntries(Object.entries(SLUG).map(([k,v])=>[v,k]));
+  let C,T,view={p:params.get('priority')||'',s:UNSLUG[params.get('status')]||'',q:'',hide:false,hideFlagged:params.get('flagged')==='hide',page:0};
+  const syncHash=()=>{const h=new URLSearchParams({batch});if(view.s)h.set('status',SLUG[view.s]);if(view.p)h.set('priority',view.p);if(view.hideFlagged)h.set('flagged','hide');history.replaceState(null,'','#'+h)};
+  // A stored decision only counts while what it refers to is still offered (same sha for ACCEPT).
+  const decisionFor=t=>{const d=store.decisions[t.id];if(!d)return null;if(d.decision==='ACCEPT'&&!t.candidates.some(c=>c.sha256===d.sha256))return null;return d};
+
+  fetch(url,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{C=j;T=j.units;status.remove();build()})
+    .catch(e=>{status.textContent=`Could not load ${url} (${e.message}). Run tools/perfect-shelf-tweak.py / tools/perfect-shelf-recovery.py and serve the repo root.`});
+
+  function build(){
+    const s=C.summary;
+    document.getElementById('title').textContent=/^tweak/.test(s.campaign)?'Operation Perfect Shelf — tweak batch (clean up current art)':'Operation Perfect Shelf — replacement batch (new source art)';
+    document.getElementById('meta').textContent=`Batch ${s.campaign} · ${s.targets} identities · ${s.candidates} candidates · generated ${s.generatedAt.slice(0,16).replace('T',' ')} UTC. ${C.standard}`;
+    const bar=document.createElement('div');bar.className='bar';
+    bar.innerHTML=`<span id="chips"></span><input type="search" id="q" placeholder="Filter by title or ID"><label><input type="checkbox" id="hide"> Hide decided</label><label title="Show only screen-passing images inside each card"><input type="checkbox" id="hidef"${view.hideFlagged?' checked':''}> Hide flagged images</label>
+      <button id="exp">Export decisions</button><label class="btn"><input type="file" id="imp" accept="application/json" hidden>Import</label>
+      <button id="reset">Reset</button><span id="prog" class="meta"></span><div class="progress" id="pbar"></div>`;
+    out.before(bar);
+    bar.querySelector('#q').oninput=e=>{view.q=e.target.value.trim().toLowerCase();view.page=0;render()};
+    bar.querySelector('#hide').onchange=e=>{view.hide=e.target.checked;view.page=0;render()};
+    bar.querySelector('#hidef').onchange=e=>{view.hideFlagged=e.target.checked;syncHash();render()};
+    bar.querySelector('#exp').onclick=exportDecisions;bar.querySelector('#imp').onchange=importDecisions;
+    bar.querySelector('#reset').onclick=()=>{if(confirm('Forget every candidate decision stored in this browser? Export first if you need them.')){store={decisions:{},probe:{}};save();render()}};
+    render();
+  }
+  const filtered=()=>T.filter(t=>(!view.p||String(t.priority)===view.p)&&(!view.s||t.status===view.s)&&(!view.hide||!decisionFor(t))&&(!view.q||t.title.toLowerCase().includes(view.q)||String(t.id)===view.q));
+  function render(){
+    const chip=(k,v,l,n)=>`<button class="chip${view[k]===v?' on':''}" data-k="${k}" data-v="${v}">${esc(l)} ${n}</button>`;
+    const n=f=>T.filter(f).length;
+    // Counts in each group follow the other group's selection (e.g. Passing within Priority 1).
+    const inP=t=>!view.p||String(t.priority)===view.p,inS=t=>!view.s||t.status===view.s;
+    document.getElementById('chips').innerHTML=`<span class="meta">Status:</span> ${chip('s','','All',n(inP))} ${Object.entries(STATUS).map(([k,l])=>chip('s',k,l,n(t=>inP(t)&&t.status===k))).join(' ')}
+      <span class="meta" style="margin-left:10px">Priority:</span> ${chip('p','','All',n(inS))} ${[1,2,3].map(p=>chip('p',String(p),String(p),n(t=>inS(t)&&t.priority===p))).join(' ')}`;
+    document.querySelectorAll('#chips .chip').forEach(b=>b.onclick=()=>{view[b.dataset.k]=view[b.dataset.k]===b.dataset.v&&b.dataset.v?'':b.dataset.v;view.page=0;syncHash();render()});
+    const c={ACCEPT:0,NONE_SUITABLE:0,DEFER:0,SUGGEST:0};for(const t of T){const d=decisionFor(t);if(d)c[d.decision]++}
+    const done=c.ACCEPT+c.NONE_SUITABLE+c.DEFER+c.SUGGEST;
+    document.getElementById('prog').textContent=`${done}/${T.length} decided · ${c.ACCEPT} accepted · ${c.NONE_SUITABLE} none suitable · ${c.SUGGEST} URL suggested · ${c.DEFER} deferred`;
+    document.getElementById('pbar').innerHTML=[['ACCEPT','var(--ok)'],['NONE_SUITABLE','var(--bad)'],['SUGGEST','#4d79b8'],['DEFER','var(--warn)']].map(([k,col])=>`<i style="width:${100*c[k]/T.length}%;background:${col}"></i>`).join('');
+    const list=filtered(),pages=Math.max(1,Math.ceil(list.length/PAGE));view.page=Math.min(view.page,pages-1);
+    out.innerHTML='';
+    for(const t of list.slice(view.page*PAGE,(view.page+1)*PAGE))out.append(card(t));
+    const pg=document.createElement('div');pg.className='pager';
+    pg.innerHTML=`<button ${view.page?'':'disabled'} id="prev">Previous</button><span class="meta">Page ${view.page+1} of ${pages} · ${list.length} identities</span><button ${view.page<pages-1?'':'disabled'} id="next">Next</button>`;
+    out.append(pg);pg.querySelector('#prev').onclick=()=>{view.page--;render();scrollTo(0,0)};pg.querySelector('#next').onclick=()=>{view.page++;render();scrollTo(0,0)};
+  }
+  function fig(src,cap,cls=''){
+    const f=document.createElement('figure');f.className=cls;
+    f.innerHTML=src?`<a class="art" href="${esc(src)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(src)}" alt=""></a><figcaption>${cap}</figcaption>`
+      :`<a class="art"><span class="placeholder">NO ART SHOWN</span></a><figcaption>${cap}</figcaption>`;
+    return f;
+  }
+  function card(t){
+    const d=decisionFor(t),sec=document.createElement('section');sec.className='target';sec.dataset.decision=d?.decision||'';
+    const pk=(t.packages||[]).map(p=>`<span class="tag">package: ${esc(p.title)}</span>`).join('');
+    sec.innerHTML=`<div class="head"><b>${esc(t.title)}</b><span class="meta">#${t.id}</span><span class="tag p${t.priority}">priority ${t.priority}</span><span class="tag">${esc(t.reason||'owner: replace')}</span><span class="tag">${esc(STATUS[t.status])}</span>${pk}</div><div class="row"></div><div class="acts"></div>`;
+    const row=sec.querySelector('.row'),cur=t.current||{};
+    row.append(fig(cur.url,`<b>Shown today</b><br>${esc(cur.source||'')} ${esc(cur.display||'')}${cur.width?` · ${cur.width}×${cur.height}`:''}`,'current'));
+    for(const c of t.candidates.filter(c=>!view.hideFlagged||c.screen==='PASS')){
+      const chosen=d?.decision==='ACCEPT'&&d.sha256===c.sha256,rej=d?.decision==='NONE_SUITABLE';
+      const tags=`<span class="tag ${c.screen==='PASS'?'pass':'flag'}">${c.screen==='PASS'?'screen pass':esc(c.screenFlags.join(', '))}</span><span class="tag">${esc(c.source)}</span><span class="tag">${esc(c.match)}</span>`;
+      const f=fig(src(c.imageUrl),`${tags}<br>${c.width}×${c.height} · sha ${c.sha256.slice(0,10)}${c.note?`<br>${esc(c.note)}`:''}${c.recipe?`<br>crop box ${c.recipe.box.join(',')} of the current image`:''}${(c.upgradeNotes||[]).length?`<br>⚠ ${esc(c.upgradeNotes.join('; '))}`:''}<br><a href="${esc(c.sourcePage||src(c.imageUrl))}" target="_blank" rel="noopener noreferrer" style="color:#9cc8ff">source page</a>`,(chosen?'chosen':'')+(rej?' rejected':''));
+      const img=f.querySelector('img'),b=document.createElement('button');
+      b.textContent=chosen?'Accepted ✓':c.source==='tweak'?'Accept this tweak':'Accept this image';b.setAttribute('aria-pressed',chosen);
+      const sync=()=>{b.disabled=!acceptable(c,loadedNow.has(c.sha256));b.title=b.disabled?'Image has not loaded here':''};
+      img.addEventListener('load',()=>{loadedNow.add(c.sha256);store.probe[c.sha256]='ok';save();sync()});
+      img.addEventListener('error',()=>{store.probe[c.sha256]='error';save();sync()});
+      if(img.complete&&img.naturalWidth)loadedNow.add(c.sha256);sync();
+      b.onclick=()=>{if(!acceptable(c,loadedNow.has(c.sha256)))return;decide(t,chosen?null:{decision:'ACCEPT',imageUrl:c.imageUrl,sha256:c.sha256,source:c.source,sourcePage:c.sourcePage||null})};
+      f.append(b);row.append(f);
+    }
+    const acts=sec.querySelector('.acts');
+    acts.innerHTML=`${t.candidates.length?`<button data-a="NONE_SUITABLE" title="${/^tweak/.test(C.summary.campaign)?'Tweak not good enough: move to the replacement batch':'Reject every candidate shown'}" aria-pressed="${d?.decision==='NONE_SUITABLE'}">None suitable</button>`:''}<button data-a="DEFER" aria-pressed="${d?.decision==='DEFER'}">Defer</button>
+      <input type="url" placeholder="Found a better front? Paste its image URL" value="${esc(d?.decision==='SUGGEST'?d.suggestedUrl:'')}"><button data-a="SUGGEST">Suggest URL</button>
+      <input type="text" placeholder="Note (optional)" value="${esc(d?.note||'')}">`;
+    const [urlIn,noteIn]=acts.querySelectorAll('input');
+    noteIn.onchange=()=>{if(store.decisions[t.id]){store.decisions[t.id].note=noteIn.value.trim()||null;save()}};
+    acts.querySelectorAll('button[data-a]').forEach(b=>b.onclick=()=>{
+      const a=b.dataset.a;
+      if(a==='SUGGEST'){const u=urlIn.value.trim();if(!/^https:\/\//.test(u))return alert('Paste a full https:// image URL.');return decide(t,{decision:'SUGGEST',suggestedUrl:u})}
+      decide(t,d?.decision===a?null:{decision:a,rejected:a==='NONE_SUITABLE'?t.candidates.map(c=>c.sha256):undefined})});
+    const lk=[...(t.ownerLookup||[]).map(l=>[l.sourcePage,`eStarland listing (${l.match})`]),
+      [`https://www.pricecharting.com/search-products?type=prices&q=${encodeURIComponent(t.title+' playstation 4')}`,'PriceCharting search'],
+      [`https://limitedrungames.com/search?q=${encodeURIComponent(t.title)}`,'Limited Run search']];
+    if(t.status!=='candidate_ready'){const p=document.createElement('div');p.className='lookup';p.innerHTML='Look it up: '+lk.map(([h,l])=>`<a href="${esc(h)}" target="_blank" rel="noopener noreferrer">${esc(l)}</a>`).join('');sec.append(p)}
+    return sec;
+  }
+  function decide(t,d){
+    if(d){d.note=store.decisions[t.id]?.note||null;store.decisions[t.id]={id:t.id,title:t.title,...d,decidedAt:new Date().toISOString().slice(0,10)}}else delete store.decisions[t.id];
+    save();render();
+  }
+  function exportDecisions(){
+    const decisions=T.map(t=>decisionFor(t)).filter(Boolean);
+    const probe=Object.fromEntries(decisions.filter(d=>d.sha256).map(d=>[d.sha256,store.probe[d.sha256]||'unknown']));
+    const blob=new Blob([JSON.stringify({tool:'tools/cover-candidate-gallery.html',batch:C.summary.campaign,coverInputsHash:C.coverInputsHash,exportedAt:new Date().toISOString(),decisions,browserProbe:probe},null,2)],{type:'application/json'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`perfect-shelf-candidates-${C.summary.campaign}-${new Date().toISOString().slice(0,10)}.json`;a.click();
+  }
+  function importDecisions(e){
+    const f=e.target.files[0];if(!f)return;f.text().then(s=>{const j=JSON.parse(s);let n=0,skipped=0;
+      for(const d of j.decisions||[]){const t=T.find(x=>x.id===d.id);
+        if(!t||d.decision==='ACCEPT'&&!(t.candidates.some(c=>c.sha256===d.sha256)&&(j.browserProbe||{})[d.sha256]==='ok')){skipped++;continue}
+        store.decisions[d.id]=d;if(d.sha256)store.probe[d.sha256]='ok';n++}
+      save();render();alert(`Imported ${n} decisions.`+(skipped?` Skipped ${skipped} no longer offered or never loaded.`:''))}).catch(err=>alert('Import failed: '+err.message));
+    e.target.value='';
+  }
+})();
+</script>
+</body>
+</html>

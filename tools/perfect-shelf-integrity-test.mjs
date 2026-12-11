@@ -10,7 +10,7 @@ import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
-import { accountCensus, coverInputsHash, decisionProblem, runtimeCoverResolver, sha256 } from './lib/perfect-shelf.mjs';
+import { DECISIONS, DECISION_STATE, accountCensus, coverInputsHash, decisionProblem, runtimeCoverResolver, sha256 } from './lib/perfect-shelf.mjs';
 
 const ROOT = process.cwd();
 let passed = 0;
@@ -33,6 +33,22 @@ await test('no decision of any kind is accepted for a quarantined unit', () => {
 await test('REPLACE/DEFER need the same art but no download', () => {
   assert.equal(decisionProblem({ decision: 'REPLACE', sha256: 'aa' }, cur, null), null);
   assert.match(decisionProblem({ decision: 'DEFER', sha256: 'zz' }, cur, null), /stale/);
+});
+await test('TWEAK_CURRENT needs a fingerprinted current image; REPLACE_SOURCE and legacy REPLACE do not', () => {
+  assert.equal(decisionProblem({ decision: 'TWEAK_CURRENT', sha256: 'aa' }, cur, null), null);
+  assert.match(decisionProblem({ decision: 'TWEAK_CURRENT', url: null }, { ...cur, url: null, sha256: null }, null), /TWEAK_CURRENT needs/);
+  assert.equal(decisionProblem({ decision: 'REPLACE_SOURCE', url: null }, { ...cur, url: null, sha256: null }, null), null);
+  assert.equal(decisionProblem({ decision: 'REPLACE', sha256: 'aa' }, cur, null), null);
+});
+await test('decision vocabulary: four owner paths plus legacy REPLACE, each mapped to a ledger state', () => {
+  assert.deepEqual(DECISIONS, ['APPROVE', 'TWEAK_CURRENT', 'REPLACE_SOURCE', 'DEFER', 'REPLACE']);
+  assert.deepEqual(DECISION_STATE, { APPROVE: 'APPROVED', TWEAK_CURRENT: 'TWEAK_PENDING', REPLACE_SOURCE: 'REPLACE_PENDING', REPLACE: 'REPLACE_PENDING', DEFER: 'DEFERRED' });
+});
+await test('gallery: Tweak is offered only for a fingerprinted image, by button and by key T', () => {
+  const g = fs.readFileSync('tools/cover-review-gallery.html', 'utf8');
+  assert.match(g, /data-act="TWEAK_CURRENT"[^>]*\$\{u\.url&&u\.sha256\?'':'disabled'\}/);
+  assert.match(g, /if\(act==='TWEAK_CURRENT'&&!\(u\.url&&u\.sha256\)&&decisionFor\(u\)\?\.decision!=='TWEAK_CURRENT'\)return;/);
+  assert.match(g, /k==='t'\)decide\(u,'TWEAK_CURRENT',cur\)/);
 });
 await test('APPROVE of a missing cover is rejected', () => assert.match(decisionProblem({ decision: 'APPROVE', url: null }, { ...cur, url: null, sha256: null }, null), /nothing to approve/));
 

@@ -1,6 +1,6 @@
 {
   "operation": "Operation Perfect Shelf (issue #147) phase 1 baseline",
-  "generatedAt": "2026-12-11T18:56:05.990Z",
+  "generatedAt": "2026-12-11T20:22:59.264Z",
   "sourceAuditGeneratedAt": "2026-12-11T18:31:22.276Z",
   "includedIdentities": 2755,
   "productionDisplay": {
@@ -16,37 +16,41 @@
     "REVIEW": 282
   },
   "visualApproval": {
-    "UNREVIEWED": 2752,
-    "APPROVED": 3
+    "UNREVIEWED": 2230,
+    "DEFERRED": 5,
+    "APPROVED": 138,
+    "REPLACE_PENDING": 382
   },
   "priorTitleLevelFixes": 91,
   "distinctImages": 2431,
   "unfingerprinted": 237,
   "reviewUnits": 2711,
-  "reviewUnitsNeedingDecision": 2708,
+  "reviewUnitsNeedingDecision": 2214,
   "identitiesCoveredByIntentionalCompilationUnits": 73,
   "intentionalCompilationUnits": 29,
   "unitsByBucket": {
     "quarantined": 0,
-    "missing": 28,
-    "broken": 1,
-    "not_authentic": 267,
-    "questionable": 148,
-    "routine": 2264,
-    "deferred": 0,
-    "replace_pending": 0,
-    "approved": 3
+    "missing": 0,
+    "broken": 0,
+    "not_authentic": 2,
+    "questionable": 1,
+    "routine": 2208,
+    "deferred": 3,
+    "tweak_pending": 0,
+    "replace_pending": 380,
+    "approved": 117
   },
   "identitiesByBucket": {
     "quarantined": 0,
-    "missing": 28,
-    "broken": 1,
-    "not_authentic": 267,
-    "questionable": 157,
-    "routine": 2299,
-    "deferred": 0,
-    "replace_pending": 0,
-    "approved": 3
+    "missing": 0,
+    "broken": 0,
+    "not_authentic": 2,
+    "questionable": 1,
+    "routine": 2229,
+    "deferred": 3,
+    "tweak_pending": 0,
+    "replace_pending": 382,
+    "approved": 138
   },
   "identityFlags": {
     "key_art_only": 223,
@@ -84,8 +88,8 @@
     "unitIdentitiesNotIncluded": [],
     "identitiesInSeveralUnits": [],
     "unitsWithUnknownBucket": 0,
-    "ledgerEntries": 3,
-    "ledgerEntriesMatchedToCurrentArt": 3,
+    "ledgerEntries": 525,
+    "ledgerEntriesMatchedToCurrentArt": 525,
     "ledgerEntriesChangedSinceDecision": [],
     "ledgerEntriesNotIncluded": [],
     "ok": true
@@ -98,7 +102,9 @@
       "stillDisplayed": 71,
       "units": 57,
       "byBucket": {
-        "routine": 57
+        "routine": 1,
+        "replace_pending": 1,
+        "approved": 55
       }
     }
   },

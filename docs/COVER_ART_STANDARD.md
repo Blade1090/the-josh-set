@@ -64,3 +64,9 @@ If not, it remains FALLBACK or REVIEW.
 
 ## Automated pass vs visual approval
 The automated audit (`tools/cover-visual-audit.py`) only checks that an image loads and has a strong PS4 header band. Its GOOD is a screening result, not an approval. A cover is **approved** only when the owner has applied the shelf test above in the review gallery and the decision is recorded in `audit-out/cover-approval-ledger.json`. The decision is bound to that image's sha256, so it stays valid while the artwork is unchanged and lapses automatically if the image changes. See *Operation Perfect Shelf* in the owner and maintainer handbook.
+
+## Owner decision paths
+- **APPROVE**: an authentic, readable, straight-on PS4 retail front with the genuine blue PS4 banner. Minor plastic case framing is acceptable.
+- **TWEAK_CURRENT**: the current image is that front, but the presentation is messy (padding, border or case edges, loose crop, slight tilt, art too small in its frame). The fix is a crop of the same pixels, never new or invented content.
+- **REPLACE_SOURCE**: the image is broken, wrong (edition, platform or region), key art only, a mockup or 3D render, a table or case photo, heavily angled, low resolution, or otherwise cannot become a clean front. Replace means upgrade: usable current art stays until a better verified front has been approved.
+- **DEFER**: decide later.
