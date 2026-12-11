@@ -1,0 +1,206 @@
+# ShelfCheck owner and maintainer handbook
+
+**Purpose:** Make it possible for the owner or a future developer to understand, maintain and recover ShelfCheck without relying on the original AI conversation or a particular AI provider.
+
+**Initial documentation review:** 2026-12-10. This guide is grounded in the repository's main-branch files inspected on that date. It describes the intended operating procedure and known implementation; a clean-machine recovery drill and live regression tests have not yet been performed as part of this documentation change. Treat runtime source and verified tests as authoritative, not old census counts or this document's examples.
+
+## 1. What the application does
+
+ShelfCheck is a static, installable browser application (progressive web app, or PWA). It helps the owner decide whether to buy a physical PS4 release, tracks owned games and physical compilations, and presents research and price guidance. The curated Josh Set is not a claim that every PS4 title ever released is included.
+
+There are two different measures: playable identities that count toward the curated set, and physical products/cases that can satisfy one or more identities. A compilation is not an extra playable identity simply because it has a box. Keep collection milestones and catalog completion distinct; a corrected catalog can change the denominator without changing the number of physical cases owned.
+
+## 2. Owner quick-start: protect the irreplaceable parts
+
+There are two separate backups:
+
+| What to preserve | How | Why |
+| --- | --- | --- |
+| Personal app state | In the phone app, open the hamburger menu → BACKUP. Save the downloaded shelfcheck-backup.json outside the phone, in two private locations. | Ownership, products, personal exclusions, wishlist and other state are not guaranteed to be in GitHub. |
+| GAMEYE collection | Export the current collection CSV from GAMEYE and retain the dated original. | Independent evidence of physical ownership; it is not a substitute for all ShelfCheck-specific state. |
+| Repository and Git history | Keep an independent local clone or mirror and an offline copy. | Rebuild the application, catalog, tracked covers, dossiers, and history if hosting or the GitHub account is lost. |
+| Private reference material | Retain original PriceCharting snapshot/index and research exports privately, subject to source terms. | Reproduce discovery work without a new subscription. Do not publish these in the public repo. |
+
+Back up after meaningful collection updates and before imports, restore attempts, phone replacement, PWA reinstall, site-data clearing or risky maintenance. Keep multiple dated copies. Confirm files open and are nonempty; a filename alone is not proof of a working backup.
+
+### Export and restore on a new device
+
+1. On the original device, open the working app and use **BACKUP**. Retain the file privately and note the displayed owned/needed and physical collection totals.
+2. Open the intended ShelfCheck deployment on the replacement device. Let it load while online.
+3. Use the hamburger menu → **RESTORE** and choose the saved JSON. The app reports whether the backup was accepted.
+4. Compare owned counts, known owned items, compilations, wishlist, excluded-owned and personal rejected items, other-platform indicators and prices where applicable. Keep the original device intact until checks pass.
+5. If a GAMEYE import is required, back up first, inspect unresolved matches, and compare counts again. Do not import blindly over the only good copy.
+
+Implementation detail: app.js serializes the whole stateCache on BACKUP and checks that the restored JSON contains an owned array. state-guard-v043.js wraps saveState with merge protections: a populated old ownership/product array may be kept when an incoming one is empty; the richer price table can be retained. Restore is therefore not guaranteed to be an exact replacement or a way to intentionally clear all state. Prefer a clean separate browser profile/origin for recovery validation. Do not edit or clear the only good copy in an attempt to force a restore.
+
+## 3. Repository backup and independent operation
+
+The owner should retain access to the GitHub account and maintain a second copy under their own control. From a directory with sufficient space:
+
+```sh
+git clone --mirror https://github.com/Blade1090/the-josh-set.git shelfcheck-mirror.git
+git -C shelfcheck-mirror.git fsck --full
+git -C shelfcheck-mirror.git bundle create ../shelfcheck-history.bundle --all
+git -C shelfcheck-mirror.git bundle verify ../shelfcheck-history.bundle
+```
+
+Store the bundle on independent storage. To refresh the mirror later, use `git -C shelfcheck-mirror.git remote update --prune`, then create a new dated bundle; keep previous bundles rather than overwriting the only copy. The bundle preserves Git objects/refs, not GitHub account settings, credentials, Actions logs, external image servers or any LFS payloads that might be referenced. Verify separately if such dependencies exist. Record the known-good commit hash and canonical production URL in private owner notes.
+
+To recover from the bundle into a new working directory:
+
+```sh
+git clone shelfcheck-history.bundle shelfcheck-recovered
+cd shelfcheck-recovered
+git checkout main
+python -m http.server 8000
+```
+
+Use `py -m http.server 8000` on Windows if needed. Visit http://localhost:8000/. Use a modern browser supporting service workers and DecompressionStream. Restore a copy of the personal backup on this origin, not over the original device. HTTP localhost is suitable for local PWA development; other remote deployments should use HTTPS.
+
+A different static host can serve the repository's runtime assets if GitHub Pages is unavailable. Keep relative paths and the application scope together; ensure the start URL, manifest and service worker are correctly served. Test the exact new URL, because localStorage and service-worker caches are scoped to browser origin (and service workers to scope). Moving hosts does not automatically move the collection. Some cover images and research inputs are external and may not survive a host outage.
+
+## 4. How it is put together
+
+The following is a navigation map, not permission to rewrite everything. The numbered layers are historical patches; a newer-looking filename is not automatically active.
+
+| Component | Actual files / location | Responsibility |
+| --- | --- | --- |
+| Entry point | index.html, app.css, fun-features-v103.css | UI and authoritative ordered list of loaded scripts. |
+| Base app/data | app.js; data0.txt, data1.txt, data2.txt, data3a.txt, data3b.txt | Loads compressed base census, builds identity/alias/product maps, manages local state and rendering. |
+| Census pipeline | census-*.js, curation-josh-set-pass-*.js, census-finalize.js | Registered census mutations and finalization; respect actual index.html load order. |
+| State and protection | app.js, state-guard-v043.js, model-fix.js, state-reconcile-v044.js (inspect actual wiring) | Browser state and compatibility/merge protections. |
+| Ownership / import | gameeye-reconcile-v001.js, gameeye-sync-v001.js, ownership-reconcile-*.js, collection-click-v062.js, collection-totals-v001.js | Ownership reconciliation, import feedback and collection display. |
+| Personal curation | josh-reject-v001.js, other-platform-owned-v001.js, wishlist-v001.js | Rejection overlay, other-console ownership, wishlist. |
+| Covers | covers-manifest.js, cover-overrides.js, cover-art-v080.js, covers/ | Runtime artwork selection and repository-hosted covers. |
+| Dossiers and time | dossiers.js, dossier-overrides*.js, dossier-apply.js, shelfcheck-dossiers.txt, hltb-*.js, hltb-data.txt | Game information and playtime mappings. |
+| Prices | price-*.js, public-prices-*.js, product-smart-v036.js, tools/price-*.mjs | Layered pricing and price-related audits. |
+| Browse and extras | random-cycle-v001.js, shelf-roulette-v001.js, my-shelf-v001.js, fun-features-v103.js | Random selection, roulette and collection features. |
+| Offline / installation | sw.js, manifest.webmanifest, icon.svg | PWA shell, versioned precache, bounded cover cache and install identity. |
+| Research and QA | tools/, tools/lib/runtime-census.mjs, audit-out/, docs/ | Repeatable research, checks and evidence. |
+| Hosting | .github/workflows/pages.yml | GitHub Pages static deployment from main; workflow handles deployment retries. |
+
+The base data is concatenated base64, decoded and gzip-decompressed by app.js. The DATA structure includes identity rows (i), aliases (a), and physical products with covered IDs (p). Stable IDs are important because local state refers to them. Never reuse or renumber an ID merely to tidy data. The real catalog is the finalized runtime result, not simply the base dataset or any one patch. Use tools/lib/runtime-census.mjs to inspect the same effective census the app sees.
+
+Personal state is stored under the localStorage key joshSetState. The app's Backup/Restore uses that state. A static deployment does not by itself provide cross-device synchronization or server-side backups. Existing historical baseline ownership and imported ownership may interact; test the actual current behavior instead of guessing. The repository is public: never add personal backup files, private credentials, or non-public source exports.
+
+## 5. Normal maintenance workflow
+
+1. Start from current main, record the starting commit and create a focused branch. Read index.html and the actual relevant modules; do not infer active behavior from filenames.
+2. Reproduce the problem and define a success case. Back up personal state first if testing imports or ownership. Prefer an isolated browser profile with non-sensitive test data.
+3. Make the smallest change that meets the requirement. Preserve IDs, existing verified research and curator decisions.
+4. Run applicable regression tests. If adding or changing a runtime asset, ensure index.html and sw.js versioned URLs and precache coverage agree.
+5. Review the diff and evidence. Document why the change was made, the test result, known limitations, and how to reverse it.
+6. Merge only after approval under the owner's normal workflow; check the Pages deployment and verify the actual production app, including the installed PWA and a cold browser profile as appropriate. A successful deployment alone does not prove the feature works.
+7. Update this handbook whenever setup, backup, state, hosting, data format or maintenance procedure changes.
+
+### Regression checks
+
+Run from the repository root with Node.js installed. These scripts are present in tools/; the selected test bodies and existing pipeline guide establish the entry points. This documentation change does not claim they were run.
+
+```sh
+node tools/census-determinism-test.mjs
+node tools/pwa-precache-consistency-test.mjs
+node tools/gameeye-import-test.mjs
+node tools/gameeye-sync-test.mjs
+node tools/gameeye-reconcile-on-load-test.mjs
+node tools/search-initialism-test.mjs
+node tools/random-no-repeat-test.mjs
+node tools/random-cover-stability-test.mjs
+node tools/wishlist-test.mjs
+node tools/wishlist-random-test.mjs
+node tools/my-shelf-superlatives-test.mjs
+node tools/shelf-roulette-pick-test.mjs
+node tools/buy-tool-verdict-test.mjs
+```
+
+Run affected tests and inspect their exit status and output; do not claim success for a skipped test. Check each script's current header/source for prerequisites and side effects. Research/audit scripts can require network access, Python packages or source data and may write audit files; do not indiscriminately execute every script.
+
+For cover and HLTB quality gates, follow [the pipeline guide](MULTI_SYSTEM_PIPELINE.md) and [the cover standard](COVER_ART_STANDARD.md). Preserve previously verified results by ID, not merely a favorable total count. Keep before/after audit snapshots privately or in the repository only where appropriate.
+
+### Cover art recovery
+
+#### Routine retail cover recovery
+The routine engines look only for real physical PS4 fronts:
+
+| Engine | Workflow | Source |
+|---|---|---|
+| `tools/launchbox-cover-recovery.py` | `launchbox-cover-recovery.yml` | LaunchBox Games Database, PS4 "Box - Front" only |
+| `tools/pricecharting-cover-recovery.py` | `pricecharting-cover-recovery.yml` | PriceCharting PS4/PAL/JP product images, behind the straight-front PS4-banner gate |
+| `tools/pricecharting-alias-cover-recovery.py`, `tools/pricecharting-vetted-edition-recovery.py`, `tools/compilation-pricecharting-cover-recovery.py` | matching workflows | PriceCharting aliases, vetted editions, compilations |
+| `tools/product-cover-inherit-recovery.py` | `product-cover-inherit-recovery.yml` | Member covers of an already-covered physical product |
+
+Every accepted cover must also pass manual visual review against [the cover standard](COVER_ART_STANDARD.md). Angled shots, case photos, mockups and store or key art are not accepted. An identity with no qualifying front stays **COVER NEEDED** and remains queued for future recovery. Temporary mockups are not used.
+
+To recover a few specific titles, run an engine against a scratch target list rather than regenerating its whole output file, then merge only the reviewed additions. This keeps existing approved artwork untouched.
+
+#### IGDB cover engine (preserved, not routine)
+`tools/fetch-covers.mjs`, run by `.github/workflows/fetch-covers.yml`, is kept for possible future use. It is **not** part of routine retail cover recovery: as of 2026-12-11 the workflow runs only on manual dispatch, and its former trigger on pushes to `main` was removed.
+
+**Credentials.** The engine reads `IGDB_CLIENT_ID` and `IGDB_CLIENT_SECRET` (Twitch application credentials; IGDB access is free). They are configured as GitHub Actions repository secrets and passed to the job as environment variables. They are not stored in the repository or set on local machines, so the engine cannot run locally without them. Never print, commit or copy them out of Actions.
+
+**Why IGDB art does not meet the retail cover standard.** IGDB stores one cover per game, usually platform-neutral key art or a digital storefront image, not a straight scan of the physical PS4 case. `tools/cover-visual-audit.py` therefore grades every `LEGACY_IGDB` cover as `REVIEW` / `key_art_only` with physical status `VERIFY`, and REVIEW art is hidden in the app (the identity shows COVER NEEDED). In the 2026-12-11 audit, all 223 identities whose displayed cover came from IGDB were REVIEW and none was GOOD. An IGDB match therefore never yields an approved shelf cover on its own. IGDB art is used only as source material for the separate, clearly marked synthetic ("Recreated cover") tier built by `tools/synthetic-cover-build.py`.
+
+**Why regenerating the whole manifest is undesirable.** The workflow queries IGDB for every INCLUDED identity and every product, then rewrites all of `covers-manifest.js` (plus `cover-audit.json` and `audit-out/cover-curator-queue.json`). It commits the result straight to the dispatching branch after a `git reset --hard` to that branch. It has no option to target specific identities. A full run:
+- can replace or drop manifest entries that existing QA, synthetic covers and product-cover inheritance were reviewed against, because IGDB matches change as IGDB data changes;
+- triggers `cover-visual-audit.yml` (it watches `covers-manifest.js`) and churns QA output for the whole census;
+- produces a large diff whose cover changes cannot be reviewed title by title before they land;
+- adds nothing displayable, because the new art is graded REVIEW anyway.
+
+**If the engine is ever needed again**, for example to feed the synthetic tier, first add a targeted mode: a list of identity IDs, add-only writes that never overwrite existing manifest entries, and no `reset --hard`. Then dispatch it manually on a working branch, not `main`, and review the diff before merging.
+
+#### Outstanding cover queue
+As of Data batch 001 (PR #142, 2026-12-11), 27 covers are queued for future recovery: 24 new identities and 3 existing identities whose GameEye or Gamereactor images now return HTTP 403 (DioField Chronicle, Fatal Fury: Battle Archives Volume 2, Black Desert). These sources were already tried and are exhausted or unsuitable: LaunchBox, PriceCharting, Wikipedia (original-platform key art) and GameFAQs (blocks automated requests). See `docs/maintenance/2026-12-11-data-omissions-handoff.md` and `covers.coverNeeded` in `audit-out/data-handoff-2026-12-11-ledger.json` on that branch.
+
+## 6. Adding a missing physical game
+
+A scout report is a lead, not authority to modify the production catalog. For each candidate:
+
+- Verify the exact shipped physical PS4 edition, playable English support when required, publisher/region, and useful identifiers (EAN/UPC/CUSA where available). Document evidence and retrieval date.
+- Search the finalized census for existing identities, aliases, physical product mappings and exclusions. Check compilation contents on disc; do not count download codes as satisfying an identity on their own.
+- Apply the established curation rules: physical PS4 release required; no digital-only games, PSVR-required games, annual/serialized sports or curator-rejected shovelware. PSVR-optional games may qualify. Ambiguous cases stay in review rather than being silently included/excluded.
+- Preserve existing IDs, assign new IDs according to the current runtime convention, and record explicit product-to-identity relationships. Determine whether a change adds a playable identity, physical package, alias, or merely corrects an existing record.
+- Add verified physical front cover, game-specific dossier and appropriately sourced pricing/time data using existing engines; label unavailable evidence instead of making it up. Do not overwrite an authoritative dossier or verified cover without justification.
+- Validate finalized counts, imports, ownership reconciliation, covers, dossiers and PWA asset loading. Review the total impact separately on identity count and physical-case count.
+
+Useful entry points: tools/lib/runtime-census.mjs, tools/cover-source-audit.mjs, tools/cover-visual-audit.py, tools/dossier-factory.mjs, tools/dossier-coverage-audit.mjs, tools/price-gap-audit.mjs and the documented HLTB audit. Read the current code and workflow inputs before execution. Historical price snapshots are not live CIB sale evidence; preserve missing-price candidates for discovery. Do not buy a subscription or publish proprietary exports simply to run a tool.
+
+## 7. Troubleshooting and rollback
+
+| Symptom | First safe actions |
+| --- | --- |
+| Blank app or census load failure | Try the exact known production URL online in a separate profile; inspect console/network for missing data files or JS errors. Check app.js data loader and index.html. |
+| Old icon, layout or feature after an update | Verify the exact installed PWA origin/scope and production deployment, then compare index.html asset versions and sw.js precache. Do not clear the original site's storage until a backup is verified. |
+| Collection appears empty or different | Stop imports and destructive actions. Check URL/origin, backup and state, and distinguish a new browser profile from data loss. Restore in isolation first. |
+| Counts differ from GAMEYE | Distinguish physical cases from playable identities, compilations, exclusions and unresolved imports. Use ownership audit and import tests; avoid changing IDs to force a count. |
+| Game missing from search | Check finalized runtime membership, aliases, exclusion state and filters before adding a duplicate. |
+| Wrong cover/dossier | Check active mapping and overrides in script order, consult evidence and run relevant audit. |
+| Bad deployment | Inspect the failed Pages workflow and last known-good commit. If a code change is responsible, revert the responsible commit(s) through a reviewed branch/PR rather than rewriting shared history. Redeploy and verify. |
+
+A rollback of code does not roll back a user's browser state. Be especially careful with older code reading newer state schemas. Keep the latest valid backup and test rollback with a copy.
+
+## 8. Recovery drill and outstanding work
+
+A handbook is not a tested recovery plan until a restore is demonstrated. The owner should perform a non-destructive drill: create a dated personal export, create and verify the independent Git bundle, restore a clean clone on localhost, import a copy of the backup, compare collection totals and selected features, then check offline shell operation and identify covers or other resources that depend on external services.
+
+Record the drill date, source commit, backup file date, expected/observed totals, test results, failed steps and unresolved dependencies. Do not put personal backup contents in the repository.
+
+Open work after this initial guide:
+
+- Execute the clean-machine recovery drill and verify actual backup round-trip behavior, including newer state fields.
+- Inventory external runtime dependencies and cover sources that are not repository-hosted; distinguish recoverable app functionality from optional internet-dependent data.
+- Record exact supported Node/Python versions and dependencies based on successful clean-environment runs, rather than guessing.
+- Consider adding a machine-checked backup/restore regression, a dependency manifest where needed, and a release checklist that requires documentation updates.
+- Maintain a private off-device backup routine and a known-good deployment reference.
+- Recover the 27 queued covers from Data batch 001 (see *Outstanding cover queue* in section 5) when a new qualifying retail-front source becomes available.
+
+## 9. Decision log
+
+| Date | Decision | Reason / impact |
+| --- | --- | --- |
+| 2026-12-10 | Establish a human-oriented owner/maintainer handbook alongside the existing pipeline and art guides. | ShelfCheck must remain usable and repairable even if the original AI assistance disappears. |
+| 2026-12-10 | Treat code backups and personal-state backups as separate assets. | Browser-local collection state is not guaranteed to be recoverable from Git history. |
+| 2026-12-10 | Require evidence, focused changes, regression checks and documented recovery implications. | Reduce AI-generated maintenance debt without destabilizing the existing application. |
+| 2026-12-11 | Keep covers with no qualifying retail front as COVER NEEDED; do not use temporary mockups or product renders. | Preserves the retail cover standard. 27 Data batch 001 covers stay queued for future recovery. |
+| 2026-12-11 | Preserve the IGDB cover engine but remove it from routine retail cover recovery; `fetch-covers.yml` is manual-dispatch only. | IGDB art is graded REVIEW / key_art_only and the job rewrites the whole cover manifest. Rollback: restore the push trigger in `fetch-covers.yml`. |
+
+Future decisions should record date, reason, alternatives considered, affected files/behavior, verification and rollback implications. Do not mistake this policy for an automated enforcement mechanism; it is the maintenance standard until a gate is implemented.
