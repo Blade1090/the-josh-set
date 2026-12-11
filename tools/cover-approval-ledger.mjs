@@ -12,7 +12,7 @@
 // Usage:
 //   node tools/cover-approval-ledger.mjs apply <decisions.json> [--by owner] [--dry-run]
 //       decisions.json: the cover review gallery's export, or a hand-written seed with the same shape:
-//       {"decisions":[{"unit":"sha:..","decision":"APPROVE|REPLACE|DEFER","ids":[1,2],"url":"..",
+//       {"decisions":[{"unit":"sha:..","decision":"APPROVE|TWEAK_CURRENT|REPLACE_SOURCE|DEFER" (legacy REPLACE accepted),"ids":[1,2],"url":"..",
 //         "sha256":"..","reason":"photo_of_case","note":"..","decidedAt":"2026-12-11","decidedBy":"owner"}]}
 //       Each decision is checked against audit-out/perfect-shelf/review-queue.json: the identity must
 //       still display the reviewed URL/fingerprint, otherwise it is rejected as stale.
@@ -28,11 +28,11 @@
 //   - APPROVE needs a fingerprinted image, a successful load in the review browser when the decision came
 //     from the gallery, and a fresh download of the identity's own URL whose sha256 equals the reviewed one.
 import fs from 'node:fs';
-import { coverInputsHash, decisionProblem, fetchFingerprint } from './lib/perfect-shelf.mjs';
+import { coverInputsHash, decisionProblem, fetchFingerprint, DECISIONS as DECISION_VOCABULARY } from './lib/perfect-shelf.mjs';
 
 const LEDGER = 'audit-out/cover-approval-ledger.json';
 const QUEUE = 'audit-out/perfect-shelf/review-queue.json';
-const DECISIONS = new Set(['APPROVE', 'REPLACE', 'DEFER']);
+const DECISIONS = new Set(DECISION_VOCABULARY);
 const REASONS = new Set(['missing_cover', 'digital_store_art', 'key_art_only', 'missing_ps4_banner', 'angled_product_shot', 'photo_of_case',
   'blurry_or_low_res', 'cropped_or_incomplete', 'wrong_platform', 'wrong_region_or_edition', 'mockup_or_promo', 'physical_release_unverified',
   'image_fetch_failed', 'manual_review']);

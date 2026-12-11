@@ -16,7 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadRuntimeCensus, norm } from './lib/runtime-census.mjs';
-import { accountCensus, coverInputsHash, runtimeCoverResolver } from './lib/perfect-shelf.mjs';
+import { accountCensus, coverInputsHash, runtimeCoverResolver, DECISION_STATE } from './lib/perfect-shelf.mjs';
 
 const DIR = 'audit-out/perfect-shelf';
 const WORK = path.join(DIR, 'work');
@@ -72,7 +72,7 @@ function approvalFor(id, url, sha) {
   if (!e) return { state: 'UNREVIEWED' };
   const same = e.sha256 && sha ? e.sha256 === sha : (!e.sha256 && e.url === url);
   if (!same) return { state: 'CHANGED_SINCE_DECISION', previous: e.decision, decidedAt: e.decidedAt };
-  return { state: { APPROVE: 'APPROVED', REPLACE: 'REPLACE_PENDING', DEFER: 'DEFERRED' }[e.decision], decidedAt: e.decidedAt, by: e.decidedBy, urlOnly: !e.sha256 };
+  return { state: DECISION_STATE[e.decision], decidedAt: e.decidedAt, by: e.decidedBy, urlOnly: !e.sha256 };
 }
 
 // Heuristic suspicion flags. These raise review priority only; they are never verdicts.
@@ -159,12 +159,13 @@ for (const [k, group] of byFp) {
 
 const QUESTIONABLE = new Set(['case_photo_suspect', 'mockup_suspect', 'padded_or_mockup_suspect', 'aspect_off', 'square_art_suspect', 'low_res', 'known_fallback',
   'shared_image_unrelated', 'near_duplicate_art', 'gate_drift_now_failing', 'gate_drift_now_passing', 'changed_since_decision', 'missing_ps4_banner', 'fetch_blocked_host']);
-const BUCKETS = ['quarantined', 'missing', 'broken', 'not_authentic', 'questionable', 'routine', 'deferred', 'replace_pending', 'approved'];
+const BUCKETS = ['quarantined', 'missing', 'broken', 'not_authentic', 'questionable', 'routine', 'deferred', 'tweak_pending', 'replace_pending', 'approved'];
 function bucketFor(u) {
   const rs = u.rows, flags = new Set(rs.flatMap((r) => r.flags)), states = new Set(rs.map((r) => r.approval.state));
   if (rs.some((r) => r.quarantine)) return 'quarantined';
   if (rs.every((r) => r.approval.state === 'APPROVED')) return 'approved';
-  if (rs.every((r) => r.approval.state === 'REPLACE_PENDING')) return 'replace_pending';
+  if (rs.every((r) => r.approval.state === 'TWEAK_PENDING')) return 'tweak_pending';
+  if (rs.every((r) => ['TWEAK_PENDING', 'REPLACE_PENDING'].includes(r.approval.state))) return 'replace_pending';
   if (rs.some((r) => r.display === 'NONE')) return 'missing';
   if (flags.has('broken_link')) return 'broken';
   if (rs.some((r) => r.display === 'SYNTHETIC') || rs.some((r) => !r.url)) return 'not_authentic';
@@ -195,7 +196,7 @@ out.forEach((u, i) => { u.n = i + 1; });
 const count = (arr, f) => arr.reduce((m, x) => { const k = f(x); m[k] = (m[k] || 0) + 1; return m; }, {});
 const flagCounts = {};
 for (const r of rows) for (const f of r.flags) flagCounts[f] = (flagCounts[f] || 0) + 1;
-const needsReview = out.filter((u) => !['approved', 'replace_pending'].includes(u.bucket));
+const needsReview = out.filter((u) => !['approved', 'tweak_pending', 'replace_pending'].includes(u.bucket));
 const summary = {
   operation: 'Operation Perfect Shelf (issue #147) phase 1 baseline',
   generatedAt: new Date().toISOString(),

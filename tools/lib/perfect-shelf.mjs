@@ -72,7 +72,7 @@ export function accountCensus({ includedIds, rowIds, units, buckets, ledgerEntri
     identitiesInSeveralUnits: [...seen].filter(([, n]) => n > 1).map(([id]) => id),
     unitsWithUnknownBucket: units.filter((u) => !buckets.includes(u.bucket)).length,
     ledgerEntries: ledgerIds.length,
-    ledgerEntriesMatchedToCurrentArt: ledgerIds.filter((id) => ['APPROVED', 'REPLACE_PENDING', 'DEFERRED'].includes(approvalById.get(id))).length,
+    ledgerEntriesMatchedToCurrentArt: ledgerIds.filter((id) => ['APPROVED', 'TWEAK_PENDING', 'REPLACE_PENDING', 'DEFERRED'].includes(approvalById.get(id))).length,
     ledgerEntriesChangedSinceDecision: ledgerIds.filter((id) => approvalById.get(id) === 'CHANGED_SINCE_DECISION'),
     ledgerEntriesNotIncluded: ledgerIds.filter((id) => !inc.has(id)),
   };
@@ -85,11 +85,17 @@ export function accountCensus({ includedIds, rowIds, units, buckets, ledgerEntri
 // Rules every decision must pass before it reaches the ledger. `current` is the identity's entry in the
 // fresh queue ({url, sha256, bucket, unit}); `fetched` is {sha256} or {error} from re-fetching the
 // identity's current URL at apply time (APPROVE only). Returns null when acceptable, else the reason.
+// Owner decision vocabulary (issue #147). REPLACE is the pre-split value: it is kept as the owner recorded it
+// and resolved per identity to TWEAK_CURRENT or REPLACE_SOURCE by audit-out/perfect-shelf/recovery/replace-classification.json.
+export const DECISIONS = ['APPROVE', 'TWEAK_CURRENT', 'REPLACE_SOURCE', 'DEFER', 'REPLACE'];
+export const DECISION_STATE = { APPROVE: 'APPROVED', TWEAK_CURRENT: 'TWEAK_PENDING', REPLACE_SOURCE: 'REPLACE_PENDING', REPLACE: 'REPLACE_PENDING', DEFER: 'DEFERRED' };
+
 export function decisionProblem(decision, current, fetched) {
   if (!current) return 'not an INCLUDED identity in the current baseline';
   if (current.bucket === 'quarantined') return `quarantined: ${current.quarantine || 'audit and app disagree on the displayed image'}`;
   const sameArt = decision.sha256 ? current.sha256 === decision.sha256 : current.url === decision.url;
   if (!sameArt) return 'stale: identity no longer displays the reviewed image';
+  if (decision.decision === 'TWEAK_CURRENT' && !(current.url && current.sha256 && decision.sha256)) return 'TWEAK_CURRENT needs a fingerprinted current image to clean up';
   if (decision.decision !== 'APPROVE') return null;
   if (!current.url) return 'nothing to approve (no real cover)';
   if (!decision.sha256 || !current.sha256) return 'APPROVE requires a fingerprinted image (sha256)';
