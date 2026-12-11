@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import path from 'node:path';
 import vm from 'node:vm';
 
 import { loadRuntimeCensus, norm } from './lib/runtime-census.mjs';
@@ -35,5 +36,7 @@ for(const x of items.filter(v=>v.set==='INCLUDED').sort((a,b)=>a.title.localeCom
 }
 const counts=Object.fromEntries([...new Set(rows.map(r=>r.source))].sort().map(s=>[s,rows.filter(r=>r.source===s).length]));
 const out={generatedAt:new Date().toISOString(),included:rows.length,counts,rows};
-fs.mkdirSync('audit-out',{recursive:true});fs.writeFileSync('audit-out/cover-source-audit.json',JSON.stringify(out,null,2));
+// Optional output path (default: the production audit file). Read-only baselines pass a scratch path.
+const outPath=process.argv[2]||'audit-out/cover-source-audit.json';
+fs.mkdirSync(path.dirname(outPath),{recursive:true});fs.writeFileSync(outPath,JSON.stringify(out,null,2));
 console.log(JSON.stringify({included:out.included,counts},null,2));

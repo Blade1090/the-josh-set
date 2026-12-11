@@ -1,10 +1,14 @@
-import colorsys, io, json, os, re, unicodedata, urllib.request
+import colorsys, hashlib, io, json, os, re, unicodedata, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from PIL import Image
+from PIL import Image, ImageChops
 
-SRC='audit-out/cover-source-audit.json'
-OUT='audit-out/cover-visual-audit.json'
-RUNTIME='audit-out/cover-runtime-qa.json'
+# COVER_AUDIT_SRC / COVER_AUDIT_OUTDIR let a read-only baseline (tools/perfect-shelf-baseline.mjs)
+# rerun this exact audit into a scratch folder. Defaults write the production audit files.
+OUTDIR=os.environ.get('COVER_AUDIT_OUTDIR','audit-out')
+SRC=os.environ.get('COVER_AUDIT_SRC','audit-out/cover-source-audit.json')
+OUT=os.path.join(OUTDIR,'cover-visual-audit.json')
+RUNTIME=os.path.join(OUTDIR,'cover-runtime-qa.json')
+QUEUE_CSV=os.path.join(OUTDIR,'cover-review-queue.csv')
 MANUAL='audit-out/cover-manual-qa.json'
 with open(SRC,'r',encoding='utf-8') as f: data=json.load(f)
 
@@ -22,16 +26,39 @@ manual_fallback={norm_title(x['title']):x for x in manual.get('fallback',[])}
 manual_fixed={norm_title(x['title']):x for x in manual.get('fixed',[])}
 manual_elig={norm_title(x['title']):x for x in manual.get('eligibility',[])}
 
+# Image fingerprints, recorded per fetched row (url -> dict). sha256 identifies the exact bytes the
+# approval ledger binds to; dhash (64-bit difference hash) groups the same artwork across URLs.
+FINGERPRINTS={}
+
+def dhash(im):
+    g=im.convert('L').resize((9,8))
+    px=list(g.getdata()); bits=0
+    for y in range(8):
+        for x in range(8): bits=(bits<<1)|(1 if px[y*9+x]>px[y*9+x+1] else 0)
+    return f'{bits:016x}'
+
+def framing(im):
+    # Trim a uniform background (taken from the top-left corner). A flat front fills its frame; a mockup,
+    # angled shot or padded product photo leaves margins and/or a trimmed shape far from a PS4 front.
+    w,h=im.size
+    bg=Image.new('RGB',im.size,im.getpixel((0,0)))
+    box=ImageChops.difference(im,bg).convert('L').point(lambda v:255 if v>28 else 0).getbbox()
+    if not box: return {'padFrac':1.0,'contentAspect':None}
+    bw,bh=box[2]-box[0],box[3]-box[1]
+    return {'padFrac':round(1-(bw*bh)/(w*h),4),'contentAspect':round(bw/bh,4) if bh else None}
+
 def fetch(url):
     # Repo-hosted covers (covers/<system>/...) are trimmed copies of verified flat physical
     # fronts; audit the committed pixels with the same banner gate as remote images.
     if not re.match(r'https?://',url):
         with open(url.split('?')[0],'rb') as f: raw=f.read(8_000_000)
-        return Image.open(io.BytesIO(raw)).convert('RGB')
-    req=urllib.request.Request(url,headers={'User-Agent':'ShelfCheck-ArtAudit/1.8'})
-    with urllib.request.urlopen(req,timeout=12) as r:
-        raw=r.read(8_000_000)
-    return Image.open(io.BytesIO(raw)).convert('RGB')
+    else:
+        req=urllib.request.Request(url,headers={'User-Agent':'ShelfCheck-ArtAudit/1.8'})
+        with urllib.request.urlopen(req,timeout=12) as r:
+            raw=r.read(8_000_000)
+    im=Image.open(io.BytesIO(raw)).convert('RGB')
+    FINGERPRINTS[url]={'sha256':hashlib.sha256(raw).hexdigest(),'dhash':dhash(im),'width':im.size[0],'height':im.size[1],'bytes':len(raw),**framing(im)}
+    return im
 
 def ps4_banner_score(im):
     w,h=im.size
@@ -101,6 +128,10 @@ def audit_row(r):
         # stronger evidence of a physical shelf front than our blue-banner pixel heuristic,
         # and LaunchBox's host may reject automated image fetches even when browsers load it.
         quality='GOOD'; reason='launchbox_box_front'; physical='CONFIRMED'
+        # Baselines also fingerprint LaunchBox art (COVER_AUDIT_FINGERPRINT_ALL=1). The verdict is unchanged.
+        if os.environ.get('COVER_AUDIT_FINGERPRINT_ALL')=='1':
+            try: fetch(url)
+            except Exception as e: err=str(e)[:200]
     else:
         quality,reason,physical,span,ratio,err=audit_image(url,source)
 
@@ -113,7 +144,8 @@ def audit_row(r):
         quality='REVIEW'; reason='physical_release_unverified'; physical='VERIFY'
 
     verdict={'GOOD':'PASS','FALLBACK':'FALLBACK','WATCH':'WATCH'}.get(quality,'REVIEW')
-    return {**r,'verdict':verdict,'qualityState':quality,'reason':reason,'reasonCode':reason,'physicalSanity':physical,'manualStatus':manual_status,'manualReason':manual_reason,'bannerColumnSpan':span,'bannerPixelRatio':ratio,'error':err}
+    fp=FINGERPRINTS.get(url) or {}
+    return {**r,'verdict':verdict,'qualityState':quality,'sha256':fp.get('sha256'),'dhash':fp.get('dhash'),'width':fp.get('width'),'height':fp.get('height'),'bytes':fp.get('bytes'),'padFrac':fp.get('padFrac'),'contentAspect':fp.get('contentAspect'),'reason':reason,'reasonCode':reason,'physicalSanity':physical,'manualStatus':manual_status,'manualReason':manual_reason,'bannerColumnSpan':span,'bannerPixelRatio':ratio,'error':err}
 
 source_rows=data['rows']
 rows=[None]*len(source_rows)
@@ -161,10 +193,10 @@ summary['syntheticByRealState']={q:sum(r['displayTier']=='SYNTHETIC' and r['qual
 summary['syntheticIgnoredRealCover']=syn_ignored
 summary['syntheticMissingFile']=syn_missing_file
 synthetic_rows=[{'id':r['id'],'title':r['title'],'url':r['syntheticCover'],'realState':r['qualityState'],'realReason':r['reasonCode']} for r in rows if r['displayTier']=='SYNTHETIC']
-os.makedirs('audit-out',exist_ok=True)
+os.makedirs(OUTDIR,exist_ok=True)
 with open(OUT,'w',encoding='utf-8') as f: json.dump({'standard':'docs/COVER_ART_STANDARD.md','summary':summary,'review':review,'fallback':fallback,'watch':watch,'rows':rows},f,indent=2)
 with open(RUNTIME,'w',encoding='utf-8') as f: json.dump({'generatedAt':data['generatedAt'],'summary':summary,'review':[{'id':r.get('id'),'title':r['title'],'reason':r['reasonCode']} for r in review],'fallback':[{'id':r.get('id'),'title':r['title'],'reason':r['reasonCode']} for r in fallback],'watch':[{'id':r.get('id'),'title':r['title'],'reason':r['reasonCode']} for r in watch],'synthetic':synthetic_rows},f,indent=2)
-with open('audit-out/cover-review-queue.csv','w',encoding='utf-8',newline='') as f:
+with open(QUEUE_CSV,'w',encoding='utf-8',newline='') as f:
     import csv
     w=csv.writer(f);w.writerow(['id','title','source','qualityState','reasonCode','physicalSanity','manualStatus','manualReason','bannerColumnSpan','bannerPixelRatio','url'])
     for r in review+fallback+watch:w.writerow([r['id'],r['title'],r['source'],r['qualityState'],r['reasonCode'],r['physicalSanity'],r.get('manualStatus'),r.get('manualReason'),r.get('bannerColumnSpan'),r.get('bannerPixelRatio'),r.get('url')])

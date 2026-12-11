@@ -18,6 +18,15 @@
   and ID ranges (a-b). Sections keep their order.
 
   Standalone snapshot for a batch handoff: tools/cover-review-gallery-snapshot.mjs
+
+  Review mode (Operation Perfect Shelf, issue #147):
+    http://localhost:8123/tools/cover-review-gallery.html#review
+    http://localhost:8123/tools/cover-review-gallery.html#queue=../audit-out/perfect-shelf/review-queue.json
+  Loads the deduplicated review queue built by tools/perfect-shelf-baseline.mjs and adds Approve /
+  Replace / Defer per review unit (one image; compilation art shared by one physical package is one
+  unit). Progress is kept in this browser's localStorage under its own key (never the app's state);
+  Export writes a decisions JSON for tools/cover-approval-ledger.mjs apply, Import resumes elsewhere.
+  Keys: A approve, R replace, D defer, U undo, J/K next/previous card.
 -->
 <style>
   :root{color-scheme:light dark;--bg:#111317;--card:#1b1e24;--ink:#eef0f3;--muted:#9aa3ad;--line:#2c313a;--warn:#f0b429;--bad:#e5534b}
@@ -48,6 +57,31 @@
   #lb p{color:#ddd;margin:10px 0 0;font-size:13px;text-align:center}
   #lb a{color:#9cc8ff}
   #status{padding:0 24px;color:var(--warn)}
+  /* review mode */
+  .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 24px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .bar button,.bar label.btn,.card-actions button{background:#232833;color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:5px 10px;font:inherit;font-size:12.5px;cursor:pointer}
+  .bar button:hover,.card-actions button:hover{border-color:#5a6577}
+  .chip.on{background:#33507a;border-color:#4d79b8}
+  .bar input[type=search]{background:#0b0c0f;color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:5px 8px;min-width:200px}
+  .progress{flex:1 1 100%;height:6px;background:#2a2f38;border-radius:3px;overflow:hidden;display:flex}
+  .progress i{display:block;height:100%}
+  .p-approve{background:#3fb950}.p-replace{background:var(--bad)}.p-defer{background:var(--warn)}
+  figure.unit{outline:2px solid transparent}
+  figure.unit.cur{outline-color:#4d79b8}
+  figure.unit[data-decision=APPROVE]{border-color:#3fb950;box-shadow:inset 0 0 0 2px #3fb95055}
+  figure.unit[data-decision=REPLACE]{border-color:var(--bad);box-shadow:inset 0 0 0 2px #e5534b55}
+  figure.unit[data-decision=DEFER]{border-color:var(--warn)}
+  .placeholder{color:#7790b1;font-weight:900;letter-spacing:.08em;font-size:12px;text-align:center}
+  .tag{display:inline-block;margin:2px 3px 0 0;padding:0 5px;border-radius:3px;font-size:10.5px;background:#2a3340}
+  .tag.b-missing,.tag.b-broken,.tag.bad{background:#5a2320}.tag.b-not_authentic{background:#4a3a14}.tag.b-questionable{background:#3d2f55}.tag.b-approved{background:#1f4a2b}.tag.comp{background:#1d3f4f}
+  .card-actions{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap}
+  .card-actions button[aria-pressed=true]{background:#33507a;border-color:#4d79b8}
+  .card-actions button:disabled{opacity:.35;cursor:not-allowed}
+  .replace-form{display:none;margin-top:6px;gap:4px;flex-direction:column}
+  figure.unit[data-decision=REPLACE] .replace-form{display:flex}
+  .replace-form select,.replace-form input{background:#0b0c0f;color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:3px 5px;font-size:12px}
+  .ids{color:var(--muted);font-size:11.5px;max-height:5.6em;overflow:auto}
+  .pager{padding:16px 24px;display:flex;gap:8px;align-items:center}
 </style>
 </head>
 <body>
@@ -62,6 +96,7 @@
   document.addEventListener('click',e=>{const a=e.target.closest('a.art');if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();openLb(a.href,a.dataset.cap)}else if(e.target===lb||e.target===lb.querySelector('img'))lb.classList.remove('on')});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
   if(document.body.dataset.snapshot)return; // static snapshot: already rendered
+  if(/^#(review|queue=)/.test(location.hash)||/[#&]queue=/.test(location.hash))return; // review mode: see the next script
 
   const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const params=new URLSearchParams(location.hash.slice(1));
@@ -107,6 +142,146 @@
     document.getElementById('meta').textContent=`${ok} of ${total} identities show artwork; ${miss.length} show COVER NEEDED. Resolved ${new Date().toISOString().slice(0,16).replace('T',' ')} UTC from the app's own cover policy. Click any cover for full size.`;
     status.remove();frame.remove();document.body.dataset.snapshot='1';document.body.dataset.ready='1';
   };
+})();
+</script>
+<script>
+// Review mode: Operation Perfect Shelf (issue #147). See the comment at the top of this file.
+(()=>{
+  if(!(/^#(review|queue=)/.test(location.hash)||/[#&]queue=/.test(location.hash)))return;
+  const STORE='shelfcheck-perfect-shelf-review-v1'; // own key; the app's state keys are never touched
+  const PAGE=48;
+  const REASONS=['photo_of_case','angled_product_shot','mockup_or_promo','key_art_only','digital_store_art','missing_ps4_banner','blurry_or_low_res','cropped_or_incomplete','wrong_platform','wrong_region_or_edition','image_fetch_failed','missing_cover','physical_release_unverified','manual_review'];
+  // APPROVE needs a real, fingerprinted image that has loaded in THIS page session, outside quarantine.
+  // The ledger re-downloads the image and checks its sha256 again before recording the approval.
+  const approvable=(u,loaded)=>!!(u&&u.url&&u.sha256&&u.bucket!=='quarantined'&&loaded); // @test approvable
+  const loadedNow=new Set();
+  const BUCKET_LABEL={quarantined:'Quarantined (cannot approve)',missing:'Missing (nothing shown)',broken:'Broken link',not_authentic:'No authentic art shown',questionable:'Questionable',routine:'Automated pass only',deferred:'Deferred',replace_pending:'Replace pending (ledger)',approved:'Approved (ledger)'};
+  const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const params=new URLSearchParams(location.hash.slice(1));
+  const queueUrl=params.get('queue')||'../audit-out/perfect-shelf/review-queue.json';
+  const status=document.getElementById('status'),out=document.getElementById('out');
+  document.getElementById('title').textContent='Operation Perfect Shelf — cover review';document.title='Perfect Shelf cover review';
+  const load=()=>{try{return JSON.parse(localStorage.getItem(STORE))||{}}catch{return {}}};
+  let store=load();store.decisions??={};store.probe??={};
+  const save=()=>{byBase=null;localStorage.setItem(STORE,JSON.stringify(store))};
+  let Q,units,view={bucket:params.get('bucket')||'',set:params.get('set')||'',hideDecided:false,q:'',page:0},cur=null;
+  // A decision follows its image: keyed by unit, falling back to the image key when a census addition
+  // regroups a unit (e.g. sha:X becomes sha:X#id). It only applies while the fingerprint/URL still matches.
+  // A regrouped decision only carries over when it names one of this unit's identities, so a decision on
+  // one of two unrelated titles sharing an image never spreads to the other.
+  const base=k=>k.split('#')[0];
+  let byBase=null;const index=()=>{byBase=new Map();for(const [k,d] of Object.entries(store.decisions)){const b=base(k);if(!byBase.has(b))byBase.set(b,[]);byBase.get(b).push(d)}};
+  const sameArt=(d,u)=>d.sha256?d.sha256===u.sha256:d.url===u.url;
+  const decisionFor=u=>{const d=store.decisions[u.unit];if(d)return sameArt(d,u)?d:null;if(!byBase)index();
+    const ids=new Set(u.identities.map(x=>x.id));return (byBase.get(base(u.unit))||[]).find(x=>sameArt(x,u)&&(x.ids||[]).some(i=>ids.has(i)))||null};
+
+  fetch(queueUrl,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(q=>{Q=q;units=q.units;status.remove();build()})
+    .catch(e=>{status.textContent=`Could not load ${queueUrl} (${e.message}). Run node tools/perfect-shelf-baseline.mjs and serve the repo root.`});
+
+  function counts(){const c={APPROVE:0,REPLACE:0,DEFER:0};for(const u of units){const d=decisionFor(u);if(d)c[d.decision]++}return c}
+  function build(){
+    const bar=document.createElement('div');bar.className='bar';
+    bar.innerHTML=`<span id="chips"></span><input type="search" id="q" placeholder="Filter by title or ID"><label><input type="checkbox" id="hide"> Hide decided</label>
+      <button id="exp" title="Download decisions for tools/cover-approval-ledger.mjs apply">Export decisions</button><label class="btn" title="Resume from an exported file"><input type="file" id="imp" accept="application/json" hidden>Import</label>
+      <button id="reset" title="Forget all decisions in this browser">Reset</button><span id="prog" class="meta"></span><div class="progress" id="pbar"></div>`;
+    out.before(bar);
+    bar.querySelector('#q').addEventListener('input',e=>{view.q=e.target.value.trim().toLowerCase();view.page=0;render()});
+    bar.querySelector('#hide').addEventListener('change',e=>{view.hideDecided=e.target.checked;view.page=0;render()});
+    bar.querySelector('#exp').addEventListener('click',exportDecisions);
+    bar.querySelector('#imp').addEventListener('change',importDecisions);
+    bar.querySelector('#reset').addEventListener('click',()=>{if(confirm('Forget every review decision stored in this browser? Export first if you need them.')){store={decisions:{},probe:{}};save();render()}});
+    document.getElementById('meta').textContent=`Baseline ${Q.baselineId} · ${units.length} review units · generated ${Q.generatedAt.slice(0,16).replace('T',' ')} UTC. Automated GOOD is not an approval: only the owner's Approve, recorded in the ledger, exempts unchanged artwork from future review.`;
+    document.addEventListener('keydown',onKey);
+    render();
+  }
+  function filtered(){return units.filter(u=>(!view.bucket||u.bucket===view.bucket)&&(!view.set||(u.candidateSets||[]).includes(view.set))&&(!view.hideDecided||!decisionFor(u))&&(!view.q||u.identities.some(x=>x.title.toLowerCase().includes(view.q)||String(x.id)===view.q)))}
+  function render(){
+    const byB={};for(const u of units)byB[u.bucket]=(byB[u.bucket]||0)+1;
+    document.getElementById('chips').innerHTML=[['','All',units.length],...Q.buckets.filter(b=>byB[b]).map(b=>[b,BUCKET_LABEL[b]||b,byB[b]])].map(([b,l,n])=>`<button class="chip${view.bucket===b?' on':''}" data-b="${b}">${esc(l)} ${n}</button>`).join(' ');
+    const sets={};for(const u of units)for(const s of u.candidateSets||[])sets[s]=(sets[s]||0)+1;
+    document.getElementById('chips').innerHTML+=Object.entries(sets).map(([s,n])=>` <button class="setchip chip${view.set===s?' on':''}" data-s="${esc(s)}" title="Covers already researched and shown in an earlier gallery; listing is not an approval">Earlier gallery: ${esc(s)} ${n}</button>`).join('');
+    document.querySelectorAll('.chip:not(.setchip)').forEach(c=>c.onclick=()=>{view.bucket=c.dataset.b;view.page=0;render()});
+    document.querySelectorAll('.setchip').forEach(c=>c.onclick=()=>{view.set=view.set===c.dataset.s?'':c.dataset.s;view.page=0;render()});
+    const c=counts(),done=c.APPROVE+c.REPLACE+c.DEFER,need=units.filter(u=>!['approved','replace_pending'].includes(u.bucket)).length;
+    document.getElementById('prog').textContent=`${done} decided of ${units.length} units (${c.APPROVE} approve · ${c.REPLACE} replace · ${c.DEFER} defer); ${need} units need a decision in this baseline`;
+    document.getElementById('pbar').innerHTML=['APPROVE','REPLACE','DEFER'].map(k=>`<i class="p-${k.toLowerCase()}" style="width:${(100*c[k]/units.length).toFixed(2)}%"></i>`).join('');
+    const list=filtered(),pages=Math.max(1,Math.ceil(list.length/PAGE));view.page=Math.min(view.page,pages-1);
+    const slice=list.slice(view.page*PAGE,(view.page+1)*PAGE);
+    out.innerHTML=`<div class="grid" style="padding-top:14px">${slice.map(card).join('')}</div><div class="pager"><button id="prev" ${view.page?'':'disabled'}>‹ Prev</button><span class="meta">Page ${view.page+1} of ${pages} · ${list.length} units</span><button id="next" ${view.page<pages-1?'':'disabled'}>Next ›</button></div>`;
+    out.querySelector('#prev').onclick=()=>{view.page--;render();scrollTo(0,0)};out.querySelector('#next').onclick=()=>{view.page++;render();scrollTo(0,0)};
+    out.querySelectorAll('figure.unit').forEach(wire);
+    cur=null;
+  }
+  function card(u){
+    const d=decisionFor(u),img=u.url||u.syntheticUrl,ids=u.identities;
+    const cap=`${esc(ids.map(x=>x.title).join(' / '))} · ${esc(u.source)}`;
+    const art=img?`<a class="art" href="${esc(img)}" target="_blank" rel="noopener" data-cap="${cap}"><img loading="lazy" src="${esc(img)}" alt="${esc(ids[0].title)} cover"></a>`:`<a class="art" style="cursor:default"><span class="placeholder">COVER<br>NEEDED</span></a>`;
+    const tags=[`<span class="tag b-${u.bucket}">${esc(BUCKET_LABEL[u.bucket]||u.bucket)}</span>`,`<span class="tag">${esc(u.source)}</span>`,`<span class="tag">auto ${esc(u.auto)}${u.autoReason&&u.auto!=='GOOD'?': '+esc(u.autoReason):''}</span>`,
+      u.display==='SYNTHETIC'?'<span class="tag bad">app shows a synthetic recreation</span>':u.display==='NONE'?'<span class="tag bad">app shows COVER NEEDED</span>':'',
+      !u.url&&u.syntheticUrl?'<span class="tag bad">image above is the synthetic recreation (never approvable)</span>':'',
+      ...(u.candidateSets||[]).map(s=>`<span class="tag comp">shown in earlier gallery: ${esc(s)}</span>`),
+      u.bucket==='quarantined'?`<span class="tag bad">${esc(u.quarantine||'quarantined')}</span>`:'',
+      !u.sha256&&u.url?'<span class="tag bad">not fingerprinted</span>':'',
+      u.intentionalCompilation?`<span class="tag comp">compilation art · ${ids.length} identities · one package</span>`:'',
+      ...u.flags.filter(f=>f!=='missing_cover').map(f=>`<span class="tag">${esc(f.replaceAll('_',' '))}</span>`),
+      store.probe[u.unit]==='failed'?'<span class="tag bad">fails to load in this browser</span>':''].join('');
+    const canApprove=approvable(u,loadedNow.has(u.unit));
+    const why=u.bucket==='quarantined'?'Quarantined: '+(u.quarantine||''):!u.url?'Nothing authentic to approve':!u.sha256?'Not fingerprinted by the audit: cannot be approved':'Waiting for the image to load';
+    return `<figure class="unit" tabindex="0" data-unit="${esc(u.unit)}" data-decision="${d?.decision||''}">${art}<figcaption><b>${esc(ids[0].title)}${ids.length>1?` <span class="id">+${ids.length-1}</span>`:''}</b>
+      <div class="ids">${ids.map(x=>`ID ${x.id} · ${esc(x.title)}`).join('<br>')}</div>
+      <span class="dims">${u.width?`${u.width}×${u.height}`:'no fingerprint'}${u.sha256?` · ${u.sha256.slice(0,10)}`:''} · #${u.n}</span><div>${tags}</div>
+      <div class="card-actions"><button data-act="APPROVE" aria-pressed="${d?.decision==='APPROVE'}" ${canApprove?'':`disabled title="${esc(why)}"`}>Approve</button><button data-act="REPLACE" aria-pressed="${d?.decision==='REPLACE'}">Replace</button><button data-act="DEFER" aria-pressed="${d?.decision==='DEFER'}">Defer</button></div>
+      <div class="replace-form"><select data-f="reason"><option value="">reason…</option>${REASONS.map(r=>`<option${d?.reason===r?' selected':''}>${r}</option>`).join('')}</select>
+      <input data-f="replacementUrl" placeholder="Replacement image URL (optional)" value="${esc(d?.replacementUrl||'')}"><input data-f="note" placeholder="Note (optional)" value="${esc(d?.note||'')}"></div></figcaption></figure>`;
+  }
+  function wire(fig){
+    const u=units.find(x=>x.unit===fig.dataset.unit);
+    fig.addEventListener('mouseenter',()=>setCur(fig));fig.addEventListener('focus',()=>setCur(fig));
+    fig.querySelectorAll('button[data-act]').forEach(b=>b.onclick=()=>decide(u,b.dataset.act,fig));
+    fig.querySelectorAll('[data-f]').forEach(inp=>inp.onchange=()=>{const d=decisionFor(u);if(d){d[inp.dataset.f]=inp.value.trim()||null;save()}});
+    const im=fig.querySelector('img');
+    if(im&&u.url){const ok=()=>{loadedNow.add(u.unit);const b=fig.querySelector('button[data-act=APPROVE]');if(b&&approvable(u,true)){b.disabled=false;b.removeAttribute('title')}if(store.probe[u.unit]!=='ok'){store.probe[u.unit]='ok';save()}};const bad=()=>{loadedNow.delete(u.unit);store.probe[u.unit]='failed';save();fig.querySelector('.art').insertAdjacentHTML('beforeend','<span class="placeholder">FAILS TO LOAD</span>');im.remove()};
+      if(im.complete)(im.naturalWidth?ok:bad)();else{im.addEventListener('load',ok);im.addEventListener('error',bad)}}
+  }
+  function setCur(fig){document.querySelectorAll('figure.unit.cur').forEach(f=>f.classList.remove('cur'));fig.classList.add('cur');cur=fig}
+  function decide(u,act,fig){
+    if(act==='APPROVE'&&!approvable(u,loadedNow.has(u.unit))&&decisionFor(u)?.decision!=='APPROVE')return; // also guards keyboard A
+    const prev=decisionFor(u);if(prev&&prev.unit!==u.unit)delete store.decisions[prev.unit];
+    if(prev?.decision===act)delete store.decisions[u.unit];
+    else store.decisions[u.unit]={unit:u.unit,decision:act,ids:u.identities.map(x=>x.id),titles:u.identities.map(x=>x.title),url:u.url,sha256:u.sha256,reason:prev?.reason||(act==='REPLACE'?suggest(u):null),note:prev?.note||null,replacementUrl:prev?.replacementUrl||null,decidedAt:new Date().toISOString().slice(0,10),decidedBy:'owner',bucket:u.bucket};
+    save();
+    const fresh=document.createElement('div');fresh.innerHTML=card(u);const nf=fresh.firstElementChild;fig.replaceWith(nf);wire(nf);setCur(nf);
+    const c=counts();document.getElementById('prog').textContent=document.getElementById('prog').textContent.replace(/^\d+ decided.*?\)/,`${c.APPROVE+c.REPLACE+c.DEFER} decided of ${units.length} units (${c.APPROVE} approve · ${c.REPLACE} replace · ${c.DEFER} defer)`);
+    document.getElementById('pbar').innerHTML=['APPROVE','REPLACE','DEFER'].map(k=>`<i class="p-${k.toLowerCase()}" style="width:${(100*c[k]/units.length).toFixed(2)}%"></i>`).join('');
+  }
+  function suggest(u){const f=new Set(u.flags);return !u.url?'missing_cover':f.has('broken_link')?'image_fetch_failed':f.has('case_photo_suspect')?'photo_of_case':f.has('mockup_suspect')?'mockup_or_promo':f.has('key_art_only')?'key_art_only':f.has('missing_ps4_banner')?'missing_ps4_banner':f.has('low_res')?'blurry_or_low_res':f.has('known_fallback')?'angled_product_shot':null}
+  function onKey(e){
+    if(e.target.closest?.('input,select,textarea')||e.ctrlKey||e.metaKey||e.altKey)return;
+    const figs=[...document.querySelectorAll('figure.unit')];if(!figs.length)return;
+    const k=e.key.toLowerCase(),i=cur?figs.indexOf(cur):-1;
+    if(k==='j'||k==='k'){const n=figs[Math.max(0,Math.min(figs.length-1,i+(k==='j'?1:-1)))];setCur(n);n.focus();n.scrollIntoView({block:'nearest'});e.preventDefault();return}
+    if(!cur)return;const u=units.find(x=>x.unit===cur.dataset.unit);
+    if(k==='a')decide(u,'APPROVE',cur);else if(k==='r')decide(u,'REPLACE',cur);else if(k==='d')decide(u,'DEFER',cur);
+    else if(k==='u'&&decisionFor(u))decide(u,decisionFor(u).decision,cur);
+  }
+  function exportDecisions(){
+    const live=new Set(units.map(u=>u.unit));
+    // Export against the CURRENT units, so identities added to a unit since the decision are included.
+    const decisions=units.map(u=>{const d=decisionFor(u);return d&&{...d,unit:u.unit,ids:u.identities.map(x=>x.id),titles:u.identities.map(x=>x.title),url:u.url,sha256:u.sha256}}).filter(Boolean);
+    const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),baselineId:Q.baselineId,tool:'tools/cover-review-gallery.html#review',decisions,browserProbe:Object.fromEntries(Object.entries(store.probe).filter(([k])=>live.has(k)))},null,2)],{type:'application/json'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`perfect-shelf-decisions-${new Date().toISOString().slice(0,10)}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  }
+  function importDecisions(e){
+    const f=e.target.files[0];if(!f)return;
+    f.text().then(t=>{const j=JSON.parse(t);let n=0,skipped=0;const byUnit=new Map(units.map(u=>[u.unit,u]));
+      for(const d of j.decisions||[]){if(!(d?.unit&&['APPROVE','REPLACE','DEFER'].includes(d.decision)))continue;
+        const u=byUnit.get(d.unit)||units.find(x=>x.unit.split('#')[0]===d.unit.split('#')[0]&&x.identities.some(i=>(d.ids||[]).includes(i.id)));
+        // Imported approvals must name the current fingerprint of a non-quarantined unit and must have loaded where they were made.
+        if(d.decision==='APPROVE'&&!(u&&d.sha256&&d.sha256===u.sha256&&u.bucket!=='quarantined'&&(j.browserProbe||{})[d.unit]==='ok')){skipped++;continue}
+        store.decisions[d.unit]=d;n++}
+      Object.assign(store.probe,j.browserProbe||{});save();render();alert(`Imported ${n} decisions.`+(skipped?` Skipped ${skipped} approvals whose image is stale, unfingerprinted, quarantined or never loaded.`:''))}).catch(err=>alert('Import failed: '+err.message));
+    e.target.value='';
+  }
 })();
 </script>
 </body>

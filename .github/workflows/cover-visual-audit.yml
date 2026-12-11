@@ -51,6 +51,13 @@ jobs:
         env:
           BRANCH: ${{ github.ref_name }}
         run: |
+          # Operation Perfect Shelf (issue #147) read-only phase: audit and upload results, but never
+          # commit runtime quality changes. Delete audit-out/perfect-shelf/READ_ONLY_PHASE to re-enable.
+          if [ -f audit-out/perfect-shelf/READ_ONLY_PHASE ]; then
+            echo "Read-only phase: runtime gate not published (see the uploaded artifact)."
+            git diff --stat -- audit-out/cover-runtime-qa.json || true
+            exit 0
+          fi
           if [ -z "$(git status --porcelain -- audit-out/cover-runtime-qa.json)" ]; then
             echo "Runtime gate unchanged."
             exit 0
