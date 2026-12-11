@@ -62,7 +62,7 @@
   window.SHELFCHECK_COVER_ART={version:111,paint,repaint,coverFor,productCover,openLightbox};
 
   const curatedScript=document.createElement('script');
-  curatedScript.src='cover-title-overrides.js?v=10';
+  curatedScript.src='cover-title-overrides.js?v=11';
   curatedScript.onload=repaint;
   curatedScript.onerror=()=>console.warn('ShelfCheck: curated cover corrections unavailable.');
   document.head.appendChild(curatedScript);
