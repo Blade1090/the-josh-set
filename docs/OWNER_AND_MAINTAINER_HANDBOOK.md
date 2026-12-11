@@ -262,7 +262,12 @@ A recovery campaign works only on the owner's TWEAK/REPLACE decisions in the led
    - a crop of the same pixels gives a flat rectangle, not a perspective render (row-span fill ≥ 0.97, or ≥ 0.94 with edge tilt ≤ 0.01);
    - the crop has a PS4 front aspect (0.72–0.86) and still passes the banner check.
 
-   Everything else stays REPLACE_SOURCE. The crop removes the uniform border or padding, trims plastic case edges to the width of the printed blue banner, and starts at the banner's top edge. It never resamples or adds pixels. Previews go to the gitignored `audit-out/perfect-shelf/work/tweak-001/<id>.jpg`, with a recipe (source URL and sha256, crop box, encoder) in `recovery/tweak-001-candidates.json`. Rerunning the tool regenerates them byte for byte. Straightening is not automated: tilted covers stay REPLACE_SOURCE unless the owner records an explicit Tweak.
+   Everything else stays REPLACE_SOURCE. The crop removes the uniform border or padding, trims plastic case edges to the width of the printed blue banner, and starts at the banner's top edge. It never resamples or adds pixels. Previews go to the gitignored `audit-out/perfect-shelf/work/tweak-001/<id>.jpg`, with a recipe (source URL and sha256, crop box, encoder) in `recovery/tweak-001-candidates.json`. Rerunning the tool regenerates them byte for byte. Straightening is not automated: tilted covers stay REPLACE_SOURCE unless the owner records an explicit Tweak. Crop safeguards:
+   - the whole PS4 banner stays inside the crop;
+   - beyond the uniform background, at most 6% per side and 5% at the top may be trimmed, never the bottom;
+   - the image is never resized;
+   - the source is named in the recipe and in the JPEG comment;
+   - originals are never written to disk, and the previews are not committed.
 2. **Research the replacement batch.**
    - Run `node tools/perfect-shelf-recovery-targets.mjs <handoff.json> 001`. It lists the REPLACE_SOURCE identities, their census aliases and their physical packages.
    - Then run `python tools/perfect-shelf-recovery.py 001`. It screens candidates from:
@@ -273,7 +278,7 @@ A recovery campaign works only on the owner's TWEAK/REPLACE decisions in the led
    - Retained LaunchBox, PriceCharting and GameEye outcomes are logged, not repeated.
    - Every candidate is fingerprinted and screened with the audit's own banner and framing functions. Screening is a filter, never an approval.
    - Output: `recovery/replace-001-candidates.json`. Every attempt, successful or not, goes to `recovery/research-log.json`. Later passes skip final no-match outcomes; failed eStarland image-name guesses stay retryable and are listed as owner lookup links.
-3. **Owner approval of exact images.** Run `tools/open-cover-review.cmd tweak` or `tools/open-cover-review.cmd replace`. These open `http://localhost:8124/tools/cover-candidate-gallery.html#batch=tweak-001` or `#batch=replace-001`. Each card shows the art displayed today next to the exact candidate images. The options are:
+3. **Owner approval of exact images.** Run `tools/open-cover-review.cmd tweak` or `tools/open-cover-review.cmd replace`. These open `http://localhost:8124/tools/cover-candidate-gallery.html#batch=tweak-001` or `#batch=replace-001`. Each card shows the art displayed today next to the exact candidate images. Filter by **Status** (Passing candidate, Flagged only, Unresolved) and **Priority**. Filters stay in the URL (`&status=passing&priority=1`), and **Hide flagged images** shows only screen-passing images. The options are:
    - **Accept**: enabled only once that image has loaded in the browser;
    - **None suitable**: a rejected tweak moves the identity to the replacement batch on the next tweak run;
    - **Suggest URL**: screened on the next research pass;
@@ -331,7 +336,7 @@ Open work after this initial guide:
 - Recover the 27 queued covers from Data batch 001 (see *Outstanding cover queue* in section 5) when a new qualifying retail-front source becomes available.
 - Review units with identical bytes at several URLs: NINJA GAIDEN Sigma (2091), Sigma 2 (2092) and 3: Razor's Edge (2093) display different LaunchBox URLs that serve identical bytes (the NINJA GAIDEN Master Collection PS4 front, their shared physical package). The review unit therefore groups them; each identity keeps its own URL, and the ledger re-verifies each URL. An earlier note blaming cover-source-audit.mjs precedence was wrong: the audit matches the app.
 - Operation Perfect Shelf (issue #147): owner review of the deduplicated whole-census queue, then targeted recovery of the missing, broken and REPLACE units. Baseline: `docs/maintenance/2026-12-11-operation-perfect-shelf-baseline.md`.
-- Perfect Shelf recovery campaign 001: the owner reviews the tweak batch (23) and the replacement batch in `tools/cover-candidate-gallery.html`; promotion of accepted art is a separate approved change. Report: `docs/maintenance/2026-12-11-perfect-shelf-recovery-001.md`.
+- Perfect Shelf recovery campaign 001: the owner reviews the tweak batch (24) and the replacement batch (358) in `tools/cover-candidate-gallery.html`; promotion of accepted art is a separate approved change. Report: `docs/maintenance/2026-12-11-perfect-shelf-recovery-001.md`.
 
 ## 9. Decision log
 

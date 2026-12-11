@@ -1,11 +1,11 @@
 {
  "about": "Per-identity path for owner REPLACE-type decisions. Owner decisions in the ledger are unchanged; this is the conservative reading.",
- "generatedAt": "2026-12-11T19:36:40+00:00",
+ "generatedAt": "2026-12-11T20:37:23+00:00",
  "counts": {
-  "TWEAK_CURRENT": 23,
-  "REPLACE_SOURCE": 359
+  "TWEAK_CURRENT": 24,
+  "REPLACE_SOURCE": 358
  },
- "legacyReplaceReadAsTweak": 23,
+ "legacyReplaceReadAsTweak": 24,
  "entries": [
   {
    "id": 36,
@@ -105,12 +105,12 @@
    "currentUrl": "https://cdn11.bigcommerce.com/s-kzjsut/images/stencil/1280x1280/products/3031/16404/PS4_COFFEETALK__50003.1622216742.jpg?c=2",
    "currentSha256": "c61e9d1698f939c2ce54a2ff4d930c59b274400545a39f04b5943bd91c39f394",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.958, edge tilt 0.075): render, angled or photographed case",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.958, edge tilt 0.075): render, angled or photographed case; cropped aspect 0.717 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      43,
-     49,
+     40,
      619,
      843
     ],
@@ -119,7 +119,14 @@
      "trim case edge above the banner"
     ],
     "fill": 0.9584,
-    "tilt": 0.075
+    "tilt": 0.075,
+    "bannerOutside": 0.0056,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.005,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -244,22 +251,28 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/4f8a656fb3d57bc4f7122ee188bbc1f76bccfe6c61c915af785114f2d52e88bf/1600.jpg",
    "currentSha256": "1d06bbe7284214a65e664056a7b5aebf837ddc335bd5a5910435a9e5837cbedd",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.860, edge tilt 0.875): render, angled or photographed case; cropped aspect 0.628 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.860, edge tilt 0.875): render, angled or photographed case; crop would remove more than thin case edges (possible artwork loss): needs manual crop; cropped aspect 0.617 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      122,
-     110,
-     1058,
+     82,
+     1059,
      1600
     ],
     "steps": [
      "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim case edges to the banner width"
     ],
     "fill": 0.8604,
-    "tilt": 0.875
+    "tilt": 0.875,
+    "bannerOutside": 0.0972,
+    "trimBeyondBackground": {
+     "left": 0.0075,
+     "right": 0.111,
+     "top": 0.0007,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -275,7 +288,7 @@
    "cropAttempt": {
     "box": [
      75,
-     50,
+     36,
      887,
      1157
     ],
@@ -284,7 +297,14 @@
      "trim case edge above the banner"
     ],
     "fill": 0.9548,
-    "tilt": 0.0725
+    "tilt": 0.0725,
+    "bannerOutside": 0.035,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0053,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -409,7 +429,7 @@
    "currentUrl": "https://images.launchbox-app.com/1959a00d-4e58-48d4-be39-c58c002eafa1.jpg",
    "currentSha256": "5f0aa03989323797b39e08093d3a7674bf2876bf1d7faa885bd758f35eee01ce",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.906, edge tilt 0.000): render, angled or photographed case; cropped aspect 1.067 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.906, edge tilt 0.000): render, angled or photographed case; crop would cut part of the PS4 banner; cropped aspect 1.067 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
@@ -422,7 +442,14 @@
      "trim uniform border/padding"
     ],
     "fill": 0.9063,
-    "tilt": 0.0
+    "tilt": 0.0,
+    "bannerOutside": 1.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -453,22 +480,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/696f1069cbef1388ecce5fd2cb15be39f890de51bd473047589ed0a1f3225d6b/1600.jpg",
    "currentSha256": "d620f416b0c3006cc7e0ae82b0ac3b31c9b2a227edbd278351b281e6e9f0cf08",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.865, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.335 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.865, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     492,
-     38,
+     63,
+     0,
      918,
      1308
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.8649,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -640,7 +672,14 @@
     ],
     "steps": [],
     "fill": 0.9809,
-    "tilt": 0.1225
+    "tilt": 0.1225,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -815,22 +854,28 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv968xBXb3zPA5rAjvImHKzmH54L7XndKxtUxfDf56ioPwY_vRMBglKex2YH278nOfRzIrc1qLk8u5_kyDfF7rgiNWShGzFvzttwqcneiZBLZWbFlhH8EjDjRvtUNcWLoNBq0czb7t53YGeqd-yRDivpVVh7DOw/1600.jpg",
    "currentSha256": "f3d9c9963664756eb544d564710ef0c978e7d090697f9e213b6faad2cce03376",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.904, edge tilt 0.165): render, angled or photographed case; cropped aspect 0.530 is outside a PS4 front (0.72-0.86): needs manual crop or straightening; cropped front is below 300 px",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.904, edge tilt 0.165): render, angled or photographed case; cropped aspect 0.611 is outside a PS4 front (0.72-0.86): needs manual crop or straightening; cropped front is below 300 px",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     18,
-     37,
-     264,
+     16,
+     13,
+     314,
      501
     ],
     "steps": [
      "trim uniform border/padding",
-     "trim case edges to the banner width",
      "trim case edge above the banner"
     ],
     "fill": 0.9041,
-    "tilt": 0.165
+    "tilt": 0.165,
+    "bannerOutside": 0.0333,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0061,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -891,21 +936,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/9d0579f4cd79f675632de1d80e56c580b076a1e71722ac749a0fdcb58d31ddce/1600.jpg",
    "currentSha256": "858c42a038a833579c666d940821faa5d66b6d98f7bda45281093fe93e2263dd",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.935, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.657 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.935, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.645 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      36,
-     36,
+     26,
      370,
      544
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9347,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0042,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0019,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1136,20 +1187,27 @@
    "currentUrl": "https://images.launchbox-app.com/40d9182a-4073-4b3d-8fa4-e5d07fbaac87.jpg",
    "currentSha256": "ee84c65e415d11564dbd131a6eecdac1f69b5d5fafa37cc9151b25800ba27007",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: cropped aspect 0.555 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop; cropped aspect 0.601 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      0,
      0,
-     568,
+     615,
      1024
     ],
     "steps": [
      "trim case edges to the banner width"
     ],
     "fill": 0.9906,
-    "tilt": 0.0
+    "tilt": 0.0,
+    "bannerOutside": 0.0417,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.3994,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1272,22 +1330,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/712bb98f6a261d304710a65b688c8937a0c200c55993cee4ef01d6939b7c2cb5/1600.jpg",
    "currentSha256": "413369c6290b8e73b61ccbd17cd7f1e6feb6f34422e257cd2cabc5d8a146859e",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.932, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.637 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.932, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     154,
-     34,
-     1150,
+     111,
+     2,
+     1153,
      1597
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.932,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0333,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0013,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1397,7 +1460,7 @@
    "cropAttempt": {
     "box": [
      37,
-     36,
+     30,
      363,
      481
     ],
@@ -1406,7 +1469,14 @@
      "trim case edge above the banner"
     ],
     "fill": 0.953,
-    "tilt": 0.0725
+    "tilt": 0.0725,
+    "bannerOutside": 0.0125,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0066,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1720,22 +1790,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/7f4d88fae33134fe857153cdc277617d182d19c93f314f1d84a4b955459bf1be/1600.jpg",
    "currentSha256": "d9285ac8e266d8b5e9d0410c95f2a826eac1c9b4236a4a5d6429e7b974448acd",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.933, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.564 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.933, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     245,
-     33,
-     1044,
+     101,
+     2,
+     1047,
      1450
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9326,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0375,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0014,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1766,22 +1841,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/7d4c69d7a7890c9a12e858eb8e3eddd4cb38a8997f10b33f009ef2bcf4f176d0/1600.jpg",
    "currentSha256": "a8f4e17338030df2f36550aa18f5d63d1065e0974f534734ec606263296cddfb",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.926, edge tilt 0.115): render, angled or photographed case; cropped aspect 0.309 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.926, edge tilt 0.115): render, angled or photographed case; cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     526,
-     38,
+     63,
+     0,
      918,
      1308
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9263,
-    "tilt": 0.115
+    "tilt": 0.115,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1792,22 +1872,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/335297c239c8fd7018b149e4f1db9cab605543290f124303bed1077ec5b7f0fb/1600.jpg",
    "currentSha256": "238ded7768f43f32814597fb008bd539f575921489103ef1038216cafe37e659",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.868, edge tilt 0.125): render, angled or photographed case; cropped aspect 0.328 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.868, edge tilt 0.125): render, angled or photographed case; cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     497,
-     38,
+     58,
+     0,
      913,
      1308
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.8678,
-    "tilt": 0.125
+    "tilt": 0.125,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1818,22 +1903,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/f65b8481cbb35e0cf6c3db5a1372057abe1ee8c8e644a91d6b0ce6519424bb5f/1600.jpg",
    "currentSha256": "9487b2c342062eb0791564ce47330ea13993af65a19e552152123d82b1f062b4",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.933, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.637 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.933, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     154,
-     34,
-     1150,
+     111,
+     2,
+     1153,
      1597
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9332,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0333,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0013,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1844,22 +1934,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/0e8c49ba99a911eca7a968ab0c5bc0286aae8a7823228e7abe669c92c234ff8d/1600.jpg",
    "currentSha256": "76f8fcae91d8acfb9a2a7ae06817d34147525a1656080e07d42ebaea03c44302",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.944, edge tilt 0.107): render, angled or photographed case; cropped aspect 0.309 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.944, edge tilt 0.107): render, angled or photographed case; cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     521,
-     38,
+     58,
+     0,
      913,
      1308
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9442,
-    "tilt": 0.1075
+    "tilt": 0.1075,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1870,22 +1965,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/214a69cf3db9d9bb2774f30aa18ebbdc8e44823aad526bb192a95c689cbb06c2/1600.jpg",
    "currentSha256": "bfef7c93c9180205538f2f7142e1432fd5954e9edd92a373b81b37ea850ecd80",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.895, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.637 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.895, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     154,
-     34,
-     1150,
+     111,
+     2,
+     1153,
      1597
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.8952,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0333,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0013,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1896,22 +1996,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/cdb6339f0ed025f759c276cb806bb9626625b1bac5f4597d6df13187577a2cbf/1600.jpg",
    "currentSha256": "0e1c58c0f986813cf372a4e64410b22dabee80940f3ae4e3b9b890c99a0867a9",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.832, edge tilt 0.140): render, angled or photographed case; cropped aspect 0.331 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.832, edge tilt 0.140): render, angled or photographed case; cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     492,
-     38,
+     58,
+     0,
      913,
      1308
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.8318,
-    "tilt": 0.14
+    "tilt": 0.14,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1922,21 +2027,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/80ea5f32352cd89e10497877b90c28afe866245027e32700d534ee617210f1a9/1600.jpg",
    "currentSha256": "144529b1bdd6db7a7892db45fc0a13d1c6e04c02e6f97e7aa91dae6891d13831",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.943, edge tilt 0.110): render, angled or photographed case",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.943, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.655 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      58,
-     181,
+     2,
      913,
      1308
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9434,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0333,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0015,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1947,21 +2058,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/c013dee48c0ccccb265d05f107eca0614aa293bd938309faebfb89c60073d675/1600.jpg",
    "currentSha256": "f516842348bc239d61f94da16c6fa89f544eba37d16e80047d570b846f544e24",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.897, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.668 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.897, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.655 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      33,
-     14,
+     4,
      357,
      499
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.8966,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1972,22 +2089,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/eb6e72c0bfd12dfcdc771a85878d5d9d6341c634405d3538d3755b44903bb49d/1600.jpg",
    "currentSha256": "1e6cda673103d5f58c32de7c3071f632e0b933d10f0e541970a797867671f820",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.931, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.637 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.931, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     154,
-     34,
-     1150,
+     111,
+     2,
+     1153,
      1597
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9313,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0333,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0013,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -1998,22 +2120,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/053184a637bb5c416bc09a56ff84580fba0d94fbeb10075448181d14e954c427/1600.jpg",
    "currentSha256": "d1ce8899c0a69d9f096c82b37de77f8009fa2556a8e508cdcf1533566b16d0d8",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.932, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.637 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.932, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     154,
-     34,
-     1150,
+     111,
+     2,
+     1153,
      1597
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.932,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0333,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0013,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -2034,21 +2161,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/54543b68fa664ddb6f55db01a4e79fd3be7922720c7cee7361b44ed41e47d324/1600.jpg",
    "currentSha256": "8ec5a6bb306bad579bab374c8d47c58baea0a76fcf1e3b3851033019867994d5",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.933, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.667 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.933, edge tilt 0.110): render, angled or photographed case; cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      97,
-     29,
+     2,
      1017,
      1408
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9332,
-    "tilt": 0.11
+    "tilt": 0.11,
+    "bannerOutside": 0.0292,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0014,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -2074,7 +2207,7 @@
    "cropAttempt": {
     "box": [
      37,
-     29,
+     24,
      365,
      476
     ],
@@ -2083,7 +2216,14 @@
      "trim case edge above the banner"
     ],
     "fill": 0.9542,
-    "tilt": 0.0725
+    "tilt": 0.0725,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0066,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -2099,16 +2239,22 @@
    "cropAttempt": {
     "box": [
      31,
-     20,
+     15,
      370,
      475
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9091,
-    "tilt": 0.0675
+    "tilt": 0.0675,
+    "bannerOutside": 0.0125,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0043,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -2586,7 +2732,7 @@
    "cropAttempt": {
     "box": [
      31,
-     22,
+     16,
      372,
      481
     ],
@@ -2595,7 +2741,14 @@
      "trim case edge above the banner"
     ],
     "fill": 0.9488,
-    "tilt": 0.075
+    "tilt": 0.075,
+    "bannerOutside": 0.0125,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0064,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -2611,7 +2764,7 @@
    "cropAttempt": {
     "box": [
      31,
-     22,
+     16,
      372,
      481
     ],
@@ -2620,7 +2773,14 @@
      "trim case edge above the banner"
     ],
     "fill": 0.9493,
-    "tilt": 0.075
+    "tilt": 0.075,
+    "bannerOutside": 0.0167,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0064,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -2763,24 +2923,8 @@
    "ownerReason": null,
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/4ffedb1768b0fc139d1577213b3a728fda5485cba46ec9b47c0a722f74c1343b/1600.jpg",
    "currentSha256": "d8f07f3729d72425313dff0b143aa9b608412ee9c8b423f99c19127f226d9eb3",
-   "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: cropped aspect 0.468 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
-   "needsAttention": false,
-   "cropAttempt": {
-    "box": [
-     495,
-     108,
-     1098,
-     1396
-    ],
-    "steps": [
-     "trim uniform border/padding",
-     "trim case edges to the banner width",
-     "trim case edge above the banner"
-    ],
-    "fill": 0.9963,
-    "tilt": 0.0
-   }
+   "path": "TWEAK_CURRENT",
+   "rule": "pre-split REPLACE with no source reason; verified banner; clean flat-front crop derived"
   },
   {
    "id": 2298,
@@ -2890,21 +3034,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/65249990d2210c5277d95c0291ae068fe105388b3a0d4c402cc48bbf9ae9e34a/1600.jpg",
    "currentSha256": "eb2ff8c9ceddc491e6ee358ffaf8ff305a096543fe1157bcadb30e7b70a9e304",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.933, edge tilt 0.115): render, angled or photographed case; cropped aspect 0.659 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.933, edge tilt 0.115): render, angled or photographed case; cropped aspect 0.647 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      33,
-     16,
+     6,
      381,
      544
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9329,
-    "tilt": 0.115
+    "tilt": 0.115,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0019,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -3278,21 +3428,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/00bd50e1ba5eb10dcea20f6559a2624215bd7188080aebd7c8e727a39390799b/1600.jpg",
    "currentSha256": "95372ef1ef077d18bff0f660d92a650dc174fbead6a2c7a89cfa77e3d39c71e6",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.932, edge tilt 0.113): render, angled or photographed case; cropped aspect 0.657 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.932, edge tilt 0.113): render, angled or photographed case; cropped aspect 0.645 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      39,
-     17,
+     4,
      487,
      699
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9322,
-    "tilt": 0.1125
+    "tilt": 0.1125,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0014,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -3333,12 +3489,12 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/e7e4598a263eb59465a004dbd5cadb3868782c70c0ea68fa40f01878e4dbcdf0/1600.jpg",
    "currentSha256": "5b0e41855698660b10053c78f74cfc48c4dfcad3922c78f8f267822d5c44eae6",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.940, edge tilt 0.035): render, angled or photographed case; cropped aspect 0.584 is outside a PS4 front (0.72-0.86): needs manual crop or straightening; cropped front is below 300 px",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.940, edge tilt 0.035): render, angled or photographed case; cropped aspect 0.573 is outside a PS4 front (0.72-0.86): needs manual crop or straightening; cropped front is below 300 px",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     14,
-     24,
+     13,
+     13,
      300,
      514
     ],
@@ -3348,7 +3504,14 @@
      "trim case edge above the banner"
     ],
     "fill": 0.9401,
-    "tilt": 0.035
+    "tilt": 0.035,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0433,
+     "right": 0.0,
+     "top": 0.006,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -3404,7 +3567,7 @@
    "cropAttempt": {
     "box": [
      121,
-     5,
+     4,
      1372,
      1472
     ],
@@ -3412,7 +3575,14 @@
      "trim uniform border/padding"
     ],
     "fill": 0.5207,
-    "tilt": 0.005
+    "tilt": 0.005,
+    "bannerOutside": 0.0,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0007,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -3453,21 +3623,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/3ba91e55b2b046a6844aab0b27e378cb6fe95062a944175ca030b318c7d94328/1600.jpg",
    "currentSha256": "c78cfb0b80c287c01409c3dce35b4b4d38861a2bb3fc69266994da58f0bfc1de",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.931, edge tilt 0.113): render, angled or photographed case; cropped aspect 0.660 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.931, edge tilt 0.113): render, angled or photographed case; cropped aspect 0.646 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      45,
-     56,
+     25,
      971,
      1458
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9305,
-    "tilt": 0.1125
+    "tilt": 0.1125,
+    "bannerOutside": 0.0069,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0014,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -3788,21 +3964,27 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/e0c2e2ebe5dff2205bd45fb4bd8c0282eb646ed8562e29b626ce1d31e87f06f9/1600.jpg",
    "currentSha256": "8611d32097221c64c39b055f0b2de6ff0ef066f4eae7849bd466fe65abffa98d",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.943, edge tilt 0.102): render, angled or photographed case; cropped aspect 0.667 is outside a PS4 front (0.72-0.86): needs manual crop or straightening; cropped front is below 300 px",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.943, edge tilt 0.102): render, angled or photographed case; cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening; cropped front is below 300 px",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
      17,
-     18,
+     10,
      295,
      435
     ],
     "steps": [
-     "trim uniform border/padding",
-     "trim case edge above the banner"
+     "trim uniform border/padding"
     ],
     "fill": 0.9434,
-    "tilt": 0.1025
+    "tilt": 0.1025,
+    "bannerOutside": 0.0167,
+    "trimBeyondBackground": {
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0023,
+     "bottom": 0.0
+    }
    }
   },
   {
@@ -4243,11 +4425,11 @@
    "currentUrl": "https://storage.googleapis.com/images.pricecharting.com/bbad9ad4279f6ab37238dc40e68c61adaf76e40fe3c4b380c29b64917809678d/1600.jpg",
    "currentSha256": "c75457378e05fd7f7535acdba49ba0eeb18d27184f5eac2d9ef50533fb4306e7",
    "path": "REPLACE_SOURCE",
-   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.923, edge tilt 0.048): render, angled or photographed case; cropped aspect 0.386 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+   "rule": "no clean flat-front crop: content is not a flat rectangle (fill 0.923, edge tilt 0.048): render, angled or photographed case; crop would remove more than thin case edges (possible artwork loss): needs manual crop; cropped aspect 0.391 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
    "needsAttention": false,
    "cropAttempt": {
     "box": [
-     653,
+     646,
      0,
      1271,
      1600
@@ -4256,7 +4438,14 @@
      "trim case edges to the banner width"
     ],
     "fill": 0.9231,
-    "tilt": 0.0475
+    "tilt": 0.0475,
+    "bannerOutside": 0.0167,
+    "trimBeyondBackground": {
+     "left": 0.5083,
+     "right": 0.0,
+     "top": 0.0,
+     "bottom": 0.0
+    }
    }
   },
   {

@@ -31,6 +31,13 @@ await test('gallery: decisions are stored per batch, so a tweak rejection never 
   assert.equal((html.match(/localStorage\.(get|set)Item\(KEY/g) || []).length, 2);
   assert.doesNotMatch(html, /localStorage\.(get|set)Item\(STORE/);
 });
+await test('gallery: Passing / Flagged only / Unresolved filters, combinable with priority and kept in the URL', () => {
+  assert.match(html, /const STATUS=\{candidate_ready:'Passing candidate',flagged_only:'Flagged only',no_candidate:'Unresolved'\};/);
+  assert.match(html, /SLUG=\{candidate_ready:'passing',flagged_only:'flagged',no_candidate:'unresolved'\}/);
+  assert.match(html, /s:UNSLUG\[params\.get\('status'\)\]/);
+  assert.match(html, /history\.replaceState\(null,'','#'\+h\)/, 'filter changes rewrite the hash without reloading');
+  assert.match(html, /t\.candidates\.filter\(c=>!view\.hideFlagged\|\|c\.screen==='PASS'\)/);
+});
 await test('gallery: the click handler and import both enforce the guard', () => {
   assert.match(html, /b\.onclick=\(\)=>\{if\(!acceptable\(c,loadedNow\.has\(c\.sha256\)\)\)return;/);
   assert.match(html, /d\.decision==='ACCEPT'&&!\(t\.candidates\.some\(c=>c\.sha256===d\.sha256\)&&\(j\.browserProbe\|\|\{\}\)\[d\.sha256\]==='ok'\)/);
@@ -164,6 +171,23 @@ await test('batch 001: every tweak is a recipe on the exact current image (same 
     assert.ok(c.width / c.height >= 0.72 && c.width / c.height <= 0.86, `${u.id} aspect`);
   }
 });
+await test('batch 001: tweak crops keep the whole banner, never cut the bottom, trim at most thin case edges, and name their source', () => {
+  for (const u of TW.units) {
+    const c = u.candidates[0], sh = c.shape;
+    assert.ok(sh.bannerOutside <= 0.10, `${u.id} banner left outside the crop`);
+    const cut = sh.trimBeyondBackground;
+    assert.equal(cut.bottom, 0, `${u.id} bottom cut`); assert.ok(cut.left <= 0.06 && cut.right <= 0.06 && cut.top <= 0.05, `${u.id} trims artwork`);
+    const [x0, y0, x1, y1] = c.recipe.box; assert.deepEqual([c.width, c.height], [x1 - x0, y1 - y0], `${u.id} resized`);
+    assert.equal(c.attribution.sourceUrl, u.current.url); assert.equal(c.attribution.sourceSha256, u.current.sha256);
+    assert.ok(c.attribution.embedded.includes(u.current.url) && c.attribution.embedded.includes(u.current.sha256));
+  }
+});
+await test('batch 001: tweak previews are gitignored scratch, never committed beside their originals', async () => {
+  const r = await run('git', ['check-ignore', '-q', 'audit-out/perfect-shelf/work/tweak-001/x.jpg'], { cwd: ROOT }).then(() => 0, (e) => e.code);
+  assert.equal(r, 0, 'work folder must be ignored');
+  const tracked = (await run('git', ['ls-files', 'audit-out/perfect-shelf'], { cwd: ROOT })).stdout.split('\n').filter((f) => /\.(jpe?g|png|webp)$/i.test(f));
+  assert.deepEqual(tracked, []);
+});
 await test('batch 001: tweak previews regenerate byte-for-byte from their recipes (network)', async () => {
   const py = `
 import importlib.util,json,hashlib,sys
@@ -171,7 +195,7 @@ s=importlib.util.spec_from_file_location('t','tools/perfect-shelf-tweak.py');T=i
 d=json.load(open('audit-out/perfect-shelf/recovery/tweak-001-candidates.json',encoding='utf-8'));out=[]
 for u in d['units'][:4]:
     c=u['candidates'][0];raw=T.R.fetch(c['recipe']['sourceUrl'])
-    out.append([u['id'],hashlib.sha256(raw).hexdigest()==c['recipe']['sourceSha256'],hashlib.sha256(T.render(raw,tuple(c['recipe']['box']))[0]).hexdigest()==c['sha256']])
+    out.append([u['id'],hashlib.sha256(raw).hexdigest()==c['recipe']['sourceSha256'],hashlib.sha256(T.render(raw,tuple(c['recipe']['box']),c['attribution']['embedded'])[0]).hexdigest()==c['sha256']])
 print(json.dumps(out))`;
   let r; try { r = JSON.parse((await run('python', ['-c', py], { cwd: ROOT, timeout: 90000 })).stdout); } catch (e) { console.log('     (skipped: sources unreachable)'); return; }
   for (const [id, srcOk, outOk] of r) { assert.ok(srcOk, `${id} source changed`); assert.ok(outOk, `${id} preview not reproducible`); }

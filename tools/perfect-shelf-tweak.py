@@ -14,14 +14,17 @@
    Output: audit-out/perfect-shelf/recovery/replace-classification.json
 
 2. For TWEAK_CURRENT identities builds a crop preview of the exact current image (same pixels, no
-   resampling, no synthetic content: border, padding and plastic case edges are cut away) and a
-   re-verifiable recipe {sourceUrl, sourceSha256, box}. Previews go to the gitignored work folder
+   resampling, no synthetic content: border, padding and thin plastic case edges are cut away) and a
+   re-verifiable recipe {sourceUrl, sourceSha256, box}. Safeguards: the whole PS4 banner stays inside the
+   crop; beyond the uniform background at most 6% per side and 5% at the top may go (the bottom never);
+   the output is never resized; the source is named in the recipe and in the JPEG comment. Originals are
+   only held in memory; nothing but the cropped preview is written. Previews go to the gitignored work folder
    audit-out/perfect-shelf/work/tweak-<n>/<id>.jpg; rerun this tool to regenerate them identically.
    Output: audit-out/perfect-shelf/recovery/tweak-<n>-candidates.json (owner approval in
    tools/cover-candidate-gallery.html#batch=tweak-<n>).
 Straightening (rotation) is not automated: such covers are listed with the check that failed.
 """
-import hashlib, importlib.util, io, json, os, sys
+import hashlib, importlib.util, io, json, os, sys, urllib.parse
 from datetime import datetime, timezone
 from PIL import Image, ImageChops
 
@@ -77,29 +80,61 @@ def derive_crop(im):
     steps_metrics.update(fill=round(fill, 4), tilt=round(tilt, 4))
     if not (fill >= 0.97 or (fill >= 0.94 and tilt <= 0.01)):
         problems.append(f'content is not a flat rectangle (fill {fill:.3f}, edge tilt {tilt:.3f}): render, angled or photographed case')
+    bgbox = (x0, y0, x1, y1)
     # Case edges: the blue PS4 banner spans the printed insert edge to edge; anything wider is plastic case.
+    bandh = max(4, int((y1 - y0) * 0.12))
     sw = min(x1 - x0, 360); scale = (x1 - x0) / sw
-    band = im.crop((x0, y0, x1, y0 + max(4, int((y1 - y0) * 0.12)))).resize((sw, 24))
-    cols = [x for x in range(sw) if sum(is_blue(band.getpixel((x, y))) for y in range(24)) >= 6]
-    if not cols: return (x0, y0, x1, y1), steps, problems + ['no PS4 banner found in the top band']
-    bx0, bx1 = x0 + int(cols[0] * scale), x0 + int((cols[-1] + 1) * scale)
+    band = im.crop((x0, y0, x1, y0 + bandh)).resize((sw, 24))
+    colblue = [sum(is_blue(band.getpixel((x, y))) for y in range(24)) for x in range(sw)]
+    cols = [x for x in range(sw) if colblue[x] >= 6]
+    if not cols: return bgbox, steps, problems + ['no PS4 banner found in the top band']
+    c0, c1 = cols[0], cols[-1]
+    while c0 > 0 and colblue[c0 - 1] > 0: c0 -= 1          # keep partly blue banner edge columns
+    while c1 < sw - 1 and colblue[c1 + 1] > 0: c1 += 1
+    bx0, bx1 = x0 + int(c0 * scale), x0 + int((c1 + 1) * scale + 0.999)
     if (bx1 - bx0) < 0.97 * (x1 - x0):
-        steps.append('trim case edges to the banner width'); x0, x1 = bx0, bx1
-    # Top: first row where the banner covers most of the insert width.
-    for y in range(y0, min(y1, y0 + int((y1 - y0) * 0.15))):
+        steps.append('trim case edges to the banner width'); x0, x1 = max(x0, bx0), min(x1, bx1)
+    # Top: first row where the banner covers most of the width, then back up over its softer top edge rows.
+    def rowfrac(y):
         row = im.crop((x0, y, x1, y + 1)).resize((min(200, x1 - x0), 1))
-        if sum(is_blue(row.getpixel((i, 0))) for i in range(row.size[0])) >= 0.6 * row.size[0]:
+        return sum(is_blue(row.getpixel((i, 0))) for i in range(row.size[0])) / row.size[0]
+    for y in range(y0, min(y1, y0 + int((y1 - y0) * 0.15))):
+        if rowfrac(y) >= 0.6:
+            while y > y0 and rowfrac(y - 1) > 0.05: y -= 1
             if y - y0 > 2: steps.append('trim case edge above the banner')
             y0 = y; break
+    # Complete banner: nothing banner-blue may remain just outside the crop (top strip, and the side strips
+    # beside the banner band).
+    def bluefrac(b):
+        if b[2] - b[0] < 1 or b[3] - b[1] < 1: return 0.0
+        r = im.crop(b); r = r.resize((max(1, min(r.size[0], 120)), max(1, min(r.size[1], 60))))
+        return sum(is_blue(r.getpixel((i, j))) for i in range(r.size[0]) for j in range(r.size[1])) / (r.size[0] * r.size[1])
+    m = max(2, (x1 - x0) // 150)
+    outside = [bluefrac((x0, max(0, y0 - m), x1, y0)), bluefrac((max(0, x0 - m), y0, x0, y0 + bandh)), bluefrac((x1, y0, min(w, x1 + m), y0 + bandh))]
+    steps_metrics.update(bannerOutside=round(max(outside), 4))
+    if max(outside) > 0.10: problems.append('crop would cut part of the PS4 banner')
+    # Meaningful artwork: beyond the uniform background, only thin case edges may go; the bottom is never cut.
+    bw, bh = bgbox[2] - bgbox[0], bgbox[3] - bgbox[1]
+    cut = {'left': (x0 - bgbox[0]) / bw, 'right': (bgbox[2] - x1) / bw, 'top': (y0 - bgbox[1]) / bh, 'bottom': (bgbox[3] - y1) / bh}
+    steps_metrics.update(trimBeyondBackground={k: round(v, 4) for k, v in cut.items()})
+    if cut['left'] > 0.06 or cut['right'] > 0.06 or cut['top'] > 0.05 or cut['bottom'] > 0:
+        problems.append('crop would remove more than thin case edges (possible artwork loss): needs manual crop')
     asp = (x1 - x0) / max(1, y1 - y0)
     if not (ASPECT[0] <= asp <= ASPECT[1]): problems.append(f'cropped aspect {asp:.3f} is outside a PS4 front ({ASPECT[0]}-{ASPECT[1]}): needs manual crop or straightening')
     if min(x1 - x0, y1 - y0) < 300: problems.append('cropped front is below 300 px')
     return (x0, y0, x1, y1), steps, problems
 
-def render(raw, box):
+def render(raw, box, attribution=''):
+    """Crop only: no resize, no added pixels, so proportions are the source's. The attribution string is
+    embedded as the JPEG comment so a stored copy always names its source."""
     im = Image.open(io.BytesIO(raw)).convert('RGB').crop(box)
-    buf = io.BytesIO(); im.save(buf, 'JPEG', quality=92, optimize=True, subsampling=0)
+    assert im.size == (box[2] - box[0], box[3] - box[1])
+    buf = io.BytesIO(); im.save(buf, 'JPEG', quality=92, optimize=True, subsampling=0, comment=attribution.encode('utf-8'))
     return buf.getvalue(), im
+
+def attribution_for(url, sha, box):
+    return f'ShelfCheck tweak of {url} (sha256 {sha}); crop box {list(box)}; pixels unchanged, not resized'
+
 
 def main():
     ledger = json.load(open('audit-out/cover-approval-ledger.json', encoding='utf-8'))
@@ -128,7 +163,8 @@ def main():
         if not steps and not problems: problems = ['no presentation defect found to fix automatically']
         if problems:
             classify('REPLACE_SOURCE' if legacy else 'TWEAK_CURRENT', 'no clean flat-front crop: ' + '; '.join(problems), needsAttention=not legacy, cropAttempt={'box': box, 'steps': steps, **derive_crop.metrics}); continue
-        out, cim = render(raw, box)
+        attr = attribution_for(x['url'], u['sha256'], box)
+        out, cim = render(raw, box, attr)
         span, ratio = R.ps4_banner_score(cim)
         if not (span >= 0.72 and ratio >= 0.08):
             classify('REPLACE_SOURCE' if legacy else 'TWEAK_CURRENT', f'banner check fails after crop ({span:.2f}/{ratio:.2f})', needsAttention=not legacy); continue
@@ -141,7 +177,8 @@ def main():
                       'packages': [], 'status': 'candidate_ready', 'ownerLookup': [],
                       'candidates': [{'source': 'tweak', 'match': 'current image, cropped', 'imageUrl': path, 'sha256': osha, 'width': cim.size[0], 'height': cim.size[1],
                                       'screen': 'PASS', 'screenFlags': [], 'bannerColumnSpan': round(span, 4), 'bannerPixelRatio': round(ratio, 4),
-                                      'note': '; '.join(steps), 'shape': dict(derive_crop.metrics), 'recipe': {'sourceUrl': x['url'], 'sourceSha256': u['sha256'], 'box': list(box), 'steps': steps,
+                                      'note': '; '.join(steps), 'shape': dict(derive_crop.metrics), 'attribution': {'sourceUrl': x['url'], 'sourceHost': urllib.parse.urlsplit(x['url']).hostname, 'sourceLayer': u.get('source'), 'sourceSha256': u['sha256'], 'embedded': attr},
+                                      'recipe': {'sourceUrl': x['url'], 'sourceSha256': u['sha256'], 'box': list(box), 'steps': steps,
                                                                           'encode': 'JPEG q92 optimize subsampling=0, Pillow ' + Image.__version__}}]})
     counts = {p: sum(c['path'] == p for c in classes) for p in ('TWEAK_CURRENT', 'REPLACE_SOURCE')}
     json.dump({'about': 'Per-identity path for owner REPLACE-type decisions. Owner decisions in the ledger are unchanged; this is the conservative reading.',

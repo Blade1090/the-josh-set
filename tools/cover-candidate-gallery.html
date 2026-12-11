@@ -18,6 +18,8 @@
     None suitable every candidate shown is rejected; later passes skip those exact images
     Defer         decide later
     Suggest URL   paste an image URL you found; the next research pass fingerprints and screens it
+  Filters: Status (Passing candidate / Flagged only / Unresolved) and Priority, combinable; also in the URL,
+  e.g. #batch=replace-001&status=passing&priority=1. 'Hide flagged images' shows only screen-passing images.
   Progress stays in this browser (localStorage key shelfcheck-perfect-shelf-candidates-v1:<batch>). Export the
   decisions and record them with: node tools/perfect-shelf-recovery-accept.mjs <export.json>
   Nothing here changes production artwork.
@@ -77,8 +79,11 @@
   store.decisions??={};store.probe??={};
   const save=()=>localStorage.setItem(KEY,JSON.stringify(store));
   const status=document.getElementById('status'),out=document.getElementById('out');
-  let C,T,view={p:'',s:'',q:'',hide:false,page:0};
-  const STATUS={candidate_ready:'Screened candidate',flagged_only:'Flagged candidates only',no_candidate:'No candidate yet'};
+  // Filters live in the URL (#batch=replace-001&status=passing&priority=1) so a view can be bookmarked.
+  const STATUS={candidate_ready:'Passing candidate',flagged_only:'Flagged only',no_candidate:'Unresolved'};
+  const SLUG={candidate_ready:'passing',flagged_only:'flagged',no_candidate:'unresolved'},UNSLUG=Object.fromEntries(Object.entries(SLUG).map(([k,v])=>[v,k]));
+  let C,T,view={p:params.get('priority')||'',s:UNSLUG[params.get('status')]||'',q:'',hide:false,hideFlagged:params.get('flagged')==='hide',page:0};
+  const syncHash=()=>{const h=new URLSearchParams({batch});if(view.s)h.set('status',SLUG[view.s]);if(view.p)h.set('priority',view.p);if(view.hideFlagged)h.set('flagged','hide');history.replaceState(null,'','#'+h)};
   // A stored decision only counts while what it refers to is still offered (same sha for ACCEPT).
   const decisionFor=t=>{const d=store.decisions[t.id];if(!d)return null;if(d.decision==='ACCEPT'&&!t.candidates.some(c=>c.sha256===d.sha256))return null;return d};
 
@@ -90,12 +95,13 @@
     document.getElementById('title').textContent=/^tweak/.test(s.campaign)?'Operation Perfect Shelf — tweak batch (clean up current art)':'Operation Perfect Shelf — replacement batch (new source art)';
     document.getElementById('meta').textContent=`Batch ${s.campaign} · ${s.targets} identities · ${s.candidates} candidates · generated ${s.generatedAt.slice(0,16).replace('T',' ')} UTC. ${C.standard}`;
     const bar=document.createElement('div');bar.className='bar';
-    bar.innerHTML=`<span id="chips"></span><input type="search" id="q" placeholder="Filter by title or ID"><label><input type="checkbox" id="hide"> Hide decided</label>
+    bar.innerHTML=`<span id="chips"></span><input type="search" id="q" placeholder="Filter by title or ID"><label><input type="checkbox" id="hide"> Hide decided</label><label title="Show only screen-passing images inside each card"><input type="checkbox" id="hidef"${view.hideFlagged?' checked':''}> Hide flagged images</label>
       <button id="exp">Export decisions</button><label class="btn"><input type="file" id="imp" accept="application/json" hidden>Import</label>
       <button id="reset">Reset</button><span id="prog" class="meta"></span><div class="progress" id="pbar"></div>`;
     out.before(bar);
     bar.querySelector('#q').oninput=e=>{view.q=e.target.value.trim().toLowerCase();view.page=0;render()};
     bar.querySelector('#hide').onchange=e=>{view.hide=e.target.checked;view.page=0;render()};
+    bar.querySelector('#hidef').onchange=e=>{view.hideFlagged=e.target.checked;syncHash();render()};
     bar.querySelector('#exp').onclick=exportDecisions;bar.querySelector('#imp').onchange=importDecisions;
     bar.querySelector('#reset').onclick=()=>{if(confirm('Forget every candidate decision stored in this browser? Export first if you need them.')){store={decisions:{},probe:{}};save();render()}};
     render();
@@ -104,8 +110,11 @@
   function render(){
     const chip=(k,v,l,n)=>`<button class="chip${view[k]===v?' on':''}" data-k="${k}" data-v="${v}">${esc(l)} ${n}</button>`;
     const n=f=>T.filter(f).length;
-    document.getElementById('chips').innerHTML=[chip('p','','All',T.length),...[1,2,3].map(p=>chip('p',String(p),`Priority ${p}`,n(t=>t.priority===p))),'·',...Object.entries(STATUS).map(([k,l])=>chip('s',k,l,n(t=>t.status===k)))].join(' ');
-    document.querySelectorAll('#chips .chip').forEach(b=>b.onclick=()=>{view[b.dataset.k]=view[b.dataset.k]===b.dataset.v&&b.dataset.v?'':b.dataset.v;view.page=0;render()});
+    // Counts in each group follow the other group's selection (e.g. Passing within Priority 1).
+    const inP=t=>!view.p||String(t.priority)===view.p,inS=t=>!view.s||t.status===view.s;
+    document.getElementById('chips').innerHTML=`<span class="meta">Status:</span> ${chip('s','','All',n(inP))} ${Object.entries(STATUS).map(([k,l])=>chip('s',k,l,n(t=>inP(t)&&t.status===k))).join(' ')}
+      <span class="meta" style="margin-left:10px">Priority:</span> ${chip('p','','All',n(inS))} ${[1,2,3].map(p=>chip('p',String(p),String(p),n(t=>inS(t)&&t.priority===p))).join(' ')}`;
+    document.querySelectorAll('#chips .chip').forEach(b=>b.onclick=()=>{view[b.dataset.k]=view[b.dataset.k]===b.dataset.v&&b.dataset.v?'':b.dataset.v;view.page=0;syncHash();render()});
     const c={ACCEPT:0,NONE_SUITABLE:0,DEFER:0,SUGGEST:0};for(const t of T){const d=decisionFor(t);if(d)c[d.decision]++}
     const done=c.ACCEPT+c.NONE_SUITABLE+c.DEFER+c.SUGGEST;
     document.getElementById('prog').textContent=`${done}/${T.length} decided · ${c.ACCEPT} accepted · ${c.NONE_SUITABLE} none suitable · ${c.SUGGEST} URL suggested · ${c.DEFER} deferred`;
@@ -129,7 +138,7 @@
     sec.innerHTML=`<div class="head"><b>${esc(t.title)}</b><span class="meta">#${t.id}</span><span class="tag p${t.priority}">priority ${t.priority}</span><span class="tag">${esc(t.reason||'owner: replace')}</span><span class="tag">${esc(STATUS[t.status])}</span>${pk}</div><div class="row"></div><div class="acts"></div>`;
     const row=sec.querySelector('.row'),cur=t.current||{};
     row.append(fig(cur.url,`<b>Shown today</b><br>${esc(cur.source||'')} ${esc(cur.display||'')}${cur.width?` · ${cur.width}×${cur.height}`:''}`,'current'));
-    for(const c of t.candidates){
+    for(const c of t.candidates.filter(c=>!view.hideFlagged||c.screen==='PASS')){
       const chosen=d?.decision==='ACCEPT'&&d.sha256===c.sha256,rej=d?.decision==='NONE_SUITABLE';
       const tags=`<span class="tag ${c.screen==='PASS'?'pass':'flag'}">${c.screen==='PASS'?'screen pass':esc(c.screenFlags.join(', '))}</span><span class="tag">${esc(c.source)}</span><span class="tag">${esc(c.match)}</span>`;
       const f=fig(src(c.imageUrl),`${tags}<br>${c.width}×${c.height} · sha ${c.sha256.slice(0,10)}${c.note?`<br>${esc(c.note)}`:''}${c.recipe?`<br>crop box ${c.recipe.box.join(',')} of the current image`:''}${(c.upgradeNotes||[]).length?`<br>⚠ ${esc(c.upgradeNotes.join('; '))}`:''}<br><a href="${esc(c.sourcePage||src(c.imageUrl))}" target="_blank" rel="noopener noreferrer" style="color:#9cc8ff">source page</a>`,(chosen?'chosen':'')+(rej?' rejected':''));
