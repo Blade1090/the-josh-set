@@ -91,5 +91,34 @@ Not mapped: PriceCharting lists PAL "Action Pack: Quake + DOOM Slayers Collectio
 - The two pre-existing test failures need their own test-only fixes (root causes above).
 - Product cards for new compilations show the member covers, but there is no product-level cover yet.
 
+## Follow-up after #143 (2026-12-11)
+Base: `1eb7447` (this branch with main's test-harness repairs from #143 merged). Previously verified identities, prices, covers and dossiers were left unchanged. Only the open items below were worked.
+
+**Dossiers: 11 of 11 done.** `dossier-overrides-90.js` covers every identity listed under *Coverage* above. The dossier factory (`tools/dossier-generate.mjs`) needs an OpenAI key that was not available, so each title was researched individually and written by hand. Every row passes that tool's `validate()`, and every `t` equals the exact census title. `dossier-coverage-audit`: **2,750 good / 0 missing**.
+
+**Covers: 17 of the 41 new identities recovered.** Engine: `tools/launchbox-cover-recovery.py` (exact title match, PS4 Box - Front only), run against a scratch target list so the existing LaunchBox map was not regenerated. All 17 were manually reviewed as flat PS4 retail fronts: Guilty Gear -Strive-, Kyurinaga's Revenge, Song of Horror, Bus Driver Simulator, Damascus Gear: Operation Tokyo HD Edition, Dead or School, Doraemon Story of Seasons, Monster Jam Steel Titans, Super Robot Wars T, The King of Fighters 2002 Unlimited Match, Treasures of the Aegean, Unravel Two, Windjammers 2, Wonder Boy: Asha in Monster World, Mantis Burn Racing, Quake, World of Warriors. These entries were added to `cover-launchbox-retail.js` and `audit-out/launchbox-cover-recovery.json`. The ledger moves them from `covers.coverNeeded` to `covers.recoveredFollowUp20261211`.
+
+**24 still COVER NEEDED.** LaunchBox has the game but no PS4 box front: Chaos on Deponia; Dragon Fantasy: The Volumes of Westeria; Graven; Might & Magic: Clash of Heroes – Definitive Edition; Monochrome Mobius; Shadow Man Remastered; Sonic Racing: CrossWorlds; Super Robot Wars V; Super Robot Wars X; The Legend of Tianding; TSUKIHIME; We Love Katamari REROLL+ Royal Reverie; Felix the Cat. No LaunchBox match: Rocket Knight Adventures, Sparkster, Sparkster: Rocket Knight Adventures 2, Space Elite Force, Space Elite Force II, Far Cry 3: Blood Dragon: Classic Edition, Gunvolt Chronicles: Luminous Avenger iX 2, PONG Quest, Space Moth: Lunar Edition, Star Hunter DX, Manifold Garden. Their earlier PriceCharting reason codes still apply.
+
+**7 broken existing covers: 4 fixed, 3 open.** Root cause: the 6 GameEye URLs in the pinned `cover-gameye-retail.js` and the Gamereactor URL for Black Desert return HTTP 403. A full check of all 979 GameEye URLs found 15 returning 403. Only these 6 were the cover actually shown, because a higher-priority source covers the other 9.
+
+| ID | Identity | Was | Now |
+|---:|---|---|---|
+| 306 | Darkest Dungeon | GameEye 403 | LaunchBox NA front (Ancestral Edition) |
+| 478 | Final Fantasy Type-0 HD | GameEye 403 | LaunchBox NA front (Day One Edition) |
+| 786 | Mirror's Edge Catalyst | GameEye 403 | LaunchBox NA front |
+| 467 | Fast & Furious Crossroads | GameEye 403 | PriceCharting NA front (`tools/pricecharting-cover-recovery.py` gate + manual review) |
+| 1536 | DioField Chronicle | GameEye 403 | **Open**: LaunchBox has no PS4 front; no exact PriceCharting match |
+| 470 | Fatal Fury: Battle Archives Volume 2 | GameEye 403 | **Open**: the PriceCharting image failed the retail-front gate |
+| 168 | Black Desert | Gamereactor 403 | **Open**: no LaunchBox or PriceCharting match |
+
+Title-keyed LaunchBox/PriceCharting covers take priority over the GameEye ID map in `cover-art-v080.js`, so no change to the pinned GameEye file was needed. The three open covers still render as COVER NEEDED: the image's `onerror` handler swaps in the placeholder.
+
+**Wiring:** `index.html`, `dossier-apply.js` (`?v=129`), `sw.js` (`shelfcheck-v226`), and `maint-menu-v001.js` (`?v=3`), which now loads `cover-launchbox-retail.js?v=2` and `cover-pricecharting-retail.js?v=2`. Regenerated cover and HLTB QA files are still not committed.
+
+**Tests on the combined branch:** all 14 `tools/*-test.mjs` **PASS**, including `search-initialism-test` and `random-cover-stability-test` after #143. `census-determinism-test` reports INCLUDED 2750. Note: `gameeye-wishlist-seed`, `my-shelf-superlatives`, `shelf-roulette-pick`, `wishlist-random` and `wishlist` still replay their own older census (2,459 INCLUDED). They pass, but they do not exercise the 90 new identities.
+
+**Still open:** 24 new-identity covers; 3 existing covers (DioField Chronicle, Fatal Fury BA2, Black Desert); 1 price (We Love Katamari REROLL+ Royal Reverie); 41 HLTB timings; Fuga 1–3 held. 9 more GameEye URLs return 403 but are hidden behind higher-priority covers: no visible effect today.
+
 ## Rollback
 Revert the commit(s) on this branch. The new IDs (3113–3202) are only referenced by the files above. Browser state for users who marked a new identity owned keeps those IDs after a rollback (not tested; check with a copy of a backup first). Do not reuse IDs 3113–3202 for other games.

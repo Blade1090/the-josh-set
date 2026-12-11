@@ -14,7 +14,13 @@
     "matchMethods": {
       "normalized_exact": 20
     },
-    "standard": "exact/compact exact PS4 product + straight portrait image + strong blue PS4 header"
+    "standard": "exact/compact exact PS4 product + straight portrait image + strong blue PS4 header",
+    "dataHandoffFollowUp20261211": {
+      "targeted": 4,
+      "accepted": 1,
+      "noExactMatch": 2,
+      "rejectedByImageGate": 1
+    }
   },
   "accepted": [
     {
@@ -376,6 +382,25 @@
         "bannerColumnSpan": 1.0,
         "bannerPixelRatio": 0.5455
       }
+    },
+    {
+      "id": 467,
+      "title": "Fast & Furious Crossroads",
+      "bucket": "review",
+      "reason": "source_403",
+      "matchedTitle": "Fast and Furious Crossroads",
+      "matchMethod": "normalized_exact",
+      "region": "US/NTSC",
+      "productUrl": "https://www.pricecharting.com/game/playstation-4/fast-and-furious-crossroads",
+      "image": "https://storage.googleapis.com/images.pricecharting.com/74ecb7e9f00a7b98ae1b1e83c5f6501129f4699ec7a326e2c275d764562dce26/1600.jpg",
+      "metrics": {
+        "width": 1204,
+        "height": 1500,
+        "aspect": 0.8027,
+        "bannerColumnSpan": 1.0,
+        "bannerPixelRatio": 0.5211
+      },
+      "manualReview": "Accepted on manual visual review 2026-12-11 (Data handoff follow-up: COVER NEEDED new identities and GameEye/Gamereactor HTTP 403 replacements)."
     }
   ],
   "noMatch": [
