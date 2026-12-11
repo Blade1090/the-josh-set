@@ -1,0 +1,98 @@
+{
+  "operation": "Operation Perfect Shelf (issue #147) phase 1 baseline",
+  "generatedAt": "2026-12-11T18:46:02.031Z",
+  "sourceAuditGeneratedAt": "2026-12-11T18:31:22.276Z",
+  "includedIdentities": 2755,
+  "productionDisplay": {
+    "REAL": 2451,
+    "SYNTHETIC": 268,
+    "FALLBACK": 8,
+    "NONE": 28
+  },
+  "automatedQuality": {
+    "GOOD": 2451,
+    "WATCH": 14,
+    "REVIEW": 282,
+    "FALLBACK": 8
+  },
+  "visualApproval": {
+    "UNREVIEWED": 2752,
+    "APPROVED": 3
+  },
+  "priorTitleLevelFixes": 91,
+  "distinctImages": 2431,
+  "unfingerprinted": 237,
+  "reviewUnits": 2711,
+  "reviewUnitsNeedingDecision": 2708,
+  "identitiesCoveredByIntentionalCompilationUnits": 73,
+  "intentionalCompilationUnits": 29,
+  "unitsByBucket": {
+    "missing": 28,
+    "broken": 1,
+    "not_authentic": 267,
+    "questionable": 148,
+    "routine": 2264,
+    "deferred": 0,
+    "replace_pending": 0,
+    "approved": 3
+  },
+  "identitiesByBucket": {
+    "missing": 28,
+    "broken": 1,
+    "not_authentic": 267,
+    "questionable": 157,
+    "routine": 2299,
+    "deferred": 0,
+    "replace_pending": 0,
+    "approved": 3
+  },
+  "identityFlags": {
+    "key_art_only": 223,
+    "case_shell_framing": 172,
+    "low_res": 79,
+    "padded_or_mockup_suspect": 73,
+    "missing_cover": 42,
+    "missing_ps4_banner": 17,
+    "fetch_blocked_host": 12,
+    "square_art_suspect": 9,
+    "known_fallback": 8,
+    "aspect_off": 8,
+    "near_duplicate_art": 4,
+    "broken_link": 2,
+    "shared_image_unrelated": 2,
+    "mockup_suspect": 1
+  },
+  "sources": {
+    "GAMEYE": 917,
+    "PRICECHARTING_BOX_FRONT": 537,
+    "LAUNCHBOX_BOX_FRONT": 807,
+    "CURATED_TITLE": 146,
+    "LEGACY_IGDB": 223,
+    "PRODUCT_BOX_FRONT": 78,
+    "MISSING": 42,
+    "CURATED_ID": 5
+  },
+  "accounting": {
+    "identitiesInUnits": 2755,
+    "identitiesMissingFromUnits": [],
+    "identitiesInSeveralUnits": [],
+    "unitsWithUnknownBucket": 0,
+    "bucketTotalMatchesUnits": true,
+    "ledgerEntries": 3,
+    "ledgerEntriesMatchedToCurrentArt": 3,
+    "ledgerEntriesChangedSinceDecision": [],
+    "ledgerEntriesNotIncluded": [],
+    "ok": true
+  },
+  "candidateSets": {
+    "2026-12-11 batches 001-002 gallery": {
+      "listed": 71,
+      "stillDisplayed": 71,
+      "units": 57,
+      "byBucket": {
+        "routine": 57
+      }
+    }
+  },
+  "baselineId": "2026-12-11-2755-2711"
+}
