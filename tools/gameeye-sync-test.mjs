@@ -14,24 +14,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
+import { censusMutators } from './lib/runtime-census.mjs';
 
 const REPO = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 
 // A handful of representative census-mutating scripts is enough here -- this test isn't
 // exercising census correctness (tools/census-determinism-test.mjs already owns that), just
 // enough real data flow for importCSV to have a real INCLUDED identity to match against.
-const CENSUS_MUTATORS = [
-  'census-cleanup.js', 'census-v034.js', 'census-collapse-v035.js', 'census-v035-final.js',
-  'census-v040-pricing-audit.js',
-  'census-v052-pricecharting-negative-space.js', 'census-v053-pricecharting-regional-sweep.js',
-  'census-v054-pricecharting-collection-gap.js', 'census-v055-pricecharting-ab-sweep.js',
-  'census-v056-pricecharting-cf-sweep.js', 'census-v057-pricecharting-gl-sweep.js',
-  'census-v058-pricecharting-mr-sweep.js', 'census-v059-pricecharting-sz-sweep.js',
-  'census-physical-omission-pass-v001.js', 'census-physical-omission-pass-v002.js',
-  'census-v060-integrity-scrub.js', 'census-integrity-pass-v001.js', 'census-integrity-pass-v002.js',
-  'ownership-reconcile-v071.js',
-  'curation-josh-set-pass-v001.js', 'curation-josh-set-pass-v002.js', 'curation-josh-set-pass-v003.js',
-];
+// Derived from index.html (the list the page runs), so this test replays the current census.
+const CENSUS_MUTATORS = censusMutators(REPO);
 
 function readFile(name) { return fs.readFileSync(path.join(REPO, name), 'utf8'); }
 
