@@ -26,7 +26,9 @@ function sandbox(mutate) {
   mutate?.(dir);
   return dir;
 }
-const run = (dir, ...args) => spawnSync(process.execPath, ['tools/hltb-research-build.mjs', ...args], { cwd: dir, encoding: 'utf8' });
+// Explicit decisions are validated against the real repository's runtime census (--census-repo).
+const run = (dir, ...args) => spawnSync(process.execPath, ['tools/hltb-research-build.mjs', `--census-repo=${REPO}`, ...args], { cwd: dir, encoding: 'utf8' });
+const runWithCensus = (dir, censusRepo, ...args) => spawnSync(process.execPath, ['tools/hltb-research-build.mjs', `--census-repo=${censusRepo}`, ...args], { cwd: dir, encoding: 'utf8' });
 const read = (dir, f) => lf(fs.readFileSync(path.join(dir, f), 'utf8'));
 const writeJson = (dir, f, v) => fs.writeFileSync(path.join(dir, f), JSON.stringify(v, null, 1));
 
@@ -124,6 +126,50 @@ for (const [name, extra, why] of refusedCases) {
   const others = rows.filter((x) => x[1] !== victim.title), origOthers = originalRows.filter((x) => x[1] !== victim.title);
   check(r.status === 0 && rows.length === originalRows.length && JSON.stringify(row?.slice(2, 6)) === JSON.stringify([9.5, null, 20, 'GAMEYE_HLTB'])
     && JSON.stringify(others) === JSON.stringify(origOthers), 'a valid CHANGE_VERIFIED replaces only that row\'s hours');
+  fs.rmSync(dir, { recursive: true, force: true });
+}
+
+// 9. Explicit decisions must name a real census identity. The identity map is the runtime census, so
+//    the check still holds when the QA audit and candidates are stale or missing.
+const UNKNOWN_ID = 999999;
+{
+  const unknownCases = [
+    ['CHANGE_VERIFIED for an unknown census id', [{ id: UNKNOWN_ID, title: victim.title, action: 'CHANGE_VERIFIED', evidence: ev, main: 9 }]],
+    ['REJECT_VERIFIED for an unknown census id', [{ id: UNKNOWN_ID, title: 'Nonexistent Game', action: 'REJECT_VERIFIED', evidence: ev }]],
+  ];
+  for (const [name, extra] of unknownCases) {
+    for (const stale of [false, true]) {
+      const dir = sandbox((d) => {
+        writeJson(d, 'audit-out/hltb-research-decisions.json', { ...originalDecisions, decisions: [...originalDecisions.decisions, ...extra] });
+        if (stale) { writeJson(d, 'audit-out/hltb-runtime-qa.pre-v105.json', { rows: [] }); fs.rmSync(path.join(d, 'audit-out/gameye-hltb-candidates.json')); }
+      });
+      const before = read(dir, 'hltb-v105-research.js'), beforeDec = read(dir, 'audit-out/hltb-research-decisions.json');
+      const r = run(dir);
+      const intact = read(dir, 'hltb-v105-research.js') === before && read(dir, 'audit-out/hltb-research-decisions.json') === beforeDec;
+      check(r.status === 1 && /unknown census id 999999/.test(r.stderr) && intact, `${name}${stale ? ' (empty audit, no candidates)' : ''}: refused, nothing written`);
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  }
+}
+{
+  // A valid decision is still accepted when the audit is empty: validation does not depend on it.
+  const reject = { id: victim.id, title: victim.title, action: 'REJECT_VERIFIED', evidence: ev };
+  const dir = sandbox((d) => {
+    writeJson(d, 'audit-out/hltb-research-decisions.json', { ...originalDecisions, decisions: [...originalDecisions.decisions, reject] });
+    writeJson(d, 'audit-out/hltb-runtime-qa.pre-v105.json', { rows: [] });
+  });
+  const r = run(dir);
+  const rows = rowsOf(read(dir, 'hltb-v105-research.js'));
+  check(r.status === 0 && rows.length === originalRows.length - 1 && !rows.some((x) => x[1] === victim.title), 'a valid REJECT_VERIFIED is validated by the census even with an empty audit');
+  fs.rmSync(dir, { recursive: true, force: true });
+}
+{
+  // If the census cannot be loaded, explicit decisions authorize nothing.
+  const reject = { id: victim.id, title: victim.title, action: 'REJECT_VERIFIED', evidence: ev };
+  const dir = sandbox((d) => writeJson(d, 'audit-out/hltb-research-decisions.json', { ...originalDecisions, decisions: [...originalDecisions.decisions, reject] }));
+  const before = read(dir, 'hltb-v105-research.js');
+  const r = runWithCensus(dir, dir); // the sandbox has no census files
+  check(r.status === 1 && /cannot load the runtime census/.test(r.stderr) && read(dir, 'hltb-v105-research.js') === before, 'without a loadable census, an explicit decision is refused and nothing is written');
   fs.rmSync(dir, { recursive: true, force: true });
 }
 

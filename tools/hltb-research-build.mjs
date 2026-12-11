@@ -1,7 +1,8 @@
 // Build hltb-v105-research.js from audit-out/hltb-research-decisions.json + GameEye candidates.
 //
-// Usage: node tools/hltb-research-build.mjs [--check] [qa.json] [audit-out/gameye-hltb-candidates.json]
+// Usage: node tools/hltb-research-build.mjs [--check] [--census-repo=<dir>] [qa.json] [audit-out/gameye-hltb-candidates.json]
 //   --check  compute and verify everything, print the summary, write nothing.
+//   --census-repo  repository whose runtime census validates explicit decisions (default: current directory).
 //
 // 1. Keeps every recorded ADD_GAMEYE decision exactly as recorded, and adds new ADD_GAMEYE decisions
 //    from the candidates for identities that have none: an identity with no verified timing gets
@@ -25,11 +26,18 @@
 //     identity; CHANGE_VERIFIED needs at least one positive hour value and only ever replaces (a
 //     change that would leave no row is refused); two or more explicit decisions for one id are a
 //     conflict. A malformed or conflicting decision authorizes nothing and fails the build.
+//   - explicit decisions are checked against the finalized runtime census (tools/lib/runtime-census.mjs,
+//     the same identity map the app builds), not against the QA audit or candidate files, which can be
+//     stale: the id must be a census identity and the title must be its title or one of its aliases.
+//     If the census cannot be loaded, explicit decisions authorize nothing.
 //   - on any violation the build exits 1 and writes nothing.
 import fs from 'node:fs';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const args = process.argv.slice(2);
 const CHECK = args.includes('--check');
+const censusRepo = path.resolve(args.find((a) => a.startsWith('--census-repo='))?.slice(14) || '.');
 const [qaArg, candArg] = args.filter((a) => !a.startsWith('--'));
 const qaPath = qaArg || 'audit-out/hltb-runtime-qa.pre-v105.json'; // audit WITHOUT this layer
 const candPath = candArg || 'audit-out/gameye-hltb-candidates.json';
@@ -49,16 +57,27 @@ const recorded = book.decisions.filter((d) => d.action === 'ADD_GAMEYE');
 // Explicit REJECT_VERIFIED / CHANGE_VERIFIED decisions: only valid, unconflicted ones authorize anything.
 const rejects = new Map(), changes = new Map();
 {
-  const knownTitle = new Map([...rowsById].map(([id, r]) => [id, r.title]));
-  for (const d of recorded) if (!knownTitle.has(d.id)) knownTitle.set(d.id, d.title);
+  const explicitDecisions = book.decisions.filter((x) => ['REJECT_VERIFIED', 'CHANGE_VERIFIED'].includes(x.action));
+  // Identity map: the finalized runtime census, which every rebuild can regenerate from the repository.
+  let census = null;
+  if (explicitDecisions.length) {
+    try {
+      const { loadRuntimeCensus } = await import(pathToFileURL(path.join(censusRepo, 'tools/lib/runtime-census.mjs')).href);
+      census = await loadRuntimeCensus({ repo: censusRepo });
+    } catch (e) { problems.push(`cannot load the runtime census from ${censusRepo} to validate explicit decisions (${e.message}); none were applied`); }
+  }
   const byId = new Map();
-  for (const d of book.decisions.filter((x) => ['REJECT_VERIFIED', 'CHANGE_VERIFIED'].includes(x.action))) {
+  for (const d of census ? explicitDecisions : []) {
     const label = `${d.action} for id ${d.id} (${d.title ?? 'no title'})`;
     const why = [];
     if (!Number.isInteger(d.id)) why.push('id is not an integer');
     if (typeof d.evidence !== 'string' || !d.evidence.trim()) why.push('missing evidence');
     if (typeof d.title !== 'string' || !norm(d.title)) why.push('missing title');
-    else if (knownTitle.has(d.id) && norm(knownTitle.get(d.id)) !== norm(d.title)) why.push(`title does not match id ${d.id} ("${knownTitle.get(d.id)}")`);
+    if (Number.isInteger(d.id) && !census.byId.has(d.id)) why.push(`unknown census id ${d.id}`);
+    else if (Number.isInteger(d.id) && typeof d.title === 'string' && norm(d.title)) {
+      const names = [census.byId.get(d.id).title, ...(census.aliasesById.get(d.id) || [])];
+      if (!names.some((t) => norm(t) === norm(d.title))) why.push(`title does not match census id ${d.id} ("${names[0]}")`);
+    }
     if (d.action === 'CHANGE_VERIFIED') {
       const vals = [d.main, d.extras, d.completionist];
       if (vals.some((v) => v != null && !(typeof v === 'number' && Number.isFinite(v) && v > 0))) why.push('hour values must be positive numbers or null');
