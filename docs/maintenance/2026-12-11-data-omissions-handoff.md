@@ -120,5 +120,30 @@ Title-keyed LaunchBox/PriceCharting covers take priority over the GameEye ID map
 
 **Still open:** 24 new-identity covers; 3 existing covers (DioField Chronicle, Fatal Fury BA2, Black Desert); 1 price (We Love Katamari REROLL+ Royal Reverie); 41 HLTB timings; Fuga 1–3 held. 9 more GameEye URLs return 403 but are hidden behind higher-priority covers: no visible effect today.
 
+## Pre-deployment verification (2026-12-11)
+**Test harnesses (separate test-only branch `claude/dynamic-census-test-harnesses`, 1dd1c6a, based on main 48dbe0d).** Nine tests hard-coded census-mutator lists of 22–25 scripts, while the app runs 42 on main and 45 on this branch. They therefore replayed a stale census of 2,414–2,459 INCLUDED. These were the five noted above plus `gameeye-import`, `gameeye-reconcile-on-load`, `gameeye-sync` and `buy-tool-verdict`. All nine now use `censusMutators(REPO)`, as #143 did. Their assertions are unchanged, because their census checks compare before and after, not absolute counts. No test still hard-codes a mutator list. Results: all 14 PASS on main (INCLUDED 2,660). All 14 also PASS on a local, unpushed merge of that branch into this one (INCLUDED 2,750 in every census-replaying test).
+
+**Browser test of the integration build** (local static server, service-worker cache `shelfcheck-v226`):
+
+| Area | Result |
+|---|---|
+| Load | 2,750 INCLUDED; dossier audit 2,750 good / 0 missing; batch 90 applied (11); no JS errors |
+| Search | "Treasures of the Aegean", "code z" and "space elite force" (product card plus both identities) found; "GI" still finds G.I. Joe; a nonsense query shows NOT FOUND IN SHELFCHECK |
+| Compilation counts-as | Space Elite Force 2 in 1 → 3144, 3145; Star Hunter DX & Space Moth → 3180, 3181; Rocket Knight Adventures: Re-Sparked → 3139, 3146, 3147 |
+| Ownership reconciliation | Synthetic GameEye CSV with 5 PS4 packages, including the alias "BlockQuest Maker" and the Kyurinaga Limited Edition package name → 9 identities OWNED. The saved browser state was backed up and restored afterwards. |
+| Dossier rendering | New identities 3188, 3157, 3116 and 3195 render dossier, cover or COVER NEEDED placeholder, and wishlist toggle. Replaced covers for 306 and 467 load. 1536 shows the COVER NEEDED placeholder. |
+| Wishlist | Toggle on and off for 3188 works; no residue |
+| Randomizer | 200 draws: all INCLUDED and NEEDED, no repeats. ANOTHER RANDOM GAME, wishlist toggle and cover shell present. The RANDOM GAME button appears on the NEEDED tab, as designed. |
+
+**Alternative cover sources for the 27 still open (24 new + 3 existing):** no new cover was accepted. LaunchBox and PriceCharting were not searched again, and nothing paid was used.
+- *Wikipedia page images:* rate-limited (HTTP 429) after about 10 requests. Its infobox art is mostly original-platform key art (for example the Genesis Rocket Knight Adventures cover), which fails the standard's PS4-front rule (`wrong_platform` / `key_art_only`). Not suitable as a source.
+- *GameFAQs box scans:* automated requests return HTTP 403, including the image the app already uses for Persona 5 Strikers. The cover gate already treats this host as intermittently blocked, so new GameFAQs covers could not be verified automatically. None were added.
+- *IGDB* (`tools/fetch-covers.mjs`) needs `IGDB_CLIENT_ID` and `IGDB_CLIENT_SECRET`, which are not set here. It is free to run once credentials are provided. The synthetic-cover tier (`tools/synthetic-cover-build.py`) also builds on IGDB key art.
+- *Curator option, no new search needed:* `docs/COVER_ART_STANDARD.md` allows FALLBACK art, meaning a clear product shot or mockup of the correct PS4 product, "temporarily" while a clean front is found. Square Limited Run product renders already found for several of the 24 (for example Rocket Knight Adventures: Re-Sparked and Felix the Cat) may qualify. Angled shots and case photos (for example Guilty Gear's earlier rejected image) remain REVIEW, so they stay hidden. This needs Josh's per-title decision and was not applied.
+
+**Prices and HLTB:** unchanged. We Love Katamari REROLL+ Royal Reverie stays PRICE PENDING, and the 41 identities without a verified GameEye timing stay NO_VERIFIED_MATCH. No values were estimated.
+
+**Deployment readiness:** census, dossiers, prices and wiring are complete and verified, and open covers fall back cleanly to COVER NEEDED. Remaining before merge: merge the test-harness PR (or accept PR #142 without it, since all 14 tests pass either way), and Josh's FALLBACK-cover decision (optional). Fuga 1–3 stay held. PR #142 is not merged.
+
 ## Rollback
 Revert the commit(s) on this branch. The new IDs (3113–3202) are only referenced by the files above. Browser state for users who marked a new identity owned keeps those IDs after a rollback (not tested; check with a copy of a backup first). Do not reuse IDs 3113–3202 for other games.
