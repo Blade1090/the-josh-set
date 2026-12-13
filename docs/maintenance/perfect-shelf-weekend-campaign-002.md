@@ -198,6 +198,63 @@ The owner authorized free API access to TheGamesDB and MobyGames: no payment det
 
 The 93 gallery candidates are unchanged and kept for the owner's Monday review, along with the eStarland lookups.
 
+## Checkpoint 8 (2026-12-13): census-wide angled-cover audit
+The owner asked for every displayed cover to be screened for an angled or slanted case render, including covers already classed GOOD, with Limited Run Games releases first.
+
+**Coverage.**
+- All 2,734 displayed covers were split into ten chunks of up to 300.
+- Chunk 0 holds the 300 Limited Run-linked identities: a dossier that mentions Limited Run, or a limitedrun URL.
+- The rest run REVIEW, WATCH and FALLBACK first, then GameEye-sourced.
+- Each chunk went through `python tools/perfect-shelf-tweak.py NNN --rectify auto --from current --perspective-only --only <ids>`.
+- Owner-approved identities and ACCEPT decisions are skipped automatically.
+- Refinements of approved corrections were turned off for this audit (`--from current`).
+
+**Tool fixes made for the audit** (tested; recovery tests are now at 52):
+- `fetch()` now reads the repository's own `covers/` files.
+- It accepts `application/octet-stream` image responses, checked by magic bytes. Before this, every GameEye image was refused as "not an image".
+- New `review` subcommand: `python tools/perfect-shelf-campaign.py review rectify-NNN <round> id=reason ...`.
+  - It drops units excluded after visual review.
+  - It logs each exclusion with the corrected image's source and SHA.
+  - It drops any candidate already offered in an earlier gallery.
+
+**Results.**
+
+| | Count |
+|---|---|
+| Attempts | 2,431 |
+| Perspective corrections found | 429 |
+| Refused by the rectifier's safety checks | 2,002 (mostly "no plain background") |
+
+**Visual review.**
+- Every correction was checked on before/after contact sheets.
+- Each left edge was checked for spine remnants on zoomed strips.
+- The top-left PlayStation logo was measured, to catch clipped fronts.
+- 28 were excluded and logged in `research-log-008…017.json`:
+  - 17 had a spine strip, with spine logo or text, left of the front. One of these also had a corner notch.
+  - 11 had the left edge of the front cut (PlayStation logo clipped or rating box lost).
+- 4 were already offered in earlier galleries.
+
+**Galleries for the owner** (`tools\open-cover-review.cmd rectify NNN`): 397 corrections in total.
+
+| Gallery | Corrections | Contents |
+|---|---|---|
+| rectify-008 | 47 | Limited Run-linked |
+| rectify-009 | 27 | GameEye-sourced |
+| rectify-010 | 30 | GameEye-sourced |
+| rectify-011 | 42 | GameEye-sourced |
+| rectify-012 | 56 | Mostly PriceCharting fronts |
+| rectify-013 | 55 | Mostly PriceCharting fronts |
+| rectify-014 | 64 | Mostly PriceCharting fronts |
+| rectify-015 | 44 | Mostly PriceCharting fronts |
+| rectify-016 | 30 | Mostly PriceCharting fronts |
+| rectify-017 | 2 | Mostly PriceCharting fronts |
+
+**Still owner-only.**
+- Nothing is applied to the app.
+- Authentic artwork, resolution and branding are kept.
+- Watermarks are not removed, and no missing artwork is reconstructed.
+- Most corrections are mild (a few degrees of slant). The owner judges each one as better or not.
+
 ## Resume here
 1. `git checkout campaign/perfect-shelf-weekend-002` in `C:\Users\josh\Documents\tjs-recovery-001`, then rebuild the ledger with `python tools/perfect-shelf-campaign.py ledger`.
 2. ~~Round 1: RETRY_RETAINED~~ (done, checkpoint 2).
