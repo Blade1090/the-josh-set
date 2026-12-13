@@ -12,7 +12,10 @@ python tools/perfect-shelf-campaign.py ledger
       RETRY_RETAINED        earlier research ended without a final outcome (fetch error, not targeted, image URL unknown)
       NEW_SOURCE_NEEDED     every retained source is exhausted; needs a source not tried yet
       NEVER_RESEARCHED      no research recorded
-python tools/perfect-shelf-campaign.py round <n> pricecharting [--limit N]
+python tools/perfect-shelf-campaign.py round <n> <source,...> [--step NEXT_STEP,...] [--limit N]
+    Sources: pricecharting, limitedrun, estarland, stores (Strictly Limited, eastasiasoft, Super Rare, Premium
+    Edition, Funstock public Shopify search), wikipedia (infobox image via the MediaWiki API). Default step RETRY_RETAINED; e.g. round 2 used
+    `round 003 pricecharting,limitedrun,estarland --step NEVER_RESEARCHED`.
     Research round n for the RETRY_RETAINED identities whose PriceCharting outcome is not final (missing covers
     first): exact-title PS4 product search on PriceCharting (normalized or compact exact match, US then PAL /
     Asian English / JP), box-front image screened with tools/perfect-shelf-recovery.py screen(). Polite pace
@@ -116,12 +119,60 @@ def build_backlog(ledger):
             'byNextStep': dict(collections.Counter(r['nextStep'] for r in rows)), 'identities': rows}
 
 
+STORES = ['strictlylimitedgames.com', 'shop.eastasiasoft.com', 'superraregames.com', 'www.premiumeditiongames.com', 'www.funstock.co.uk']
+PS4_TAG = re.compile(r'[\(\[]\s*(PS4|PlayStation\s*4)\s*[\)\]]|\bPS4\b', re.I)
+OTHER_TAG = re.compile(r'\b(NSW|Switch|PS5|Xbox|Vita|PC|Genesis|Mega Drive|SNES|NES|Art Card|Soundtrack|Vinyl|Bundle|Steelbook only)\b', re.I)
+
+
+def store_lookup(R, names, query):
+    """Publisher stores (public Shopify product search, allowed by their robots.txt). PS4 game products whose
+    title, minus platform and edition words, is the census title. Returns [(host, product, match)]."""
+    import urllib.parse
+    out = []
+    for host in STORES:
+        try: d = R.get_json(f'https://{host}/search/suggest.json?' + urllib.parse.urlencode({'q': query, 'resources[type]': 'product', 'resources[limit]': 10}))
+        except Exception as e: out.append((host, {'error': str(e)[:120]}, None)); continue
+        for prod in d['resources']['results']['products']:
+            t = prod['title']
+            if not PS4_TAG.search(t) or OTHER_TAG.search(re.sub(r'[\(\[][^\)\]]*(PS4|PlayStation\s*4)[^\)\]]*[\)\]]', '', t, flags=re.I)): continue
+            base = re.sub(r'\s*[\(\[][^\)\]]*[\)\]]\s*', ' ', t); base = re.sub(r'\s+-\s+.*$', '', base)
+            n = R.norm(base); m = None
+            for w in names:
+                if n == w or n == 'the ' + w or 'the ' + n == w: m = 'exact'; break
+                if n.startswith(w + ' ') and set(n[len(w) + 1:].split()) <= R.EDITION_WORDS: m = m or 'edition_variant'
+                if w.startswith(n + ' ') and set(w[len(n) + 1:].split()) <= R.EDITION_WORDS | R.BASE_TITLE_EXTRA: m = m or 'base_title'
+            img = prod.get('image') or (prod.get('featured_image') or {}).get('url')
+            if m and img: out.append((host, {'handle': prod['handle'], 'title': t, 'image': img.split('?')[0]}, m))
+    return out
+
+
+def wikipedia_lookup(R, names, title):
+    """English Wikipedia (MediaWiki API): the infobox image of the game's article, when the article title is the
+    census title (optionally with a '(video game)' qualifier). Infobox covers are often the lead platform's box."""
+    import urllib.parse
+    api = 'https://en.wikipedia.org/w/api.php?'
+    d = R.get_json(api + urllib.parse.urlencode({'action': 'query', 'list': 'search', 'srsearch': f'{title} video game', 'srlimit': 5, 'format': 'json'}))
+    for hit in d['query']['search']:
+        n = R.norm(re.sub(r'\s*\((?:\d{4} )?video game\)$', '', hit['title']))
+        if n not in names and 'the ' + n not in names: continue
+        page = 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(hit['title'].replace(' ', '_'))
+        # The infobox 'image =' field (PageImages omits non-free files, which most cover art is).
+        wt = R.get_json(api + urllib.parse.urlencode({'action': 'parse', 'page': hit['title'], 'prop': 'wikitext', 'section': 0, 'redirects': 1, 'format': 'json'}))
+        m = re.search(r'^\s*\|\s*image\s*=\s*(?:\[\[)?(?:File:|Image:)?([^\n|\]]+\.(?:jpe?g|png|gif|webp))', wt['parse']['wikitext']['*'], re.I | re.M)
+        if not m: return {'page': page, 'image': None}
+        ii = R.get_json(api + urllib.parse.urlencode({'action': 'query', 'titles': 'File:' + m.group(1).strip(), 'prop': 'imageinfo', 'iiprop': 'url', 'format': 'json'}))
+        for v in ii['query']['pages'].values():
+            if v.get('imageinfo'): return {'page': page, 'image': v['imageinfo'][0]['url'], 'file': m.group(1).strip()}
+        return {'page': page, 'image': None}
+    return None
+
+
 def _module(name, path):
     import importlib.util
     spec = importlib.util.spec_from_file_location(name, path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 
 
-def research_round(n, limit=None):
+def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricecharting',)):
     import time, urllib.parse, hashlib
     sys.argv = [sys.argv[0], n]                      # the engines read their campaign number from argv
     PC = _module('pc', 'tools/pricecharting-cover-recovery.py')
@@ -136,13 +187,16 @@ def research_round(n, limit=None):
     log = load(logp) if os.path.exists(logp) else {'about': f'Perfect Shelf campaign research log, round {n}.', 'entries': []}
     done = {(e['id'], e['source']) for e in log['entries'] if e.get('final')}
     prio = {'missing cover': 1, 'broken link': 2, 'synthetic / key art': 3, 'other': 3}
-    targets = [r for r in B['identities'] if r['nextStep'] == 'RETRY_RETAINED']
+    targets = [r for r in B['identities'] if r['nextStep'] in steps]
+    if 'RETRY_RETAINED' not in steps:   # fresh research: every requested source not yet settled for the identity
+        for r in targets: r['retrySources'] = [x for x in sources if x not in r['settledSources']]
     def add(e): log['entries'].append({**e, 'campaign': n, 'at': datetime.now(timezone.utc).isoformat(timespec='seconds')})
     for r in targets:                                 # eStarland: owner-assisted only
-        if 'estarland' in r['retrySources'] and (r['id'], 'estarland') not in done:
+        if 'RETRY_RETAINED' in steps and 'estarland' in r['retrySources'] and (r['id'], 'estarland') not in done:
             add({'id': r['id'], 'title': r['title'], 'source': 'estarland', 'result': 'owner_lookup_needed', 'final': True,
                  'detail': 'image name is published only on the bot-challenged product page; not fetched (owner-assisted lookup)'})
-    pcs = [r for r in targets if 'pricecharting' in r['retrySources'] and (r['id'], 'pricecharting') not in done][:limit]
+    pcs = [r for r in targets if any(x in r['retrySources'] and (r['id'], x) not in done for x in sources)][:limit]
+    est_idx = R.estarland_index() if 'estarland' in sources else None
     last = [0.0]
     def get(url):
         for attempt in range(4):
@@ -156,7 +210,47 @@ def research_round(n, limit=None):
     units, stopped = [], None
     for k, r in enumerate(pcs, 1):
         t = {'id': r['id'], 'title': r['title']}
+        found = []
+        def offer(source, img, extra, notes=()):
+            res = R.screen(img)
+            if 'error' in res:
+                add({**t, 'source': source, 'result': 'image_unavailable', 'final': source != 'estarland', 'detail': f"{img}: {res['error']}"}); return False
+            if res['sha256'] in offered or res['sha256'] == live.get(r['id'], {}).get('sha256'):
+                add({**t, 'source': source, 'result': 'already_offered_or_shown', 'final': True, 'detail': img}); return True
+            offered.add(res['sha256'])
+            found.append({'source': source, **extra, **res, 'imageUrl': res['url'], 'upgradeNotes': list(notes)})
+            add({**t, 'source': source, 'result': 'candidate_' + res['screen'].lower(), 'final': True, 'detail': img}); return True
+        names = R.variants(r['title'])
+        if 'limitedrun' in r['retrySources'] and (r['id'], 'limitedrun') not in done:
+            try:
+                hits = R.lrg_lookup(names, re.sub(r'[^\w\s]', ' ', r['title']))
+                if not hits: add({**t, 'source': 'limitedrun', 'result': 'no_match', 'final': True, 'detail': 'no PS4 product in the publisher store search'})
+                for h in hits:
+                    for img in h['images']: offer('limitedrun', img, {'match': h['match'], 'sourcePage': f"{R.LRG}/products/{h['handle']}", 'note': h['title']})
+            except Exception as e: add({**t, 'source': 'limitedrun', 'result': 'error', 'final': False, 'detail': str(e)[:200]})
+        if 'stores' in r['retrySources'] and (r['id'], 'stores') not in done:
+            hits = store_lookup(R, names, re.sub(r'[^\w\s]', ' ', r['title']))
+            errs = [h for h, p_, m in hits if m is None]
+            ok = [(h, p_, m) for h, p_, m in hits if m]
+            for h, p_, m in ok: offer('stores', p_['image'], {'match': m, 'store': h, 'sourcePage': f"https://{h}/products/{p_['handle']}", 'note': p_['title']})
+            if not ok: add({**t, 'source': 'stores', 'result': 'no_match' if not errs else 'error', 'final': not errs,
+                            'detail': f"no PS4 product in {', '.join(STORES)}" + (f"; errors: {', '.join(errs)}" if errs else '')})
+        if 'wikipedia' in r['retrySources'] and (r['id'], 'wikipedia') not in done:
+            try:
+                w = wikipedia_lookup(R, names, r['title'])
+                if not w: add({**t, 'source': 'wikipedia', 'result': 'no_match', 'final': True, 'detail': 'no English Wikipedia article with this title'})
+                elif not w['image']: add({**t, 'source': 'wikipedia', 'result': 'no_infobox_image', 'final': True, 'detail': w['page']})
+                else: offer('wikipedia', w['image'], {'match': 'infobox image', 'sourcePage': w['page']})
+            except Exception as e: add({**t, 'source': 'wikipedia', 'result': 'error', 'final': False, 'detail': str(e)[:200]})
+        if est_idx is not None and 'estarland' in r['retrySources'] and (r['id'], 'estarland') not in done:
+            hits = R.estarland_matches(names, est_idx)
+            if not hits: add({**t, 'source': 'estarland', 'result': 'no_match', 'final': True, 'detail': 'no PS4 sitemap product matches the title'})
+            for prod, m in hits:
+                page = f"https://www.estarland.com/product-description/Playstation4/{prod['slug']}/{prod['id']}"
+                if not any(offer('estarland', u, {'match': m, 'sourcePage': page, 'estarlandProduct': prod['slug']}) for u in R.estarland_image_urls(prod)):
+                    add({**t, 'source': 'estarland', 'result': 'owner_lookup_needed', 'final': True, 'detail': f'{page}: image name not guessable; product page is bot-challenged'})
         try:
+            if 'pricecharting' not in r['retrySources'] or (r['id'], 'pricecharting') in done: raise StopIteration
             final, raw = get(PC.SEARCH + urllib.parse.quote(r['title'] + ' Playstation 4'))
             cands = PC.parse_candidates(final, raw)
             exact = [c for c in cands if PC.norm(c['title']) == PC.norm(r['title'])]
@@ -165,9 +259,8 @@ def research_round(n, limit=None):
                 exact = cm if len(cm) == 1 else []
             if not exact:
                 add({**t, 'source': 'pricecharting', 'result': 'no_match', 'final': True,
-                     'detail': f'no exact PS4 product; search showed: {"; ".join(c["title"] for c in cands[:6])}'[:300]}); continue
+                     'detail': f'no exact PS4 product; search showed: {"; ".join(c["title"] for c in cands[:6])}'[:300]}); raise StopIteration
             exact.sort(key=lambda c: (c['regionRank'], c['url']))
-            found = []
             for c in exact[:2]:
                 img = c.get('image')
                 if not img:
@@ -177,23 +270,19 @@ def research_round(n, limit=None):
                 if not img:
                     add({**t, 'source': 'pricecharting', 'result': 'no_product_image', 'final': True, 'detail': c['url']}); continue
                 last[0] = time.time()
-                res = R.screen(img)
-                if 'error' in res:
-                    add({**t, 'source': 'pricecharting', 'result': 'image_unavailable', 'final': False, 'detail': f"{img}: {res['error']}"}); continue
-                if res['sha256'] in offered or res['sha256'] == live.get(r['id'], {}).get('sha256'):
-                    add({**t, 'source': 'pricecharting', 'result': 'already_offered_or_shown', 'final': True, 'detail': img}); continue
-                offered.add(res['sha256'])
-                found.append({'source': 'pricecharting', 'match': f"{c['region']} product page", 'sourcePage': c['url'], 'region': c['region'], **res, 'imageUrl': res['url'],
-                              'upgradeNotes': ([] if c['region'] == 'US/NTSC' else [f"Source is the {c['region']} edition."])})
-                add({**t, 'source': 'pricecharting', 'result': 'candidate_' + res['screen'].lower(), 'final': True, 'detail': img})
-            if found:
-                found.sort(key=lambda c: (c['screen'] != 'PASS', -c['width'] * c['height']))
-                units.append({'unit': f"target:{r['id']}", 'identities': [t], 'id': r['id'], 'title': r['title'], 'priority': prio[r['priority']],
-                              'reason': r['autoReason'], 'bucket': r['priority'], 'current': live.get(r['id']), 'packages': [], 'ownerLookup': [],
-                              'status': 'candidate_ready' if any(c['screen'] == 'PASS' for c in found) else 'flagged_only', 'candidates': found})
+                offer('pricecharting', img, {'match': f"{c['region']} product page", 'sourcePage': c['url'], 'region': c['region']},
+                      [] if c['region'] == 'US/NTSC' else [f"Source is the {c['region']} edition."])
+            raise StopIteration
+        except StopIteration: pass
         except Exception as e:
             add({**t, 'source': 'pricecharting', 'result': 'error', 'final': False, 'detail': str(e)[:200]})
-            if '429' in str(e): stopped = f'stopped at {k}/{len(pcs)}: PriceCharting rate limit persists; rerun the same command later to resume'; break
+            if '429' in str(e): stopped = f'stopped at {k}/{len(pcs)}: PriceCharting rate limit persists; rerun the same command later to resume'
+        if found:   # candidates from every source of this identity, kept even if a later source failed
+            found.sort(key=lambda c: (c['screen'] != 'PASS', -c['width'] * c['height']))
+            units.append({'unit': f"target:{r['id']}", 'identities': [t], 'id': r['id'], 'title': r['title'], 'priority': prio[r['priority']],
+                          'reason': r['autoReason'], 'bucket': r['priority'], 'current': live.get(r['id']), 'packages': [], 'ownerLookup': [],
+                          'status': 'candidate_ready' if any(c['screen'] == 'PASS' for c in found) else 'flagged_only', 'candidates': found})
+        if stopped: break
         if k % 10 == 0: print(f'{k}/{len(pcs)} candidates so far: {sum(len(u["candidates"]) for u in units)}', flush=True)
     # merge with an earlier partial run of this round
     outp = f'{REC}/replace-{n}-candidates.json'
@@ -202,7 +291,7 @@ def research_round(n, limit=None):
         for u in units: prev[u['id']] = u
         units = list(prev.values())
     units.sort(key=lambda u: (u['priority'], u['title'].lower()))
-    summary = {'campaign': f'replace-{n}', 'generatedAt': NOW, 'round': 'RETRY_RETAINED via PriceCharting', 'targets': len(pcs), 'units': len(units),
+    summary = {'campaign': f'replace-{n}', 'generatedAt': NOW, 'round': f"{'+'.join(steps)} via {'+'.join(sources)}", 'targets': len(pcs), 'units': len(units),
                'candidates': sum(len(u['candidates']) for u in units), 'pass': sum(c['screen'] == 'PASS' for u in units for c in u['candidates']),
                'byPriority': dict(collections.Counter(u['bucket'] for u in units)), 'stopped': stopped}
     json.dump({'summary': summary, 'coverInputsHash': q['coverInputsHash'],
@@ -214,9 +303,10 @@ def research_round(n, limit=None):
 
 
 if __name__ == '__main__':
-    if sys.argv[1:2] == ['round'] and len(sys.argv) >= 4 and sys.argv[3] == 'pricecharting':
-        lim = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else None
-        research_round(sys.argv[2], lim); sys.exit(0)
+    if sys.argv[1:2] == ['round'] and len(sys.argv) >= 4:
+        opt = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else None
+        research_round(sys.argv[2], int(opt('--limit')) if opt('--limit') else None,
+                       tuple((opt('--step') or 'RETRY_RETAINED').split(',')), tuple(sys.argv[3].split(','))); sys.exit(0)
     if sys.argv[1:2] != ['ledger']: sys.exit(__doc__)
     os.makedirs(OUT, exist_ok=True)
     L = build_ledger(); B = build_backlog(L)

@@ -1,11 +1,146 @@
 {
  "about": "Cumulative Perfect Shelf research ledger. A (identity, source) pair with a final outcome is not searched again; an offered sha256 is not offered again. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-11T23:22:12+00:00",
+ "generatedAt": "2026-12-13T01:25:14+00:00",
  "logs": [
   "audit-out/perfect-shelf/recovery/research-log.json",
-  "audit-out/perfect-shelf/campaign\\research-log-002.json"
+  "audit-out/perfect-shelf/campaign\\research-log-002.json",
+  "audit-out/perfect-shelf/campaign\\research-log-003.json",
+  "audit-out/perfect-shelf/campaign\\research-log-004.json"
  ],
  "identities": {
+  "14": {
+   "research": [
+    {
+     "source": "limitedrun",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:02+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in the publisher store search",
+     "final": true
+    },
+    {
+     "source": "estarland",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:02+00:00",
+     "result": "no_match",
+     "detail": "no PS4 sitemap product matches the title",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:03+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Doom Anthology; The Dark Pictures Anthology: Volume 2; WRC 8; 8-Bit Adventure Anthology; 8-Bit Armies; 8-Bit Armies",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:52:07+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96pZB04xifcjeE8QOVREy16Nh0uIMOT2n3NaDHK24m6q3aRNOpaoMdo_A_estTNhKC4E25xJgw6LoLgeCMtA3w-wJEcrHiNSbtznSrtkOM6fdmJW6HDV_LAtTb5iuUe2UuWzAXg27okg9yI1CPWaKj0qJ6sMQ/1600.jpg (base-title listing)",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:52:33+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96pZB04xifcjeE8QOVREy16Nh0uIMOT2n3NaDHK24m6q3aRNOpaoMdo_A_estTNhKC4E25xJgw6LoLgeCMtA3w-wJEcrHiNSbtznSrtkOM6fdmJW6HDV_LAtTb5iuUe2UuWzAXg27okg9yI1CPWaKj0qJ6sMQ/1600.jpg (5ac9932b44f3): Limited Run render with the store logo over the case, low resolution; correction refused",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:58:00+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:58:03+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "25": {
+   "research": [
+    {
+     "source": "limitedrun",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:07+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/0912/7444/products/Aaero-PS4-1.png",
+     "final": true
+    },
+    {
+     "source": "estarland",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:07+00:00",
+     "result": "no_match",
+     "detail": "no PS4 sitemap product matches the title",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:10+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/0c0dd9968a3a7642253916326965ebc3624027699125f57f0a44184e21eb72f3/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "limitedrun",
+     "campaign": "003",
+     "at": "2026-12-13T00:52:33+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.shopify.com/s/files/1/0912/7444/products/Aaero-PS4-1.png (e166bc75c34b): Limited Run render with the store logo over the case; correction refused",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:52:33+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/0c0dd9968a3a7642253916326965ebc3624027699125f57f0a44184e21eb72f3/1600.jpg (99f99d289787): Limited Run render with the store logo over the case; correction refused",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:14:33+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:14:38+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Aaero (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-004",
+     "sha256": "871aafbc504ada71a5da90bbadab9ec4b2930286194f1d7678b671c3f85a43aa",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/25-7f574a5f62.jpg",
+     "derivedFromSha256": "7f574a5f625239c25b8130a2970b34c4140985912c564591d62686ecaefc0b9a",
+     "verdict": "awaiting review"
+    }
+   ],
+   "decisions": []
+  },
   "36": {
    "research": [
     {
@@ -46,6 +181,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:14:18+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:14:20+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -133,6 +284,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:00:20+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:00:22+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -207,9 +374,159 @@
      "result": "owner_lookup_needed",
      "detail": "image name is published only on the bot-challenged product page; not fetched (owner-assisted lookup)",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:14:50+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:14:55+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Below (video game) (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:23:05+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/d/dd/Below_%28video_game%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/d/dd/Below_%28video_game%29_poster.jpg (9cc1af60eeea): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
     }
    ],
    "offered": [],
+   "decisions": []
+  },
+  "183": {
+   "research": [
+    {
+     "source": "limitedrun",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:10+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in the publisher store search",
+     "final": true
+    },
+    {
+     "source": "estarland",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:10+00:00",
+     "result": "no_match",
+     "detail": "no PS4 sitemap product matches the title",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:13+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/d6fff9e79937017646f0b90e7553333ec73a458aef659c451443a09b46d22eef/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:52:33+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/d6fff9e79937017646f0b90e7553333ec73a458aef659c451443a09b46d22eef/1600.jpg (d9117748be68): angled render with the disc over the case; correction refused",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:15:08+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:15:13+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Bleed (video game) (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-004",
+     "sha256": "8d4b1975ac962f9184b24abed34c41f64648ebb0deee92cd106fdb4b579119e4",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/183-9fac13e3df.jpg",
+     "derivedFromSha256": "9fac13e3dfdf8ae1e6f30beae674325e6adef897449013e453df4422a7d692c8",
+     "verdict": "awaiting review"
+    }
+   ],
+   "decisions": []
+  },
+  "201": {
+   "research": [
+    {
+     "source": "limitedrun",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:13+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in the publisher store search",
+     "final": true
+    },
+    {
+     "source": "estarland",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:13+00:00",
+     "result": "no_match",
+     "detail": "no PS4 sitemap product matches the title",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:17+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ae35772c247f24fc05ddc56c4514e87d9124574791dfc12c5fb2e36d0ebca367/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:15:25+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:15:28+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-004",
+     "sha256": "762b88d8ddc99dbe44ed5e1f0a7ddedb858b93aa1255f47e302b82f1611a9782",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/201-1371dba638.jpg",
+     "derivedFromSha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "208": {
@@ -288,6 +605,22 @@
      "at": "2026-12-11T23:21:58+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv978yPpWutJEG2M-qxH36Xi3WerwKeWUjA6JDILnKsQLDgwpWpyko3rZk_MgS6UN-b9O7aT1HKoB6UyLASjcecbCfAKefpFRzWLghLY418kvPhaYS-awB7OwLtkUDhbQXRgkb0byQ_5V7b6I0QMeyYpX6inJhQ/1600.jpg (72795045604a): angled render; correction refused (outline not clean)",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:01:57+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:02:00+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -454,6 +787,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:02:47+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:02:50+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -693,6 +1042,22 @@
      "at": "2026-12-11T23:21:58+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/129751c5936cca6754585a7b48db68ebaf85686dc89d4127cabea5125007e311/1600.jpg (afd324679a73): angled partial render",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:03:02+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:03:05+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -1876,6 +2241,22 @@
      "result": "owner_lookup_needed",
      "detail": "image name is published only on the bot-challenged product page; not fetched (owner-assisted lookup)",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:06:05+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:06:07+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -2210,6 +2591,38 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:06:20+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:06:25+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Naruto: Ultimate Ninja Storm (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:19:22+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/44/Naruto-_Ultimate_NS1_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/44/Naruto-_Ultimate_NS1_box_art.jpg (64ad9f549c5f): PlayStation 3 box, not the PS4 release",
+     "final": true
     }
    ],
    "offered": [],
@@ -2310,6 +2723,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:06:55+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:06:57+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -2417,6 +2846,76 @@
      "verdict": "awaiting review"
     }
    ],
+   "decisions": []
+  },
+  "969": {
+   "research": [
+    {
+     "source": "limitedrun",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:21+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in the publisher store search",
+     "final": true
+    },
+    {
+     "source": "estarland",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:21+00:00",
+     "result": "image_unavailable",
+     "detail": "https://now.estarland.com/images/products/64/53064/PS4-Redout-large-image.jpg: HTTP Error 404: Not Found",
+     "final": false
+    },
+    {
+     "source": "estarland",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:21+00:00",
+     "result": "owner_lookup_needed",
+     "detail": "https://www.estarland.com/product-description/Playstation4/Redout/53064: image name not guessable; product page is bot-challenged",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:23+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95t_VfHSYesOmBrEzz_Hhe3xqltW2bbI4UMBhFyIxpwsU7MSehYxqPsM0tuKTYvbjEy7FEULpZCDjHAIcusi8N3TgeztLhauh4teBdymU7NQ_TUCrRvvP74jGFAMZQJYMsaMWueE6rr-B_UrVq81u06U7C7YQ/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:15:58+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:03+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Redout (video game) (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:23:13+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/0/0c/Redout_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/0/0c/Redout_cover_art.jpg (b7ddaef35539): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
+    }
+   ],
+   "offered": [],
    "decisions": []
   },
   "970": {
@@ -4529,6 +5028,38 @@
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/txq4citqiqb5f2wa/1600.jpg (342d4882d619): promotional mock-up of two cases",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:02:12+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:02:17+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Chants of Sennaar (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:19:00+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/6/6b/Chants_of_Sennaar_cover.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/6/6b/Chants_of_Sennaar_cover.png (6d1a00e7136b): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
     }
    ],
    "offered": [],
@@ -4759,6 +5290,38 @@
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Weird West [Reserve Edition]",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:13:28+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:13:33+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Weird West (video game) (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:22:15+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/1/16/Weird_West_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/1/16/Weird_West_cover_art.jpg (4f25e4b7a9fb): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
     }
    ],
    "offered": [],
@@ -4832,6 +5395,38 @@
      "at": "2026-12-11T23:17:39+00:00",
      "result": "owner_lookup_needed",
      "detail": "image name is published only on the bot-challenged product page; not fetched (owner-assisted lookup)",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:00:52+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:00:57+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Back to the Future: The Game (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:18:18+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/7/73/Back_to_the_Future_The_Game.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/7/73/Back_to_the_Future_The_Game.PNG (278592a9748e): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],
@@ -4948,6 +5543,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:03:17+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:03:20+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -5008,6 +5619,68 @@
    ],
    "decisions": []
   },
+  "1615": {
+   "research": [
+    {
+     "source": "limitedrun",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:04+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/0912/7444/products/Fallen-PS4.png",
+     "final": true
+    },
+    {
+     "source": "estarland",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:04+00:00",
+     "result": "no_match",
+     "detail": "no PS4 sitemap product matches the title",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:06+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96iU3FYaINazXMqJ7A4PRhNHJCvTOWMgoBe_2xM-OywLRZinw993OhkT3dLl6L7snhpKYLF2xSLFS8JEF0KxfNEQ19JW0yqPbUMS-f04QJYgbZ2mr7v_zRDhGGuCYZMdeTJrabMrlVfdVHMDkQql91CmOJDvg/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "limitedrun",
+     "campaign": "003",
+     "at": "2026-12-13T00:52:33+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.shopify.com/s/files/1/0912/7444/products/Fallen-PS4.png (b9b6ddad0237): Limited Run render with the store logo over the case; correction refused",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:52:33+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96iU3FYaINazXMqJ7A4PRhNHJCvTOWMgoBe_2xM-OywLRZinw993OhkT3dLl6L7snhpKYLF2xSLFS8JEF0KxfNEQ19JW0yqPbUMS-f04QJYgbZ2mr7v_zRDhGGuCYZMdeTJrabMrlVfdVHMDkQql91CmOJDvg/1600.jpg (bc8cdaf37844): Limited Run render with the store logo over the case; correction refused",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:04:02+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:04:05+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1622": {
    "research": [
     {
@@ -5056,6 +5729,22 @@
      "at": "2026-12-11T23:19:19+00:00",
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Fury Unleashed [Bang Edition]",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:04:17+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:04:20+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -5267,6 +5956,22 @@
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Hidden Through Time: Definite Edition",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:05:20+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:05:22+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -5467,6 +6172,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:58:32+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:58:35+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -5512,6 +6233,76 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:05:50+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:05:52+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "1676": {
+   "research": [
+    {
+     "source": "limitedrun",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:17+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in the publisher store search",
+     "final": true
+    },
+    {
+     "source": "estarland",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:17+00:00",
+     "result": "no_match",
+     "detail": "no PS4 sitemap product matches the title",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "003",
+     "at": "2026-12-13T00:51:20+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Crash Bandicoot N. Sane Trilogy; No Man's Sky; Nioh; Far Cry: New Dawn; Dragon Quest XI: Echoes of an Elusive Age; Attack on Titan",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:15:40+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:15:46+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Screenshot_from_Metanet_Software_game%2C_N_-_27.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Screenshot_from_Metanet_Software_game%2C_N_-_27.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original (d5e194e5a9c5): Wikipedia infobox image is a gameplay screenshot, not a cover",
      "final": true
     }
    ],
@@ -5622,6 +6413,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:59:17+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:59:20+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -5675,6 +6482,38 @@
      "at": "2026-12-11T23:17:39+00:00",
      "result": "owner_lookup_needed",
      "detail": "image name is published only on the bot-challenged product page; not fetched (owner-assisted lookup)",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:06:37+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:06:42+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "OlliOlli (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:20:05+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/2/2b/OlliOlli_logo_255x255.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/2/2b/OlliOlli_logo_255x255.png (1a234c57e5b9): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],
@@ -5776,6 +6615,38 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:07:40+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:07:45+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Prototype (video game) (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:20:12+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/b/b2/PROTOTYPE.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/b/b2/PROTOTYPE.png (a67764655912): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],
@@ -5906,6 +6777,22 @@
      "at": "2026-12-11T23:19:57+00:00",
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Rym 9000 Limited Edition",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:08:27+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:08:30+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -6117,6 +7004,22 @@
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Shadow of Loot Box [Limited Edition]",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:09:00+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:09:03+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -6162,6 +7065,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:10:02+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:10:05+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -6309,6 +7228,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:11:05+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:11:08+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -6683,6 +7618,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:59:50+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:59:52+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -6728,6 +7679,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:11:53+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:11:56+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -6775,6 +7742,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:12:08+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:12:11+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -6821,6 +7804,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:00:05+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:00:07+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -6866,6 +7865,38 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:12:23+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:12:28+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "The Swords of Ditto (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:22:00+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/48/The_Swords_of_Ditto_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/48/The_Swords_of_Ditto_Cover.jpg (34943c86dc5e): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],
@@ -6967,6 +7998,38 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:12:55+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:13:00+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Verdun (video game) (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:22:07+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/4d/Verdun_%28video_game%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/4d/Verdun_%28video_game%29.jpg (00c1bb069b0b): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],
@@ -7083,6 +8146,38 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:14:00+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:14:05+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "YIIK: A Postmodern RPG (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:22:22+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/9/90/YIIK_A_Postmodern_RPG_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/9/90/YIIK_A_Postmodern_RPG_logo.png (aad356783a8f): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
     }
    ],
    "offered": [],
@@ -7184,6 +8279,38 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:58:15+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:58:20+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Ground Zero: Texas (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:17:38+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/1/16/Ground_Zero_Texas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/1/16/Ground_Zero_Texas.jpg (0fb41033bd56): Sega Mega-CD box, not the PS4 release",
+     "final": true
     }
    ],
    "offered": [],
@@ -7229,6 +8356,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:07:10+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:07:12+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -7783,6 +8926,38 @@
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/qhjg2hizfwfkrwz6/1600.jpg (283e33335cd0): angled partial render on a dark background",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:00:35+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:00:40+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "BROK the InvestiGator (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:18:11+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/45/BROK_the_InvestiGator_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/45/BROK_the_InvestiGator_cover.jpeg (66cfd882792c): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
     }
    ],
    "offered": [],
@@ -8174,6 +9349,22 @@
      "at": "2026-12-11T23:21:58+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/677f9d833163c577ab30a65826ef202d138046aabfd558d4d06abe170620772c/1600.jpg (ad93b50dad16): photo of a case",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:10:50+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:10:52+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -8849,6 +10040,22 @@
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94TNI1cxHCNhlDAj8GwKURa5yQTYXgjglLb7XShrOAOoE4OIUYbsIxZ73LTyNL_kh2tATwfJqxzjQV96SOs2ZmKnkZe6yFpCChx5UyYVTBf4JmMJgvAx_s9dNnMbPrqiwT2d90zKM1l4ADWq1t8nI2X_KCnIg/1600.jpg (60dcede1ec30): unclear front (spine and front together)",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:04:32+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:04:35+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -8950,6 +10157,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:13:45+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:13:48+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -8995,6 +10218,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:10:35+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:10:38+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -9049,6 +10288,22 @@
      "at": "2026-12-11T23:19:16+00:00",
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Empire of Angels IV [Limited Edition]",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:03:47+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:03:50+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -9165,6 +10420,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:07:25+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:07:28+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -9218,6 +10489,22 @@
      "at": "2026-12-11T23:19:35+00:00",
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Habroxia 2 [Limited Edition]",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:04:47+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:04:50+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -9320,9 +10607,58 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:01:41+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-vs.-The-Evil-Legion-of-Dr.-Cread-Playstation-4-PS4-XCE-Special-Limited-Edition-Physical-Copy-Box.png",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:01:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:01:45+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Blast Brigade vs. the Evil Legion of Dr. Cread (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-vs.-The-Evil-Legion-of-Dr.-Cread-Playstation-4-PS4-XCE-Special-Limited-Edition-Physical-Copy-Box.png (aa488e4bbf9a): collector or limited edition bundle photo (box, extras), not a case front",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (52c59c43d2a3): kept only as its perspective-corrected front (rectify-005)",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "rectify-005",
+     "sha256": "5b22b3854326ae4720a3d7155176e26c92fc7f4d7475db4d4506a1a09dad1279",
+     "source": "corrected_stores",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1964-52c59c43d2.jpg",
+     "derivedFromSha256": "52c59c43d2a37a31e0117c8ab1dd31a1db914d7bcd86613c2fb30d17beb0e381",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "1969": {
@@ -9440,9 +10776,58 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:13:14+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-Vesper-Zero-Light-Edition-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:13:15+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-vesper-zero-light-Playstation-4-PS4-XCE-Special-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:13:16+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-Vesper-Zero-Light-Edition-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (f8c695b03cf9): kept only as its perspective-corrected front (rectify-005)",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-vesper-zero-light-Playstation-4-PS4-XCE-Special-Limited-Edition-Physical-Copy-Box-Art-2D.png (e63b6d3cc46b): collector or limited edition bundle photo (box, extras), not a case front",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "rectify-005",
+     "sha256": "3d5aba574cf685754e34c6d1e8b197c0405ee38a34587d51b9f01a2faed7bdbf",
+     "source": "corrected_stores",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1970-f8c695b03c.jpg",
+     "derivedFromSha256": "f8c695b03cf90632582005f6df7ae8a986bc3668435d991882882040c4145879",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "1971": {
@@ -10026,6 +11411,38 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:08:42+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:08:47+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Sol Cresta (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:20:20+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/b/b4/Sol_Cresta_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/b/b4/Sol_Cresta_cover_art.jpg (3f316446e139): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],
@@ -10854,6 +12271,38 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:05:02+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:05:07+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Hamidashi Creative (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:19:15+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/d/d8/Hamidashi_Creative_game_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/d/d8/Hamidashi_Creative_game_cover.jpg (95d4a67ed3ea): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
     }
    ],
    "offered": [],
@@ -10974,6 +12423,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:01:25+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:01:27+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -11336,6 +12801,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:12:40+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:12:43+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -11952,9 +13433,58 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:11:21+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/products/STE_MockUp_MDCaseholder_PS4.png",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:11:23+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:11:23+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/products/STE_MockUp_MDCaseholder_PS4.png (01e30827b36a): collector or limited edition bundle photo (box, extras), not a case front",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (08c5202801a7): kept only as its perspective-corrected front (rectify-005)",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "rectify-005",
+     "sha256": "d494df430352900e0fa7e02e92e682892e773ad55ec9a003e36bb9b68d3d4f10",
+     "source": "corrected_stores",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/2241-08c5202801.jpg",
+     "derivedFromSha256": "08c5202801a76a9f54cd65074bedca48a0ab6a558a752c64f0652015de89821f",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "2242": {
@@ -11997,6 +13527,30 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:58:48+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/products/NJJ_MockUp_CE-Box_PS4-Game.png",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:58:50+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/products/NJJ_MockUp_CE-Box_PS4-Game.png (d02833a10202): collector or limited edition bundle photo (box, extras), not a case front",
      "final": true
     }
    ],
@@ -13065,6 +14619,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-004",
+     "sha256": "5cac4657f086e5b3c27a56c14c42a15d19417ef32c51bb5191e0539537c93012",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/2342-34f6570199.jpg",
+     "derivedFromSha256": "34f6570199058b721bda07cddb55ee5ddf1c3831bc42e4bf02fae71ffc7baf33",
+     "verdict": "awaiting review"
+    },
+    {
      "batch": "replace-001",
      "sha256": "6dec231200378c5147806b11142dbc70be1ec497d98a8d35b09235bf7fd37049",
      "source": "pricecharting",
@@ -13169,6 +14731,38 @@
      "at": "2026-12-11T23:21:58+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/4qfzay7y5nowuq5j/1600.jpg (5cd9e9dc4df1): padded front; correction refused (below 300 px)",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:10:17+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:10:22+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Silt (video game) (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:21:10+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/c/ca/Silt_game_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/c/ca/Silt_game_cover_art.jpg (acadb6fbd595): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],
@@ -13369,6 +14963,38 @@
      "at": "2026-12-11T23:21:58+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/6af496a2d02306a6ce443aa2148341b1d107678ffbfb43048186b260a9ff5786/1600.jpg (41f4a393d5b3): Limited Run render with the store logo over the case (watermark)",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:11:35+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:11:40+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "The Coma 2: Vicious Sisters (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:21:17+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/4e/The_Coma_2_Vicious_Sisters_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/4/4e/The_Coma_2_Vicious_Sisters_cover.jpg (83238dc1e4f9): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],
@@ -13847,6 +15473,38 @@
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Coffee Crisis [Special Edition]",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:02:30+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:02:35+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Coffee Crisis (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:19:07+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/0/08/Coffee_Crisis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/0/08/Coffee_Crisis.jpg (1ef7694311da): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
     }
    ],
    "offered": [],
@@ -13908,6 +15566,22 @@
      "at": "2026-12-11T23:21:58+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/48bf40e146b5fc4d6ed726c445159224ab11d2a209cab0b2bc04303a922f99f8/1600.jpg (cc226edef502): photo of a case",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:03:32+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:03:35+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -14025,6 +15699,22 @@
      "at": "2026-12-11T23:18:39+00:00",
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Noob: Les Sans-Factions [Limited Edition]",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:59:02+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:59:05+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -14471,9 +16161,58 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:08:13+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:08:14+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/products/ROG_MockUp_CE-Box_PS4.png",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:08:15+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (15b2405d580d): kept only as its perspective-corrected front (rectify-005)",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:16:57+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.shopify.com/s/files/1/2494/7430/products/ROG_MockUp_CE-Box_PS4.png (53c90d5a31c1): collector or limited edition bundle photo (box, extras), not a case front",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "rectify-005",
+     "sha256": "1bb9a78bc19f59dc9bf1d459a8725c5ed6ef303e219a47ba3fef236ff6c0c80c",
+     "source": "corrected_stores",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/2465-15b2405d58.jpg",
+     "derivedFromSha256": "15b2405d580d2c1d4c85a0244cf2de7144af346c6c575bb201a79197801cbea3",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "2473": {
@@ -14516,6 +16255,38 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:09:15+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:09:20+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Shadowrun Returns (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:21:02+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/9/9f/Shadowrun_Returns_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/9/9f/Shadowrun_Returns_logo.jpg (55b3db665371): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],
@@ -14563,6 +16334,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:09:32+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:09:35+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -14608,6 +16395,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:09:47+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:09:50+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -14784,6 +16587,22 @@
      "at": "2026-12-11T23:21:58+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/cfd44e5a32b2c6463c990996ec9433823be22e5c0162255844e9d427d6cd8f5a/1600.jpg (08933de06617): photo of a case with its disc",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:01:10+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:01:13+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -15190,6 +17009,38 @@
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Q.U.B.E. [10th Anniversary]",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:59:32+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:59:37+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "Q.U.B.E. (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:18:03+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/a/a5/Qube_game_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/a/a5/Qube_game_logo.png (427911198a7b): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
     }
    ],
    "offered": [],
@@ -15351,6 +17202,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:07:57+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:08:00+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -16830,6 +18697,22 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T01:05:35+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:05:37+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -18960,6 +20843,22 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:55:38+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:55:40+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -20544,6 +22443,22 @@
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Space Elite Force 2 in 1",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:56:10+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:56:12+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -20589,6 +22504,22 @@
      "at": "2026-12-11T23:18:09+00:00",
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Space Elite Force 2 in 1",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:56:25+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:56:27+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -20811,6 +22742,22 @@
      "at": "2026-12-11T23:21:58+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94ltj6RbcavseBP64Pr83YbSic3ic5Y04qs1GfJARepkXYvuuISRWVgaO9Khh6BlCZQRDZVvFgAcKq5QS44OULu-NigQPu55F8SA_1rigf0X_C3UiobAvIvu1snsVMLrQR2gX7e7j_Hwd4qtt2pPXppri9d8g/1600.jpg (73efc489d207): Limited Run render with the store logo over the case (watermark)",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:55:23+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:55:25+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -21485,6 +23432,22 @@
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Star Hunter DX & Space Moth: Lunar Edition; Star Hunter DX & Space Moth: Lunar Edition [Special Limited Edition]",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:56:40+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:56:42+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -21530,6 +23493,22 @@
      "at": "2026-12-11T23:18:15+00:00",
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Star Hunter DX & Space Moth: Lunar Edition; Star Hunter DX & Space Moth: Lunar Edition [Special Limited Edition]",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:56:55+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:56:57+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -22033,6 +24012,22 @@
      "result": "excluded_after_visual_review",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/882716e87ea4009a51c830e9e72fc67546b4bc808143eda8fdaf03b1f7262707/1600.jpg (609cd7ff6593): photo of a shrink-wrapped case, not a front",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:55:52+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:55:55+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
+     "final": true
     }
    ],
    "offered": [],
@@ -22078,6 +24073,22 @@
      "at": "2026-12-11T23:18:26+00:00",
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Super Stardust Ultra VR",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:57:10+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:57:12+00:00",
+     "result": "no_match",
+     "detail": "no English Wikipedia article with this title",
      "final": true
     }
    ],
@@ -22133,6 +24144,38 @@
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Ace Combat 7 Skies Unknown; The Cruel King and the Great Hero [Storybook Edition]; Fat Princess Adventures; Race with Ryan; Phoenix Wright: Ace Attorney Trilogy; Phoenix Wright: Ace Attorney Trilogy",
      "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:57:42+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:57:47+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "The Great Ace Attorney: Adventures (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:17:31+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/8/84/Dai_Gyakuten_Saiban_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/8/84/Dai_Gyakuten_Saiban_cover_art.png (5a0e56128c5e): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
     }
    ],
    "offered": [],
@@ -22186,6 +24229,38 @@
      "at": "2026-12-11T23:18:33+00:00",
      "result": "no_match",
      "detail": "no exact PS4 product; search showed: Ace Combat 7 Skies Unknown; Phoenix Wright: Ace Attorney Trilogy; Phoenix Wright: Ace Attorney Trilogy; Tiny Tina's Wonderlands [Chaotic Great Edition]; Ace of Seafood; Ace Attorney Investigations Collection",
+     "final": true
+    },
+    {
+     "source": "stores",
+     "campaign": "004",
+     "at": "2026-12-13T00:57:25+00:00",
+     "result": "no_match",
+     "detail": "no PS4 product in strictlylimitedgames.com, shop.eastasiasoft.com, superraregames.com, www.premiumeditiongames.com, www.funstock.co.uk",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T00:57:30+00:00",
+     "result": "no_infobox_image_superseded",
+     "detail": "The Great Ace Attorney 2: Resolve (first pass read only free page images; re-run reads the infobox field)",
+     "final": false
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:17:24+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/c/c3/Dai_Gyakuten_Saiban_2_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+     "final": true
+    },
+    {
+     "source": "wikipedia",
+     "campaign": "004",
+     "at": "2026-12-13T01:25:13+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://upload.wikimedia.org/wikipedia/en/c/c3/Dai_Gyakuten_Saiban_2_cover_art.jpg (d29844d8bad1): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
     }
    ],

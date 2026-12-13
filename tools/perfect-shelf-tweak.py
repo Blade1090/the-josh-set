@@ -24,6 +24,7 @@
    tools/cover-candidate-gallery.html#batch=tweak-<n>).
 Straightening (rotation) is not automated: such covers are listed with the check that failed.
 
+   --from current corrects the image displayed now instead (angled product shots, case photos).
 3. --rectify <id,id,...> (pilot): corrected versions of images already in the replacement batch:
    perspective correction of case renders (front face only, spine and background removed, PS4 case
    proportions) or the flat-front crop. Writes recovery/rectify-<n>-candidates.json for owner review in
@@ -431,7 +432,13 @@ def main_rectify(ids, src_batch=None, perspective_only=False):
     out_batch = f'rectify-{BATCH}'
     src_batch = src_batch or BATCH
     work = f'audit-out/perfect-shelf/work/{out_batch}'
-    rep = json.load(open(f'{REC}/replace-{src_batch}-candidates.json', encoding='utf-8'))
+    if src_batch == 'current':   # the image displayed now (angled product shots, case photos): --from current
+        q0 = json.load(open('audit-out/perfect-shelf/review-queue.json', encoding='utf-8'))
+        rep = {'units': [{'id': x['id'], 'title': x['title'], 'priority': 3, 'reason': q.get('autoReason'), 'bucket': q.get('display'), 'packages': [],
+                          'current': {'url': x['url'], 'sha256': q['sha256']},
+                          'candidates': [{'imageUrl': x['url'], 'sha256': q['sha256'], 'source': 'current', 'match': 'image displayed now', 'sourcePage': None}]}
+                         for q in q0['units'] for x in q['identities'] if x['url'] and q.get('sha256') and (ids == 'auto' or x['id'] in ids)]}
+    else: rep = json.load(open(f'{REC}/replace-{src_batch}-candidates.json', encoding='utf-8'))
     dpath = f'{REC}/replace-{src_batch}-owner-decisions.json'
     dec = json.load(open(dpath, encoding='utf-8'))['entries'] if os.path.exists(dpath) else []
     dec = {d['id']: d for d in (dec if isinstance(dec, list) else dec.values())}

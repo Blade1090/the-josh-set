@@ -53,6 +53,33 @@
 
 **Backlog after round 1** (175): AWAITING_REVIEW 83, NEW_SOURCE_NEEDED 72, OWNER_DEFERRED 13, NEVER_RESEARCHED 7.
 
+## Checkpoint 3 (2026-12-12/13): rounds 2 and 3, and corrections of displayed images
+**Round 2: the 7 never-researched titles** (`round 003 pricecharting,limitedrun,estarland --step NEVER_RESEARCHED`, log `campaign/research-log-003.json`).
+- Found 6 candidates, including a base-title PriceCharting listing for 8-Bit Adventure Anthology.
+- None survived review: Limited Run renders with the store logo over the case (8-Bit Adventure Anthology, Aaero, Fallen Legion; correction refused), and Bleed's render with the disc over the case.
+- No replace-003 gallery was opened.
+
+**Corrections of the image displayed now:** new `--from current` mode in `tools/perfect-shelf-tweak.py`, gallery **rectify-004**.
+- Sources: angled product shots and case photos on display (Aaero, Bleed, Braveland Trilogy, Scourge Bringer and others).
+- 4 clean: Aaero and Bleed (crop); Braveland Trilogy and Scourge Bringer (perspective).
+- Refused: ADK Tamashii, Below, N++, Redout (photos or full-bleed images).
+
+**Round 3: new sources for NEW_SOURCE_NEEDED** (`round 004 stores,wikipedia --step NEW_SOURCE_NEEDED`, log `campaign/research-log-004.json`).
+- **Publisher stores** (public Shopify search, allowed by robots.txt): Strictly Limited Games, eastasiasoft, Super Rare Games, Premium Edition Games, Funstock.
+  - 9 PS4 products found.
+  - The four standard-edition Strictly Limited renders were perspective-corrected into gallery **rectify-005**: Blast Brigade, Rolling Gunner, Steel Empire Chronicles and Vesper.
+  - The collector's and limited edition bundle photos were excluded.
+- **English Wikipedia** infobox images (the infobox `image =` field, because the PageImages API omits non-free files):
+  - 22 found, none a PS4 retail front (key art, logos, Mega-CD and PS3 boxes). All excluded.
+  - The first pass had used PageImages only; those 25 entries are marked superseded in the log.
+
+| Gallery | Open with | Contents |
+|---|---|---|
+| `rectify-004` | `tools\open-cover-review.cmd rectify 004` | 4 corrected versions of displayed images. Regenerate the previews with `python tools/perfect-shelf-tweak.py 004 --rectify 36,25,155,183,201,1676,969,2342 --from current`. |
+| `rectify-005` | `tools\open-cover-review.cmd rectify 005` | 4 perspective-corrected Strictly Limited fronts. The source batch, replace-004, was dropped after review. The previews are in the gitignored `work/rectify-005/`, and the candidate file records each source URL and sha256. |
+
+**Backlog after round 3** (175): AWAITING_REVIEW 90, NEW_SOURCE_NEEDED 72, OWNER_DEFERRED 13.
+
 ## Resume here
 1. `git checkout campaign/perfect-shelf-weekend-002` in `C:\Users\josh\Documents\tjs-recovery-001`, then rebuild the ledger with `python tools/perfect-shelf-campaign.py ledger`.
 2. ~~Round 1: RETRY_RETAINED~~ (done, checkpoint 2).
@@ -60,6 +87,6 @@
    - eStarland: resolve the 8 "image URL unknown" entries.
    - Log every outcome to `campaign/research-log-002.json` (same entry format, `final` set).
    - Write the batch as `recovery/replace-002-candidates.json`, run the rectifier on it, check by eye, and open the gallery.
-3. **Round 2: NEVER_RESEARCHED (7)** through the same five sources.
-4. **Round 3: NEW_SOURCE_NEEDED (39).** Find a source not yet tried for these titles: a publisher store (other than Limited Run), a retailer listing image or a regional box front. Log every attempt.
+3. ~~Round 2: NEVER_RESEARCHED~~ (done, checkpoint 3).
+4. **Round 3: NEW_SOURCE_NEEDED.** Publisher stores and Wikipedia are done (checkpoint 3). Next: further publisher stores, checked one by one for public search and robots.txt. Find a source not yet tried for these titles: a publisher store (other than Limited Run), a retailer listing image or a regional box front. Log every attempt.
 5. After every round: rebuild the ledger, run `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`, commit, and push this branch. Owner-accepted images are promoted on a separate release branch, never from here.
