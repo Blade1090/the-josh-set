@@ -31,3 +31,17 @@ This is the existing, guarded pipeline. No new research method was used.
 ## Still open
 - **141 identities not yet checked against GameEye:** the hourly quota stopped the fetch. Rerun steps 2–3; the fetch resumes where it stopped.
 - **Remaining NO_VERIFIED_MATCH:** these have no exact PS4 GameEye match, or a match with no HLTB timing. Conservative matching only: similar-named titles are never assumed to share a runtime.
+
+## Second pass (2026-12-13): the remaining identities
+GameEye's quota reset, so the fetch resumed and finished. All 437 NO_VERIFIED_MATCH identities are now checked, and there is no quota backlog.
+
+| | Before | After |
+|---|---|---|
+| VERIFIED | 2,295 | 2,381 (VERIFIED 2,341 plus 40 inherited) |
+| NO_VERIFIED_MATCH | 437 | 351 |
+
+- **Gate:** run against the first-pass audit. 2,295 kept, 86 newly verified, 0 unexplained regressions. All 15 tests pass.
+- **What the 351 left mean:**
+  - 207 have a GameEye PS4 item with no HLTB timing.
+  - 144 have no exact PS4 title or alias match.
+  - Neither group can be resolved with this source. Fuzzy matches are not accepted.

@@ -19,7 +19,7 @@ The `gh` CLI is not installed here, so PRs are opened by ChatGPT. Every push pri
 - VERIFIED rose from 2,200 to 2,295 (+95), all GameEye exact PS4 matches. NO_VERIFIED_MATCH fell from 532 to 437.
 - Regression gate: 2,200 kept, 95 new, 0 unexplained regressions. All tests pass.
 - Spot checks match the source: God of War Ragnarök 26.6 h, Disco Elysium 23.7 h, DREDGE 9.7 h, Diablo IV 25.8 h.
-- 141 identities were left unchecked when GameEye's hourly quota ran out. A resume is queued; see the HLTB record for results.
+- Second pass: VERIFIED rose again from 2,295 to 2,381 (+86), and NO_VERIFIED_MATCH fell to 351. Gate: 0 regressions. All 437 identities have now been checked.
 
 ### 2. Census-wide angled-cover audit (owner request; campaign branch)
 - All 2,734 displayed covers were screened, including covers already classed GOOD, with Limited Run Games releases first.
@@ -60,7 +60,7 @@ The `gh` CLI is not installed here, so PRs are opened by ChatGPT. Every push pri
 |---|---|
 | Dossiers | 2,755 of 2,755 good (100%) |
 | Prices | 2,619 priced (94.9%), 109 pending, 32 with no reliable data |
-| HLTB | 2,200 verified on main; 2,295 once the maintenance branch merges |
+| HLTB | 2,200 verified on main; 2,381 once the maintenance branch merges |
 
 Nearly all 109 pending prices are compilation components, which wait on the owner's pricing-model decision (below).
 
@@ -76,7 +76,7 @@ Nearly all 109 pending prices are compilation components, which wait on the owne
 6. **PR #153** and the new branches above: ChatGPT review and merge. Deployment stays with the owner.
 
 ## Remaining work (not blocked on the owner)
-- HLTB: finish the 141 queued identities as GameEye's quota allows. Batch 003's 3208–3216 follow once that branch merges.
+- HLTB: GameEye is exhausted for the 351 identities left. Batch 003 (3208–3216) follows once it merges.
 - Cover backlog: 68 NEW_SOURCE_NEEDED. Free sources are exhausted, and MobyGames is pending.
 
 ## Reviewed and found not actionable
