@@ -1,11 +1,12 @@
 {
  "about": "Cumulative Perfect Shelf research ledger. A (identity, source) pair with a final outcome is not searched again; an offered sha256 is not offered again. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-13T01:25:14+00:00",
+ "generatedAt": "2026-12-13T01:38:26+00:00",
  "logs": [
   "audit-out/perfect-shelf/recovery/research-log.json",
   "audit-out/perfect-shelf/campaign\\research-log-002.json",
   "audit-out/perfect-shelf/campaign\\research-log-003.json",
-  "audit-out/perfect-shelf/campaign\\research-log-004.json"
+  "audit-out/perfect-shelf/campaign\\research-log-004.json",
+  "audit-out/perfect-shelf/campaign\\research-log-005.json"
  ],
  "identities": {
   "14": {
@@ -64,6 +65,14 @@
      "at": "2026-12-13T00:58:03+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -127,6 +136,14 @@
      "result": "no_infobox_image_superseded",
      "detail": "Aaero (first pass read only free page images; re-run reads the infobox field)",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -197,6 +214,14 @@
      "at": "2026-12-13T01:14:20+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -299,6 +324,14 @@
      "at": "2026-12-13T01:00:22+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -406,6 +439,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/d/dd/Below_%28video_game%29_poster.jpg (9cc1af60eeea): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -460,6 +501,14 @@
      "result": "no_infobox_image_superseded",
      "detail": "Bleed (video game) (first pass read only free page images; re-run reads the infobox field)",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -514,6 +563,254 @@
      "at": "2026-12-13T01:15:28+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:25+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/3496-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:28+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1509-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:30+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/2636-large_default/they-always-run-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:32+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/3495-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:35+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4244-large_default/oaken-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:37+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4294-large_default/revita-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:39+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/835-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:41+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/840-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:44+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/841-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:46+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/842-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:48+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/843-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:50+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/844-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:53+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/845-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:55+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/846-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:57+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/847-large_default/braveland-trilogy-pre-order-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/1509-large_default/braveland-trilogy-pre-order-ps4.jpg (27cbcfbd1ba1): back cover",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/835-large_default/braveland-trilogy-pre-order-ps4.jpg (6441b2cbecd5): Braveland Trilogy already offered in rectify-004 at higher resolution",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/3496-large_default/braveland-trilogy-pre-order-ps4.jpg (c03b7810eac3): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1509-large_default/braveland-trilogy-pre-order-ps4.jpg (27cbcfbd1ba1): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/3495-large_default/braveland-trilogy-pre-order-ps4.jpg (403ee8dea6a5): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4244-large_default/oaken-ps4-deluxe-edition.jpg (28fe86438400): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4294-large_default/revita-ps4-deluxe-edition.jpg (2ba499ddb899): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/835-large_default/braveland-trilogy-pre-order-ps4.jpg (6441b2cbecd5): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/840-large_default/braveland-trilogy-pre-order-ps4.jpg (1c7fffe29448): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/841-large_default/braveland-trilogy-pre-order-ps4.jpg (b47079b9369d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/842-large_default/braveland-trilogy-pre-order-ps4.jpg (809a1b48583d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/843-large_default/braveland-trilogy-pre-order-ps4.jpg (49d80dde0422): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/844-large_default/braveland-trilogy-pre-order-ps4.jpg (bd7c1d1dc379): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/845-large_default/braveland-trilogy-pre-order-ps4.jpg (7a6e6bcbfcbf): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/846-large_default/braveland-trilogy-pre-order-ps4.jpg (e1695f665f5c): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/847-large_default/braveland-trilogy-pre-order-ps4.jpg (9862e8c7af7a): raw gallery image (angled render, back, screenshot or other); not offered",
      "final": true
     }
    ],
@@ -621,6 +918,14 @@
      "at": "2026-12-13T01:02:00+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -804,6 +1109,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -972,6 +1285,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/e56c9d098a42a88f113ce6bdb5c8281efe1472a7f9545a9c7a05b528d3287e34/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -1059,6 +1380,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -1104,6 +1433,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/44d81c61e126afcfdcd745518a81223583c47f2832df1af0425b9e6c3045df31/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -1167,6 +1504,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96h2dWcIvUdPwd04w-_Ngwul6zBSxUGEGV4lHQOO37lknmrPW3NJPW1kbq3wnfSed2ckqFaWTe7WijN71bxTrF76Bu1NN5D2H7qMWwv2LRwPpqt9J1d4T_a_J9C8xbhaswTyQHld-ecIskLvd13gXDYIS24IA/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -1260,6 +1605,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/fbbc55a8c5aba36d65511d2bb4d0fcf08bf941f42d18357e2a821238409531d9/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -1792,6 +2145,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/a0a5e2f12381dd052d21c429f743c8b193a9d627ccb7fa7828ac115cf4dfc0d2/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -2257,6 +2618,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:02+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -2303,6 +2672,14 @@
      "result": "error_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json errors",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -2357,6 +2734,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97-IXLGXezmdNsKVKJT3fgIrddbZXkSmZgLb8WxqUXcBrq8uqjg9s60kbVFjLP7P1YOilWVBNNpDT2x0e7YnYD1Ve6lazdInBx2hLQ4moK2-Lo3k7UDYpl2l5WtRCqHeKkQNmgzKJKMZDjHlvzceSb6VLEBDw/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -2623,6 +3008,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/4/44/Naruto-_Ultimate_NS1_box_art.jpg (64ad9f549c5f): PlayStation 3 box, not the PS4 release",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -2669,6 +3062,14 @@
      "result": "error_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json errors",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -2739,6 +3140,14 @@
      "at": "2026-12-13T01:06:57+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -2826,6 +3235,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96CTkEGcSLYYrdJQnmNYRMJP1E_AIBYhHb_vIqcY5ifIQj6MdUDVhWPK1jvywPpEyReor4YrGp4fHiOzARJZNPBMm6xmRZ4eYDvBIqgwJ0N9CqkUIdLrUOl4LHA078QwfSX9um2fVpv6_uzfV_fSEeJyEweyw/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -2912,6 +3329,14 @@
      "at": "2026-12-13T01:25:13+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/0/0c/Redout_cover_art.jpg (b7ddaef35539): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -3053,6 +3478,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95E1Q3rumOndE-mcgIgwrnEjOIj0-y-X3btBsYpfqrEfss6XRgpK9wjUP0lRf81D_DQt5uD2TqvK5dge21Vo3LAHQC0scF2Q3AQulTsGZlMPBZ5Ig5BqUUJYetfMoY_v6ZL8RyasVgK3iVgL-FS83N3KNpUUA/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -3209,6 +3642,14 @@
      "result": "error_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json errors",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -3321,6 +3762,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv949dDHI7fhNsfNjC4_0oelNc4K4LsY3Jg7byx7SYfwpgS_GTMGqkHx90tLKxmlVBfcTgl0YckPLSlbrhSnjt2rm1Oa4M-8L5vn_WYJtGh3PGvLoXEqhdgEB7phe8207RmDUX8fenvJsvKs_tQwg3pejOjXdYA/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -3445,6 +3894,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95ZuKYT7R2hTWqSxJq1_S2NgKfAWDru3Dd1wsLg1nNWfWr_uXPNyQ2QlxZcPUNfODNZVDqrKwjyMj5A50cSoMZkRuzK-S9f3qj2doQDKlpW0Hj2N8espVx1HjCHdUVAJi2LEBgsb9bBELla4MAD_cfD2mm_6g/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -3677,9 +4134,177 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94g2Tguu7cAHZlF13zhCx7I3IHdidnj30U7hyWrRUc2976L6A68QY5zR982ULv5xvSX099mg1rSwhgHpFyXD5D8hhl6umOSd-TIVpvo0B8SXmwGD85rzqwpFZU0K4NszBG4PCxdRZgeCWnd_apsW2oy64TtNQ/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:07+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1348-large_default/splasher-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:09+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1061-large_default/splasher-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:11+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/251-large_default/splasher-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:14+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/252-large_default/splasher-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:16+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/253-large_default/splasher-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:18+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/254-large_default/splasher-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:20+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/255-large_default/splasher-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:22+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/256-large_default/splasher-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:25+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/2671-large_default/smelter-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:27+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/405-large_default/splasher-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/405-large_default/splasher-playstation-4.jpg (6ae2721f7915): back cover",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://www.redartgames.com/1348-large_default/splasher-playstation-4.jpg (2f3894fcba45): kept only as its corrected front (rectify-006)",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1061-large_default/splasher-playstation-4.jpg (f71663261d01): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/251-large_default/splasher-playstation-4.jpg (7170588d7255): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/252-large_default/splasher-playstation-4.jpg (580fb2afb1e0): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/253-large_default/splasher-playstation-4.jpg (3e1aa8b02404): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/254-large_default/splasher-playstation-4.jpg (46abf094616f): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/255-large_default/splasher-playstation-4.jpg (4690725e81cc): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/256-large_default/splasher-playstation-4.jpg (fd82807c8509): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/405-large_default/splasher-playstation-4.jpg (6ae2721f7915): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
     }
    ],
    "offered": [
+    {
+     "batch": "rectify-006",
+     "sha256": "b9ca64d16f676d6b34cfdeaec57cc622bad638797c5156083efe5024df4ec831",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1122-2f3894fcba.jpg",
+     "derivedFromSha256": "2f3894fcba45a106237d5c8423334e449e18fd619f9d0af94050c21eaf52ae6d",
+     "verdict": "awaiting review"
+    },
     {
      "batch": "replace-001",
      "sha256": "17850a24bf1a88d7b5b79ec3524e94892fe12b4b4154b6a1fa7274658c371a19",
@@ -3877,6 +4502,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95itmaLXeAVkncJgzNA6odfhQoB76rVWvt3UD5adUtdfoNdg2XK80XVa53O0bcHYQzYqzpPxRIIp92HCMRPNl8iCO4hY5YaD-O7Crfuln4p54iybR_qJ1aMPTABubCOTXXCskVgffxgShYxLUoeYC_cUfNNTg/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:05+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -3939,6 +4572,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/e8f4caee8a5c5ed05cf6afb69a1d98f1440b5a0ab31236fd7b001f49a9af7ab2/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -4049,6 +4690,14 @@
      "result": "candidate_pass",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/2fd74cc72738a1604ee45cfb0eff8a04e8a50dda822ad610b9b40ff037b9b6c3/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -4103,6 +4752,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96OaNMZjaOm-C617KXBdxvJv309aJY-aAhJWHw1scL935YqwAVXW0DHSUbOwKqheOzanP0vdTO19mmnbHXcE3eRP2d_c1yH6mRgcVyEw61R4xu1dDNYZzwamabEosSJUdw8pAJt8a1ISmpd_SE2SYIQ4X6BDw/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -4475,6 +5132,14 @@
      "result": "error_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json errors",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -4684,6 +5349,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/mi5jkhlb5i3nmyaa/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -4755,6 +5428,14 @@
      "result": "superseded_by_correction",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/08bbca97f6e67a8acc33c82d725c01dfbd7a8e1373f7b222fd8b124023a26f70/1600.jpg (8de765635f2e): replaced by its perspective-corrected version (rectify-003)",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -4818,6 +5499,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/dc721463656a0b04953f48f3af921dd049918300753b937fcc1292b92487de01/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -4872,6 +5561,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95oY55dEwYJGQgIm3jpa7kRqlOlY3jKFfq65Ca6XkkOt-vINV2i3d_WUKqF5K6tenz1cc5BbhvzAaeH_pQQz0w6ap-p8IRR5Bo0EgSpx4DXH9Njmw9p6EsAo2Q5RVP_i5Z-OKg0q-v04z5CgNSSlj2GgDMlig/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -5060,6 +5757,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/6/6b/Chants_of_Sennaar_cover.png (6d1a00e7136b): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -5106,6 +5811,14 @@
      "result": "error_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json errors",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -5322,6 +6035,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/1/16/Weird_West_cover_art.jpg (4f25e4b7a9fb): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -5427,6 +6148,14 @@
      "at": "2026-12-13T01:25:13+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/7/73/Back_to_the_Future_The_Game.PNG (278592a9748e): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -5559,6 +6288,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -5604,6 +6341,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -5676,6 +6421,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -5746,6 +6499,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:00+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -5791,6 +6552,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/4041039358363032d5705e98064c428396e80adf5298c441798886a9aedad96a/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:00+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -5854,6 +6623,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/768c6f064846817b8488089acd6452d73807343443447ac720db21b1d2b7df1b/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -5972,6 +6749,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -6055,6 +6840,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/1dd55d117da7f31599892fcdaeb8d42e17e570730ac710adf84d66281acc3293/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -6188,6 +6981,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -6250,6 +7051,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:02+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -6304,6 +7113,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Screenshot_from_Metanet_Software_game%2C_N_-_27.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original (d5e194e5a9c5): Wikipedia infobox image is a gameplay screenshot, not a cover",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -6349,6 +7166,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/4adc054537ced8aef371f06b4729dc280291dee5120e9dd46b32d07ceb6fe173/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -6428,6 +7253,14 @@
      "at": "2026-12-13T00:59:20+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -6515,6 +7348,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/2/2b/OlliOlli_logo_255x255.png (1a234c57e5b9): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -6560,6 +7401,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/e00d768eaddd0650ba93da194c166d13e7c914e2821aa2386ba7d87eb93381ca/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -6647,6 +7496,14 @@
      "at": "2026-12-13T01:25:13+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/b/b2/PROTOTYPE.png (a67764655912): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -6794,6 +7651,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -6878,6 +7743,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/x2vzpunhzisvrukk/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -6941,6 +7814,14 @@
      "result": "error_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json errors",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -7020,6 +7901,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -7081,6 +7970,14 @@
      "at": "2026-12-13T01:10:05+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -7166,6 +8063,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/55278a7d6379a2d03dfc4fba9c3a5e8aa3b83737f95ae09d595ba90d17393598/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -7244,6 +8149,14 @@
      "at": "2026-12-13T01:11:08+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:05+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -7384,6 +8297,14 @@
      "result": "error_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json errors",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:05+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -7438,6 +8359,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/a898018b3d1ea61a4c6104139e441e6943ba6b2207a10ccb47d7d8d0289e639b/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:05+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -7563,6 +8492,14 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -7634,6 +8571,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -7695,6 +8640,14 @@
      "at": "2026-12-13T01:11:56+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -7758,6 +8711,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -7819,6 +8780,14 @@
      "at": "2026-12-13T01:00:07+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -7898,6 +8867,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/4/48/The_Swords_of_Ditto_Cover.jpg (34943c86dc5e): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -7944,6 +8921,14 @@
      "result": "error_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json errors",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -8030,6 +9015,14 @@
      "at": "2026-12-13T01:25:13+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/4/4d/Verdun_%28video_game%29.jpg (00c1bb069b0b): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -8178,6 +9171,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/9/90/YIIK_A_Postmodern_RPG_logo.png (aad356783a8f): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -8223,6 +9224,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/872210a691ca629665dc083599d180f750a5413b760c7a7a5403a4f8b7908a40/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -8311,6 +9320,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/1/16/Ground_Zero_Texas.jpg (0fb41033bd56): Sega Mega-CD box, not the PS4 release",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -8372,6 +9389,14 @@
      "at": "2026-12-13T01:07:12+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -8512,6 +9537,14 @@
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -8574,6 +9607,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/ba843f2dea8274f8cda560163c4758cc14966c29ce787ffd1d37dfa27f8c009e/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -8958,6 +9999,262 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/4/45/BROK_the_InvestiGator_cover.jpeg (66cfd882792c): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:34+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4947-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:36+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1723-large_default/double-kick-heroes-steelbook-edition-switch-.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:38+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4820-large_default/legend-of-keepers-careers-of-a-dungeon-master-nintendo-switch-master-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:41+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4948-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:43+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4949-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:45+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4950-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:48+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4951-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:50+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4952-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:53+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4953-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:56+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4954-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:30:58+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4955-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:00+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4956-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:03+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4957-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:05+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4958-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:08+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/5616-large_default/oni-road-to-be-the-mightiest-oni-ps5-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:10+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/5945-large_default/dead-end-city-ps5-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4947-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (9a8b6fe6be2d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1723-large_default/double-kick-heroes-steelbook-edition-switch-.jpg (58c990dd126f): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4820-large_default/legend-of-keepers-careers-of-a-dungeon-master-nintendo-switch-master-edition.jpg (ec809421f050): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4948-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (2cd42e64189d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4949-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (5396d5dd93d8): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4950-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (8377847d0359): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4951-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (d5e33094a4b9): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4952-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (295a2819e33b): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4953-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (fb52e88aecb8): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4954-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (47ce54cedfd1): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4955-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (eb54f4f7d0d9): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4956-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (f94bfdbc762d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4957-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (e7efeffd23a2): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4958-large_default/brok-the-investigator-ps4-exclusive-edition.jpg (48b79666008b): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/5616-large_default/oni-road-to-be-the-mightiest-oni-ps5-pre-order.jpg (d78fa291c1d5): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/5945-large_default/dead-end-city-ps5-deluxe-edition.jpg (c02325d12115): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
     }
    ],
    "offered": [],
@@ -9004,9 +10301,337 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/w2x4vmrp2wowtjpw/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:34+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4890-large_default/lost-ruins-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:36+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1342-large_default/galaxy-of-pen-and-paper-1-edition-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:39+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4892-large_default/lost-ruins-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:41+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4893-large_default/lost-ruins-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:43+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4894-large_default/lost-ruins-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:46+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4895-large_default/lost-ruins-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:48+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4896-large_default/lost-ruins-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:51+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4897-large_default/lost-ruins-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:53+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4898-large_default/lost-ruins-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:55+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/7395-large_default/macross-shooting-insight-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:58+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/8204-large_default/romancing-saga-minstrel-song-remastered-international-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:04+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4912-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:06+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4884-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:08+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4885-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:11+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4886-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:13+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4887-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:15+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4888-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:18+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4889-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:20+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4911-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:22+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/5884-large_default/guild-of-darksteel-nintendo-switch-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:25+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/5945-large_default/dead-end-city-ps5-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:27+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/6862-large_default/berserk-boy-ps5-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:29+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/8583-large_default/super-bomberman-collection-ps5-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/1342-large_default/galaxy-of-pen-and-paper-1-edition-ps4-pre-order.jpg (8e5fafd423e7): another game (Galaxy of Pen and Paper) from a related-product tile",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4890-large_default/lost-ruins-ps4.jpg (f3645c2d78af): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1342-large_default/galaxy-of-pen-and-paper-1-edition-ps4-pre-order.jpg (8e5fafd423e7): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4892-large_default/lost-ruins-ps4.jpg (0df8c82ee21e): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4893-large_default/lost-ruins-ps4.jpg (f8537bd6f504): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4894-large_default/lost-ruins-ps4.jpg (f8cebf9c877d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4895-large_default/lost-ruins-ps4.jpg (29dd6d45a667): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4896-large_default/lost-ruins-ps4.jpg (507595a41c39): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4897-large_default/lost-ruins-ps4.jpg (e272d66a6f13): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://www.redartgames.com/4898-large_default/lost-ruins-ps4.jpg (b06d7237a502): kept only as its corrected front (rectify-006)",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/7395-large_default/macross-shooting-insight-ps4-deluxe-edition.jpg (e006a4037dca): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/8204-large_default/romancing-saga-minstrel-song-remastered-international-ps4-deluxe-edition.jpg (e88a466b6e8d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4912-large_default/lost-ruins-ps4-deluxe-edition.jpg (17ec158ca30e): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4911-large_default/lost-ruins-ps4-deluxe-edition.jpg (07efaf0738b8): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/5884-large_default/guild-of-darksteel-nintendo-switch-deluxe-edition.jpg (274c642d93ff): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/6862-large_default/berserk-boy-ps5-deluxe-edition.jpg (d5e2bbccb5a4): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/8583-large_default/super-bomberman-collection-ps5-deluxe-edition.jpg (4248aa81baed): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
     }
    ],
    "offered": [
+    {
+     "batch": "rectify-006",
+     "sha256": "1476e46ce22955f6f2bb34d1701284550930bdf2a21adadc8e76d53f37badfa2",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1850-b06d7237a5.jpg",
+     "derivedFromSha256": "b06d7237a5027ab7c7413e88537f6d19afa63a01bf4ba048c6dbb3aa928e3388",
+     "verdict": "awaiting review"
+    },
     {
      "batch": "replace-001",
      "sha256": "abbfa48e2a666d6bb64ba4f02a8c2237a8c0f6cadabfd08743ff803d7f2fc016",
@@ -9059,9 +10684,289 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/686e40da327bed82a797adf581eb2e6c056374b3912e94bf65f83fe1d0f64622/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:33+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4376-large_default/super-zangyura-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:35+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4064-large_default/oaken-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:38+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4368-large_default/super-zangyura-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:40+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4371-large_default/super-zangyura-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4372-large_default/super-zangyura-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:45+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4374-large_default/super-zangyura-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:47+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4377-large_default/super-zangyura-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:50+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4378-large_default/super-zangyura-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:52+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/5816-large_default/rogue-aces-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:58+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4383-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:00+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/2671-large_default/smelter-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:03+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4382-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:05+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4385-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:07+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4386-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:10+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4389-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:12+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4393-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:15+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/5155-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:17+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/5651-large_default/promenade-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:36:19+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/8227-large_default/bloody-rally-show-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/4377-large_default/super-zangyura-ps4.jpg (35345dd0a3bd): back cover",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/4389-large_default/super-zangyura-ps4-deluxe-edition.jpg (2e4d1ea3e97f): back cover",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4376-large_default/super-zangyura-ps4.jpg (518f8bb841af): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4064-large_default/oaken-ps4.jpg (7f08d5623cf5): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4368-large_default/super-zangyura-ps4.jpg (2eccba0c0517): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4371-large_default/super-zangyura-ps4.jpg (4ed2c7e77be5): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4372-large_default/super-zangyura-ps4.jpg (413533695f26): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4374-large_default/super-zangyura-ps4.jpg (acfd4eb054a6): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4377-large_default/super-zangyura-ps4.jpg (35345dd0a3bd): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://www.redartgames.com/4378-large_default/super-zangyura-ps4.jpg (4e7a409a0285): kept only as its corrected front (rectify-006)",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/5816-large_default/rogue-aces-ps4-deluxe-edition.jpg (b1e12c88fb08): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4383-large_default/super-zangyura-ps4-deluxe-edition.jpg (5700eb317b39): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4389-large_default/super-zangyura-ps4-deluxe-edition.jpg (2e4d1ea3e97f): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/5155-large_default/super-zangyura-ps4-deluxe-edition.jpg (06d7a92e50ed): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/8227-large_default/bloody-rally-show-ps4.jpg (f5fe24878b37): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
     }
    ],
    "offered": [
+    {
+     "batch": "rectify-006",
+     "sha256": "0a41800f6ae943db767e84c28b2e93cd3eed9fc5a8d95d3f47af42009520dc92",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1854-4e7a409a02.jpg",
+     "derivedFromSha256": "4e7a409a02857c01d181166c5d2015f8280fec7d482873e0dbf3eef9eca64eef",
+     "verdict": "awaiting review"
+    },
     {
      "batch": "replace-001",
      "sha256": "97315b8a4b094964508cf34e6a80b9a6b983db3c93d44037b2da12f063a8dcb4",
@@ -9122,9 +11027,201 @@
      "result": "candidate_pass",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/e37979bfa2be9b4706e5ed2118797039503b8d93df5f9f48955099232bc423f1/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:03+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/8229-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:06+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2393-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:08+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2394-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:10+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2396-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:12+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2397-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:14+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2398-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:17+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2399-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:19+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2400-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:21+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2401-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:23+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/3405-large_default/godstrike-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:26+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/4500-large_default/spellcaster-university-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:32:28+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/8225-large_default/bloody-rally-show-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/2394-large_default/godstrike-ps4-pre-order.jpg (63339fee1d3d): back cover",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/8229-large_default/godstrike-ps4-pre-order.jpg (d28ce5faa397): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://www.redartgames.com/2393-large_default/godstrike-ps4-pre-order.jpg (87104662b1bc): kept only as its corrected front (rectify-006)",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2394-large_default/godstrike-ps4-pre-order.jpg (63339fee1d3d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2396-large_default/godstrike-ps4-pre-order.jpg (087c02a5687f): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2397-large_default/godstrike-ps4-pre-order.jpg (9379d5847e7c): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2398-large_default/godstrike-ps4-pre-order.jpg (3bb8176540b7): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2399-large_default/godstrike-ps4-pre-order.jpg (f70978d7a196): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2400-large_default/godstrike-ps4-pre-order.jpg (389bfa157800): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2401-large_default/godstrike-ps4-pre-order.jpg (22b5d41f83bc): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/3405-large_default/godstrike-ps4-pre-order.jpg (446337b7f91d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
     }
    ],
    "offered": [
+    {
+     "batch": "rectify-006",
+     "sha256": "24f27da857a2e7e57c7c44db84a8cae256790d534a755a5032190c7d197c9e1a",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1866-87104662b1.jpg",
+     "derivedFromSha256": "87104662b1bcf815df992fccc11f89054ca7106139062ac3d699fe5bb96255c9",
+     "verdict": "awaiting review"
+    },
     {
      "batch": "replace-002",
      "sha256": "d34158bb2d6c49069c91c79bea167e9008f003d39d7328b95d585f3137b8fd2b",
@@ -9365,6 +11462,182 @@
      "at": "2026-12-13T01:10:52+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:39+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2404-large_default/spacewing-war.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:41+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2388-large_default/spacewing-war.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:43+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2389-large_default/spacewing-war.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:45+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2390-large_default/spacewing-war.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:47+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2391-large_default/spacewing-war.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:49+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2392-large_default/spacewing-war.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:52+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2402-large_default/spacewing-war.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:54+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2403-large_default/spacewing-war.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:56+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/2671-large_default/smelter-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:59+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/5638-large_default/promenade-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:35:01+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/8413-large_default/romancing-saga-minstrel-song-remastered-international-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/2389-large_default/spacewing-war.jpg (e606211f93ff): gameplay screenshot wrongly accepted by the rectifier",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2404-large_default/spacewing-war.jpg (629c35187708): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2388-large_default/spacewing-war.jpg (13b2454857bc): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2389-large_default/spacewing-war.jpg (e606211f93ff): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2390-large_default/spacewing-war.jpg (40e8f181bf5d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2391-large_default/spacewing-war.jpg (0da205121a9c): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2392-large_default/spacewing-war.jpg (08cf47e04625): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2402-large_default/spacewing-war.jpg (42367db78bb3): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2403-large_default/spacewing-war.jpg (1b16d924a8ef): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/5638-large_default/promenade-ps4.jpg (c14a6eaeade3): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/8413-large_default/romancing-saga-minstrel-song-remastered-international-ps4.jpg (5f4626a5839c): raw gallery image (angled render, back, screenshot or other); not offered",
      "final": true
     }
    ],
@@ -9792,9 +12065,225 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/19a5af91fbb5ed2f2c9b9a3773caeaedcd23c99231a108b986eb7e42f2a01ffd/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:06+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1803-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:08+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://www.redartgames.com/1342-large_default/galaxy-of-pen-and-paper-1-edition-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:11+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1801-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:13+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1802-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:15+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1804-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:17+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1805-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:20+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1806-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:22+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1807-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:24+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1808-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:26+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1809-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:28+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1810-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:30+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1811-large_default/project-starship-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:33+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/5651-large_default/promenade-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/1801-large_default/project-starship-ps4-pre-order.jpg (7d4d20dc3049): back cover",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1803-large_default/project-starship-ps4-pre-order.jpg (5e2888f3b939): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1801-large_default/project-starship-ps4-pre-order.jpg (7d4d20dc3049): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://www.redartgames.com/1802-large_default/project-starship-ps4-pre-order.jpg (26d82bf42d86): kept only as its corrected front (rectify-006)",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1804-large_default/project-starship-ps4-pre-order.jpg (c4a14a2c0b70): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1805-large_default/project-starship-ps4-pre-order.jpg (0dc16bca7c7c): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1806-large_default/project-starship-ps4-pre-order.jpg (96f77810c888): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1807-large_default/project-starship-ps4-pre-order.jpg (6909d1e25ded): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1808-large_default/project-starship-ps4-pre-order.jpg (aa4288b0cf46): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1809-large_default/project-starship-ps4-pre-order.jpg (6c6f4063d33b): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1810-large_default/project-starship-ps4-pre-order.jpg (33783f8c8808): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1811-large_default/project-starship-ps4-pre-order.jpg (94ff944fec7e): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/5651-large_default/promenade-ps4-deluxe-edition.jpg (7de4f4cdab10): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
     }
    ],
    "offered": [
+    {
+     "batch": "rectify-006",
+     "sha256": "7ab41b6a4ae3fb7195f1d38819a9e796de2b2bf7fcd04d72e90d6d841525af99",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1908-26d82bf42d.jpg",
+     "derivedFromSha256": "26d82bf42d8676236726c0d9e11faaaadf56b60fa4584d53d8557873a4ef127c",
+     "verdict": "awaiting review"
+    },
     {
      "batch": "replace-001",
      "sha256": "9d6b45cffd5cf784ef7859a15a9bf1776cce1851b1aaf81dae9107038235c265",
@@ -9892,6 +12381,206 @@
      "at": "2026-12-11T23:19:42+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/togo3lyvpujf7uw5/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:35+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/972-large_default/monster-prom-xxl-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:38+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1319-large_default/monster-prom-xxl-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:40+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1320-large_default/monster-prom-xxl-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1321-large_default/monster-prom-xxl-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:44+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1322-large_default/monster-prom-xxl-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:46+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/1323-large_default/monster-prom-xxl-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:49+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2636-large_default/they-always-run-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:51+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/2671-large_default/smelter-ps4-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:53+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/5235-large_default/shinorubi-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:56+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/6131-large_default/skautfold-into-the-fray-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:33:58+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/922-large_default/monster-prom-xxl-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:34:00+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/973-large_default/monster-prom-xxl-pre-order.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/2636-large_default/they-always-run-ps4-pre-order.jpg (21a9e5b1b62d): another game (They Always Run) from a related-product tile",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/972-large_default/monster-prom-xxl-pre-order.jpg (3885987c19fa): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1319-large_default/monster-prom-xxl-pre-order.jpg (4ce5a69bb674): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1320-large_default/monster-prom-xxl-pre-order.jpg (e4743617514e): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1321-large_default/monster-prom-xxl-pre-order.jpg (25623627dc15): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1322-large_default/monster-prom-xxl-pre-order.jpg (3df69d6a4aba): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/1323-large_default/monster-prom-xxl-pre-order.jpg (7764259719f3): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2636-large_default/they-always-run-ps4-pre-order.jpg (21a9e5b1b62d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/2671-large_default/smelter-ps4-pre-order.jpg (dd337b34afce): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/5235-large_default/shinorubi-ps4.jpg (ce34271a20f4): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/6131-large_default/skautfold-into-the-fray-ps4.jpg (7a80b31392e2): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/922-large_default/monster-prom-xxl-pre-order.jpg (873ea6f0203c): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/973-large_default/monster-prom-xxl-pre-order.jpg (32a054704da4): raw gallery image (angled render, back, screenshot or other); not offered",
      "final": true
     }
    ],
@@ -10056,9 +12745,186 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:37+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/3460-large_default/gekido-kintaro-s-revenge.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:39+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/236-large_default/gekido-kintaro-s-revenge.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/237-large_default/gekido-kintaro-s-revenge.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:44+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/238-large_default/gekido-kintaro-s-revenge.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:46+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/239-large_default/gekido-kintaro-s-revenge.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:48+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/3461-large_default/gekido-kintaro-s-revenge.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:51+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/3462-large_default/gekido-kintaro-s-revenge.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:53+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/412-large_default/gekido-kintaro-s-revenge.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:55+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/4500-large_default/spellcaster-university-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:57+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/8225-large_default/bloody-rally-show-ps4-deluxe-edition.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/412-large_default/gekido-kintaro-s-revenge.jpg (e47a164de7c2): back cover",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/3460-large_default/gekido-kintaro-s-revenge.jpg (0c116ecbd598): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/236-large_default/gekido-kintaro-s-revenge.jpg (f07155f0dc33): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/237-large_default/gekido-kintaro-s-revenge.jpg (adc39d52b1fe): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/238-large_default/gekido-kintaro-s-revenge.jpg (32cb0223d689): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/239-large_default/gekido-kintaro-s-revenge.jpg (b0d164406ba6): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://www.redartgames.com/3461-large_default/gekido-kintaro-s-revenge.jpg (0e0e3da3fbb5): kept only as its corrected front (rectify-006)",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/3462-large_default/gekido-kintaro-s-revenge.jpg (22fc36543c90): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/412-large_default/gekido-kintaro-s-revenge.jpg (e47a164de7c2): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/4500-large_default/spellcaster-university-ps4-deluxe-edition.jpg (7f44ce3fe50d): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/8225-large_default/bloody-rally-show-ps4-deluxe-edition.jpg (dfd7796b6507): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "rectify-006",
+     "sha256": "77c1347d87a4263bc1401765795b75001267d20bc46f04ce1296a49e1394df54",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1938-0e0e3da3fb.jpg",
+     "derivedFromSha256": "0e0e3da3fbb52bbe7d360c184990d1f460de20314f415d80e81c817cd3b85d44",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "1942": {
@@ -10102,9 +12968,153 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/d4c74711cdb02c7b880fa08f96048ed4064f9a17a1e0583a8cb450323d5d6958/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:16+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/3433-large_default/fullblast-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:18+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/139-large_default/fullblast-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:20+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/141-large_default/fullblast-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:22+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/142-large_default/fullblast-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:25+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/143-large_default/fullblast-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:27+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/3435-large_default/fullblast-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:29+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/408-large_default/fullblast-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:31:31+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.redartgames.com/5321-large_default/itorah-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.redartgames.com/408-large_default/fullblast-playstation-4.jpg (638d53b18211): back cover",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/3433-large_default/fullblast-playstation-4.jpg (7aa13b4b0379): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "superseded_by_correction",
+     "detail": "https://www.redartgames.com/139-large_default/fullblast-playstation-4.jpg (e514fe3d7abf): kept only as its corrected front (rectify-006)",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/141-large_default/fullblast-playstation-4.jpg (e00fa20cbdb9): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/142-large_default/fullblast-playstation-4.jpg (c95a8f3129a2): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/143-large_default/fullblast-playstation-4.jpg (2e8e93edfeec): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/3435-large_default/fullblast-playstation-4.jpg (5da643569de6): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/408-large_default/fullblast-playstation-4.jpg (638d53b18211): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:38:12+00:00",
+     "result": "not_offered_raw",
+     "detail": "https://www.redartgames.com/5321-large_default/itorah-playstation-4.jpg (52a50851dbcf): raw gallery image (angled render, back, screenshot or other); not offered",
+     "final": true
     }
    ],
    "offered": [
+    {
+     "batch": "rectify-006",
+     "sha256": "1f5a51a79e6bcd5e77c3be1d4b0d6cf93c7826c05492f400f30d22f065bf42b8",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1942-e514fe3d7a.jpg",
+     "derivedFromSha256": "e514fe3d7abfbec323fab71d1c147ef524bc104854978bab2029366be3357da0",
+     "verdict": "awaiting review"
+    },
     {
      "batch": "replace-001",
      "sha256": "cebc15d488facfdbb1e6198393a95eb9acfc47b288f32265ad38e2026d1bd824",
@@ -10173,6 +13183,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -10234,6 +13252,14 @@
      "at": "2026-12-13T01:10:38+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -10304,6 +13330,14 @@
      "at": "2026-12-13T01:03:50+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -10436,6 +13470,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -10506,6 +13548,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -10551,6 +13601,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/5d46a278ac132cb47b722978f4882b2354d57724e462aae70a02c8097b72bf39/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:05+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -10646,6 +13704,14 @@
      "at": "2026-12-13T01:16:57+00:00",
      "result": "superseded_by_correction",
      "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (52c59c43d2a3): kept only as its perspective-corrected front (rectify-005)",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -10816,6 +13882,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-vesper-zero-light-Playstation-4-PS4-XCE-Special-Limited-Edition-Physical-Copy-Box-Art-2D.png (e63b6d3cc46b): collector or limited edition bundle photo (box, extras), not a case front",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -10940,6 +14014,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/6a95dce044345ee5c09c1291cea654026151a876b76027d72dcb8db45bbb4c01/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -11035,6 +14117,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/44b021772560a58060de193088f5edea9294883eb5257c2b9a5c84f58ef1aece/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -11089,6 +14179,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/e76d6f1013813f3f5635e5108fa3f7bd0d758f3e64d505318aa77a5937ebb676/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:05+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -11272,6 +14370,14 @@
      "result": "superseded_by_correction",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/57d98bc7a8052d5ee269c41bd8bd659d13525feb8ef033bc41c2f63cf185daa4/1600.jpg (7588caeb67e2): replaced by its perspective-corrected version (rectify-003)",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -11444,6 +14550,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/b/b4/Sol_Cresta_cover_art.jpg (3f316446e139): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -11497,6 +14611,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "no_match_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json noMatch",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -11800,6 +14922,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/4dd52837a8f9134d49c30c8ab561368c01962bd9a68288159dc16b5ebb648fcb/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -12062,6 +15192,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/e5c8c8547dc0cc43db8100b94e2bc9b0aa14c0ec601e92c7ddda715d21a973b9/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -12303,6 +15441,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/d/d8/Hamidashi_Creative_game_cover.jpg (95d4a67ed3ea): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -12348,6 +15494,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/404c909d8504676c5bf1fa3b9be4f3348bfcc52d86663fc39d70a5ad76e9ffcd/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -12439,6 +15593,14 @@
      "at": "2026-12-13T01:01:27+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -12637,6 +15799,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/518ec447a5e2f9849424c9293255bdf23252c254f68d879c8747b11bf1052fb5/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -12692,6 +15862,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/cab49183235a0309f82c72d0d2978609f873c827ef7253a3eb51874a4bb00e15/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -12746,6 +15924,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/caa6c5828ef757eda4e32eceb8c425e430225603ef64c38a0cec3e3d005c706d/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -12817,6 +16003,14 @@
      "at": "2026-12-13T01:12:43+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -13473,6 +16667,14 @@
      "result": "superseded_by_correction",
      "detail": "https://cdn.shopify.com/s/files/1/2494/7430/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (08c5202801a7): kept only as its perspective-corrected front (rectify-005)",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:05+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -13552,6 +16754,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://cdn.shopify.com/s/files/1/2494/7430/products/NJJ_MockUp_CE-Box_PS4-Game.png (d02833a10202): collector or limited edition bundle photo (box, extras), not a case front",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -13597,6 +16807,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/poxlbrhs7k7th77v/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -13722,6 +16940,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/f23e538f1383ce12031e1d22aefb443c55fb88dad7830aebafcd2b26d0b0acf4/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -13845,6 +17071,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/lxpk5ebplbvhv43k/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -14406,6 +17640,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/1284083cf8c842753b29d3257c5884f18c6744212101a8fda9883601422bc153/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -14615,6 +17857,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/e49738c0cef73536dc5966b6b8c70affa05fdd34cf4038c62d66feb4f815b6a5/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -14763,6 +18013,14 @@
      "at": "2026-12-13T01:25:13+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/c/ca/Silt_game_cover_art.jpg (acadb6fbd595): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -14995,6 +18253,14 @@
      "at": "2026-12-13T01:25:13+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/4/4e/The_Coma_2_Vicious_Sisters_cover.jpg (83238dc1e4f9): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -15410,6 +18676,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/4edcfcb83c3be87c26c7adf8b44a040529d95d868db2337ea16caf5f79a4a23a/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:02+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -15505,6 +18779,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/0/08/Coffee_Crisis.jpg (1ef7694311da): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -15583,6 +18865,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -15636,6 +18926,14 @@
      "at": "2026-12-11T23:19:32+00:00",
      "result": "candidate_pass",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/37ea9660da1af1e780461fb910b70421dc2a6fb4d2fdfcaf7264804454b09376/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -15715,6 +19013,14 @@
      "at": "2026-12-13T00:59:05+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -15904,6 +19210,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/7vqctfsrzsm5dwdt/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -16106,6 +19420,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/2akwrwioam5wbuvp/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:02+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -16201,6 +19523,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://cdn.shopify.com/s/files/1/2494/7430/products/ROG_MockUp_CE-Box_PS4.png (53c90d5a31c1): collector or limited edition bundle photo (box, extras), not a case front",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -16288,6 +19618,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/9/9f/Shadowrun_Returns_logo.jpg (55b3db665371): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -16350,6 +19688,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -16411,6 +19757,14 @@
      "at": "2026-12-13T01:09:50+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -16604,6 +19958,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -16718,6 +20080,14 @@
      "at": "2026-12-11T23:18:54+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/87d40f086c127f453155bb301e3dcf4e65b7cc7e8ddb7c98c3e3997b5cacb509/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:59+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -16883,6 +20253,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/072cb1633585e503a96a7707ac4102f1c411af7814a10a37ce816d991c43c482/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -16945,6 +20323,14 @@
      "at": "2026-12-11T23:19:53+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/65muv7gd3dybxkxf/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -17041,6 +20427,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/a/a5/Qube_game_logo.png (427911198a7b): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -17086,6 +20480,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/6bf0c39e7164edfa1984f8da938407a101fa635a763dc15248f1a8ce84f37554/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -17219,6 +20621,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -17265,6 +20675,14 @@
      "result": "error_retained",
      "detail": "audit-out/pricecharting-cover-recovery.json errors",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:04+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -17584,6 +21002,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/p2atmstcjxute3y7/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:07+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -18713,6 +22139,14 @@
      "at": "2026-12-13T01:05:37+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:01+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -20859,6 +24293,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -21537,6 +24979,14 @@
      "at": "2026-12-11T20:20:15+00:00",
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/9c3025b948670d6b8c61ee30e6a9d9fd8c799149079b7705cc52c12a2b355df8/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:29:03+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -22325,6 +25775,14 @@
      "result": "candidate_pass",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/6b0109963bac5e728d1fe95e55bdf931f8ab0af543019e55615a6ac0d1a7cd5e/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -22380,6 +25838,14 @@
      "result": "not_targeted_retained",
      "detail": "no retained PriceCharting outcome for this identity",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -22459,6 +25925,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -22521,6 +25995,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -22559,6 +26041,14 @@
      "result": "not_targeted_retained",
      "detail": "no retained PriceCharting outcome for this identity",
      "final": false
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -22680,6 +26170,14 @@
      "result": "candidate_flagged",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/35b0e468e28601254c1bb44d8e44ab7b8d0d5646455eb6bf3092c6ccd649db8d/1600.jpg",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -22758,6 +26256,14 @@
      "at": "2026-12-13T00:55:25+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -23377,6 +26883,14 @@
      "result": "superseded_by_correction",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/ct4qo66j74ad2fco/1600.jpg (2cbc04df1fb2): replaced by the perspective-corrected PAL front (rectify-003)",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -23448,6 +26962,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -23510,6 +27032,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -23571,6 +27101,14 @@
      "at": "2026-12-11T23:18:18+00:00",
      "result": "candidate_pass",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/81cef90cdecf3f45c5cf2a395f312bf45e3ab6210cddd60a93180ef8d7d886e5/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -23666,6 +27204,14 @@
      "at": "2026-12-11T23:21:58+00:00",
      "result": "superseded_by_correction",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/3cb4d53b70b34cdade40c7dde306b5e2d088822844705384569ac90393b7b7f8/1600.jpg (16926903fb11): replaced by the cropped version (rectify-003)",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -23795,6 +27341,14 @@
      "at": "2026-12-11T23:18:29+00:00",
      "result": "candidate_pass",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/204c20adeb081232790a4bd2157e8b5b61e255ffdb691ac74e138085587aad28/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -23949,6 +27503,14 @@
      "result": "superseded_by_correction",
      "detail": "https://storage.googleapis.com/images.pricecharting.com/ef81d657eaf60a7c64d97cf0150d1dc1bb1026e9eab2879dbf3aec927532ced2/1600.jpg (bee7ec5d3650): replaced by its cropped version (rectify-003)",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [
@@ -24028,6 +27590,14 @@
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -24089,6 +27659,14 @@
      "at": "2026-12-13T00:57:12+00:00",
      "result": "no_match",
      "detail": "no English Wikipedia article with this title",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],
@@ -24176,6 +27754,14 @@
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/8/84/Dai_Gyakuten_Saiban_cover_art.png (5a0e56128c5e): key art, logo or non-PS4 cover; no PS4 banner",
      "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
     }
    ],
    "offered": [],
@@ -24261,6 +27847,14 @@
      "at": "2026-12-13T01:25:13+00:00",
      "result": "excluded_after_visual_review",
      "detail": "https://upload.wikimedia.org/wikipedia/en/c/c3/Dai_Gyakuten_Saiban_2_cover_art.jpg (d29844d8bad1): key art, logo or non-PS4 cover; no PS4 banner",
+     "final": true
+    },
+    {
+     "source": "redart",
+     "campaign": "005",
+     "at": "2026-12-13T01:28:58+00:00",
+     "result": "no_match",
+     "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
     }
    ],

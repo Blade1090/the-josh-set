@@ -14,7 +14,7 @@ python tools/perfect-shelf-campaign.py ledger
       NEVER_RESEARCHED      no research recorded
 python tools/perfect-shelf-campaign.py round <n> <source,...> [--step NEXT_STEP,...] [--limit N]
     Sources: pricecharting, limitedrun, estarland, stores (Strictly Limited, eastasiasoft, Super Rare, Premium
-    Edition, Funstock public Shopify search), wikipedia (infobox image via the MediaWiki API). Default step RETRY_RETAINED; e.g. round 2 used
+    Edition, Funstock public Shopify search), redart (Red Art Games PS4 catalogue, crawled once), wikipedia (infobox image via the MediaWiki API). Default step RETRY_RETAINED; e.g. round 2 used
     `round 003 pricecharting,limitedrun,estarland --step NEVER_RESEARCHED`.
     Research round n for the RETRY_RETAINED identities whose PriceCharting outcome is not final (missing covers
     first): exact-title PS4 product search on PriceCharting (normalized or compact exact match, US then PAL /
@@ -167,6 +167,45 @@ def wikipedia_lookup(R, names, title):
     return None
 
 
+def redart_catalog(R):
+    """Red Art Games PS4 category listing (public pages, allowed by robots.txt), crawled once and retained in
+    campaign/redartgames-ps4-catalog.json so later rounds never refetch it."""
+    import html, time, urllib.request
+    path = f'{OUT}/redartgames-ps4-catalog.json'
+    if os.path.exists(path): return load(path)['products']
+    prods, page = {}, 1
+    while page <= 30:
+        time.sleep(3)
+        req = urllib.request.Request(f'https://www.redartgames.com/12-playstation-4?page={page}', headers={'User-Agent': R.UA})
+        h = urllib.request.urlopen(req, timeout=25).read().decode('utf-8', 'ignore')
+        arts = re.findall(r'<article class="product-miniature.*?</article>', h, re.S)
+        if not arts: break
+        new = 0
+        for a in arts:
+            m = re.search(r'product-title"><a href="([^"#]+)[^"]*"[^>]*title="([^"]+)"', a); img = re.search(r'data-full-size-image-url="([^"]+)"', a)
+            if m and m.group(1) not in prods:
+                prods[m.group(1)] = {'title': html.unescape(m.group(2)), 'page': m.group(1), 'image': img.group(1) if img else None}; new += 1
+        if not new: break
+        page += 1
+    out = sorted(prods.values(), key=lambda x: x['title'])
+    json.dump({'about': 'Red Art Games PS4 category (https://www.redartgames.com/12-playstation-4), retained for campaign research.', 'fetchedAt': NOW, 'products': out},
+              open(path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    return out
+
+
+def redart_lookup(R, names, catalog):
+    out = []
+    for p_ in catalog:
+        t = re.sub(r'\s*\([^)]*\)\s*', ' ', p_['title'].replace('\u2122', ''))
+        t = re.sub(r'\s*\b(PS4|PlayStation\s*4)\b\W*', ' ', t, flags=re.I).strip()
+        n = R.norm(t); m = None
+        for w in names:
+            if n == w or n == 'the ' + w or 'the ' + n == w: m = 'exact'; break
+            if n.startswith(w + ' ') and set(n[len(w) + 1:].split()) <= R.EDITION_WORDS: m = m or 'edition_variant'
+        if m and p_['image']: out.append((p_, m))
+    return out
+
+
 def _module(name, path):
     import importlib.util
     spec = importlib.util.spec_from_file_location(name, path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
@@ -197,6 +236,7 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
                  'detail': 'image name is published only on the bot-challenged product page; not fetched (owner-assisted lookup)'})
     pcs = [r for r in targets if any(x in r['retrySources'] and (r['id'], x) not in done for x in sources)][:limit]
     est_idx = R.estarland_index() if 'estarland' in sources else None
+    ra_cat = redart_catalog(R) if 'redart' in sources else None
     last = [0.0]
     def get(url):
         for attempt in range(4):
@@ -235,6 +275,20 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
             for h, p_, m in ok: offer('stores', p_['image'], {'match': m, 'store': h, 'sourcePage': f"https://{h}/products/{p_['handle']}", 'note': p_['title']})
             if not ok: add({**t, 'source': 'stores', 'result': 'no_match' if not errs else 'error', 'final': not errs,
                             'detail': f"no PS4 product in {', '.join(STORES)}" + (f"; errors: {', '.join(errs)}" if errs else '')})
+        if 'redart' in r['retrySources'] and (r['id'], 'redart') not in done:
+            hits = redart_lookup(R, names, ra_cat)
+            if not hits: add({**t, 'source': 'redart', 'result': 'no_match', 'final': True, 'detail': 'no product in the Red Art Games PS4 catalogue'})
+            for p_, m in hits:   # every gallery image of the product page (the listing image is often an angled render)
+                imgs = [p_['image']]
+                try:
+                    import urllib.request, time as _t
+                    _t.sleep(3)
+                    h = urllib.request.urlopen(urllib.request.Request(p_['page'], headers={'User-Agent': R.UA}), timeout=25).read().decode('utf-8', 'ignore')
+                    own = p_['image'].rsplit('/', 1)[1]   # only this product's images, never related-product tiles
+                    imgs += sorted({u for u in re.findall(r'https://www\.redartgames\.com/\d+-large_default/[^"\s]+\.(?:jpg|png|webp)', h) if u.rsplit('/', 1)[1] == own} - set(imgs))
+                except Exception as e: add({**t, 'source': 'redart', 'result': 'gallery_unavailable', 'final': False, 'detail': f"{p_['page']}: {str(e)[:120]}"})
+                for img in imgs:
+                    _t.sleep(1.5); offer('redart', img, {'match': m, 'sourcePage': p_['page'], 'note': p_['title']})
         if 'wikipedia' in r['retrySources'] and (r['id'], 'wikipedia') not in done:
             try:
                 w = wikipedia_lookup(R, names, r['title'])

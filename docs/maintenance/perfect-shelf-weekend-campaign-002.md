@@ -80,6 +80,27 @@
 
 **Backlog after round 3** (175): AWAITING_REVIEW 90, NEW_SOURCE_NEEDED 72, OWNER_DEFERRED 13.
 
+## Checkpoint 4 (2026-12-13): Red Art Games
+**Further publisher stores probed:**
+- Red Art Games has no Shopify search, but its PS4 category is public and allowed by robots.txt.
+- None of the other 16 hosts probed offered a usable public product search. Two are blocked: Play-Asia returns 403, and Special Reserve redirects to Devolver, which returned 429.
+
+**Red Art Games:**
+- **Catalogue:** 172 products, crawled once and retained in `campaign/redartgames-ps4-catalog.json`.
+- **Product galleries:** 11 identities matched, giving 130 gallery images (log `campaign/research-log-005.json`).
+- **Correction:** the rectifier, run on them, produced 19 corrected images.
+- **Visual review:** 7 are genuine fronts → gallery **rectify-006**: Gekido, Godstrike, Project Starship, Splasher, Super Zangyura, Fullblast and Lost Ruins. All are about 430×540, PAL.
+- **Excluded:**
+  - 8 back covers.
+  - 2 images of other games from related-product tiles; the scraper now keeps only the product's own image name.
+  - A Spacewing War gameplay screenshot that the rectifier wrongly accepted.
+  - A lower-resolution Braveland Trilogy front.
+- **Known engine weakness (not fixed today):** the rectifier can accept a screenshot whose top strip is blue. Because of it, every gallery stays checked by eye.
+
+| Gallery | Open with | Contents |
+|---|---|---|
+| `rectify-006` | `tools\open-cover-review.cmd rectify 006` | 7 corrected Red Art fronts. To regenerate: rerun `python tools/perfect-shelf-campaign.py round 005 redart --step NEW_SOURCE_NEEDED,AWAITING_REVIEW` in a fresh checkout without its log, then `python tools/perfect-shelf-tweak.py 006 --rectify <ids> --from 005`, then reapply the logged pruning. |
+
 ## Resume here
 1. `git checkout campaign/perfect-shelf-weekend-002` in `C:\Users\josh\Documents\tjs-recovery-001`, then rebuild the ledger with `python tools/perfect-shelf-campaign.py ledger`.
 2. ~~Round 1: RETRY_RETAINED~~ (done, checkpoint 2).
