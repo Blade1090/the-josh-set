@@ -1,0 +1,1258 @@
+{
+ "summary": {
+  "campaign": "rectify-001",
+  "generatedAt": "2026-12-11T21:31:35+00:00",
+  "targets": 8,
+  "pilotIds": [
+   970,
+   1873,
+   2001,
+   2109,
+   2443,
+   2808,
+   3175,
+   3177
+  ],
+  "candidates": 11,
+  "status": {
+   "candidate_ready": 7,
+   "flagged_only": 0,
+   "no_candidate": 1
+  },
+  "attempted": 18,
+  "perspective": 11,
+  "crop": 0,
+  "refused": 7
+ },
+ "coverInputsHash": "5e6adcb17e245692dbbfac0bb677f049bd8d5ad5979fb473f0b9ce63dfef4cc0",
+ "standard": "Experimental corrected versions of existing candidate images (pilot). Perspective correction resamples real pixels onto PS4 case proportions; nothing is generated or reconstructed. Each version names its source image and the owner's verdict on it. Screening is not approval.",
+ "units": [
+  {
+   "id": 3175,
+   "title": "PONG Quest",
+   "priority": 1,
+   "reason": "missing_cover",
+   "bucket": "replace_pending",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "unit": "rectify:3175",
+   "status": "candidate_ready",
+   "ownerDecision": {
+    "decision": "DEFER",
+    "note": null,
+    "rejectedSha256": null,
+    "export": "2026-12-11-candidates-replace-001.json"
+   },
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_limitedrun",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/3175-934db7e125.jpg",
+     "sha256": "68cf0c3afd38fbc2eaaffc98a304d96c4763b7159b6bd2fc41c88a210f2e2dec",
+     "width": 983,
+     "height": 1238,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6337,
+     "sourcePage": "https://limitedrungames.com/products/limited-run-522-pong-quest-ps4",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image deferred by owner.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/pong-quest-ps4-lrg.png",
+      "sha256": "934db7e125ef07525d328956b7cc07760f32e2771eccc266159a79389199b192",
+      "source": "limitedrun",
+      "ownerVerdict": "deferred by owner"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0439,
+      "edgeResidualPx": {
+       "top": 0.5,
+       "bottom": 2.3,
+       "right": 0.7
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6337,
+      "bannerFullWidth": 0.9867
+     },
+     "recipe": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/pong-quest-ps4-lrg.png",
+      "sourceSha256": "934db7e125ef07525d328956b7cc07760f32e2771eccc266159a79389199b192",
+      "method": "perspective",
+      "quad": [
+       [
+        282,
+        92.02
+       ],
+       [
+        1046.76,
+        139.55
+       ],
+       [
+        1047.54,
+        1210.79
+       ],
+       [
+        292,
+        1330.07
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/pong-quest-ps4-lrg.png",
+      "sourceHost": "cdn.shopify.com",
+      "sourcePage": "https://limitedrungames.com/products/limited-run-522-pong-quest-ps4",
+      "sourceSha256": "934db7e125ef07525d328956b7cc07760f32e2771eccc266159a79389199b192",
+      "embedded": "ShelfCheck perspective correction of https://cdn.shopify.com/s/files/1/0912/7444/files/pong-quest-ps4-lrg.png (sha256 934db7e125ef07525d328956b7cc07760f32e2771eccc266159a79389199b192); front-face corners [(282, 92.02), (1046.76, 139.55), (1047.54, 1210.79), (292, 1330.07)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 3177,
+   "title": "Shadow Man Remastered",
+   "priority": 1,
+   "reason": "missing_cover",
+   "bucket": "replace_pending",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "unit": "rectify:3177",
+   "status": "candidate_ready",
+   "ownerDecision": {
+    "decision": "DEFER",
+    "note": null,
+    "rejectedSha256": null,
+    "export": "2026-12-11-candidates-replace-001.json"
+   },
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_limitedrun",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/3177-e6b5dbdaa7.jpg",
+     "sha256": "cabd9a19afbbbc6882596e6e4e3843b7492c591329496db030c6ec192bf34f83",
+     "width": 983,
+     "height": 1238,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.599,
+     "sourcePage": "https://limitedrungames.com/products/limited-run-shadow-439-man-remastered-ps4",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image deferred by owner.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/shadow-man-remastered-ps4.png",
+      "sha256": "e6b5dbdaa76bc8ffc9903f97852d2f107b0962b61b1a671ce29248edc4098417",
+      "source": "limitedrun",
+      "ownerVerdict": "deferred by owner"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0439,
+      "edgeResidualPx": {
+       "top": 0.5,
+       "bottom": 2.3,
+       "right": 0.7
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.599,
+      "bannerFullWidth": 0.9867
+     },
+     "recipe": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/shadow-man-remastered-ps4.png",
+      "sourceSha256": "e6b5dbdaa76bc8ffc9903f97852d2f107b0962b61b1a671ce29248edc4098417",
+      "method": "perspective",
+      "quad": [
+       [
+        320,
+        135.02
+       ],
+       [
+        1084.76,
+        182.55
+       ],
+       [
+        1085.54,
+        1253.79
+       ],
+       [
+        330,
+        1373.07
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/shadow-man-remastered-ps4.png",
+      "sourceHost": "cdn.shopify.com",
+      "sourcePage": "https://limitedrungames.com/products/limited-run-shadow-439-man-remastered-ps4",
+      "sourceSha256": "e6b5dbdaa76bc8ffc9903f97852d2f107b0962b61b1a671ce29248edc4098417",
+      "embedded": "ShelfCheck perspective correction of https://cdn.shopify.com/s/files/1/0912/7444/products/shadow-man-remastered-ps4.png (sha256 e6b5dbdaa76bc8ffc9903f97852d2f107b0962b61b1a671ce29248edc4098417); front-face corners [(320, 135.02), (1084.76, 182.55), (1085.54, 1253.79), (330, 1373.07)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 970,
+   "title": "Regions Of Ruin",
+   "priority": 2,
+   "reason": "key_art_only",
+   "bucket": "replace_pending",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1s9j.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "unit": "rectify:970",
+   "status": "no_candidate",
+   "ownerDecision": {
+    "decision": "NONE_SUITABLE",
+    "note": "tweak",
+    "rejectedSha256": [
+     "1ce318e2552481b48fbd81ebfe27b4d8bd405c06461f67c9ec62250ac292a21c",
+     "66a06039175036f0bbc2ae21210c011afb5ca3d9210c314ff0df4ac66d0d626b",
+     "b3e904311dd2dd07ba9c278247addcc2ec56fa0833f57e1f8bdb122696cffcf8"
+    ],
+    "export": "2026-12-11-candidates-replace-001.json"
+   },
+   "ownerLookup": [],
+   "candidates": []
+  },
+  {
+   "id": 1873,
+   "title": "Sword of the Vagrant",
+   "priority": 2,
+   "reason": "key_art_only",
+   "bucket": "replace_pending",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vty.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "unit": "rectify:1873",
+   "status": "candidate_ready",
+   "ownerDecision": {
+    "decision": "NONE_SUITABLE",
+    "note": "tweak",
+    "rejectedSha256": [
+     "0560036ae082747e32ccdd22100bb716bd4d2cfddba0404a507293590dbc2719",
+     "969549a88fa523d08b96f23f518b95655b6c29f80362aef003691f737b1e0db5",
+     "e8c63653f172454e9c8efea788d19638bcb31fd748270b315b226745a811b703"
+    ],
+    "export": "2026-12-11-candidates-replace-001.json"
+   },
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_estarland",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/1873-0560036ae0.jpg",
+     "sha256": "b73eed500018de7f9e11db56631882d8a8fa1f5ef063f40dd930868e5524f687",
+     "width": 600,
+     "height": 756,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5995,
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Sword-of-the-Vagrant/76839",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image rejected by owner.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://now.estarland.com/images/products/39/76839/PS4-Sword-of-the-Vagrant-large-image.jpg",
+      "sha256": "0560036ae082747e32ccdd22100bb716bd4d2cfddba0404a507293590dbc2719",
+      "source": "estarland",
+      "ownerVerdict": "rejected by owner"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0389,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 0.7,
+       "right": 0.5
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5995,
+      "bannerFullWidth": 0.9933
+     },
+     "recipe": {
+      "sourceUrl": "https://now.estarland.com/images/products/39/76839/PS4-Sword-of-the-Vagrant-large-image.jpg",
+      "sourceSha256": "0560036ae082747e32ccdd22100bb716bd4d2cfddba0404a507293590dbc2719",
+      "method": "perspective",
+      "quad": [
+       [
+        18,
+        3.09
+       ],
+       [
+        491.17,
+        32.43
+       ],
+       [
+        492.34,
+        689.04
+       ],
+       [
+        28,
+        759.0
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://now.estarland.com/images/products/39/76839/PS4-Sword-of-the-Vagrant-large-image.jpg",
+      "sourceHost": "now.estarland.com",
+      "sourcePage": "https://www.estarland.com/product-description/Playstation4/Sword-of-the-Vagrant/76839",
+      "sourceSha256": "0560036ae082747e32ccdd22100bb716bd4d2cfddba0404a507293590dbc2719",
+      "embedded": "ShelfCheck perspective correction of https://now.estarland.com/images/products/39/76839/PS4-Sword-of-the-Vagrant-large-image.jpg (sha256 0560036ae082747e32ccdd22100bb716bd4d2cfddba0404a507293590dbc2719); front-face corners [(18, 3.09), (491.17, 32.43), (492.34, 689.04), (28, 759.0)]; bicubic resample, nothing generated"
+     }
+    },
+    {
+     "source": "corrected_limitedrun",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/1873-969549a88f.jpg",
+     "sha256": "72225e26d8d6324c2ce1744b7c2594f057359c1e0606a863ec8ca7186c0168bf",
+     "width": 983,
+     "height": 1238,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6027,
+     "sourcePage": "https://limitedrungames.com/products/sword-of-the-vagrant-ps4",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image rejected by owner.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/sword-of-the-vagrant-limited-run-games-ps4.png",
+      "sha256": "969549a88fa523d08b96f23f518b95655b6c29f80362aef003691f737b1e0db5",
+      "source": "limitedrun",
+      "ownerVerdict": "rejected by owner"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0439,
+      "edgeResidualPx": {
+       "top": 0.5,
+       "bottom": 2.3,
+       "right": 0.7
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6027,
+      "bannerFullWidth": 0.9933
+     },
+     "recipe": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/sword-of-the-vagrant-limited-run-games-ps4.png",
+      "sourceSha256": "969549a88fa523d08b96f23f518b95655b6c29f80362aef003691f737b1e0db5",
+      "method": "perspective",
+      "quad": [
+       [
+        282,
+        92.02
+       ],
+       [
+        1046.76,
+        139.55
+       ],
+       [
+        1047.54,
+        1210.79
+       ],
+       [
+        292,
+        1330.07
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/sword-of-the-vagrant-limited-run-games-ps4.png",
+      "sourceHost": "cdn.shopify.com",
+      "sourcePage": "https://limitedrungames.com/products/sword-of-the-vagrant-ps4",
+      "sourceSha256": "969549a88fa523d08b96f23f518b95655b6c29f80362aef003691f737b1e0db5",
+      "embedded": "ShelfCheck perspective correction of https://cdn.shopify.com/s/files/1/0912/7444/files/sword-of-the-vagrant-limited-run-games-ps4.png (sha256 969549a88fa523d08b96f23f518b95655b6c29f80362aef003691f737b1e0db5); front-face corners [(282, 92.02), (1046.76, 139.55), (1047.54, 1210.79), (292, 1330.07)]; bicubic resample, nothing generated"
+     }
+    },
+    {
+     "source": "corrected_pricecharting",
+     "match": "retained_exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/1873-e8c63653f1.jpg",
+     "sha256": "0000d7978e0bcd7fedb856d625c8ca0b9f99d9af4951569a03f36976cba5b4ce",
+     "width": 911,
+     "height": 1147,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5991,
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/sword-of-the-vagrant",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image rejected by owner.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/1d91a21d8bb365b91f4407d5fe70d1bc9fc4b9668bc1a54a83a7727b4d435e3b/1600.jpg",
+      "sha256": "e8c63653f172454e9c8efea788d19638bcb31fd748270b315b226745a811b703",
+      "source": "pricecharting",
+      "ownerVerdict": "rejected by owner"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0477,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 2.3,
+       "right": 1.2
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5991,
+      "bannerFullWidth": 0.9933
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/1d91a21d8bb365b91f4407d5fe70d1bc9fc4b9668bc1a54a83a7727b4d435e3b/1600.jpg",
+      "sourceSha256": "e8c63653f172454e9c8efea788d19638bcb31fd748270b315b226745a811b703",
+      "method": "perspective",
+      "quad": [
+       [
+        263,
+        84.51
+       ],
+       [
+        961.63,
+        127.91
+       ],
+       [
+        963.25,
+        1122.52
+       ],
+       [
+        269,
+        1231.84
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/1d91a21d8bb365b91f4407d5fe70d1bc9fc4b9668bc1a54a83a7727b4d435e3b/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": "https://www.pricecharting.com/game/playstation-4/sword-of-the-vagrant",
+      "sourceSha256": "e8c63653f172454e9c8efea788d19638bcb31fd748270b315b226745a811b703",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/1d91a21d8bb365b91f4407d5fe70d1bc9fc4b9668bc1a54a83a7727b4d435e3b/1600.jpg (sha256 e8c63653f172454e9c8efea788d19638bcb31fd748270b315b226745a811b703); front-face corners [(263, 84.51), (961.63, 127.91), (963.25, 1122.52), (269, 1231.84)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2001,
+   "title": "Turok",
+   "priority": 2,
+   "reason": "key_art_only",
+   "bucket": "replace_pending",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2699.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "unit": "rectify:2001",
+   "status": "candidate_ready",
+   "ownerDecision": {
+    "decision": "NONE_SUITABLE",
+    "note": "tweak",
+    "rejectedSha256": [
+     "bf3117cfeeb713525a2293926069917eef0655eac1e6689bf7d47f68532146db",
+     "b7620589ffef5690652a57d73e29fd612f5565818874b14d98eae2ba1b2acf69",
+     "d78d3701da2f6662dab8da86ad1e548dca2f88bc13f3a79bfdf53b581eff9c25"
+    ],
+    "export": "2026-12-11-candidates-replace-001.json"
+   },
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_estarland",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/2001-bf3117cfee.jpg",
+     "sha256": "c0b1bd13294f268bd0748567b41391f257ec44e31fb85d5fa8d9cf29f4de9b4a",
+     "width": 577,
+     "height": 727,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6107,
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Turok/70015",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image rejected by owner.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://now.estarland.com/images/products/15/70015/PS4-Turok-large-image.jpg",
+      "sha256": "bf3117cfeeb713525a2293926069917eef0655eac1e6689bf7d47f68532146db",
+      "source": "estarland",
+      "ownerVerdict": "rejected by owner"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0446,
+      "edgeResidualPx": {
+       "top": 0.9,
+       "bottom": 0.9,
+       "right": 0.7
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6107,
+      "bannerFullWidth": 0.99
+     },
+     "recipe": {
+      "sourceUrl": "https://now.estarland.com/images/products/15/70015/PS4-Turok-large-image.jpg",
+      "sourceSha256": "bf3117cfeeb713525a2293926069917eef0655eac1e6689bf7d47f68532146db",
+      "method": "perspective",
+      "quad": [
+       [
+        39,
+        13.5
+       ],
+       [
+        484.81,
+        41.13
+       ],
+       [
+        485.54,
+        673.14
+       ],
+       [
+        35,
+        740.92
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://now.estarland.com/images/products/15/70015/PS4-Turok-large-image.jpg",
+      "sourceHost": "now.estarland.com",
+      "sourcePage": "https://www.estarland.com/product-description/Playstation4/Turok/70015",
+      "sourceSha256": "bf3117cfeeb713525a2293926069917eef0655eac1e6689bf7d47f68532146db",
+      "embedded": "ShelfCheck perspective correction of https://now.estarland.com/images/products/15/70015/PS4-Turok-large-image.jpg (sha256 bf3117cfeeb713525a2293926069917eef0655eac1e6689bf7d47f68532146db); front-face corners [(39, 13.5), (484.81, 41.13), (485.54, 673.14), (35, 740.92)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2443,
+   "title": "Zapling Bygone",
+   "priority": 2,
+   "reason": "key_art_only",
+   "bucket": "replace_pending",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ugy.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "unit": "rectify:2443",
+   "status": "candidate_ready",
+   "ownerDecision": {
+    "decision": "NONE_SUITABLE",
+    "note": "tweak",
+    "rejectedSha256": [
+     "54a2ba6779dc8623ef8620805576a956c4704a040f8fc11984d8357f47bc7615"
+    ],
+    "export": "2026-12-11-candidates-replace-001.json"
+   },
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_pricecharting",
+     "match": "retained_exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/2443-54a2ba6779.jpg",
+     "sha256": "d850fcd33abb402e739cbe7b6c52ec95ad24a74998cfa70fee622bb387448c6e",
+     "width": 627,
+     "height": 790,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6103,
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/zapling-bygone",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image rejected by owner.",
+     "upgradeNotes": [
+      "Source is PAL art carrying a PEGI \"PROVISIONAL\" rating mark (pre-release artwork)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/ac20af103b2c7e1f18bb7527e9fd846db9bbd77b73b50080eeda389b2b8e001d/1600.jpg",
+      "sha256": "54a2ba6779dc8623ef8620805576a956c4704a040f8fc11984d8357f47bc7615",
+      "source": "pricecharting",
+      "ownerVerdict": "rejected by owner"
+     },
+     "shape": {
+      "background": "plain rgb(0, 0, 0)",
+      "spineFraction": 0.021,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.5
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6103,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ac20af103b2c7e1f18bb7527e9fd846db9bbd77b73b50080eeda389b2b8e001d/1600.jpg",
+      "sourceSha256": "54a2ba6779dc8623ef8620805576a956c4704a040f8fc11984d8357f47bc7615",
+      "method": "perspective",
+      "quad": [
+       [
+        57,
+        6.0
+       ],
+       [
+        660.42,
+        6.0
+       ],
+       [
+        658.46,
+        796.0
+       ],
+       [
+        55,
+        796.0
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ac20af103b2c7e1f18bb7527e9fd846db9bbd77b73b50080eeda389b2b8e001d/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/zapling-bygone",
+      "sourceSha256": "54a2ba6779dc8623ef8620805576a956c4704a040f8fc11984d8357f47bc7615",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/ac20af103b2c7e1f18bb7527e9fd846db9bbd77b73b50080eeda389b2b8e001d/1600.jpg (sha256 54a2ba6779dc8623ef8620805576a956c4704a040f8fc11984d8357f47bc7615); front-face corners [(57, 6.0), (660.42, 6.0), (658.46, 796.0), (55, 796.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2808,
+   "title": "The Rumble Fish 2",
+   "priority": 3,
+   "reason": null,
+   "bucket": "replace_pending",
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/3ba91e55b2b046a6844aab0b27e378cb6fe95062a944175ca030b318c7d94328/1600.jpg",
+    "sha256": "c78cfb0b80c287c01409c3dce35b4b4d38861a2bb3fc69266994da58f0bfc1de",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 1022,
+    "height": 1500
+   },
+   "packages": [],
+   "unit": "rectify:2808",
+   "status": "candidate_ready",
+   "ownerDecision": {
+    "decision": "NONE_SUITABLE",
+    "note": "tweak",
+    "rejectedSha256": [
+     "ef5523256f7798c8b1db4a0e60b10e32e246f2655f87663430dffd8bbb0052c2",
+     "2844ad08680e0731385d14c06b791d944f45be560c6b929d7c41107aae209f5b",
+     "8ea20dd5f5ddbf87babd5e420bf0532fcbb7fffb77a5748c5b3588bc5ab153b8"
+    ],
+    "export": "2026-12-11-candidates-replace-001.json"
+   },
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_estarland",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/2808-ef5523256f.jpg",
+     "sha256": "2207db751e31cde0d770fca820066bf78f489d30efb9463fcc088711c73b55b5",
+     "width": 588,
+     "height": 741,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5781,
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Rumble-Fish-2/75255",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image rejected by owner.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://now.estarland.com/images/products/55/75255/PS4-Rumble-Fish-2-large-image.jpg",
+      "sha256": "ef5523256f7798c8b1db4a0e60b10e32e246f2655f87663430dffd8bbb0052c2",
+      "source": "estarland",
+      "ownerVerdict": "rejected by owner"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0475,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 1.6,
+       "right": 0.0
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5781,
+      "bannerFullWidth": 0.9867
+     },
+     "recipe": {
+      "sourceUrl": "https://now.estarland.com/images/products/55/75255/PS4-Rumble-Fish-2-large-image.jpg",
+      "sourceSha256": "ef5523256f7798c8b1db4a0e60b10e32e246f2655f87663430dffd8bbb0052c2",
+      "method": "perspective",
+      "quad": [
+       [
+        30,
+        3.08
+       ],
+       [
+        484.0,
+        31.38
+       ],
+       [
+        484.0,
+        673.62
+       ],
+       [
+        37,
+        744.05
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://now.estarland.com/images/products/55/75255/PS4-Rumble-Fish-2-large-image.jpg",
+      "sourceHost": "now.estarland.com",
+      "sourcePage": "https://www.estarland.com/product-description/Playstation4/Rumble-Fish-2/75255",
+      "sourceSha256": "ef5523256f7798c8b1db4a0e60b10e32e246f2655f87663430dffd8bbb0052c2",
+      "embedded": "ShelfCheck perspective correction of https://now.estarland.com/images/products/55/75255/PS4-Rumble-Fish-2-large-image.jpg (sha256 ef5523256f7798c8b1db4a0e60b10e32e246f2655f87663430dffd8bbb0052c2); front-face corners [(30, 3.08), (484.0, 31.38), (484.0, 673.62), (37, 744.05)]; bicubic resample, nothing generated"
+     }
+    },
+    {
+     "source": "corrected_limitedrun",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/2808-2844ad0868.jpg",
+     "sha256": "bbe62296313c1d509afae7040540dc6c542ba3d62d44e8bc65b3d465cfb7e9d9",
+     "width": 902,
+     "height": 1136,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5827,
+     "sourcePage": "https://limitedrungames.com/products/the-rumble-fish-2-ps4",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image rejected by owner.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/the-rumble-fish-2-lrg-ps4_985523c7-cb3c-4bc7-a3e2-795e071e5a7a.png",
+      "sha256": "2844ad08680e0731385d14c06b791d944f45be560c6b929d7c41107aae209f5b",
+      "source": "limitedrun",
+      "ownerVerdict": "rejected by owner"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0465,
+      "edgeResidualPx": {
+       "top": 0.5,
+       "bottom": 1.9,
+       "right": 0.0
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5827,
+      "bannerFullWidth": 0.9867
+     },
+     "recipe": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/the-rumble-fish-2-lrg-ps4_985523c7-cb3c-4bc7-a3e2-795e071e5a7a.png",
+      "sourceSha256": "2844ad08680e0731385d14c06b791d944f45be560c6b929d7c41107aae209f5b",
+      "method": "perspective",
+      "quad": [
+       [
+        315,
+        143.39
+       ],
+       [
+        1015.0,
+        186.98
+       ],
+       [
+        1015.0,
+        1170.52
+       ],
+       [
+        323,
+        1279.77
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/the-rumble-fish-2-lrg-ps4_985523c7-cb3c-4bc7-a3e2-795e071e5a7a.png",
+      "sourceHost": "cdn.shopify.com",
+      "sourcePage": "https://limitedrungames.com/products/the-rumble-fish-2-ps4",
+      "sourceSha256": "2844ad08680e0731385d14c06b791d944f45be560c6b929d7c41107aae209f5b",
+      "embedded": "ShelfCheck perspective correction of https://cdn.shopify.com/s/files/1/0912/7444/products/the-rumble-fish-2-lrg-ps4_985523c7-cb3c-4bc7-a3e2-795e071e5a7a.png (sha256 2844ad08680e0731385d14c06b791d944f45be560c6b929d7c41107aae209f5b); front-face corners [(315, 143.39), (1015.0, 186.98), (1015.0, 1170.52), (323, 1279.77)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2109,
+   "title": "Uncharted 2: Among Thieves Remastered",
+   "priority": 3,
+   "reason": null,
+   "bucket": "replace_pending",
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/60d2688f6b9863777721094955ebb805ffcf63881e254e1a91fa6ab688b1f244/1600.jpg",
+    "sha256": "5fb83911a228bcf68eefeb7dcde71758d705d63bbea676585a6981e20b37d658",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 402,
+    "height": 505
+   },
+   "packages": [
+    {
+     "key": "uncharted the nathan drake collection",
+     "title": "Uncharted: The Nathan Drake Collection",
+     "ids": [
+      2108,
+      2109,
+      2110
+     ],
+     "memberTitles": [
+      "Uncharted: Drake's Fortune Remastered",
+      "Uncharted 2: Among Thieves Remastered",
+      "Uncharted 3: Drake's Deception Remastered"
+     ]
+    }
+   ],
+   "unit": "rectify:2109",
+   "status": "candidate_ready",
+   "ownerDecision": {
+    "decision": "NONE_SUITABLE",
+    "note": "tweak",
+    "rejectedSha256": [
+     "7b743627a4e255c0862e091de6f8fa8b6be74de3858b7afde9c4d5d78c349aa2",
+     "b9621de668bdf37040002618983ff3f2345fc2a1266591875b3c2708b214a90e"
+    ],
+    "export": "2026-12-11-candidates-replace-001.json"
+   },
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_estarland",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/2109-7b743627a4.jpg",
+     "sha256": "1be1f5a7ce5a2d4ca362a5654454c837038d3ddbd04defb7eda40f6f0a618759",
+     "width": 528,
+     "height": 665,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.7295,
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Uncharted-2-Among-Thieves-Remastered/74669",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image rejected by owner.",
+     "upgradeNotes": [
+      "Source is the PAL (PEGI 16) edition."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://now.estarland.com/images/products/69/74669/PS4-Uncharted-2-Among-Thieves-Remastered-large-image.jpg",
+      "sha256": "7b743627a4e255c0862e091de6f8fa8b6be74de3858b7afde9c4d5d78c349aa2",
+      "source": "estarland",
+      "ownerVerdict": "rejected by owner"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0202,
+      "edgeResidualPx": {
+       "top": 1.6,
+       "bottom": 0.8,
+       "right": 0.5
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.7295,
+      "bannerFullWidth": 0.9933
+     },
+     "recipe": {
+      "sourceUrl": "https://now.estarland.com/images/products/69/74669/PS4-Uncharted-2-Among-Thieves-Remastered-large-image.jpg",
+      "sourceSha256": "7b743627a4e255c0862e091de6f8fa8b6be74de3858b7afde9c4d5d78c349aa2",
+      "method": "perspective",
+      "quad": [
+       [
+        11,
+        10.82
+       ],
+       [
+        497.16,
+        0.72
+       ],
+       [
+        493.68,
+        628.0
+       ],
+       [
+        17,
+        675.61
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://now.estarland.com/images/products/69/74669/PS4-Uncharted-2-Among-Thieves-Remastered-large-image.jpg",
+      "sourceHost": "now.estarland.com",
+      "sourcePage": "https://www.estarland.com/product-description/Playstation4/Uncharted-2-Among-Thieves-Remastered/74669",
+      "sourceSha256": "7b743627a4e255c0862e091de6f8fa8b6be74de3858b7afde9c4d5d78c349aa2",
+      "embedded": "ShelfCheck perspective correction of https://now.estarland.com/images/products/69/74669/PS4-Uncharted-2-Among-Thieves-Remastered-large-image.jpg (sha256 7b743627a4e255c0862e091de6f8fa8b6be74de3858b7afde9c4d5d78c349aa2); front-face corners [(11, 10.82), (497.16, 0.72), (493.68, 628.0), (17, 675.61)]; bicubic resample, nothing generated"
+     }
+    },
+    {
+     "source": "corrected_estarland",
+     "match": "exact_via_package",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-001/2109-b9621de668.jpg",
+     "sha256": "e360b4b2f355bd6a88cd2f2d112fc6fec312d67d6ac6feb5bbaef13cc3ba519b",
+     "width": 454,
+     "height": 572,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5197,
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Uncharted-The-Nathan-Drake-Collection/76848",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image rejected by owner.",
+     "upgradeNotes": [
+      "Source is a different product: Uncharted: The Nathan Drake Collection (PlayStation Hits, PAL), not the standalone remaster."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://now.estarland.com/images/products/48/76848/PS4-Uncharted-The-Nathan-Drake-Collection-large-image.jpg",
+      "sha256": "b9621de668bdf37040002618983ff3f2345fc2a1266591875b3c2708b214a90e",
+      "source": "estarland",
+      "ownerVerdict": "rejected by owner"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0188,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 0.7,
+       "right": 0.7
+      },
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5197,
+      "bannerFullWidth": 0.9833
+     },
+     "recipe": {
+      "sourceUrl": "https://now.estarland.com/images/products/48/76848/PS4-Uncharted-The-Nathan-Drake-Collection-large-image.jpg",
+      "sourceSha256": "b9621de668bdf37040002618983ff3f2345fc2a1266591875b3c2708b214a90e",
+      "method": "perspective",
+      "quad": [
+       [
+        46,
+        27.47
+       ],
+       [
+        463.14,
+        15.38
+       ],
+       [
+        459.88,
+        558.51
+       ],
+       [
+        48,
+        599.45
+       ]
+      ],
+      "aspect": 0.794,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://now.estarland.com/images/products/48/76848/PS4-Uncharted-The-Nathan-Drake-Collection-large-image.jpg",
+      "sourceHost": "now.estarland.com",
+      "sourcePage": "https://www.estarland.com/product-description/Playstation4/Uncharted-The-Nathan-Drake-Collection/76848",
+      "sourceSha256": "b9621de668bdf37040002618983ff3f2345fc2a1266591875b3c2708b214a90e",
+      "embedded": "ShelfCheck perspective correction of https://now.estarland.com/images/products/48/76848/PS4-Uncharted-The-Nathan-Drake-Collection-large-image.jpg (sha256 b9621de668bdf37040002618983ff3f2345fc2a1266591875b3c2708b214a90e); front-face corners [(46, 27.47), (463.14, 15.38), (459.88, 558.51), (48, 599.45)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "id": 3175,
+   "title": "PONG Quest",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/pong-quest-ps4-lrg.png",
+   "sourceSource": "limitedrun",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/3175-934db7e125.jpg"
+  },
+  {
+   "id": 3177,
+   "title": "Shadow Man Remastered",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/shadow-man-remastered-ps4.png",
+   "sourceSource": "limitedrun",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/3177-e6b5dbdaa7.jpg"
+  },
+  {
+   "id": 3177,
+   "title": "Shadow Man Remastered",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/shadow-man-remastered-pss4-classic-edition-lrg.png",
+   "sourceSource": "limitedrun",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 157.0px > 6.4px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.913, edge tilt 0.135): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.894 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.037,
+   "edgeResidualPx": {
+    "top": 0.8,
+    "bottom": 0.6,
+    "right": 157.0
+   }
+  },
+  {
+   "id": 970,
+   "title": "Regions Of Ruin",
+   "sourceUrl": "https://now.estarland.com/images/products/12/81912/PS4-Regions-of-Ruin-large-image.jpg",
+   "sourceSource": "estarland",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.62): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.934, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.645 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.0486,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 1.5,
+    "right": 1.2
+   },
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.5782,
+   "bannerFullWidth": 0.6167
+  },
+  {
+   "id": 970,
+   "title": "Regions Of Ruin",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/RegionsOfRuin_PS4.png",
+   "sourceSource": "limitedrun",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 627.4px > 8.2px): collector box, watermark or overlapping object",
+    "perspective: top-left corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.619, edge tilt 1.028): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.565 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0186,
+   "edgeResidualPx": {
+    "top": 627.4,
+    "bottom": 174.4,
+    "right": 540.4
+   }
+  },
+  {
+   "id": 970,
+   "title": "Regions Of Ruin",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/b8b76905c50011747d8363a319078bc1fc403355b80efe4262b78e6804464215/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 615.6px > 8.2px): collector box, watermark or overlapping object",
+    "perspective: top-left corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.611, edge tilt 1.040): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.565 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0159,
+   "edgeResidualPx": {
+    "top": 615.6,
+    "bottom": 204.1,
+    "right": 553.3
+   }
+  },
+  {
+   "id": 1873,
+   "title": "Sword of the Vagrant",
+   "sourceUrl": "https://now.estarland.com/images/products/39/76839/PS4-Sword-of-the-Vagrant-large-image.jpg",
+   "sourceSource": "estarland",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/1873-0560036ae0.jpg"
+  },
+  {
+   "id": 1873,
+   "title": "Sword of the Vagrant",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/sword-of-the-vagrant-limited-run-games-ps4.png",
+   "sourceSource": "limitedrun",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/1873-969549a88f.jpg"
+  },
+  {
+   "id": 1873,
+   "title": "Sword of the Vagrant",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/1d91a21d8bb365b91f4407d5fe70d1bc9fc4b9668bc1a54a83a7727b4d435e3b/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/1873-e8c63653f1.jpg"
+  },
+  {
+   "id": 2001,
+   "title": "Turok",
+   "sourceUrl": "https://now.estarland.com/images/products/15/70015/PS4-Turok-large-image.jpg",
+   "sourceSource": "estarland",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/2001-bf3117cfee.jpg"
+  },
+  {
+   "id": 2001,
+   "title": "Turok",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/Turok_PS4CE_Hero.png",
+   "sourceSource": "limitedrun",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 704.2px > 7.3px): collector box, watermark or overlapping object",
+    "perspective: top-left corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.694, edge tilt 0.203): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.1571,
+   "edgeResidualPx": {
+    "top": 704.2,
+    "bottom": 183.9,
+    "right": 687.2
+   }
+  },
+  {
+   "id": 2001,
+   "title": "Turok",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f2eaa3dd2da362e8b42e41efac42cf54bc972ed53a60b94be033859ed1afd6ec/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "refused",
+   "why": [
+    "perspective: outline has gaps: not one solid case shape",
+    "crop: content is not a flat rectangle (fill 0.669, edge tilt 0.848): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.572 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)"
+  },
+  {
+   "id": 2443,
+   "title": "Zapling Bygone",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ac20af103b2c7e1f18bb7527e9fd846db9bbd77b73b50080eeda389b2b8e001d/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/2443-54a2ba6779.jpg"
+  },
+  {
+   "id": 2808,
+   "title": "The Rumble Fish 2",
+   "sourceUrl": "https://now.estarland.com/images/products/55/75255/PS4-Rumble-Fish-2-large-image.jpg",
+   "sourceSource": "estarland",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/2808-ef5523256f.jpg"
+  },
+  {
+   "id": 2808,
+   "title": "The Rumble Fish 2",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/the-rumble-fish-2-lrg-ps4_985523c7-cb3c-4bc7-a3e2-795e071e5a7a.png",
+   "sourceSource": "limitedrun",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/2808-2844ad0868.jpg"
+  },
+  {
+   "id": 2808,
+   "title": "The Rumble Fish 2",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/the-rumble-fish-2-lrg-ps4-ce.png",
+   "sourceSource": "limitedrun",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 191.6px > 7.7px): collector box, watermark or overlapping object",
+    "perspective: top-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.827, edge tilt 0.128): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0695,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.6,
+    "right": 191.6
+   }
+  },
+  {
+   "id": 2109,
+   "title": "Uncharted 2: Among Thieves Remastered",
+   "sourceUrl": "https://now.estarland.com/images/products/69/74669/PS4-Uncharted-2-Among-Thieves-Remastered-large-image.jpg",
+   "sourceSource": "estarland",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/2109-7b743627a4.jpg"
+  },
+  {
+   "id": 2109,
+   "title": "Uncharted 2: Among Thieves Remastered",
+   "sourceUrl": "https://now.estarland.com/images/products/48/76848/PS4-Uncharted-The-Nathan-Drake-Collection-large-image.jpg",
+   "sourceSource": "estarland",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-001/2109-b9621de668.jpg"
+  }
+ ]
+}

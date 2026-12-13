@@ -190,8 +190,140 @@ node tools/cover-review-gallery-snapshot.mjs docs/maintenance/cover-review/<date
 
 This renders `tools/cover-review-gallery.html` in headless Chrome (or Edge) with a throwaway profile and writes a standalone HTML file. The file needs no local server: styles and the click-to-enlarge viewer are inline, and every image is an absolute URL to its original host, so it needs internet access to show the images. Generated galleries are local review artifacts and are not committed (`docs/maintenance/cover-review/` is in `.gitignore`); the tools and this procedure are tracked. The same page can be opened live at `http://localhost:8123/tools/cover-review-gallery.html#New%20identities=3208-3215`. Neither file is loaded or precached by the app.
 
+#### Operation Perfect Shelf: whole-census cover approval (issue #147)
+
+The goal is zero missing covers and a uniform, authentic straight-on PS4 physical front for every INCLUDED identity. Two things must not be confused:
+
+- **Automated quality** is the banner heuristic in `tools/cover-visual-audit.py` (GOOD/FALLBACK/REVIEW/WATCH) plus the runtime gate (`audit-out/cover-runtime-qa.json`, `cover-quality-v001.js`). GOOD only means the image fetched and has a strong blue PS4 header; key art with a blue band can pass.
+- **Visual approval** is an owner decision recorded in `audit-out/cover-approval-ledger.json`, bound to the exact image bytes (sha256). Only an APPROVE whose fingerprint still matches the displayed artwork exempts an identity from review. The title-level `fixed` list in `cover-manual-qa.json` is older evidence; it is not bound to an image and does not count as approval.
+
+**1. Read-only baseline.** From the repository root (Node and Python with Pillow):
+
+```sh
+node tools/cover-source-audit.mjs audit-out/perfect-shelf/work/cover-source-audit.json
+COVER_AUDIT_SRC=audit-out/perfect-shelf/work/cover-source-audit.json COVER_AUDIT_OUTDIR=audit-out/perfect-shelf/work COVER_AUDIT_FINGERPRINT_ALL=1 python tools/cover-visual-audit.py
+node tools/perfect-shelf-baseline.mjs
+```
+
+The first two commands are the existing audits pointed at a scratch folder (`audit-out/perfect-shelf/work/`, gitignored). Without the arguments they still write the production files, so they behave as before. The audit now also records each image's sha256, a 64-bit difference hash, its size and its framing (background padding and trimmed aspect ratio). The baseline reads the production gate and the ledger without changing them, and writes `audit-out/perfect-shelf/review-queue.json` and `baseline-summary.json`. To compare against the committed audit, run `python tools/cover-regression-gate.py audit-out/cover-visual-audit.json audit-out/perfect-shelf/work/cover-visual-audit.json`.
+
+**2. Deduplication.** Review is per image, not per identity. Identities that display the same image (same sha256) form one review unit only when they share a physical package, so intentional compilation art is approved once. Unrelated identities sharing an image, or an identical difference hash, are split and flagged (`shared_image_unrelated`, `near_duplicate_art`), because one of them is probably wrong.
+
+**3. Priority buckets** (review in this order):
+
+| Bucket | Meaning |
+| --- | --- |
+| `quarantined` | The audited image is not the image the app's `coverFor()` returns (emulated from the same files in browser load order). No decision of any kind is accepted until the audit agrees with the runtime. None at the 2026-12-11 baseline. |
+| `missing` | The app shows COVER NEEDED: no real or synthetic art. |
+| `broken` | The app shows real art but the image fails to fetch (non-bot-blocking host). |
+| `not_authentic` | The app shows a synthetic recreation, or there is no qualifying real art (IGDB key art, gate-hidden images). |
+| `questionable` | Heuristic suspicion: heavy padding or mockup framing, odd aspect, square art, low resolution, known FALLBACK, shared or near-duplicate art, a bot-blocked host, gate drift, or artwork changed since a decision. |
+| `routine` | Automated pass only; still needs one owner look. |
+| `deferred` / `replace_pending` / `approved` | Ledger state for the unchanged image. |
+
+Heuristic flags only raise priority; they are never verdicts. `case_shell_framing` (a scan that includes the plastic case) is informational: it affects style uniformity, not authenticity.
+
+**4. Review in the gallery.** Double-click `tools/open-cover-review.cmd` (or run `python -m http.server 8124 --bind 127.0.0.1` from the repository root) and open `http://localhost:8124/tools/cover-review-gallery.html#review`. Always use port 8124: the browser keeps review progress per address, so a different port starts with an empty review. Add `&bucket=questionable` to start on one bucket. Each card shows one review unit with four owner decisions: **Approve**, **Tweak** (`TWEAK_CURRENT`), **Replace source** (`REPLACE_SOURCE`, with reason code, optional replacement URL and note) and **Defer**. Use Tweak when the image already is the correct PS4 retail front with the genuine blue PS4 banner and readable art and only the presentation is messy (excess padding, a white or plastic case border, a loose crop, a slight tilt, or art that needs zooming to sit like the others). Use Replace source when the image is broken, wrong, key art only, a mockup or render, a table or case photo, heavily angled, or otherwise cannot become a clean front. Tweak is cheaper, so prefer it where it honestly applies. Keys: A approve, T tweak, R replace source, D defer; U undoes; J and K move between cards. Progress persists in that browser's localStorage under `shelfcheck-perfect-shelf-review-v1`, separate from the app's state. Use **Export decisions** to download the decisions JSON, and **Import** to resume on another machine. Synthetic recreations and missing covers cannot be approved.
+
+Progress survives census additions and re-baselining. A stored decision follows its image (sha256): it carries over when a new identity joins the unit, or when a unit is split or merged, but only to units that contain an identity named in the decision. Export always uses the current units, so newly joined identities are included. New identities simply appear as unreviewed.
+
+**Candidate sets.** Covers already researched and shown to the owner in an earlier batch gallery are listed in `audit-out/perfect-shelf/candidates/*.json` (ID, title, URL). The baseline tags matching units while the identity still displays that URL, and the gallery offers an "Earlier gallery" filter so they can be approved without repeating research. Listing is not approval. The 2026-12-11 Data batch 001/002 gallery contributes 71 covers (57 review units).
+
+**Accounting.** `perfect-shelf-baseline.mjs` exits non-zero unless every INCLUDED identity is in exactly one review unit with a known bucket, and every ledger entry either matches its identity's current art or is reported as changed or no longer included (`summary.accounting` in `baseline-summary.json`).
+
+**Approval integrity.** Approve is enabled only for a fingerprinted (sha256), non-quarantined image that has loaded in the current gallery session; the keyboard shortcut and imported decisions follow the same rule. The ledger then requires that (rules in `tools/lib/perfect-shelf.mjs`):
+- the review queue is fresh: its `coverInputsHash` matches the repository's current cover layers, quality gate files and census inputs, otherwise every decision is rejected;
+- the identity still displays the reviewed fingerprint;
+- for APPROVE, a fresh download of each identity's own URL has the reviewed sha256, and a gallery decision recorded a successful browser load.
+
+Images the audit cannot download (for example GameFAQs) therefore cannot be approved until they are fingerprinted. `node tools/cover-approval-ledger.mjs check --fetch` re-verifies every recorded approval. Regression tests: `node tools/perfect-shelf-integrity-test.mjs`.
+
+**Read-only phase.** While `audit-out/perfect-shelf/READ_ONLY_PHASE` exists, `.github/workflows/cover-visual-audit.yml` still runs and uploads the audit but does not commit `audit-out/cover-runtime-qa.json`. Remove the file in a reviewed PR when production cover changes resume.
+
+**5. Record decisions in the ledger.**
+
+```sh
+node tools/cover-approval-ledger.mjs apply perfect-shelf-decisions-<date>.json --dry-run
+node tools/cover-approval-ledger.mjs apply perfect-shelf-decisions-<date>.json
+node tools/cover-approval-ledger.mjs check
+node tools/perfect-shelf-baseline.mjs
+```
+
+`apply` rejects a decision when the identity no longer displays the reviewed image (stale). Superseded decisions move to `history`. Re-running the baseline moves approved units to `approved`, TWEAK_CURRENT units to `tweak_pending` and REPLACE_SOURCE units to `replace_pending`. `REPLACE` is the value used before 2026-12-11's split. The ledger keeps it exactly as the owner recorded it, and `tools/perfect-shelf-tweak.py` resolves it per identity (see *Recovery campaigns*). If an approved image later changes (new bytes or a new URL), it returns to review as `changed_since_decision`. Keep the exported decisions file as evidence under `audit-out/perfect-shelf/decisions/`.
+
+The ledger and queue are review evidence only. They are not loaded by the app and do not change what it displays. Promoting a decision into production (for example, hiding a rejected image or un-hiding an approved gate false negative) is a separate, reviewed change through the existing cover maps and `cover-manual-qa.json`, verified with the cover regression gate. Bulk recovery of replacements uses the routine recovery engines against scratch target lists, as above.
+
+#### Recovery campaigns (tweak batch and replacement batch)
+A recovery campaign works only on the owner's TWEAK/REPLACE decisions in the ledger. Approved and deferred identities are never touched, and nothing here changes production artwork. Each campaign produces two batches for owner approval, in this order (tweaks are cheaper):
+
+1. **Classify and build the tweak batch.** `python tools/perfect-shelf-tweak.py 001` writes `audit-out/perfect-shelf/recovery/replace-classification.json`, which gives every REPLACE-type decision one path. Explicit owner TWEAK_CURRENT or REPLACE_SOURCE decisions are kept as they are. A pre-split REPLACE becomes TWEAK_CURRENT only when all of the following hold:
+   - the owner gave no source-type reason (key art, missing, no banner, mockup, case photo, angled, low resolution, fetch failure);
+   - the automated banner check is GOOD and the image is not low resolution;
+   - a crop of the same pixels gives a flat rectangle, not a perspective render (row-span fill ≥ 0.97, or ≥ 0.94 with edge tilt ≤ 0.01);
+   - the crop has a PS4 front aspect (0.72–0.86) and still passes the banner check.
+
+   Everything else stays REPLACE_SOURCE. The crop removes the uniform border or padding, trims plastic case edges to the width of the printed blue banner, and starts at the banner's top edge. It never resamples or adds pixels. Previews go to the gitignored `audit-out/perfect-shelf/work/tweak-001/<id>.jpg`, with a recipe (source URL and sha256, crop box, encoder) in `recovery/tweak-001-candidates.json`. Rerunning the tool regenerates them byte for byte. Straightening is not automated: tilted covers stay REPLACE_SOURCE unless the owner records an explicit Tweak. Crop safeguards:
+   - the whole PS4 banner stays inside the crop;
+   - beyond the uniform background, at most 6% per side and 5% at the top may be trimmed, never the bottom;
+   - the image is never resized;
+   - the source is named in the recipe and in the JPEG comment;
+   - originals are never written to disk, and the previews are not committed.
+2. **Research the replacement batch.**
+   - Run `node tools/perfect-shelf-recovery-targets.mjs <handoff.json> 001`. It lists the REPLACE_SOURCE identities, their census aliases and their physical packages.
+   - Then run `python tools/perfect-shelf-recovery.py 001`. It screens candidates from:
+     - images supplied in the handoff;
+     - eStarland, matched through its public PS4 sitemap; product pages are Cloudflare-challenged and are never fetched;
+     - the Limited Run Games publisher store (public search results with their featured image, one request every 2.5 s, cached in `recovery/limitedrun-lookups.json`; the per-product JSON endpoint is rate-limited and not used);
+     - PriceCharting images retained from earlier runs.
+   - Retained LaunchBox, PriceCharting and GameEye outcomes are logged, not repeated.
+   - Every candidate is fingerprinted and screened with the audit's own banner and framing functions. Screening is a filter, never an approval.
+   - Output: `recovery/replace-001-candidates.json`. Every attempt, successful or not, goes to `recovery/research-log.json`. Later passes skip final no-match outcomes; failed eStarland image-name guesses stay retryable and are listed as owner lookup links.
+3. **Owner approval of exact images.** Run `tools/open-cover-review.cmd tweak` or `tools/open-cover-review.cmd replace`. These open `http://localhost:8124/tools/cover-candidate-gallery.html#batch=tweak-001` or `#batch=replace-001`. Each card shows the art displayed today next to the exact candidate images. Filter by **Status** (Passing candidate, Flagged only, Unresolved) and **Priority**. Filters stay in the URL (`&status=passing&priority=1`), and **Hide flagged images** shows only screen-passing images. The options are:
+   - **Accept**: enabled only once that image has loaded in the browser;
+   - **None suitable**: a rejected tweak moves the identity to the replacement batch on the next tweak run;
+   - **Suggest URL**: screened on the next research pass;
+   - **Defer**.
+
+   Export the decisions, then run `node tools/perfect-shelf-recovery-accept.mjs <export.json> --dry-run`, followed by the same command without `--dry-run`. The tool re-downloads every accepted image and rejects it if the bytes changed. For a tweak it also rejects the decision if the source image changed. It writes `recovery/<batch>-owner-decisions.json`.
+4. **Promotion** of accepted images is a separate, reviewed change. Run `node tools/perfect-shelf-promote.mjs <n> --dry-run`, then run it again without `--dry-run`. It promotes the ACCEPTs of every batch kind with that number (tweak, replace, rectify).
+
+   **Baseline.** The accept tool refuses an export whose coverInputsHash differs from its batch file. When the repository's cover inputs have moved on since the batch was built (for example, an unrelated promotion), it requires a fresh baseline, and it accepts a decision only if that identity still displays exactly the image (URL and sha256) its batch showed. Each recorded decision carries the live hash it was verified against. Promotion accepts only ACCEPTs verified against the live hash. ACCEPTs already in the layer with the same sha256 are skipped as already promoted.
+
+   **Cumulative.** Every approval already in `cover-perfect-shelf.js` is carried forward. A new ACCEPT for the same identity replaces only that entry and records `supersedes`. Carried-forward approvals are re-checked: the identity is still INCLUDED with a unique title, and any stored file still has its approved bytes.
+
+   **Verify before writing.** Before anything is written, it re-verifies:
+   - the identity is INCLUDED with a unique title;
+   - a replacement URL still serves the reviewed sha256, and a derived file's bytes equal the reviewed preview;
+   - a package match is still in that physical package;
+   - shared artwork appears only within one package;
+   - no unrelated `covers/ps4` file would be overwritten.
+
+   Any problem aborts with nothing written. It then writes:
+   - `cover-perfect-shelf.js` (loaded **last** by `maint-menu-v001.js`);
+   - derived files as `covers/ps4/<id>.jpg`, with provenance in `covers/ps4/SOURCES.json` (crop box, or the perspective corners);
+   - `audit-out/perfect-shelf/decisions/promote-<batches>-ledger-approvals.json`.
+
+   DEFER and NONE_SUITABLE decisions are never promoted. After writing:
+   1. `node tools/cover-source-audit.mjs`, then `python tools/cover-visual-audit.py`. Source `OWNER_APPROVED` is GOOD (`owner_approved_front`) only while the fetched bytes match the approved sha256. Otherwise it is REVIEW (`owner_approval_stale`), and the gate shows the recreated cover or COVER NEEDED. This is detected only when the audit runs, not in the browser; see `docs/COVER_ART_STANDARD.md`.
+   2. Rerun the three baseline steps above.
+   3. Run `node tools/cover-approval-ledger.mjs apply <ledger-approvals file>`. Each ACCEPT becomes an APPROVE of the promoted bytes, and the earlier decision stays in `history`.
+   4. Rerun the baseline.
+   5. Compare with an audit of the pre-promotion head: no other identity may change.
+
+   **Versions.** When `maint-menu-v001.js` changes (for example, a layer's `?v=`), bump its `?v=` in `index.html` and in the `sw.js` precache list, and bump the `sw.js` cache name, in the same commit. The pwa-precache consistency test checks that the two agree.
+
+5. **Correction pilot (experimental).** `python tools/perfect-shelf-tweak.py 001 --rectify <ids>` makes corrected versions of images already in the replacement batch:
+   - perspective correction of slightly angled case renders (front face only, spine and background removed, PS4 case proportions, real pixels resampled, nothing generated);
+   - otherwise, the flat-front crop.
+
+   Outlines that are not a clean case are refused, as are cut banners. Each version names its source image and sha256, and the owner's verdict on that image. Review it with `tools/open-cover-review.cmd rectify`. Nothing is promoted without a separate, reviewed change. See `docs/maintenance/2026-12-11-perfect-shelf-correction-pilot-001.md`.
+
+Tests: `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`.
+
 #### Outstanding cover queue
 As of Data batch 001 (PR #142, 2026-12-11), 27 covers are queued for future recovery: 24 new identities and 3 existing identities whose GameEye or Gamereactor images now return HTTP 403 (DioField Chronicle, Fatal Fury: Battle Archives Volume 2, Black Desert). These sources were already tried and are exhausted or unsuitable: LaunchBox, PriceCharting, Wikipedia (original-platform key art) and GameFAQs (blocks automated requests). See `docs/maintenance/2026-12-11-data-omissions-handoff.md` and `covers.coverNeeded` in `audit-out/data-handoff-2026-12-11-ledger.json` on that branch.
+
+   **Expanded run:** `python tools/perfect-shelf-tweak.py <n> --rectify auto --from <replace batch> --perspective-only`. This offers perspective corrections for every identity that still lacks approved art, ordered missing artwork first, and refinements of earlier approved corrections. `MANUAL_FRONT` records hand-placed boundaries and `EXCLUDED_SOURCES` records sources refused after visual review, each with its reason. Review every candidate by eye before opening the gallery (`open-cover-review.cmd rectify <n>`).
 
 ## 6. Adding a missing physical game
 
@@ -205,7 +337,7 @@ A scout report is a lead, not authority to modify the production catalog. For ea
 - Add verified physical front cover, game-specific dossier and appropriately sourced pricing/time data using existing engines; label unavailable evidence instead of making it up. Do not overwrite an authoritative dossier or verified cover without justification.
 - Validate finalized counts, imports, ownership reconciliation, covers, dossiers and PWA asset loading. Review the total impact separately on identity count and physical-case count.
 
-Useful entry points: tools/lib/runtime-census.mjs, tools/cover-source-audit.mjs, tools/cover-visual-audit.py, tools/dossier-factory.mjs, tools/dossier-coverage-audit.mjs, tools/price-gap-audit.mjs and the documented HLTB audit. Read the current code and workflow inputs before execution. Historical price snapshots are not live CIB sale evidence; preserve missing-price candidates for discovery. Do not buy a subscription or publish proprietary exports simply to run a tool.
+Useful entry points: tools/lib/runtime-census.mjs, tools/cover-source-audit.mjs, tools/cover-visual-audit.py, tools/perfect-shelf-baseline.mjs, tools/cover-approval-ledger.mjs, tools/dossier-factory.mjs, tools/dossier-coverage-audit.mjs, tools/price-gap-audit.mjs and the documented HLTB audit. Read the current code and workflow inputs before execution. Historical price snapshots are not live CIB sale evidence; preserve missing-price candidates for discovery. Do not buy a subscription or publish proprietary exports simply to run a tool.
 
 ## 7. Troubleshooting and rollback
 
@@ -235,6 +367,9 @@ Open work after this initial guide:
 - Consider adding a machine-checked backup/restore regression, a dependency manifest where needed, and a release checklist that requires documentation updates.
 - Maintain a private off-device backup routine and a known-good deployment reference.
 - Recover the 27 queued covers from Data batch 001 (see *Outstanding cover queue* in section 5) when a new qualifying retail-front source becomes available.
+- Review units with identical bytes at several URLs: NINJA GAIDEN Sigma (2091), Sigma 2 (2092) and 3: Razor's Edge (2093) display different LaunchBox URLs that serve identical bytes (the NINJA GAIDEN Master Collection PS4 front, their shared physical package). The review unit therefore groups them; each identity keeps its own URL, and the ledger re-verifies each URL. An earlier note blaming cover-source-audit.mjs precedence was wrong: the audit matches the app.
+- Operation Perfect Shelf (issue #147): owner review of the deduplicated whole-census queue, then targeted recovery of the missing, broken and REPLACE units. Baseline: `docs/maintenance/2026-12-11-operation-perfect-shelf-baseline.md`.
+- Perfect Shelf recovery campaign 001: the owner reviews the tweak batch (24) and the replacement batch (358) in `tools/cover-candidate-gallery.html`; promotion of accepted art is a separate approved change. Report: `docs/maintenance/2026-12-11-perfect-shelf-recovery-001.md`.
 
 ## 9. Decision log
 
@@ -247,6 +382,8 @@ Open work after this initial guide:
 | 2026-12-11 | Guard HLTB research-layer rebuilds: recorded `ADD_GAMEYE` decisions are carried forward, and a build that would drop or change a verified timing without an explicit `REJECT_VERIFIED`/`CHANGE_VERIFIED` decision exits without writing. | A rebuild against the stale committed audit silently dropped 49 verified Batch 001 timings. Verified by `tools/hltb-rebuild-guard-test.mjs`. Rollback: revert `tools/hltb-research-build.mjs`; do not rebuild with the old builder. |
 | 2026-12-11 | Require an isolated browser profile and a persistent on-disk state backup for import and ownership testing. | An in-memory backup was lost on reload during Batch 002 testing. |
 | 2026-12-11 | Include a cover-art review gallery with every batch handoff. | Lets the owner approve or reject each displayed image directly. Tools: `tools/cover-review-gallery.html`, `tools/cover-review-gallery-snapshot.mjs`. |
+| 2026-12-11 | Separate automated cover quality from visual approval; record owner decisions in a fingerprint-bound ledger (`audit-out/cover-approval-ledger.json`) and review per deduplicated image (Operation Perfect Shelf, issue #147). | An automated GOOD can be key art; unchanged approved images never need another review. Ledger and queue are not loaded by the app. Rollback: delete the ledger and `audit-out/perfect-shelf/`; the audit changes are opt-in arguments. |
+| 2026-12-11 | Split owner REPLACE into TWEAK_CURRENT (clean up the correct current front) and REPLACE_SOURCE (find new art); recovery produces a tweak batch and a replacement batch. Pre-split REPLACE decisions stay in the ledger unchanged and are read as a tweak only when the owner gave no source-type reason and a flat-front crop of the same pixels passes every check. | Tweaks are cheaper and faster than new sources; conservative reading keeps true replacement needs. Rollback: delete `audit-out/perfect-shelf/recovery/`; the ledger's REPLACE entries are untouched. |
 | 2026-12-11 | Preserve the IGDB cover engine but remove it from routine retail cover recovery; `fetch-covers.yml` is manual-dispatch only. | IGDB art is graded REVIEW / key_art_only and the job rewrites the whole cover manifest. Rollback: restore the push trigger in `fetch-covers.yml`. |
 
 Future decisions should record date, reason, alternatives considered, affected files/behavior, verification and rollback implications. Do not mistake this policy for an automated enforcement mechanism; it is the maintenance standard until a gate is implemented.
