@@ -153,6 +153,29 @@ await test('accept: a tweak whose source image changed is rejected; an unchanged
 });
 server.close();
 
+// ---- image fetching: octet-stream image hosts and repository covers ---------------------------------------
+await test('fetch: octet-stream images and repository covers are read; non-images and paths outside the repo are refused', async () => {
+  const py = `
+import importlib.util,json,os,tempfile,http.server,threading
+s=importlib.util.spec_from_file_location('r','tools/perfect-shelf-recovery.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
+cover=next(os.path.join('covers/ps4',f) for f in sorted(os.listdir('covers/ps4')) if f.endswith('.jpg'))
+body={'/img':(open(cover,'rb').read(),'application/octet-stream'),'/html':(b'<html>challenge</html>','application/octet-stream'),'/page':(b'<html></html>','text/html')}
+class H(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        b,t=body[self.path];self.send_response(200);self.send_header('Content-Type',t);self.end_headers();self.wfile.write(b)
+    def log_message(self,*a):pass
+srv=http.server.HTTPServer(('127.0.0.1',0),H);threading.Thread(target=srv.serve_forever,daemon=True).start()
+base=f'http://127.0.0.1:{srv.server_port}'
+def ok(u):
+    try: m.fetch(u); return True
+    except Exception: return False
+print(json.dumps({'octet':ok(base+'/img'),'octetHtml':ok(base+'/html'),'html':ok(base+'/page'),'local':ok(cover),
+ 'outside':ok('../'+os.path.basename(os.getcwd())+'/'+cover),'abs':ok(os.path.abspath(cover)),'notImage':ok('README.md')}))
+srv.shutdown()`;
+  const r = JSON.parse((await run('python', ['-c', py], { cwd: ROOT, timeout: 60000 })).stdout);
+  assert.deepEqual(r, { octet: true, octetHtml: false, html: false, local: true, outside: false, abs: false, notImage: false });
+});
+
 // ---- research matching (python helpers) --------------------------------------------------------------
 await test('research: title normalisation and eStarland/Limited Run matching', async () => {
   const py = `

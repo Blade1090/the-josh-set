@@ -25,6 +25,7 @@
 Straightening (rotation) is not automated: such covers are listed with the check that failed.
 
    --from current corrects the image displayed now instead (angled product shots, case photos).
+   --only <file of ids> restricts an auto run to those identities (census-wide angled-cover audit, one gallery per chunk).
 3. --rectify <id,id,...> (pilot): corrected versions of images already in the replacement batch:
    perspective correction of case renders (front face only, spine and background removed, PS4 case
    proportions) or the flat-front crop. Writes recovery/rectify-<n>-candidates.json for owner review in
@@ -422,7 +423,7 @@ def _priority(cur):
     if (cur or {}).get('display') in ('NONE', None) or (cur or {}).get('source') == 'MISSING': return 0
     return {'key_art_only': 1, 'missing_ps4_banner': 2}.get((cur or {}).get('autoReason'), 3)
 
-def main_rectify(ids, src_batch=None, perspective_only=False):
+def main_rectify(ids, src_batch=None, perspective_only=False, only=None):
     """Pilot: corrected versions of images already in the replacement batch (no new research).
     Sources per identity: after an owner NONE_SUITABLE, the candidates the owner rejected; otherwise
     (DEFER or undecided) every candidate. Each source gets perspective correction (case renders) or,
@@ -460,7 +461,9 @@ def main_rectify(ids, src_batch=None, perspective_only=False):
             df = m.get('derivedFrom') or {}
             if m.get('batch', '').startswith('rectify-') and df.get('quad') and 'creaseRefinePx' not in df and df.get('boundary') != 'manual':
                 refine[i] = {'sha256': m['sha256'], 'batch': m['batch'], 'url': m['url'], 'sourceSha256': df['sha256']}
+        if src_batch == 'current': refine = {}   # census-wide audit of displayed images: refinements are not part of it
         ids |= set(refine)
+        if only is not None: ids &= only           # --only: one chunk of a census-wide audit, one gallery per chunk
     os.makedirs(work, exist_ok=True)
     units, results = [], []
     todo = sorted((u for u in rep['units'] if u['id'] in ids), key=lambda u: (_priority(live.get(u['id'])), u['title'].lower()))
@@ -617,6 +620,7 @@ if __name__ == '__main__':
     if '--rectify' in sys.argv:
         i = sys.argv.index('--rectify'); arg = sys.argv[i + 1]
         src = sys.argv[sys.argv.index('--from') + 1] if '--from' in sys.argv else None
-        main_rectify('auto' if arg == 'auto' else {int(x) for x in arg.split(',')}, src, '--perspective-only' in sys.argv)
+        only = {int(x) for x in open(sys.argv[sys.argv.index('--only') + 1]).read().split()} if '--only' in sys.argv else None
+        main_rectify('auto' if arg == 'auto' else {int(x) for x in arg.split(',')}, src, '--perspective-only' in sys.argv, only)
     else:
         main()

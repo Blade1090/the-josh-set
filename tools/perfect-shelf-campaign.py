@@ -502,7 +502,47 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
     print(json.dumps({**summary, 'logged': collections.Counter(e['result'] for e in log['entries'])}, indent=1))
 
 
+def review_batch(batch, exclusions, round_n):
+    """Apply the visual review of a numbered gallery (e.g. rectify-008): drop excluded units, log each exclusion to
+    campaign/research-log-<round>.json as excluded_after_visual_review (so the ledger never offers that source or
+    output again), and drop any candidate whose image was already offered in an earlier gallery. An empty gallery
+    file is removed. exclusions: {id: reason}."""
+    path = f'{REC}/{batch}-candidates.json'
+    d = load(path); L = build_ledger()
+    offered = {o['sha256'] for k, v in L['identities'].items() for o in v['offered'] if o.get('batch') != batch}
+    logp = f'{OUT}/research-log-{round_n}.json'
+    log = load(logp) if os.path.exists(logp) else {'about': f'Perfect Shelf campaign research log, round {round_n}.', 'entries': []}
+    logged = {(e['id'], e['detail']) for e in log['entries']}
+    at = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    kept, dropped, dupes = [], [], []
+    for u in d['units']:
+        if u['id'] in exclusions:
+            for c in u['candidates']:
+                df = c.get('derivedFrom') or {}
+                det = f"corrected {df.get('imageUrl')} ({(df.get('sha256') or '')[:12]}): {exclusions[u['id']]}"
+                if (u['id'], det) not in logged:
+                    log['entries'].append({'id': u['id'], 'title': u['title'], 'source': c.get('source', 'corrected'), 'campaign': round_n, 'at': at,
+                                           'result': 'excluded_after_visual_review', 'final': True, 'detail': det, 'gallery': batch})
+            dropped.append(u['id']); continue
+        before = len(u['candidates'])
+        u['candidates'] = [c for c in u['candidates'] if c['sha256'] not in offered]
+        if len(u['candidates']) < before: dupes.append(u['id'])
+        if u['candidates']: kept.append(u)
+    d['units'] = kept
+    d['summary'].update(targets=len(kept), candidates=sum(len(u['candidates']) for u in kept),
+                        visualReview={'at': at, 'excluded': sorted(dropped), 'alreadyOffered': sorted(dupes), 'kept': len(kept)})
+    if kept: json.dump(d, open(path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    elif os.path.exists(path): os.remove(path)
+    log['updatedAt'] = at
+    json.dump(log, open(logp, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    print(json.dumps({'gallery': batch, 'kept': len(kept), 'excluded': sorted(dropped), 'alreadyOffered': sorted(dupes)}))
+
+
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['review'] and len(sys.argv) >= 4:
+        # review <gallery, e.g. rectify-008> <round> [id=reason ...]
+        ex = {int(a.split('=', 1)[0]): a.split('=', 1)[1] for a in sys.argv[4:]}
+        review_batch(sys.argv[2], ex, sys.argv[3]); sys.exit(0)
     if sys.argv[1:2] == ['round'] and len(sys.argv) >= 4:
         opt = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else None
         research_round(sys.argv[2], int(opt('--limit')) if opt('--limit') else None,

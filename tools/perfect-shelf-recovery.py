@@ -130,11 +130,25 @@ def lrg_lookup(names, query):
         out.append({'handle': p['handle'], 'title': p['title'], 'match': m, 'images': [img.split('?')[0]] if img else []})
     return out
 
+IMAGE_MAGIC = (b'\xff\xd8\xff', b'\x89PNG\r\n\x1a\n', b'GIF87a', b'GIF89a')
+
+def is_image_bytes(b):
+    """JPEG, PNG, GIF or WebP by signature (some hosts, e.g. GameEye's CDN, serve covers as application/octet-stream)."""
+    return b.startswith(IMAGE_MAGIC) or (b[:4] == b'RIFF' and b[8:12] == b'WEBP')
+
 def fetch(url):
+    if not re.match(r'https?://', url):   # a cover shipped in the repository (covers/...): read it from disk
+        path = os.path.normpath(url.split('?')[0])
+        if os.path.isabs(path) or path.startswith('..') or not os.path.isfile(path): raise ValueError(f'not a repository file: {url}')
+        raw = open(path, 'rb').read(8_000_000)
+        if not is_image_bytes(raw): raise ValueError('not an image')
+        return raw
     req = urllib.request.Request(url, headers={'User-Agent': UA})
     with urllib.request.urlopen(req, timeout=15) as r:
-        if 'image' not in (r.headers.get('Content-Type') or 'image'): raise ValueError('not an image')
-        return r.read(8_000_000)
+        ctype = r.headers.get('Content-Type') or 'image'
+        raw = r.read(8_000_000)
+        if 'image' not in ctype and not ('octet-stream' in ctype and is_image_bytes(raw)): raise ValueError('not an image')
+        return raw
 
 def screen(url):
     try: raw = fetch(url)
