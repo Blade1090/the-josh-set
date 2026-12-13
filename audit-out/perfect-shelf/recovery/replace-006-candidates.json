@@ -1,0 +1,120 @@
+{
+ "summary": {
+  "campaign": "replace-006",
+  "generatedAt": "2026-12-13T01:39:42+00:00",
+  "round": "retained reviewed-alias PriceCharting images (audit-out/pricecharting-alias-cover-recovery.json rejected)",
+  "units": 2,
+  "candidates": 2,
+  "visualReview": "checked by eye: 2 kept, 6 excluded (see campaign/research-log-006.json)"
+ },
+ "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+ "standard": "Authentic, readable, straight-on PS4 retail front with the genuine blue PS4 banner; minor plastic case framing acceptable. Screening is not approval.",
+ "units": [
+  {
+   "unit": "target:1753",
+   "identities": [
+    {
+     "id": 1753,
+     "title": "The First Tree: Console Edition"
+    }
+   ],
+   "id": 1753,
+   "title": "The First Tree: Console Edition",
+   "priority": 2,
+   "reason": "image_fetch_failed",
+   "bucket": "broken link",
+   "current": {
+    "url": "https://gamefaqs.gamespot.com/a/box/7/7/9/851779_front.jpg",
+    "sha256": null,
+    "source": "CURATED_TITLE",
+    "display": "SYNTHETIC",
+    "auto": "WATCH",
+    "autoReason": "image_fetch_failed",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "flagged_only",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "reviewed alias 'The First Tree' -> The First Tree",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/the-first-tree?q=the+first+tree+playstation+4",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96jidSUwtKwUM6mZLbIaNp5pvjeRbkDfVaLpjDyIt3LtyDhMxJtkMYw6nNS1lb_TTuATBEHl-kkBOodOdhNEZpyqycp2q5zCJSVWoD1gCZ7wNBeoY0vAdPWgN6ufvuh56Hg_EN_NcZgE_gpu6s6yOQMv7-AKQ/1600.jpg",
+     "sha256": "ea0899bc9eef3d53478004a397beffad62039582df89e5b1be78380da02c386d",
+     "dhash": "ce0f0f3f0f3763c1",
+     "width": 410,
+     "height": 512,
+     "bytes": 26205,
+     "bannerColumnSpan": 0.7111,
+     "bannerPixelRatio": 0.3001,
+     "padFrac": 0.0,
+     "contentAspect": 0.8008,
+     "screen": "FLAGGED",
+     "screenFlags": [
+      "weak_ps4_banner"
+     ],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96jidSUwtKwUM6mZLbIaNp5pvjeRbkDfVaLpjDyIt3LtyDhMxJtkMYw6nNS1lb_TTuATBEHl-kkBOodOdhNEZpyqycp2q5zCJSVWoD1gCZ7wNBeoY0vAdPWgN6ufvuh56Hg_EN_NcZgE_gpu6s6yOQMv7-AKQ/1600.jpg",
+     "note": "retained; previously rejected by the old strict gate",
+     "upgradeNotes": [
+      "Straight front, modest resolution (410 x 512)."
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "target:1726",
+   "identities": [
+    {
+     "id": 1726,
+     "title": "Shikhondo: Soul Eater"
+    }
+   ],
+   "id": 1726,
+   "title": "Shikhondo: Soul Eater",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/p0rulxsgd2zqk8sj5wtc.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "reviewed alias 'Shikhondo' -> Shikhondo",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/shikhondo",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/55b2a8880063f7031b9d087ddd4cb9e3aa9cb1aeda9e800079b04d4263a61b07/1600.jpg",
+     "sha256": "0aebda922e7bfa53975560d64c818b39c4bafb0c250644a884d2d87ec1aec548",
+     "dhash": "d6b6aaf29a8ea694",
+     "width": 1325,
+     "height": 1600,
+     "bytes": 294161,
+     "bannerColumnSpan": 0.9056,
+     "bannerPixelRatio": 0.4607,
+     "padFrac": 0.0,
+     "contentAspect": 0.8281,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/55b2a8880063f7031b9d087ddd4cb9e3aa9cb1aeda9e800079b04d4263a61b07/1600.jpg",
+     "note": "retained; previously rejected by the old strict gate",
+     "upgradeNotes": [
+      "Straight-on photo of the sealed case; minor plastic framing."
+     ]
+    }
+   ]
+  }
+ ]
+}

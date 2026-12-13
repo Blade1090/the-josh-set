@@ -1,12 +1,13 @@
 {
  "about": "Cumulative Perfect Shelf research ledger. A (identity, source) pair with a final outcome is not searched again; an offered sha256 is not offered again. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-13T01:38:26+00:00",
+ "generatedAt": "2026-12-13T01:40:27+00:00",
  "logs": [
   "audit-out/perfect-shelf/recovery/research-log.json",
   "audit-out/perfect-shelf/campaign\\research-log-002.json",
   "audit-out/perfect-shelf/campaign\\research-log-003.json",
   "audit-out/perfect-shelf/campaign\\research-log-004.json",
-  "audit-out/perfect-shelf/campaign\\research-log-005.json"
+  "audit-out/perfect-shelf/campaign\\research-log-005.json",
+  "audit-out/perfect-shelf/campaign\\research-log-006.json"
  ],
  "identities": {
   "14": {
@@ -1116,6 +1117,22 @@
      "at": "2026-12-13T01:28:59+00:00",
      "result": "no_match",
      "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:39:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ed7072d71d9e08b0d64951ab7c49b907ea64331779965d62c186b944449ef996/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:40:27+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ed7072d71d9e08b0d64951ab7c49b907ea64331779965d62c186b944449ef996/1600.jpg (b5894f496093): angled case photo, low resolution (216 x 240)",
      "final": true
     }
    ],
@@ -3148,6 +3165,22 @@
      "at": "2026-12-13T01:29:03+00:00",
      "result": "no_match",
      "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:39:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv9523psOI6pAX9ASwSiRj-_q4QDfY5qmgAbI49CMi_ET5xNrFYSDMw-Ht7BYsGeiNZu7PM9qhtfgjW41tjZPFbe7NRvZyraFA31kLTQ5WrPkFBZYlbNVduuG37KAkKYE6f3LSYdXY-N5PlaaBfqyWUxnz14IIg/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:40:27+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv9523psOI6pAX9ASwSiRj-_q4QDfY5qmgAbI49CMi_ET5xNrFYSDMw-Ht7BYsGeiNZu7PM9qhtfgjW41tjZPFbe7NRvZyraFA31kLTQ5WrPkFBZYlbNVduuG37KAkKYE6f3LSYdXY-N5PlaaBfqyWUxnz14IIg/1600.jpg (4fd76da16fe8): Limited Run render with the store logo over the case; correction refused",
      "final": true
     }
    ],
@@ -6989,6 +7022,22 @@
      "result": "no_match",
      "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:39:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/019620d385710cb0f98a64ba7a5cc38ef89117cd19d7051b9bc5037a8771fedd/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:40:27+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/019620d385710cb0f98a64ba7a5cc38ef89117cd19d7051b9bc5037a8771fedd/1600.jpg (812c0849ce54): promotional bundle shot, not a case front",
+     "final": true
     }
    ],
    "offered": [],
@@ -7261,6 +7310,22 @@
      "at": "2026-12-13T01:28:58+00:00",
      "result": "no_match",
      "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:39:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/8520f52c455bdc9dd748243bc13cfd265282b9cf0d834d6d1540c310283f4c70/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:40:27+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/8520f52c455bdc9dd748243bc13cfd265282b9cf0d834d6d1540c310283f4c70/1600.jpg (9d9ae268cdff): Limited Run render with the store logo over the case; correction refused",
      "final": true
     }
    ],
@@ -7979,9 +8044,26 @@
      "result": "no_match",
      "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:39:42+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/55b2a8880063f7031b9d087ddd4cb9e3aa9cb1aeda9e800079b04d4263a61b07/1600.jpg",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-006",
+     "sha256": "0aebda922e7bfa53975560d64c818b39c4bafb0c250644a884d2d87ec1aec548",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/55b2a8880063f7031b9d087ddd4cb9e3aa9cb1aeda9e800079b04d4263a61b07/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "1728": {
@@ -8157,6 +8239,22 @@
      "at": "2026-12-13T01:29:05+00:00",
      "result": "no_match",
      "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:39:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/b88416948769adf9f1604e3b24fc24cc2348ff5c486f7abc8d4f84e71e68ad54/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:40:27+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/b88416948769adf9f1604e3b24fc24cc2348ff5c486f7abc8d4f84e71e68ad54/1600.jpg (70e27660fcbb): Limited Run render with the store logo over the case; correction refused",
      "final": true
     }
    ],
@@ -8579,9 +8677,26 @@
      "result": "no_match",
      "detail": "no product in the Red Art Games PS4 catalogue",
      "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:39:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96jidSUwtKwUM6mZLbIaNp5pvjeRbkDfVaLpjDyIt3LtyDhMxJtkMYw6nNS1lb_TTuATBEHl-kkBOodOdhNEZpyqycp2q5zCJSVWoD1gCZ7wNBeoY0vAdPWgN6ufvuh56Hg_EN_NcZgE_gpu6s6yOQMv7-AKQ/1600.jpg",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-006",
+     "sha256": "ea0899bc9eef3d53478004a397beffad62039582df89e5b1be78380da02c386d",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96jidSUwtKwUM6mZLbIaNp5pvjeRbkDfVaLpjDyIt3LtyDhMxJtkMYw6nNS1lb_TTuATBEHl-kkBOodOdhNEZpyqycp2q5zCJSVWoD1gCZ7wNBeoY0vAdPWgN6ufvuh56Hg_EN_NcZgE_gpu6s6yOQMv7-AKQ/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "1754": {
@@ -9397,6 +9512,22 @@
      "at": "2026-12-13T01:29:03+00:00",
      "result": "no_match",
      "detail": "no product in the Red Art Games PS4 catalogue",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:39:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/52cffa37650278218662aaea807762d7b3a69eed616bb13500de7ae3011dcb1a/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting_alias",
+     "campaign": "006",
+     "at": "2026-12-13T01:40:27+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/52cffa37650278218662aaea807762d7b3a69eed616bb13500de7ae3011dcb1a/1600.jpg (db29acce7454): Limited Run render; the perspective correction left the spine strip and part of the store logo, so it is excluded",
      "final": true
     }
    ],

@@ -1,6 +1,6 @@
 {
  "about": "Identities still without owner-approved art, with the next step for each. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-13T01:38:26+00:00",
+ "generatedAt": "2026-12-13T01:40:27+00:00",
  "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
  "total": 175,
  "byPriority": {
@@ -10,8 +10,8 @@
   "other": 8
  },
  "byNextStep": {
-  "AWAITING_REVIEW": 91,
-  "NEW_SOURCE_NEEDED": 71,
+  "AWAITING_REVIEW": 93,
+  "NEW_SOURCE_NEEDED": 69,
   "OWNER_DEFERRED": 13
  },
  "identities": [
@@ -525,6 +525,7 @@
     "launchbox",
     "limitedrun",
     "pricecharting",
+    "pricecharting_alias",
     "redart",
     "stores",
     "wikipedia"
@@ -588,6 +589,7 @@
     "launchbox",
     "limitedrun",
     "pricecharting",
+    "pricecharting_alias",
     "redart",
     "stores",
     "wikipedia"
@@ -643,7 +645,7 @@
    "auto": "WATCH",
    "autoReason": "image_fetch_failed",
    "priority": "broken link",
-   "nextStep": "NEW_SOURCE_NEEDED",
+   "nextStep": "AWAITING_REVIEW",
    "retrySources": [],
    "settledSources": [
     "estarland",
@@ -651,11 +653,14 @@
     "launchbox",
     "limitedrun",
     "pricecharting",
+    "pricecharting_alias",
     "redart",
     "stores",
     "wikipedia"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-006"
+   ]
   },
   {
    "id": 1756,
@@ -1016,6 +1021,7 @@
     "launchbox",
     "limitedrun",
     "pricecharting",
+    "pricecharting_alias",
     "redart",
     "stores",
     "wikipedia"
@@ -2108,6 +2114,7 @@
     "launchbox",
     "limitedrun",
     "pricecharting",
+    "pricecharting_alias",
     "redart",
     "stores",
     "wikipedia"
@@ -2150,6 +2157,7 @@
     "launchbox",
     "limitedrun",
     "pricecharting",
+    "pricecharting_alias",
     "redart",
     "stores",
     "wikipedia"
@@ -2632,7 +2640,7 @@
    "auto": "REVIEW",
    "autoReason": "key_art_only",
    "priority": "synthetic / key art",
-   "nextStep": "NEW_SOURCE_NEEDED",
+   "nextStep": "AWAITING_REVIEW",
    "retrySources": [],
    "settledSources": [
     "estarland",
@@ -2640,11 +2648,14 @@
     "launchbox",
     "limitedrun",
     "pricecharting",
+    "pricecharting_alias",
     "redart",
     "stores",
     "wikipedia"
    ],
-   "awaitingIn": []
+   "awaitingIn": [
+    "replace-006"
+   ]
   },
   {
    "id": 2061,
@@ -2809,6 +2820,7 @@
     "launchbox",
     "limitedrun",
     "pricecharting",
+    "pricecharting_alias",
     "redart",
     "stores",
     "wikipedia"

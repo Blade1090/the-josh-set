@@ -101,6 +101,22 @@
 |---|---|---|
 | `rectify-006` | `tools\open-cover-review.cmd rectify 006` | 7 corrected Red Art fronts. To regenerate: rerun `python tools/perfect-shelf-campaign.py round 005 redart --step NEW_SOURCE_NEEDED,AWAITING_REVIEW` in a fresh checkout without its log, then `python tools/perfect-shelf-tweak.py 006 --rectify <ids> --from 005`, then reapply the logged pruning. |
 
+## Checkpoint 5 (2026-12-13): retained reviewed-alias PriceCharting images
+**Source:** `audit-out/pricecharting-alias-cover-recovery.json`.
+- It holds images for 8 backlog identities, matched through reviewed aliases.
+- The old strict gate rejected them, and none had been offered.
+- Screened without new searches (log `campaign/research-log-006.json`).
+
+**Results:**
+- **Kept 2 straight fronts → gallery replace-006** (`tools\open-cover-review.cmd replace 006`): The First Tree (410×512) and Shikhondo: Soul Eater (sealed case, straight-on).
+- **Excluded 6:**
+  - Maldita Castilla: promotional bundle shot.
+  - Corpse Killer: low-resolution angled photo.
+  - Oddworld New 'n' Tasty, Organ Trail and Stealth Inc: Limited Run store logo over the case; correction refused.
+  - Panzer Dragoon: the correction left the spine and part of the logo.
+
+**Backlog now:** AWAITING_REVIEW 93, NEW_SOURCE_NEEDED 69, OWNER_DEFERRED 13.
+
 ## Resume here
 1. `git checkout campaign/perfect-shelf-weekend-002` in `C:\Users\josh\Documents\tjs-recovery-001`, then rebuild the ledger with `python tools/perfect-shelf-campaign.py ledger`.
 2. ~~Round 1: RETRY_RETAINED~~ (done, checkpoint 2).
