@@ -1,0 +1,1409 @@
+{
+ "batch": "Data batches 004-014",
+ "date": "2026-12-13",
+ "sources": [
+  "shelf-check-weekly-2026-12-13.md (Batches 004-013 reading guide; original incremental CSVs not available locally)",
+  "shelf-check-batch-014-2026-12-13.csv"
+ ],
+ "idRange": [
+  3217,
+  3286
+ ],
+ "totals": {
+  "identities": 70,
+  "packages": 62,
+  "packageRows": 14,
+  "directPrices": 46,
+  "productPrices": 8,
+  "pricePending": 8,
+  "retailCovers": 41,
+  "productCovers": 3
+ },
+ "sameIdCorrections": [
+  "Ankora: Lost Days / Deiland: Pocket Planet EAN 8436016711388 (Batch 009 update to Batch 008)",
+  "Super Bomberman R 2 North American disc serial (Batch 009 update to Batch 008)"
+ ],
+ "notAdded": [
+  "Dark Ties (Yakuza Kiwami 3 & Dark Ties) — held by Data pending PS4 payload proof",
+  "Monster Hunter Stories 2: Wings of Ruin — download code in the Collection case, not on disc",
+  "Bass Pro Shops: Fishing Sim World (PriceCharting PS4 UPC 860108001213) — possible NA edition of Fishing Sim World, not verified; not aliased"
+ ],
+ "pricePending": [
+  {
+   "package": "Earth Defense Force 6",
+   "ids": [
+    3224
+   ],
+   "reason": "No CIB price on the PriceCharting product."
+  },
+  {
+   "package": "Kamen Rider: Memory of Heroez",
+   "ids": [
+    3226
+   ],
+   "reason": "PriceCharting product is not barcode-matched to the Asian PLAS-10736 SKU (no UPC on the page), so it is not used."
+  },
+  {
+   "package": "Arcade Spirits: The New Challengers",
+   "ids": [
+    3243
+   ],
+   "reason": "CIB $60.27 is more than 1.5x the new price $33.11 (thin-sales outlier); held for review rather than published."
+  },
+  {
+   "package": "Ankora: Lost Days & Deiland: Pocket Planet (Collector's Edition)",
+   "ids": [
+    3253,
+    3254
+   ],
+   "reason": "No CIB price on the PriceCharting product."
+  },
+  {
+   "package": "Shiny",
+   "ids": [
+    3264
+   ],
+   "reason": "CIB $41.90 is more than 1.5x the new price $9.48 (thin-sales outlier); held for review rather than published."
+  },
+  {
+   "package": "GRIME",
+   "ids": [
+    3270
+   ],
+   "reason": "CIB $58.77 is more than 1.5x the new price $29.99 (thin-sales outlier); held for review rather than published."
+  },
+  {
+   "package": "Kamen Rider: Climax Fighters",
+   "ids": [
+    3271
+   ],
+   "reason": "PriceCharting has only the Japanese SKU; the Asian English PLAS-10066 SKU is not priced, so no regional substitute is used."
+  },
+  {
+   "package": "Nobunaga's Ambition: Awakening",
+   "ids": [
+    3272
+   ],
+   "reason": "No CIB price on the PriceCharting product."
+  }
+ ],
+ "decisions": [
+  {
+   "census_id": 3217,
+   "title": "Monster Hunter Stories",
+   "aliases": [],
+   "batch": "004",
+   "package": "Monster Hunter Stories Collection",
+   "identifiers": "EAN 5055060903292 / 5055060903346; CUSA-43544; DV-70082-00EUR",
+   "evidence": [
+    "https://redump.info/disc/132217",
+    "https://itemdrop.co.uk/monster-hunter-stories-collection-ps4-video-game"
+   ],
+   "pricecharting": "pal-playstation-4/monster-hunter-stories-collection",
+   "disposition": "ADDED",
+   "note": "European PS4 disc carries Monster Hunter Stories only; Monster Hunter Stories 2: Wings of Ruin is a download code in the case and does not count (Redump comment).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/e71f6e781080a39d109a22923dc352a723f91626e49939fd167278162f8c9013/1600.jpg",
+   "price": "$14.84 CIB",
+   "pricechartingTitle": "Monster Hunter Stories Collection",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3218,
+   "title": "Two Point Campus",
+   "aliases": [
+    "Two Point Campus Enrolment Edition",
+    "Two Point Campus Enrollment Edition"
+   ],
+   "batch": "004",
+   "package": "Two Point Campus: Enrolment Edition",
+   "identifiers": "EAN 5055277042753; CUSA-24605",
+   "evidence": [
+    "https://redump.info/disc/122045",
+    "https://www.twopointstudios.com/en/two-point-county/two-point-campus/two-point-campus-enrolment-edition-physical"
+   ],
+   "pricecharting": "pal-playstation-4/two-point-campus-enrollment-edition",
+   "disposition": "ADDED",
+   "note": "European physical Enrolment Edition; one identity.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/8126c5d5ec52760740ee7768864c4c6eeac022dba5567a75851209a4695cc6fd/1600.jpg",
+   "price": "$13.81 CIB",
+   "pricechartingTitle": "Two Point Campus [Enrollment Edition]",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3219,
+   "title": "Yakuza Kiwami 3",
+   "aliases": [
+    "Ryu ga Gotoku Kiwami 3"
+   ],
+   "batch": "004",
+   "package": "Yakuza Kiwami 3 & Dark Ties",
+   "identifiers": "JAN 4974365826253; PLJM-17461; CUSA-54714",
+   "evidence": [
+    "https://redump.info/disc/131496",
+    "https://books.rakuten.co.jp/rb/18389105/"
+   ],
+   "pricecharting": "jp-playstation-4/yakuza-kiwami-3-&-dark-ties",
+   "disposition": "ADDED",
+   "note": "Japanese retail disc (English text and voice per Redump). Dark Ties stays held by Data pending PS4 payload proof, so this package maps to Yakuza Kiwami 3 only.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/yvunbkjudojelf3s/1600.jpg",
+   "price": "$65.22 CIB",
+   "pricechartingTitle": "Yakuza Kiwami 3 & Dark Ties",
+   "console": "JP Playstation 4"
+  },
+  {
+   "census_id": 3220,
+   "title": "A Space for the Unbound",
+   "aliases": [],
+   "batch": "005",
+   "package": "A Space for the Unbound",
+   "identifiers": "EAN 8436016712422",
+   "evidence": [
+    "https://en.tesuragames.com/a-space-for-the-unbound-new-physical-and-special-edition-announced-for-europe/",
+    "https://www.wog.ch/en/index.cfm/details/product/188599-A-Space-for-the-Unbound"
+   ],
+   "pricecharting": "pal-playstation-4/a-space-for-the-unbound",
+   "disposition": "ADDED",
+   "note": "European Tesura Games standard edition.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/73697a30128a3f4d1fd4f18b1ae9bb927840252c368b87265596a4d55393337c/1600.jpg",
+   "price": "$23.77 CIB",
+   "pricechartingTitle": "A Space For The Unbound",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3221,
+   "title": "Axiom Verge 2",
+   "aliases": [],
+   "batch": "005",
+   "package": "Axiom Verge 2",
+   "identifiers": "UPC 819976028198; LRG #430",
+   "evidence": [
+    "https://limitedrungames.com/products/limited-run-axiom-verge-2-ps4"
+   ],
+   "pricecharting": "playstation-4/axiom-verge-2",
+   "disposition": "ADDED",
+   "note": "North American Limited Run Games PS4 release; UPC matches the PriceCharting product.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "$35.99 CIB",
+   "pricechartingTitle": "Axiom Verge 2",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3222,
+   "title": "Classic Racers Elite",
+   "aliases": [],
+   "batch": "005",
+   "package": "Classic Racers Elite",
+   "identifiers": "EAN 5055377603786; CUSA-27197",
+   "evidence": [
+    "https://www.centresoft.co.uk/products/view/productid/50015/classic-racers-elite",
+    "https://store.playstation.com/en-gb/product/EP4358-CUSA27197_00-CLASSICRACERSEU4"
+   ],
+   "pricecharting": "pal-playstation-4/classic-racers-elite",
+   "disposition": "ADDED",
+   "note": "European Funbox Media disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/fldlxnjmow22mcib/1600.jpg",
+   "price": "$28.93 CIB",
+   "pricechartingTitle": "Classic Racers Elite",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3223,
+   "title": "DreadOut 2",
+   "aliases": [],
+   "batch": "005",
+   "package": "DreadOut 2",
+   "identifiers": "UPC 754590781077",
+   "evidence": [
+    "https://www.play-asia.com/en/dreadout-2-multi-language/13/70g05d"
+   ],
+   "pricecharting": "asian-english-playstation-4/dreadout-2",
+   "disposition": "ADDED",
+   "note": "Asian English PS4 release (Soft Source).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/fb7c93c87a5c28b37fcf67636d5e5ef8886d7d16b4e730389301017b5fb4cb8e/1600.jpg",
+   "price": "$67.24 CIB",
+   "pricechartingTitle": "Dreadout 2",
+   "console": "Asian English Playstation 4"
+  },
+  {
+   "census_id": 3224,
+   "title": "Earth Defense Force 6",
+   "aliases": [],
+   "batch": "005",
+   "package": "Earth Defense Force 6",
+   "identifiers": "JAN 4570005942040; PLAS-11478",
+   "evidence": [
+    "https://www.cloudedleopardent.com/en/news/124/",
+    "https://www.cloudedleopardent.com/en/games/platform/platform-playstation4/"
+   ],
+   "pricecharting": "asian-english-playstation-4/earth-defense-force-6",
+   "disposition": "ADDED",
+   "note": "Asian PS4 release with English audio and text (Clouded Leopard Entertainment).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/d46697ceecfd6940e5d93245dea4c1355bdd0b3b8cac810954fae2d884a45e62/1600.jpg",
+   "price": "PENDING: No CIB price on the PriceCharting product.",
+   "pricechartingTitle": "Earth Defense Force 6",
+   "console": "Asian English Playstation 4",
+   "coverNote": "straight-on photo of the sealed Asian SKU; retail DLC sticker on the shrink-wrap left as-is"
+  },
+  {
+   "census_id": 3225,
+   "title": "Full Metal Panic! Fight! Who Dares Wins",
+   "aliases": [],
+   "batch": "005",
+   "package": "Full Metal Panic! Fight! Who Dares Wins",
+   "identifiers": "EAN 8885011013315; PLAS-10161",
+   "evidence": [
+    "https://www.jnlgame.com/products/full-metal-panic-fight-who-dares-wins-english-subtitles-ps4-playstation-4-pre-owned-asia-import"
+   ],
+   "pricecharting": "asian-english-playstation-4/full-metal-panic-fight-who-dares-wins",
+   "disposition": "ADDED",
+   "note": "Southeast Asian PS4 release with English subtitles.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (straight but small on a padded white canvas)",
+   "price": "$140.0 CIB",
+   "pricechartingTitle": "Full Metal Panic! Fight! Who Dares Wins",
+   "console": "Asian English Playstation 4"
+  },
+  {
+   "census_id": 3226,
+   "title": "Kamen Rider: Memory of Heroez",
+   "aliases": [
+    "KAMEN RIDER memory of heroez"
+   ],
+   "batch": "005",
+   "package": "Kamen Rider: Memory of Heroez",
+   "identifiers": "EAN 8885011014763; PLAS-10736",
+   "evidence": [
+    "https://www.bandainamcoent.asia/sea/games/kamen-rider%3A-memory-of-heroez"
+   ],
+   "pricecharting": "playstation-4/kamen-rider-memory-of-heroez",
+   "disposition": "ADDED",
+   "note": "Asian PS4 release with English subtitles.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "PENDING: PriceCharting product is not barcode-matched to the Asian PLAS-10736 SKU (no UPC on the page), so it is not used.",
+   "pricechartingTitle": "Kamen Rider: Memory Of Heroez",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3227,
+   "title": "River City Saga: Three Kingdoms",
+   "aliases": [],
+   "batch": "005",
+   "package": "River City Saga: Three Kingdoms",
+   "identifiers": "EAN 8809560332444; PLAS-11214",
+   "evidence": [
+    "https://www.arcsystemworks.asia/bbs/board.php?bo_table=notice&wr_id=525"
+   ],
+   "pricecharting": "asian-english-playstation-4/river-city-saga-three-kingdoms",
+   "disposition": "ADDED",
+   "note": "Asian English-cover PS4 release; distinct from the existing River City Saga: Three Kingdoms Next.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/2ae7791ddfa3e90800483ee01da1ba34b50b34b4df1ecb2033a66eb52dcf2815/1600.jpg",
+   "price": "$22.5 CIB",
+   "pricechartingTitle": "River City Saga: Three Kingdoms",
+   "console": "Asian English Playstation 4"
+  },
+  {
+   "census_id": 3228,
+   "title": "Super Robot Wars 30",
+   "aliases": [],
+   "batch": "005",
+   "package": "Super Robot Wars 30",
+   "identifiers": "EAN 8885011015852; PLAS-11002",
+   "evidence": [
+    "https://blog.playstation.com/2021/08/10/20210810-srw30/"
+   ],
+   "pricecharting": "asian-english-playstation-4/super-robot-wars-30",
+   "disposition": "ADDED",
+   "note": "Asian PS4 release with English subtitles.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (straight but small on a padded white canvas)",
+   "price": "$36.41 CIB",
+   "pricechartingTitle": "Super Robot Wars 30",
+   "console": "Asian English Playstation 4"
+  },
+  {
+   "census_id": 3229,
+   "title": "Super Robot Wars OG: The Moon Dwellers",
+   "aliases": [],
+   "batch": "005",
+   "package": "Super Robot Wars OG: The Moon Dwellers",
+   "identifiers": "EAN 8885011011915; PLAS-05185",
+   "evidence": [
+    "https://gamefaqs.gamespot.com/ps4/185527-super-robot-taisen-og-the-moon-dwellers/data"
+   ],
+   "pricecharting": "asian-english-playstation-4/super-robot-wars-og-the-moon-dwellers",
+   "disposition": "ADDED",
+   "note": "Southeast Asian English PS4 release.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/e0aa5890cecea74d1f1f007ef269b0f1393fa246a1338b8e69c02b7bcf688833/1600.jpg",
+   "price": "$119.99 CIB",
+   "pricechartingTitle": "Super Robot Wars OG: The Moon Dwellers",
+   "console": "Asian English Playstation 4"
+  },
+  {
+   "census_id": 3230,
+   "title": "Hyperdimension Neptunia Re;Birth1",
+   "aliases": [
+    "Hyperdimension Neptunia Re;Birth1+"
+   ],
+   "batch": "005",
+   "package": "Hyperdimension Neptunia Re;Birth1",
+   "identifiers": "UPC 819245021325; CUSA-54075",
+   "evidence": [
+    "https://ifi.store/products/nep-rebirth",
+    "https://store.playstation.com/en-us/product/UP0031-CUSA54075_00-NEPTUNEREBIRTH01"
+   ],
+   "pricecharting": "playstation-4/hyperdimension-neptunia-re;birth1",
+   "disposition": "ADDED",
+   "note": "North American Idea Factory International PS4 release.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/jzw4qxzfzugdc7sj/1600.jpg",
+   "price": "$34.99 CIB",
+   "pricechartingTitle": "Hyperdimension Neptunia Re;Birth1",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3231,
+   "title": "Hyperdimension Neptunia Re;Birth2: Sisters Generation",
+   "aliases": [],
+   "batch": "005",
+   "package": "Hyperdimension Neptunia Re;Birth2: Sisters Generation",
+   "identifiers": "UPC 819245021332; CUSA-54117",
+   "evidence": [
+    "https://ifi.store/products/nep-rebirth",
+    "https://store.playstation.com/en-us/product/UP0031-CUSA54117_00-NEPTUNEREBIRTH02"
+   ],
+   "pricecharting": "playstation-4/hyperdimension-neptunia-re;birth2-sisters-generation",
+   "disposition": "ADDED",
+   "note": "North American Idea Factory International PS4 release.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/y6cxrvcq4463btlh/1600.jpg",
+   "price": "$25.5 CIB",
+   "pricechartingTitle": "Hyperdimension Neptunia Re;Birth2: Sisters Generation",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3232,
+   "title": "Hyperdimension Neptunia Re;Birth3: V Generation",
+   "aliases": [],
+   "batch": "005",
+   "package": "Hyperdimension Neptunia Re;Birth3: V Generation",
+   "identifiers": "UPC 819245021349; CUSA-54119",
+   "evidence": [
+    "https://ifi.store/products/nep-rebirth",
+    "https://store.playstation.com/en-us/product/UP0031-CUSA54119_00-NEPTUNEREBIRTH03"
+   ],
+   "pricecharting": "playstation-4/hyperdimension-neptunia-re;birth3-v-generation",
+   "disposition": "ADDED",
+   "note": "North American Idea Factory International PS4 release.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/w45g4k2mhbjy5jll/1600.jpg",
+   "price": "$31.6 CIB",
+   "pricechartingTitle": "Hyperdimension Neptunia Re;Birth3: V Generation",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3233,
+   "title": "God of Rock",
+   "aliases": [],
+   "batch": "006",
+   "package": "God of Rock",
+   "identifiers": "EAN 5016488139922",
+   "evidence": [
+    "https://www.centresoft.co.uk/products/view/productid/48913/god-of-rock",
+    "https://www.wog.ch/en/index.cfm/details/product/161396-God-of-Rock"
+   ],
+   "pricecharting": "pal-playstation-4/god-of-rock",
+   "disposition": "ADDED",
+   "note": "European disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/159b80fdf57315e7b4dd190044fb70a816c27bc277f737d1473819edc62e09f5/1600.jpg",
+   "price": "$8.21 CIB",
+   "pricechartingTitle": "God of Rock",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3234,
+   "title": "Library of Ruina",
+   "aliases": [],
+   "batch": "006",
+   "package": "Library of Ruina",
+   "identifiers": "JAN 4510772240093; PLJM-17341",
+   "evidence": [
+    "https://www.arcsystemworks.jp/lor/products.php"
+   ],
+   "pricecharting": "jp-playstation-4/library-of-ruina",
+   "disposition": "ADDED",
+   "note": "Japanese multilingual PS4 release; PriceCharting lists English text (Japanese/Korean voices).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg",
+   "price": "$51.15 CIB",
+   "pricechartingTitle": "Library Of Ruina",
+   "console": "JP Playstation 4"
+  },
+  {
+   "census_id": 3235,
+   "title": "The Legend of Heroes: Trails into Reverie",
+   "aliases": [],
+   "batch": "006",
+   "package": "The Legend of Heroes: Trails into Reverie",
+   "identifiers": "UPC 810023038191; CUSA-28907",
+   "evidence": [
+    "https://nisamerica.com/games/legend-heroes-trails-reverie"
+   ],
+   "pricecharting": "playstation-4/legend-of-heroes-trails-into-reverie",
+   "disposition": "ADDED",
+   "note": "North American NIS America PS4 release.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/e74048bed7d4086bc9d789dd7f596a5f221593571bdcd96a30d7d64f7a09439b/1600.jpg",
+   "price": "$75.0 CIB",
+   "pricechartingTitle": "Legend of Heroes: Trails Into Reverie",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3236,
+   "title": "The Legend of Heroes: Trails through Daybreak",
+   "aliases": [],
+   "batch": "006",
+   "package": "The Legend of Heroes: Trails through Daybreak",
+   "identifiers": "UPC 810100863210",
+   "evidence": [
+    "https://nisamerica.com/games/daybreak",
+    "https://gamefaqs.gamespot.com/ps4/320692-the-legend-of-heroes-trails-through-daybreak/data"
+   ],
+   "pricecharting": "playstation-4/legend-of-heroes-trails-through-daybreak-deluxe-edition",
+   "disposition": "ADDED",
+   "note": "North American NIS America PS4 release; UPC 810100863210 is the PriceCharting PS4 product (listed there as the Deluxe Edition).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/7flc5qfvpaw6vawa/1600.jpg",
+   "price": "$79.99 CIB",
+   "pricechartingTitle": "Legend Of Heroes: Trails Through Daybreak [Deluxe Edition]",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3237,
+   "title": "The Last Spell",
+   "aliases": [],
+   "batch": "006",
+   "package": "The Last Spell",
+   "identifiers": "EAN 3770017623529; CUSA-35828",
+   "evidence": [
+    "https://www.pixnlove.com/video-games/975-the-last-spell-first-edition-playstation-4-3770017623529.html"
+   ],
+   "pricecharting": "pal-playstation-4/the-last-spell",
+   "disposition": "ADDED",
+   "note": "European Pix'n Love First Edition.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/00b12e7e8e111f1f44cc2b0041e3687bc0f5f81bff5a1a204ffca083fbef63ba/1600.jpg",
+   "price": "$9.48 CIB",
+   "pricechartingTitle": "The Last Spell",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3238,
+   "title": "Touhou Luna Nights",
+   "aliases": [],
+   "batch": "006",
+   "package": "Touhou Luna Nights",
+   "identifiers": "JAN 4589794580555; PLJM-17320",
+   "evidence": [
+    "https://playism.com/news/2024/0125/1547/",
+    "https://www.cdjapan.co.jp/product/PLJM-17320"
+   ],
+   "pricecharting": "jp-playstation-4/touhou-luna-nights",
+   "disposition": "ADDED",
+   "note": "Japanese multilingual PLAYISM PS4 release.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/8aa3a35ec6e9a91406ccedf50bb616cc17809edca8dc82a01b2f14f499cd5eab/1600.jpg",
+   "price": "$23.65 CIB",
+   "pricechartingTitle": "Touhou Luna Nights",
+   "console": "JP Playstation 4"
+  },
+  {
+   "census_id": 3239,
+   "title": "Touhou Spell Carnival",
+   "aliases": [],
+   "batch": "006",
+   "package": "Touhou Spell Carnival",
+   "identifiers": "UPC 819245021097",
+   "evidence": [
+    "https://ifi.store/collections/standard-edition/products/touhou-spell-carnival-se"
+   ],
+   "pricecharting": "playstation-4/touhou-spell-carnival",
+   "disposition": "ADDED",
+   "note": "North American Idea Factory International PS4 release.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/plam5u2uxoguocx3/1600.jpg",
+   "price": "$27.75 CIB",
+   "pricechartingTitle": "Touhou Spell Carnival",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3240,
+   "title": "Trine 5: A Clockwork Conspiracy",
+   "aliases": [],
+   "batch": "006",
+   "package": "Trine 5: A Clockwork Conspiracy",
+   "identifiers": "EAN 9120080079756; CUSA-41223",
+   "evidence": [
+    "https://www.finna.fi/Record/ratamo.1994619"
+   ],
+   "pricecharting": "pal-playstation-4/trine-5-a-clockwork-conspiracy",
+   "disposition": "ADDED",
+   "note": "European THQ Nordic disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/0ac82939d89c83052e94308d68e60dd952d00fdfdadd89d013c25ab79072b97d/1600.jpg",
+   "price": "$8.43 CIB",
+   "pricechartingTitle": "Trine 5: A Clockwork Conspiracy",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3241,
+   "title": "Alwa's Awakening",
+   "aliases": [],
+   "batch": "007",
+   "package": "Alwa's Collection",
+   "identifiers": "EAN 7350002931387; CUSA-29650",
+   "evidence": [
+    "https://clearrivergames.com/games/alwas-collection/",
+    "https://www.finna.fi/Record/kirkes.1512792"
+   ],
+   "pricecharting": "pal-playstation-4/alwa%27s-collection",
+   "disposition": "ADDED",
+   "note": "Both games on one European Clear River Games disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/3fd33f663190338dd04cdfb938ab711248ed6bdb51284750926464b1d3b5ad49/1600.jpg",
+   "price": "product-level $29.29",
+   "pricechartingTitle": "Alwa's Collection",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3242,
+   "title": "Alwa's Legacy",
+   "aliases": [],
+   "batch": "007",
+   "package": "Alwa's Collection",
+   "identifiers": "EAN 7350002931387; CUSA-29650",
+   "evidence": [
+    "https://clearrivergames.com/games/alwas-collection/",
+    "https://www.finna.fi/Record/kirkes.1512792"
+   ],
+   "pricecharting": "pal-playstation-4/alwa%27s-collection",
+   "disposition": "ADDED",
+   "note": "Both games on one European Clear River Games disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/3fd33f663190338dd04cdfb938ab711248ed6bdb51284750926464b1d3b5ad49/1600.jpg",
+   "price": "product-level $29.29",
+   "pricechartingTitle": "Alwa's Collection",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3243,
+   "title": "Arcade Spirits: The New Challengers",
+   "aliases": [],
+   "batch": "007",
+   "package": "Arcade Spirits: The New Challengers",
+   "identifiers": "EAN 5060690795896",
+   "evidence": [
+    "https://www.wog.ch/en/index.cfm/details/product/140056-Arcade-Spirits-The-New-Challengers"
+   ],
+   "pricecharting": "pal-playstation-4/arcade-spirits-the-new-challengers",
+   "disposition": "ADDED",
+   "note": "European PQube disc; separate from the existing Arcade Spirits.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/6decae40f14cfb44ad85da55fef732a5139a86ffc6ac768362026ef8c649f16b/1600.jpg",
+   "price": "PENDING: CIB $60.27 is more than 1.5x the new price $33.11 (thin-sales outlier); held for review rather than published.",
+   "pricechartingTitle": "Arcade Spirits: The New Challengers",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3244,
+   "title": "Astral Ascent",
+   "aliases": [],
+   "batch": "007",
+   "package": "Astral Ascent",
+   "identifiers": "UPC 810148575090; LRG #562",
+   "evidence": [
+    "https://limitedrungames.com/products/limited-run-562-astral-ascent-ps4"
+   ],
+   "pricecharting": "playstation-4/astral-ascent",
+   "disposition": "ADDED",
+   "note": "North American Limited Run Games release.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "$22.8 CIB",
+   "pricechartingTitle": "Astral Ascent",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3245,
+   "title": "Citizens of Earth",
+   "aliases": [],
+   "batch": "007",
+   "package": "Citizens Unite!: Earth x Space",
+   "identifiers": "JAN 4589871980209; PLJM-16735",
+   "evidence": [
+    "https://www.cdjapan.co.jp/product/PLJM-16735",
+    "https://play.asia/blog/2020/11/17/citizens-unite-earth-x-space-english-physical-release-pre-order-now/"
+   ],
+   "pricecharting": "jp-playstation-4/citizens-unite-earth-x-space",
+   "disposition": "ADDED",
+   "note": "Both games on one English-playable Japanese Kemco disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (straight but padded with white side margins)",
+   "price": "product-level $11.51",
+   "pricechartingTitle": "Citizens Unite!: Earth x Space",
+   "console": "JP Playstation 4"
+  },
+  {
+   "census_id": 3246,
+   "title": "Citizens of Space",
+   "aliases": [],
+   "batch": "007",
+   "package": "Citizens Unite!: Earth x Space",
+   "identifiers": "JAN 4589871980209; PLJM-16735",
+   "evidence": [
+    "https://www.cdjapan.co.jp/product/PLJM-16735",
+    "https://play.asia/blog/2020/11/17/citizens-unite-earth-x-space-english-physical-release-pre-order-now/"
+   ],
+   "pricecharting": "jp-playstation-4/citizens-unite-earth-x-space",
+   "disposition": "ADDED",
+   "note": "Both games on one English-playable Japanese Kemco disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (straight but padded with white side margins)",
+   "price": "product-level $11.51",
+   "pricechartingTitle": "Citizens Unite!: Earth x Space",
+   "console": "JP Playstation 4"
+  },
+  {
+   "census_id": 3247,
+   "title": "Gravity Circuit",
+   "aliases": [],
+   "batch": "007",
+   "package": "Gravity Circuit",
+   "identifiers": "EAN 3770017623666; Pix'n Love #020",
+   "evidence": [
+    "https://www.pixnlove.com/video-games/995-gravity-circuit-first-edition-ps4-3770017623666.html"
+   ],
+   "pricecharting": "pal-playstation-4/gravity-circuit",
+   "disposition": "ADDED",
+   "note": "European Pix'n Love First Edition.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/c3482d34962691ad061e2e69b76729af2b43fa76da498c0c2d879794f67fe4d9/1600.jpg",
+   "price": "$28.84 CIB",
+   "pricechartingTitle": "Gravity Circuit",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3248,
+   "title": "Lunar: Silver Star Story Complete",
+   "aliases": [
+    "LUNAR: Silver Star Story"
+   ],
+   "batch": "007",
+   "package": "LUNAR Remastered Collection",
+   "identifiers": "UPC 860012973804",
+   "evidence": [
+    "https://gunghoonline.com/2025/05/27/lunar-remastered-collection-out-now-for-ps4-xbox-one-nintendo-switch-and-steam/"
+   ],
+   "pricecharting": "playstation-4/lunar-remastered-collection",
+   "disposition": "ADDED",
+   "note": "Both remastered games on one North American GungHo disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (slight 3D perspective with visible spine)",
+   "price": "product-level $36.38",
+   "pricechartingTitle": "Lunar Remastered Collection",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3249,
+   "title": "Lunar 2: Eternal Blue Complete",
+   "aliases": [
+    "LUNAR 2: Eternal Blue"
+   ],
+   "batch": "007",
+   "package": "LUNAR Remastered Collection",
+   "identifiers": "UPC 860012973804",
+   "evidence": [
+    "https://gunghoonline.com/2025/05/27/lunar-remastered-collection-out-now-for-ps4-xbox-one-nintendo-switch-and-steam/"
+   ],
+   "pricecharting": "playstation-4/lunar-remastered-collection",
+   "disposition": "ADDED",
+   "note": "Both remastered games on one North American GungHo disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (slight 3D perspective with visible spine)",
+   "price": "product-level $36.38",
+   "pricechartingTitle": "Lunar Remastered Collection",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3250,
+   "title": "Richman 11",
+   "aliases": [],
+   "batch": "007",
+   "package": "Richman 11",
+   "identifiers": "no barcode supplied",
+   "evidence": [
+    "https://www.thegamecollection.net/products/richman-11-ps4",
+    "https://www.eastasiasoft.com/games/Richman-11"
+   ],
+   "pricecharting": "pal-playstation-4/richman-11",
+   "disposition": "ADDED",
+   "note": "European Funbox Media / Eastasiasoft PS4 release; barcode still unknown.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/3qp567gzxkz3r2oa/1600.jpg",
+   "price": "$12.51 CIB",
+   "pricechartingTitle": "Richman 11",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3251,
+   "title": "Vampire: The Masquerade - Shadows of New York",
+   "aliases": [],
+   "batch": "007",
+   "package": "Vampire: The Masquerade - The New York Bundle",
+   "identifiers": "EAN 5056607400052; CUSA-36127",
+   "evidence": [
+    "https://www.doesitplay.org/game/Vampire%3A%20The%20Masquerade%20-%20Coteries%20of%20New%20York%20%26%20Shadows%20of%20New%20York/ps4/PS5%20BC?region=PEGI&version=Standard",
+    "https://nichegamer.com/vampire-the-masquerade-the-new-york-bundle-gets-physical-release"
+   ],
+   "pricecharting": "pal-playstation-4/vampire-the-masquerade-the-new-york-bundle",
+   "disposition": "ADDED",
+   "note": "The EAN is The New York Bundle, which carries both Coteries of New York (existing ID 1778) and Shadows of New York. Package maps to both; Shadows has no standalone disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/ie542r7zzbnckyyz/1600.jpg",
+   "price": "product-level $14.51",
+   "pricechartingTitle": "Vampire: The Masquerade - The New York Bundle",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3252,
+   "title": "Alpine - The Simulation Game",
+   "aliases": [],
+   "batch": "008",
+   "package": "Alpine - The Simulation Game",
+   "identifiers": "EAN 4015918155151",
+   "evidence": [
+    "https://www.wog.ch/en/index.cfm/details/product/128001-Alpine-The-Simulation-Game"
+   ],
+   "pricecharting": "pal-playstation-4/alpine-the-simulation-game",
+   "disposition": "ADDED",
+   "note": "European Aerosoft disc (German cover, English text).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/436de64f552c61e2af515a6881d82998c68f344b9f6a24e96799029bfd452040/1600.jpg",
+   "price": "$5.95 CIB",
+   "pricechartingTitle": "Alpine The Simulation Game",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3253,
+   "title": "Ankora: Lost Days",
+   "aliases": [],
+   "batch": "008",
+   "package": "Ankora: Lost Days & Deiland: Pocket Planet (Collector's Edition)",
+   "identifiers": "EAN 8436016711388 (Batch 009 correction); CUSA-35176",
+   "evidence": [
+    "https://store.tesuragames.com/producto/ankora-deiland-collectors-edition-ps4/",
+    "https://api.vgcollect.com/item/291063"
+   ],
+   "pricecharting": "pal-playstation-4/ankora-lost-days-&-deiland-pocket-planet-collectors-edition",
+   "disposition": "ADDED",
+   "note": "Both games on one disc (VGCollect); EAN is Data's Batch 009 same-ID correction.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot with spine)",
+   "price": "PENDING: No CIB price on the PriceCharting product.",
+   "pricechartingTitle": "Ankora Lost Days & Deiland Pocket Planet [Collectors Edition]",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3254,
+   "title": "Deiland: Pocket Planet",
+   "aliases": [],
+   "batch": "008",
+   "package": "Ankora: Lost Days & Deiland: Pocket Planet (Collector's Edition)",
+   "identifiers": "EAN 8436016711388 (Batch 009 correction); CUSA-35176",
+   "evidence": [
+    "https://store.tesuragames.com/producto/ankora-deiland-collectors-edition-ps4/",
+    "https://api.vgcollect.com/item/291063"
+   ],
+   "pricecharting": "pal-playstation-4/ankora-lost-days-&-deiland-pocket-planet-collectors-edition",
+   "disposition": "ADDED",
+   "note": "Both games on one disc (VGCollect); EAN is Data's Batch 009 same-ID correction.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot with spine)",
+   "price": "PENDING: No CIB price on the PriceCharting product.",
+   "pricechartingTitle": "Ankora Lost Days & Deiland Pocket Planet [Collectors Edition]",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3255,
+   "title": "Fishing Sim World",
+   "aliases": [],
+   "batch": "008",
+   "package": "Fishing Sim World",
+   "identifiers": "EAN 5016488131957",
+   "evidence": [
+    "https://www.wog.ch/de/index.cfm/details/product/67806-Fishing-Sim-World"
+   ],
+   "pricecharting": "pal-playstation-4/fishing-sim-world",
+   "disposition": "ADDED",
+   "note": "European Dovetail Games disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/4a858b12986865f3d4ad343d60e9d6ce7abfc25bb35507cf14b0fee24c16cce6/1600.jpg",
+   "price": "$15.3 CIB",
+   "pricechartingTitle": "Fishing Sim World",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3256,
+   "title": "Hot Wheels Unleashed 2: Turbocharged",
+   "aliases": [],
+   "batch": "008",
+   "package": "Hot Wheels Unleashed 2: Turbocharged",
+   "identifiers": "EAN 8057168507379",
+   "evidence": [
+    "https://www.wog.ch/en/index.cfm/details/product/253753-Hot-Wheels-Unleashed-2-Turbocharged-EN"
+   ],
+   "pricecharting": "pal-playstation-4/hot-wheels-unleashed-2-turbocharged",
+   "disposition": "ADDED",
+   "note": "European Milestone disc; separate game from Hot Wheels Unleashed.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/b7fccb06f3132cf5c32c95f9c5743610a2c80b2b87dd1a76130ad91ec8828fc5/1600.jpg",
+   "price": "$21.37 CIB",
+   "pricechartingTitle": "Hot Wheels Unleashed 2 Turbocharged",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3257,
+   "title": "Motorcycle Club",
+   "aliases": [],
+   "batch": "008",
+   "package": "Motorcycle Club",
+   "identifiers": "EAN 3499550330342; CUSA-01170",
+   "evidence": [
+    "https://store.playstation.com/en-fi/product/EP4008-CUSA01170_00-MOTORCYCLECLUB00"
+   ],
+   "pricecharting": "pal-playstation-4/motorcycle-club",
+   "disposition": "ADDED",
+   "note": "European Bigben Interactive disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/plspkgwi7mn4msso/1600.jpg",
+   "price": "$7.23 CIB",
+   "pricechartingTitle": "Motorcycle Club",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3258,
+   "title": "Rapala Fishing: Pro Series",
+   "aliases": [],
+   "batch": "008",
+   "package": "Rapala Fishing: Pro Series",
+   "identifiers": "UPC 834656000417",
+   "evidence": [
+    "https://gamefaqs.gamespot.com/ps4/215343-rapala-fishing-pro-series/data"
+   ],
+   "pricecharting": "playstation-4/rapala-fishing-pro-series",
+   "disposition": "ADDED",
+   "note": "North American GameMill disc; UPC matches PriceCharting.",
+   "cover": "COVER NEEDED: PriceCharting product has no image hosted on the accepted image store",
+   "price": "$9.99 CIB",
+   "pricechartingTitle": "Rapala Fishing Pro Series",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3259,
+   "title": "Super Bomberman R 2",
+   "aliases": [],
+   "batch": "008",
+   "package": "Super Bomberman R 2",
+   "identifiers": "UPC 083717203520 (NA disc serial per Data's Batch 009 correction)",
+   "evidence": [
+    "https://www.konami.com/games/us/en/topics/2264/"
+   ],
+   "pricecharting": "playstation-4/super-bomberman-r-2",
+   "disposition": "ADDED",
+   "note": "North American Konami disc; separate game from Super Bomberman R.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/03bc35e9de720cb68f3f78eb5641faf918da30b5a043af2976f965d415afaeb7/1600.jpg",
+   "price": "$15.0 CIB",
+   "pricechartingTitle": "Super Bomberman R 2",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3260,
+   "title": "Asterix & Obelix: Slap Them All! 2",
+   "aliases": [],
+   "batch": "009",
+   "package": "Asterix & Obelix: Slap Them All! 2",
+   "identifiers": "EAN 3701529501470",
+   "evidence": [
+    "https://www.microids.com/asterix-obelix-slap-them-all-2-the-game-is-now-available-in-physical-edition/"
+   ],
+   "pricecharting": "pal-playstation-4/asterix-&-obelix-slap-them-all-2",
+   "disposition": "ADDED",
+   "note": "European Microids disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/12be531eb5ba3baece7be0978ce443b4797c977c3dcc53e8a5f3fa5a04462df5/1600.jpg",
+   "price": "$14.05 CIB",
+   "pricechartingTitle": "Asterix & Obelix: Slap Them All! 2",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3261,
+   "title": "Baboon!",
+   "aliases": [],
+   "batch": "009",
+   "package": "Baboon!",
+   "identifiers": "EAN 8431305026372; CUSA-05046",
+   "evidence": [
+    "https://www.game.es/VIDEOJUEGOS/PLATAFORMAS-AVENTURA/PLAYSTATION-4/BABOON!/131334"
+   ],
+   "pricecharting": "pal-playstation-4/baboon",
+   "disposition": "ADDED",
+   "note": "Spanish PlayStation Talents disc; package states playable in English.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/vfzo2yxn5d3r7fpu/1600.jpg",
+   "price": "$62.17 CIB",
+   "pricechartingTitle": "Baboon",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3262,
+   "title": "BloodRayne 2: ReVamped",
+   "aliases": [],
+   "batch": "009",
+   "package": "BloodRayne 2: ReVamped",
+   "identifiers": "UPC 819976027757; LRG #433",
+   "evidence": [
+    "https://limitedrungames.com/products/limited-run-433-bloodrayne-2-revamped-ps4"
+   ],
+   "pricecharting": "playstation-4/bloodrayne-2-revamped",
+   "disposition": "ADDED",
+   "note": "North American Limited Run Games disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "$40.0 CIB",
+   "pricechartingTitle": "BloodRayne 2: ReVamped",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3263,
+   "title": "Ken Follett's The Pillars of the Earth",
+   "aliases": [
+    "The Pillars of the Earth"
+   ],
+   "batch": "009",
+   "package": "Ken Follett's The Pillars of the Earth",
+   "identifiers": "UPC 848466001090",
+   "evidence": [
+    "https://gamefaqs.gamespot.com/ps4/214292-ken-folletts-the-pillars-of-the-earth/data"
+   ],
+   "pricecharting": "playstation-4/the-pillars-of-the-earth",
+   "disposition": "ADDED",
+   "note": "North American Kalypso disc.",
+   "cover": "COVER NEEDED: PriceCharting product has no image hosted on the accepted image store",
+   "price": "$10.34 CIB",
+   "pricechartingTitle": "The Pillars of the Earth",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3264,
+   "title": "Shiny",
+   "aliases": [],
+   "batch": "009",
+   "package": "Shiny",
+   "identifiers": "UPC 852103007048",
+   "evidence": [
+    "https://gamefaqs.gamespot.com/ps4/211991-shiny/data"
+   ],
+   "pricecharting": "playstation-4/shiny",
+   "disposition": "ADDED",
+   "note": "North American SOEDESCO disc.",
+   "cover": "COVER NEEDED: PriceCharting product has no image hosted on the accepted image store",
+   "price": "PENDING: CIB $41.90 is more than 1.5x the new price $9.48 (thin-sales outlier); held for review rather than published.",
+   "pricechartingTitle": "Shiny",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3265,
+   "title": "The Karate Kid: Street Rumble",
+   "aliases": [],
+   "batch": "009",
+   "package": "The Karate Kid: Street Rumble",
+   "identifiers": "UPC 810110661325",
+   "evidence": [
+    "https://gamemill.com/games/the-karate-kid-street-rumble/"
+   ],
+   "pricecharting": "playstation-4/the-karate-kid-street-rumble",
+   "disposition": "ADDED",
+   "note": "North American GameMill disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/aowqgyb3vnuqhj53/1600.jpg",
+   "price": "$11.66 CIB",
+   "pricechartingTitle": "The Karate Kid: Street Rumble",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3266,
+   "title": "Train Life: A Railway Simulator",
+   "aliases": [
+    "Train Life"
+   ],
+   "batch": "009",
+   "package": "Train Life: A Railway Simulator - The Orient-Express Edition",
+   "identifiers": "UPC 814290018276",
+   "evidence": [
+    "https://www.gamestop.com/video-games/playstation-4/products/train-life-a-railway-simulator-the-orient-express-edition---playstation-4/391614.html"
+   ],
+   "pricecharting": "playstation-4/train-life-a-railway-simulator",
+   "disposition": "ADDED",
+   "note": "North American Nacon/Maximum Games disc (Orient-Express Edition packaging).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/b2abc270d4f0a53de5bb892b169da2b18b483c2ccfe88f32d2e6fb46a3c2f729/1600.jpg",
+   "price": "$15.43 CIB",
+   "pricechartingTitle": "Train Life: A Railway Simulator",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3267,
+   "title": "Motor Strike: Immortal Legends",
+   "aliases": [],
+   "batch": "010",
+   "package": "Motor Strike: Immortal Legends",
+   "identifiers": "EAN 8431305026389; CUSA-06406",
+   "evidence": [
+    "https://www.hobbyconsolas.com/noticias/motor-strike-immortal-legends-ps4-disponible-formato-fisico-game-86924"
+   ],
+   "pricecharting": "pal-playstation-4/motor-strike-immortal-legends",
+   "disposition": "ADDED",
+   "note": "Spanish retail disc; case states playable in English.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (low-resolution (350x495) with black padding)",
+   "price": "$44.62 CIB",
+   "pricechartingTitle": "Motor Strike: Immortal Legends",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3268,
+   "title": "The World of Nubla",
+   "aliases": [
+    "World of Nubla",
+    "El Mundo de Nubla"
+   ],
+   "batch": "010",
+   "package": "The World of Nubla",
+   "identifiers": "EAN 8431305026365; CUSA-07111",
+   "evidence": [
+    "https://www.hobbyconsolas.com/noticias/mundo-nubla-ya-disponible-version-fisica-ps4-88480"
+   ],
+   "pricecharting": "pal-playstation-4/world-of-nubla",
+   "disposition": "ADDED",
+   "note": "Spanish PlayStation Talents disc.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/909c1f614a05679350c3cb9b78bfa7b95041515abf9f6c137b1fd877a64f6694/1600.jpg",
+   "price": "$30.11 CIB",
+   "pricechartingTitle": "World of Nubla",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3269,
+   "title": "Asterix & Obelix XXL: Romastered",
+   "aliases": [
+    "Astérix & Obélix XXL: Romastered"
+   ],
+   "batch": "011",
+   "package": "Asterix & Obelix XXL: Romastered",
+   "identifiers": "EAN 3760156486642; CUSA-19541",
+   "evidence": [
+    "https://bibliographienationale.bnf.fr/cumulatif/get-cumulatif?volet=mmd&year=2021#page=108"
+   ],
+   "pricecharting": "pal-playstation-4/asterix-&-obelix-xxl-romastered",
+   "disposition": "ADDED",
+   "note": "French Microids disc (BnF record lists English).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/52f1cb6a5b78cbf69ff64c11bc3b6c20c743c0b12d1a31f20bda2cd6a2086ba8/1600.jpg",
+   "price": "$15.49 CIB",
+   "pricechartingTitle": "Asterix & Obelix XXL: Romastered",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3270,
+   "title": "GRIME",
+   "aliases": [],
+   "batch": "011",
+   "package": "GRIME",
+   "identifiers": "UPC 754590781176; PLAS-11401",
+   "evidence": [
+    "https://www.wog.ch/en/index.cfm/details/product/172638-GRIME-Asia"
+   ],
+   "pricecharting": "asian-english-playstation-4/grime",
+   "disposition": "ADDED",
+   "note": "Asian English PS4 release; UPC matches PriceCharting.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/29c9507886fa034f005255bb8f3d8d1fb7004f59c3066960e05a9652f930bc41/1600.jpg",
+   "price": "PENDING: CIB $58.77 is more than 1.5x the new price $29.99 (thin-sales outlier); held for review rather than published.",
+   "pricechartingTitle": "Grime",
+   "console": "Asian English Playstation 4"
+  },
+  {
+   "census_id": 3271,
+   "title": "Kamen Rider: Climax Fighters",
+   "aliases": [
+    "KAMEN RIDER: Climax Fighters"
+   ],
+   "batch": "011",
+   "package": "Kamen Rider: Climax Fighters",
+   "identifiers": "EAN 8885011013087; PLAS-10066",
+   "evidence": [
+    "https://www.ebay.com/itm/297042366126"
+   ],
+   "pricecharting": "jp-playstation-4/kamen-rider-climax-fighters",
+   "disposition": "ADDED",
+   "note": "Southeast Asian case with English subtitles. PriceCharting has only the Japanese SKU, so price stays pending.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/35af48338c6f534a3ab0d77e0f56641fc3667a3fce39277bdbd3870c7c8ce760/1600.jpg",
+   "price": "PENDING: PriceCharting has only the Japanese SKU; the Asian English PLAS-10066 SKU is not priced, so no regional substitute is used.",
+   "pricechartingTitle": "Kamen Rider: Climax Fighters",
+   "console": "JP Playstation 4"
+  },
+  {
+   "census_id": 3272,
+   "title": "Nobunaga's Ambition: Awakening",
+   "aliases": [
+    "NOBUNAGA'S AMBITION: Awakening"
+   ],
+   "batch": "011",
+   "package": "Nobunaga's Ambition: Awakening",
+   "identifiers": "4710782159105; PLAS-11410",
+   "evidence": [
+    "https://www.ebay.com/itm/117079137526"
+   ],
+   "pricecharting": "asian-english-playstation-4/nobunaga%27s-ambition-awakening",
+   "disposition": "ADDED",
+   "note": "Asian (Koei Tecmo Taiwan) PS4 release with English voice and subtitles on the rear cover.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/5161909eed2b39e4da207b5abdf6269187d9a87996001338922d2d06ad2c75ea/1600.jpg",
+   "price": "PENDING: No CIB price on the PriceCharting product.",
+   "pricechartingTitle": "Nobunaga's Ambition Awakening",
+   "console": "Asian English Playstation 4"
+  },
+  {
+   "census_id": 3273,
+   "title": "Yuoni",
+   "aliases": [],
+   "batch": "011",
+   "package": "Yuoni",
+   "identifiers": "UPC 0794712742319",
+   "evidence": [
+    "https://www.play-asia.com/en/yuoni-english/13/70eue1"
+   ],
+   "pricecharting": "asian-english-playstation-4/yuoni",
+   "disposition": "ADDED",
+   "note": "Asian English PS4 release; UPC matches PriceCharting.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/lllekpj6yajbkwwq/1600.jpg",
+   "price": "$10.0 CIB",
+   "pricechartingTitle": "Yuoni",
+   "console": "Asian English Playstation 4"
+  },
+  {
+   "census_id": 3274,
+   "title": "Grandia HD Remaster",
+   "aliases": [
+    "Grandia"
+   ],
+   "batch": "012",
+   "package": "Grandia HD Collection",
+   "identifiers": "UPC 810148571962; LRG #544",
+   "evidence": [
+    "https://limitedrungames.com/collections/all/products/limited-run-544-grandia-hd-collection-ps4"
+   ],
+   "pricecharting": "playstation-4/grandia-hd-collection",
+   "disposition": "ADDED",
+   "note": "Both games on one North American Limited Run Games disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "product-level $168.53",
+   "pricechartingTitle": "Grandia HD Collection",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3275,
+   "title": "Grandia II HD Remaster",
+   "aliases": [
+    "Grandia II"
+   ],
+   "batch": "012",
+   "package": "Grandia HD Collection",
+   "identifiers": "UPC 810148571962; LRG #544",
+   "evidence": [
+    "https://limitedrungames.com/collections/all/products/limited-run-544-grandia-hd-collection-ps4"
+   ],
+   "pricecharting": "playstation-4/grandia-hd-collection",
+   "disposition": "ADDED",
+   "note": "Both games on one North American Limited Run Games disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "product-level $168.53",
+   "pricechartingTitle": "Grandia HD Collection",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3276,
+   "title": "Gleylancer",
+   "aliases": [],
+   "batch": "012",
+   "package": "Gleylancer & Gynoug Combo Pack",
+   "identifiers": "UPC 810148573034; LRG #549",
+   "evidence": [
+    "https://limitedrungames.com/de/collections/all/products/limited-run-549-gleylancer-gynoug-ps4"
+   ],
+   "pricecharting": "playstation-4/gleylancer-&-gynoug-combo-pack",
+   "disposition": "ADDED",
+   "note": "Both games on one North American Limited Run Games disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "product-level $35.99",
+   "pricechartingTitle": "Gleylancer & Gynoug Combo Pack",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3277,
+   "title": "Gynoug",
+   "aliases": [],
+   "batch": "012",
+   "package": "Gleylancer & Gynoug Combo Pack",
+   "identifiers": "UPC 810148573034; LRG #549",
+   "evidence": [
+    "https://limitedrungames.com/de/collections/all/products/limited-run-549-gleylancer-gynoug-ps4"
+   ],
+   "pricecharting": "playstation-4/gleylancer-&-gynoug-combo-pack",
+   "disposition": "ADDED",
+   "note": "Both games on one North American Limited Run Games disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "product-level $35.99",
+   "pricechartingTitle": "Gleylancer & Gynoug Combo Pack",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3278,
+   "title": "ExZeus",
+   "aliases": [],
+   "batch": "012",
+   "package": "ExZeus: The Complete Collection",
+   "identifiers": "UPC 819976029171",
+   "evidence": [
+    "https://limitedrungames.com/en-uk/products/exzeus-the-complete-collection-ps4"
+   ],
+   "pricecharting": "playstation-4/exzeus-the-complete-collection",
+   "disposition": "ADDED",
+   "note": "Both games on one North American disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "product-level $37.39",
+   "pricechartingTitle": "Exzeus The Complete Collection",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3279,
+   "title": "ExZeus 2",
+   "aliases": [],
+   "batch": "012",
+   "package": "ExZeus: The Complete Collection",
+   "identifiers": "UPC 819976029171",
+   "evidence": [
+    "https://limitedrungames.com/en-uk/products/exzeus-the-complete-collection-ps4"
+   ],
+   "pricecharting": "playstation-4/exzeus-the-complete-collection",
+   "disposition": "ADDED",
+   "note": "Both games on one North American disc.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "product-level $37.39",
+   "pricechartingTitle": "Exzeus The Complete Collection",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3280,
+   "title": "A Boy and His Blob: Trouble on Blobolonia",
+   "aliases": [],
+   "batch": "012",
+   "package": "A Boy and His Blob Retro Collection",
+   "identifiers": "UPC 810105675429; LRG #498",
+   "evidence": [
+    "https://limitedrungames.com/products/limited-run-498-a-boy-and-his-blob-retro-collection-ps4"
+   ],
+   "pricecharting": "playstation-4/a-boy-and-his-blob-retro-collection",
+   "disposition": "ADDED",
+   "note": "Both 8-bit games on one disc; separate from the existing A Boy and His Blob (2009 WayForward game).",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "product-level $30.76",
+   "pricechartingTitle": "A Boy And His Blob Retro Collection",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3281,
+   "title": "The Rescue of Princess Blobette",
+   "aliases": [
+    "A Boy and His Blob: The Rescue of Princess Blobette"
+   ],
+   "batch": "012",
+   "package": "A Boy and His Blob Retro Collection",
+   "identifiers": "UPC 810105675429; LRG #498",
+   "evidence": [
+    "https://limitedrungames.com/products/limited-run-498-a-boy-and-his-blob-retro-collection-ps4"
+   ],
+   "pricecharting": "playstation-4/a-boy-and-his-blob-retro-collection",
+   "disposition": "ADDED",
+   "note": "Both 8-bit games on one disc; separate from the existing A Boy and His Blob (2009 WayForward game).",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "product-level $30.76",
+   "pricechartingTitle": "A Boy And His Blob Retro Collection",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3282,
+   "title": "Pinkman+",
+   "aliases": [
+    "Pinkman Plus"
+   ],
+   "batch": "013",
+   "package": "Pinkman+",
+   "identifiers": "EAN 3760328370526; CUSA-25821",
+   "evidence": [
+    "https://catalogue.bnf.fr/ark:/12148/cb47157148m"
+   ],
+   "pricecharting": "pal-playstation-4/pinkman-plus",
+   "disposition": "ADDED",
+   "note": "French Red Art Games disc (BnF record lists English).",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "$22.94 CIB",
+   "pricechartingTitle": "Pinkman Plus",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3283,
+   "title": "Survivor: Castaway Island",
+   "aliases": [],
+   "batch": "013",
+   "package": "Survivor: Castaway Island",
+   "identifiers": "EAN 3701529509391; CUSA-42492",
+   "evidence": [
+    "https://catalogue.bnf.fr/ark:/12148/cb47389189n"
+   ],
+   "pricecharting": "pal-playstation-4/survivor-castaway-island",
+   "disposition": "ADDED",
+   "note": "European Microids disc (BnF record lists English).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/56c4551e4fd7abfe50ca539fa52203f0a9a0698c4feb42730dac42b8bc44e38c/1600.jpg",
+   "price": "$16.95 CIB",
+   "pricechartingTitle": "Survivor: Castaway Island",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3284,
+   "title": "Crystal Ortha",
+   "aliases": [],
+   "batch": "014",
+   "package": "Crystal Ortha",
+   "identifiers": "UPC 810105673319; LRG #482; CUSA-25346",
+   "evidence": [
+    "https://www.pricecharting.com/game/playstation-4/crystal-ortha"
+   ],
+   "pricecharting": "playstation-4/crystal-ortha",
+   "disposition": "ADDED",
+   "note": "North American Limited Run Games #482 (1,000 copies); UPC matches PriceCharting.",
+   "cover": "COVER NEEDED: PriceCharting image rejected (angled 3D product shot)",
+   "price": "$21.48 CIB",
+   "pricechartingTitle": "Crystal Ortha",
+   "console": "Playstation 4"
+  },
+  {
+   "census_id": 3285,
+   "title": "Demons of Asteborg",
+   "aliases": [],
+   "batch": "014",
+   "package": "Demons of Asteborg",
+   "identifiers": "EAN 0789993811243; CUSA-41381",
+   "evidence": [
+    "https://www.pricecharting.com/game/pal-playstation-4/demons-of-asteborg"
+   ],
+   "pricecharting": "pal-playstation-4/demons-of-asteborg",
+   "disposition": "ADDED",
+   "note": "European PixelHeart disc; EAN and CUSA match PriceCharting (which dates it 2024-01-31; Data's CSV says 2025-01-16 — unresolved, date not used).",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/cab96d1d9d49aed66417ecbd6e8cbc48a9f8ef89facc86d16da700d3f62cac7b/1600.jpg",
+   "price": "$23.17 CIB",
+   "pricechartingTitle": "Demons Of Asteborg",
+   "console": "PAL Playstation 4"
+  },
+  {
+   "census_id": 3286,
+   "title": "The Falconeer",
+   "aliases": [
+    "The Falconeer: Warrior Edition"
+   ],
+   "batch": "014",
+   "package": "The Falconeer: Warrior Edition",
+   "identifiers": "UPC 810810030872; CUSA-26400",
+   "evidence": [
+    "https://www.pricecharting.com/game/playstation-4/the-falconeer-warrior-edition"
+   ],
+   "pricecharting": "playstation-4/the-falconeer-warrior-edition",
+   "disposition": "ADDED",
+   "note": "North American Wired Productions Warrior Edition; UPC matches PriceCharting.",
+   "cover": "https://storage.googleapis.com/images.pricecharting.com/80bb20aadd97ddb3f66fe4d9333997c8de40beb3acff05bd8caa42761ccd4f68/1600.jpg",
+   "price": "$10.02 CIB",
+   "pricechartingTitle": "The Falconeer [Warrior Edition]",
+   "console": "Playstation 4"
+  }
+ ]
+}
