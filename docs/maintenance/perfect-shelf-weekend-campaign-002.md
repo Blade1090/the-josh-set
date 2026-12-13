@@ -156,6 +156,36 @@ Sources not used, and why:
 
 3. **Optional:** authorize a free MobyGames or TheGamesDB API key for the 69 NEW_SOURCE_NEEDED identities.
 
+## Checkpoint 7 (2026-12-12): API access checked; MobyGames source ready
+The owner authorized free API access to TheGamesDB and MobyGames: no payment details, no auto-renewing trials, credentials kept out of GitHub. Neither key can be obtained without the owner.
+
+- **MobyGames.**
+  - Keys come only through https://www.mobygames.com/api/subscribe/, which needs a registered account (Login/Register). The API documentation offers "options for hobbyists" but does not say whether any option is free.
+  - The non-commercial limit is 720 requests an hour, at most 1 a second. v1 stays available until at least March 2027. New applications are asked to use v2.
+  - The site sits behind a Cloudflare bot check, which we don't bypass.
+  - Covers come per country group and are labelled `Front Cover`, so the API can return regional PS4 box scans.
+- **TheGamesDB.** `api.thegamesdb.net/key.php` shows a key only to a logged-in forum account, and the forum itself needs a login. No anonymous key or public data dump was found.
+
+**Owner steps, if wanted.** Each one creates an account in your name with your email, so only you can do it.
+1. Register at mobygames.com.
+2. Open https://www.mobygames.com/api/subscribe/ and choose an option only if it is free with no card and no trial.
+3. Save the key in `%USERPROFILE%\.shelfcheck\mobygames-api-key.txt`, or set it as `MOBYGAMES_API_KEY`. Never put it in the repository.
+4. Run `python tools/perfect-shelf-campaign.py round 008 mobygames --step NEW_SOURCE_NEEDED`. It paces itself to one request every 5.2 s; 69 titles need about 140 requests, roughly 15 minutes.
+5. Run the rectifier and do the visual check as usual.
+
+The same steps would work for a TheGamesDB key, but that source is not built yet: TheGamesDB box art is mostly the lead-region front.
+
+**`mobygames` source** (in `tools/perfect-shelf-campaign.py`):
+- Searches PS4 games by title.
+- Keeps exact matches and the title plus edition words.
+- Offers up to 3 `Front Cover` scans per game: US first, then Canada, UK and Australia, larger scans first.
+- Adds a "Scan of the <country> release" note for other regions.
+- Never logs the key.
+- With no key, it stops before touching any log.
+- Checked against a mocked API. It has not run live yet.
+
+The 93 gallery candidates are unchanged and kept for the owner's Monday review, along with the eStarland lookups.
+
 ## Resume here
 1. `git checkout campaign/perfect-shelf-weekend-002` in `C:\Users\josh\Documents\tjs-recovery-001`, then rebuild the ledger with `python tools/perfect-shelf-campaign.py ledger`.
 2. ~~Round 1: RETRY_RETAINED~~ (done, checkpoint 2).

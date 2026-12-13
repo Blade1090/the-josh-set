@@ -14,7 +14,7 @@ python tools/perfect-shelf-campaign.py ledger
       NEVER_RESEARCHED      no research recorded
 python tools/perfect-shelf-campaign.py round <n> <source,...> [--step NEXT_STEP,...] [--limit N]
     Sources: pricecharting, limitedrun, estarland, stores (Strictly Limited, eastasiasoft, Super Rare, Premium
-    Edition, Funstock public Shopify search), pricecharting_variant (shorter title forms), redart (Red Art Games PS4 catalogue, crawled once), wikipedia (infobox image via the MediaWiki API). Default step RETRY_RETAINED; e.g. round 2 used
+    Edition, Funstock public Shopify search), pricecharting_variant (shorter title forms), redart (Red Art Games PS4 catalogue, crawled once), wikipedia (infobox image via the MediaWiki API), mobygames (PS4 front-cover scans via the MobyGames API; needs the owner's key in MOBYGAMES_API_KEY or ~/.shelfcheck/mobygames-api-key.txt, never in the repo). Default step RETRY_RETAINED; e.g. round 2 used
     `round 003 pricecharting,limitedrun,estarland --step NEVER_RESEARCHED`.
     Research round n for the RETRY_RETAINED identities whose PriceCharting outcome is not final (missing covers
     first): exact-title PS4 product search on PriceCharting (normalized or compact exact match, US then PAL /
@@ -219,6 +219,63 @@ def title_variants(title, R):
     return out
 
 
+MOBY = 'https://api.mobygames.com/v1'
+MOBY_KEY_FILE = os.path.join(os.path.expanduser('~'), '.shelfcheck', 'mobygames-api-key.txt')
+MOBY_COUNTRY_RANK = {'United States': 0, 'Canada': 1, 'United Kingdom': 2, 'Australia': 3, 'Worldwide': 4}
+
+
+def moby_key():
+    """The owner's MobyGames API key: env MOBYGAMES_API_KEY, else ~/.shelfcheck/mobygames-api-key.txt.
+    Kept outside the repository and never logged (request URLs are recorded without it)."""
+    k = os.environ.get('MOBYGAMES_API_KEY') or (open(MOBY_KEY_FILE, encoding='utf-8').read().strip() if os.path.exists(MOBY_KEY_FILE) else '')
+    return k or None
+
+
+class Moby:
+    """MobyGames API v1 (non-commercial limit: 720 requests/hour, at most 1/second), paced at one request every 5.2 s."""
+    def __init__(self, key):
+        import time
+        self.key, self.last, self.time = key, 0.0, time
+        plats = self.get('/platforms')['platforms']
+        self.ps4 = next(p['platform_id'] for p in plats if p['platform_name'] == 'PlayStation 4')
+
+    def get(self, path, **params):
+        import urllib.parse, urllib.request, urllib.error
+        for attempt in range(4):
+            wait = 5.2 - (self.time.time() - self.last)
+            if wait > 0: self.time.sleep(wait)
+            self.last = self.time.time()
+            url = MOBY + path + '?' + urllib.parse.urlencode({**params, 'api_key': self.key})
+            try:
+                return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'ShelfCheck cover research'}), timeout=30).read())
+            except urllib.error.HTTPError as e:
+                if e.code == 429 and attempt < 3: self.time.sleep(60); continue
+                raise RuntimeError(f'MobyGames {e.code} on {path}') from None
+
+    def lookup(self, R, names, title):
+        """PS4 games whose title is the census title (or it plus edition words), and each one's front-cover scans,
+        best country first. Returns [(game, cover, country, match)]."""
+        hits = self.get('/games', title=title[:128], platform=self.ps4, format='brief')['games']
+        out = []
+        for g in hits:
+            n = R.norm(g['title']); m = None
+            for w in names:
+                if n == w or n == 'the ' + w or 'the ' + n == w: m = 'exact'; break
+                if n.startswith(w + ' ') and set(n[len(w) + 1:].split()) <= R.EDITION_WORDS: m = m or 'edition_variant'
+            if not m: continue
+            groups = self.get(f"/games/{g['game_id']}/platforms/{self.ps4}/covers").get('cover_groups') or []
+            fronts = []
+            for grp in groups:
+                cs = grp.get('countries') or []
+                rank = min((MOBY_COUNTRY_RANK.get(c, 9) for c in cs), default=9)
+                for c in grp.get('covers') or []:
+                    if (c.get('scan_of') or '').lower() == 'front cover' and c.get('image'):
+                        fronts.append((rank, ', '.join(cs) or 'unknown', c))
+            for rank, country, c in sorted(fronts, key=lambda x: (x[0], -(x[2].get('width') or 0) * (x[2].get('height') or 0)))[:3]:
+                out.append((g, c, country, m))
+        return out
+
+
 def _module(name, path):
     import importlib.util
     spec = importlib.util.spec_from_file_location(name, path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
@@ -256,6 +313,10 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
     pcs = [r for r in targets if any(x in r['retrySources'] and (r['id'], x) not in done for x in sources)][:limit]
     est_idx = R.estarland_index() if 'estarland' in sources else None
     ra_cat = redart_catalog(R) if 'redart' in sources else None
+    moby = None
+    if 'mobygames' in sources:
+        if not moby_key(): sys.exit(f'mobygames: no API key. Set MOBYGAMES_API_KEY or put the key in {MOBY_KEY_FILE} (outside the repository).')
+        moby = Moby(moby_key())
     last = [0.0]
     def get(url):
         for attempt in range(4):
@@ -334,6 +395,15 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
                 elif not w['image']: add({**t, 'source': 'wikipedia', 'result': 'no_infobox_image', 'final': True, 'detail': w['page']})
                 else: offer('wikipedia', w['image'], {'match': 'infobox image', 'sourcePage': w['page']})
             except Exception as e: add({**t, 'source': 'wikipedia', 'result': 'error', 'final': False, 'detail': str(e)[:200]})
+        if moby and 'mobygames' in r['retrySources'] and (r['id'], 'mobygames') not in done:
+            try:
+                hits = moby.lookup(R, names, r['title'])
+                if not hits: add({**t, 'source': 'mobygames', 'result': 'no_match', 'final': True, 'detail': 'no PS4 game with this title, or no front-cover scan'})
+                for g, c, country, m in hits:
+                    img = c['image'].replace('http://', 'https://', 1)
+                    offer('mobygames', img, {'match': m, 'sourcePage': g['moby_url'].replace('http://', 'https://', 1) + '/covers/', 'region': country, 'note': g['title']},
+                          [] if country.startswith('United States') or country.startswith('Canada') else [f'Scan of the {country} release.'])
+            except Exception as e: add({**t, 'source': 'mobygames', 'result': 'error', 'final': False, 'detail': str(e)[:200]})
         if est_idx is not None and 'estarland' in r['retrySources'] and (r['id'], 'estarland') not in done:
             hits = R.estarland_matches(names, est_idx)
             if not hits: add({**t, 'source': 'estarland', 'result': 'no_match', 'final': True, 'detail': 'no PS4 sitemap product matches the title'})
