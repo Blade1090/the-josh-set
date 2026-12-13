@@ -1,6 +1,10 @@
 # ShelfCheck weekend progress report (2026-12-12/13)
 
 This is the consolidated record of unsupervised weekend work, kept up to date as work lands.
+
+> **Update 2026-12-13:** superseded for Monday by `2026-12-14-monday-release-candidate.md` (release candidate, census batches 003–014,
+> the Fuga hold, and corrected price figures). The "109 pending are compilation components" figure below came from a harness that cannot
+> see Model A prices. In-app, only 10 identities are pending.
 Nothing here is merged or deployed. Every branch below is pushed and awaits ChatGPT review. Artwork waits for the owner.
 
 ## Branches to review
