@@ -117,6 +117,45 @@
 
 **Backlog now:** AWAITING_REVIEW 93, NEW_SOURCE_NEEDED 69, OWNER_DEFERRED 13.
 
+## Checkpoint 6 (2026-12-13): PriceCharting title variants; free sources exhausted
+**Round 007:** PriceCharting searched on shorter title forms (`round 007 pricecharting_variant --step NEW_SOURCE_NEEDED`).
+- 28 titles had a usable variant: 22 no exact product, and 6 matches whose images had all been excluded in earlier rounds. No gallery was opened.
+- **Fix:** that round showed the duplicate guard ignored excluded images. It now refuses any image excluded after visual review, and a new regression test checks that no gallery ever offers one (recovery tests 51).
+
+**Where research stands:** every free, policy-compliant source has been tried for every backlog identity, and every outcome is logged. Sources tried:
+- Retained data: PriceCharting (title, reviewed aliases, title variants), eStarland sitemap, Limited Run, LaunchBox and GameEye.
+- Publisher stores: Strictly Limited Games, eastasiasoft, Super Rare Games, Premium Edition Games, Funstock and Red Art Games.
+- English Wikipedia.
+
+Sources not used, and why:
+- Play-Asia, eStarland product pages, Amazon and GameFAQs: bot-protected.
+- MobyGames, IGDB and TheGamesDB: their APIs need an account and key, which is outside this campaign's authorization (no new accounts without the owner).
+
+**Owner actions that unblock more covers:**
+1. **Review the open galleries.** They hold 93 identities in total.
+   - Undecided candidates: replace-001 (66 identities), replace-002, replace-006.
+   - Corrected fronts: rectify-003, rectify-004, rectify-005, rectify-006.
+   - Export decisions as usual; the release branch records and promotes them.
+2. **eStarland lookups.** The image name appears only on the bot-challenged product page. Open the page, copy the box-front image URL into a suggested URL, and the engine screens it.
+
+| Identity | eStarland product page |
+|---|---|
+| Back to the Future: The Game | https://www.estarland.com/product-description/Playstation4/Back-to-the-Future-The-Game/48898 |
+| Below | https://www.estarland.com/product-description/Playstation4/Below-Steelbook-Edition/73233 |
+| Cabela's African Adventures | https://www.estarland.com/product-description/Playstation4/Cabelas-African-Adventures/53091 |
+| Dead Alliance | https://www.estarland.com/product-description/Playstation4/Dead-Alliance/53751 |
+| Fight'N Rage | https://www.estarland.com/product-description/Playstation4/FightN-Rage/76371 |
+| Minecraft: Story Mode - A Telltale Games Series | https://www.estarland.com/product-description/Playstation4/Minecraft-Story-Mode-The-Complete-Adventure/52420 |
+| OlliOlli | https://www.estarland.com/product-description/Playstation4/OlliOlli-Epic-Combo-Edition/51552 |
+| Redout | https://www.estarland.com/product-description/Playstation4/Redout/53064 |
+| Samurai Shodown VI | https://www.estarland.com/product-description/Playstation4/Samurai-Shodown-VI/62372 |
+| Super Robot Wars V | https://www.estarland.com/product-description/Playstation4/Super-Robot-Wars-V/58215 |
+| Super Robot Wars X | https://www.estarland.com/product-description/Playstation4/Super-Robot-Wars-X/58217 |
+| The Great Ace Attorney 2: Resolve | https://www.estarland.com/product-description/Playstation4/Great-Ace-Attorney-Chronicles/64959 |
+| The Great Ace Attorney: Adventures | https://www.estarland.com/product-description/Playstation4/Great-Ace-Attorney-Chronicles/64959 |
+
+3. **Optional:** authorize a free MobyGames or TheGamesDB API key for the 69 NEW_SOURCE_NEEDED identities.
+
 ## Resume here
 1. `git checkout campaign/perfect-shelf-weekend-002` in `C:\Users\josh\Documents\tjs-recovery-001`, then rebuild the ledger with `python tools/perfect-shelf-campaign.py ledger`.
 2. ~~Round 1: RETRY_RETAINED~~ (done, checkpoint 2).
@@ -125,5 +164,5 @@
    - Log every outcome to `campaign/research-log-002.json` (same entry format, `final` set).
    - Write the batch as `recovery/replace-002-candidates.json`, run the rectifier on it, check by eye, and open the gallery.
 3. ~~Round 2: NEVER_RESEARCHED~~ (done, checkpoint 3).
-4. **Round 3: NEW_SOURCE_NEEDED.** Publisher stores and Wikipedia are done (checkpoint 3). Next: further publisher stores, checked one by one for public search and robots.txt. Find a source not yet tried for these titles: a publisher store (other than Limited Run), a retailer listing image or a regional box front. Log every attempt.
+4. **Round 3: NEW_SOURCE_NEEDED.** Publisher stores and Wikipedia are done (checkpoint 3). Publisher stores, Red Art Games, alias images and title variants are done (checkpoints 4–6). Free sources are exhausted; see the owner actions in checkpoint 6. Find a source not yet tried for these titles: a publisher store (other than Limited Run), a retailer listing image or a regional box front. Log every attempt.
 5. After every round: rebuild the ledger, run `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`, commit, and push this branch. Owner-accepted images are promoted on a separate release branch, never from here.

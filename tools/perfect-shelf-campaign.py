@@ -14,7 +14,7 @@ python tools/perfect-shelf-campaign.py ledger
       NEVER_RESEARCHED      no research recorded
 python tools/perfect-shelf-campaign.py round <n> <source,...> [--step NEXT_STEP,...] [--limit N]
     Sources: pricecharting, limitedrun, estarland, stores (Strictly Limited, eastasiasoft, Super Rare, Premium
-    Edition, Funstock public Shopify search), redart (Red Art Games PS4 catalogue, crawled once), wikipedia (infobox image via the MediaWiki API). Default step RETRY_RETAINED; e.g. round 2 used
+    Edition, Funstock public Shopify search), pricecharting_variant (shorter title forms), redart (Red Art Games PS4 catalogue, crawled once), wikipedia (infobox image via the MediaWiki API). Default step RETRY_RETAINED; e.g. round 2 used
     `round 003 pricecharting,limitedrun,estarland --step NEVER_RESEARCHED`.
     Research round n for the RETRY_RETAINED identities whose PriceCharting outcome is not final (missing covers
     first): exact-title PS4 product search on PriceCharting (normalized or compact exact match, US then PAL /
@@ -206,6 +206,19 @@ def redart_lookup(R, names, catalog):
     return out
 
 
+def title_variants(title, R):
+    """Shorter forms PriceCharting may list a PS4 game under. Only (a) the edition phrase removed, (b) the part before
+    ' - ', (c) the part before ':' when it has at least two words and does not end in a number-less series stem.
+    Never the full title (already searched). Matches are offered with a 'confirm this edition' note."""
+    out = []
+    t2 = re.sub(r'[:\s-]*\b(?:(?:Enhanced|Complete|Ultimate|Definitive|Deluxe|Extended|Console|Lunar|Zero Light|Special|Limited|Collector\'?s|\d+(?:st|nd|rd|th) Anniversary) )+Edition\b', '', title, flags=re.I)
+    t2 = re.sub(r'\s*-\s*Director\'?s Cut$', '', t2, flags=re.I).strip(' :-')
+    for v in [t2, re.split(r'\s+-\s+', title)[0].strip(), title.split(':')[0].strip() if ':' in title else '']:
+        if not v or R.norm(v) == R.norm(title) or v in out or len(R.norm(v).split()) < 2: continue
+        out.append(v)
+    return out
+
+
 def _module(name, path):
     import importlib.util
     spec = importlib.util.spec_from_file_location(name, path); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
@@ -222,6 +235,12 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
                       'auto': u.get('auto'), 'autoReason': u.get('autoReason'), 'width': u.get('width'), 'height': u.get('height')}
             for u in q['units'] for x in u['identities']}
     offered = {o['sha256'] for v in L['identities'].values() for o in v['offered']}
+    # Images excluded after visual review (or superseded by a correction) are never offered again either: their log
+    # detail starts with the image URL and carries '(<sha256 prefix>)'.
+    seen_bad = [r['detail'] for v in L['identities'].values() for r in v['research']
+                if r['result'] in ('excluded_after_visual_review', 'superseded_by_correction', 'not_offered_raw') and r.get('detail')]
+    bad_urls = {d.split(' ')[1 if d.startswith('corrected ') else 0].split('?')[0] for d in seen_bad}
+    bad_sha = {m for d in seen_bad for m in re.findall(r'\(([0-9a-f]{12})\)', d)}
     logp = f'{OUT}/research-log-{n}.json'
     log = load(logp) if os.path.exists(logp) else {'about': f'Perfect Shelf campaign research log, round {n}.', 'entries': []}
     done = {(e['id'], e['source']) for e in log['entries'] if e.get('final')}
@@ -255,7 +274,7 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
             res = R.screen(img)
             if 'error' in res:
                 add({**t, 'source': source, 'result': 'image_unavailable', 'final': source != 'estarland', 'detail': f"{img}: {res['error']}"}); return False
-            if res['sha256'] in offered or res['sha256'] == live.get(r['id'], {}).get('sha256'):
+            if res['sha256'] in offered or res['sha256'][:12] in bad_sha or img.split('?')[0] in bad_urls or res['sha256'] == live.get(r['id'], {}).get('sha256'):
                 add({**t, 'source': source, 'result': 'already_offered_or_shown', 'final': True, 'detail': img}); return True
             offered.add(res['sha256'])
             found.append({'source': source, **extra, **res, 'imageUrl': res['url'], 'upgradeNotes': list(notes)})
@@ -289,6 +308,25 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
                 except Exception as e: add({**t, 'source': 'redart', 'result': 'gallery_unavailable', 'final': False, 'detail': f"{p_['page']}: {str(e)[:120]}"})
                 for img in imgs:
                     _t.sleep(1.5); offer('redart', img, {'match': m, 'sourcePage': p_['page'], 'note': p_['title']})
+        if 'pricecharting_variant' in r['retrySources'] and (r['id'], 'pricecharting_variant') not in done:
+            vs = title_variants(r['title'], R)
+            if not vs: add({**t, 'source': 'pricecharting_variant', 'result': 'no_variant', 'final': True, 'detail': 'title has no shorter form'})
+            hit = False
+            for v in vs:
+                try: final, raw = get(PC.SEARCH + urllib.parse.quote(v + ' Playstation 4'))
+                except Exception as e: add({**t, 'source': 'pricecharting_variant', 'result': 'error', 'final': False, 'detail': f'{v}: {str(e)[:150]}'}); hit = True; break
+                ex = sorted((c for c in PC.parse_candidates(final, raw) if PC.norm(c['title']) == PC.norm(v)), key=lambda c: (c['regionRank'], c['url']))
+                for c in ex[:1]:
+                    img = c.get('image')
+                    if not img:
+                        try: fu, fr = get(c['url']); pcs_ = PC.parse_candidates(fu, fr); img = pcs_[0].get('image') if pcs_ else None
+                        except Exception: img = None
+                    if img:
+                        hit = True; last[0] = time.time()
+                        offer('pricecharting', img, {'match': f"title variant '{v}' (PriceCharting lists '{c['title']}')", 'sourcePage': c['url'], 'region': c['region']},
+                              [f"Matched on the shorter title '{c['title']}': confirm it is this edition."] + ([] if c['region'] == 'US/NTSC' else [f"Source is the {c['region']} edition."]))
+                if hit: break
+            if vs and not hit: add({**t, 'source': 'pricecharting_variant', 'result': 'no_match', 'final': True, 'detail': 'no exact PS4 product for: ' + '; '.join(vs)})
         if 'wikipedia' in r['retrySources'] and (r['id'], 'wikipedia') not in done:
             try:
                 w = wikipedia_lookup(R, names, r['title'])

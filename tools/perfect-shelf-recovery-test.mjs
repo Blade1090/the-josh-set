@@ -467,6 +467,16 @@ await test('campaign: no image (sha256) is offered in two galleries, and new gal
   }
 });
 
+await test('campaign: no gallery offers an image that a campaign log excluded after visual review', () => {
+  const logs = fs.existsSync('audit-out/perfect-shelf/campaign') ? fs.readdirSync('audit-out/perfect-shelf/campaign').filter((f) => /^research-log-\d+\.json$/.test(f)) : [];
+  const bad = new Set(logs.flatMap((f) => JSON.parse(fs.readFileSync(`audit-out/perfect-shelf/campaign/${f}`, 'utf8')).entries)
+    .filter((e) => e.result === 'excluded_after_visual_review' && !/^corrected /.test(e.detail || '')).flatMap((e) => [...(e.detail || '').matchAll(/\(([0-9a-f]{12})\)/g)].map((m) => `${e.id}:${m[1]}`)));
+  const dir = 'audit-out/perfect-shelf/recovery';
+  for (const f of fs.readdirSync(dir).filter((f) => /^(replace|rectify)-\d+-candidates\.json$/.test(f)))
+    for (const u of JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')).units) for (const c of u.candidates)
+      assert.ok(!bad.has(`${u.id}:${c.sha256.slice(0, 12)}`), `${f} offers ${u.id} ${c.sha256.slice(0, 12)}, excluded after visual review`);
+});
+
 // ---- promotion engine end to end: sequential campaigns on a temp copy of the real census ----------------
 {
   const IMG = { '/r1.jpg': Buffer.from('replacement-one'), '/r2.jpg': Buffer.from('replacement-two'), '/r3.jpg': Buffer.from('replacement-three') };
