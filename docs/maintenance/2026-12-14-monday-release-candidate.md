@@ -37,9 +37,9 @@ Plus RC-only commits: the HLTB run for the new identities, its cache-bust, and t
   | | Covered | Missing |
   |---|---|---|
   | Dossiers | 76 | — |
-  | Prices | 66 | 10 (documented) |
-  | Covers | 47 | 29 COVER NEEDED |
-  | HLTB | 34 | — |
+  | Prices | 67 | 9 (documented) |
+  | Covers | 50 | 26 COVER NEEDED |
+  | HLTB | 34 | 42 (no GameEye data, incl. batch 003's 6) |
 
   The covers that are missing were angled, padded or low-res, and none were fabricated.
 - Original incremental CSVs for 004–013 were not on disk. The intake used the Sunday report's per-batch rows, and this is noted in
@@ -56,7 +56,7 @@ Plus RC-only commits: the HLTB run for the new identities, its cache-bust, and t
 | Dossiers | 100% | 100% |
 | Prices (in-app `priceFor`) | — | 2,821 / 2,831 (99.6%); 139 via Model A |
 | HLTB verified | 2,200 | 2,417 (85.4%) |
-| Covers | — | +169 (PR #153), +47 new census covers |
+| Covers | — | +169 (PR #153), +50 new census covers |
 
 ## Owner decisions for Monday
 1. **Merge order:** PR #153, then maintenance, then census 003, then census 004–014. Alternatively merge `release/rc-2026-12-14` as
