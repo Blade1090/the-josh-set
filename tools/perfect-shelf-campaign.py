@@ -219,9 +219,11 @@ def title_variants(title, R):
     return out
 
 
-MOBY = 'https://api.mobygames.com/v1'
+MOBY_BASE = 'https://api.mobygames.com'
 MOBY_KEY_FILE = os.path.join(os.path.expanduser('~'), '.shelfcheck', 'mobygames-api-key.txt')
 MOBY_COUNTRY_RANK = {'United States': 0, 'Canada': 1, 'United Kingdom': 2, 'Australia': 3, 'Worldwide': 4}
+# Status 2026-12-12: the owner's MobyGames account exists and complimentary research API access (12 months) is
+# PENDING EXTERNAL APPROVAL. No request is made without a key; the owner supplies it securely if approved.
 
 
 def moby_key():
@@ -231,13 +233,23 @@ def moby_key():
     return k or None
 
 
+def _txt(v):
+    """A v2 field the documentation shows both as a string and as an object: its name as text."""
+    if isinstance(v, dict): return str(v.get('name') or v.get('platform_name') or v.get('type_name') or v.get('title') or '')
+    return '' if v is None else str(v)
+
+
 class Moby:
-    """MobyGames API v1 (non-commercial limit: 720 requests/hour, at most 1/second), paced at one request every 5.2 s."""
-    def __init__(self, key):
+    """MobyGames API, v2 by default (MOBYGAMES_API_VERSION=v1 for the legacy API, available until at least March 2027).
+    Paced at one request every 5.2 s, inside the documented non-commercial limit (720/hour, at most 1/second);
+    a 429 waits 60 s. v2 shape per the official Postman collection: GET /v2/games?title&platform&include=...covers
+    returns cover groups (countries[], platforms[], images[] with type, image_url, width, height)."""
+    def __init__(self, key, version=None):
         import time
         self.key, self.last, self.time = key, 0.0, time
+        self.v = version or os.environ.get('MOBYGAMES_API_VERSION') or 'v2'
         plats = self.get('/platforms')['platforms']
-        self.ps4 = next(p['platform_id'] for p in plats if p['platform_name'] == 'PlayStation 4')
+        self.ps4 = next(p['platform_id'] for p in plats if _txt(p.get('platform_name') or p.get('name')) == 'PlayStation 4')
 
     def get(self, path, **params):
         import urllib.parse, urllib.request, urllib.error
@@ -245,34 +257,60 @@ class Moby:
             wait = 5.2 - (self.time.time() - self.last)
             if wait > 0: self.time.sleep(wait)
             self.last = self.time.time()
-            url = MOBY + path + '?' + urllib.parse.urlencode({**params, 'api_key': self.key})
+            url = f'{MOBY_BASE}/{self.v}{path}?' + urllib.parse.urlencode({**params, 'api_key': self.key})
             try:
                 return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'ShelfCheck cover research'}), timeout=30).read())
             except urllib.error.HTTPError as e:
                 if e.code == 429 and attempt < 3: self.time.sleep(60); continue
-                raise RuntimeError(f'MobyGames {e.code} on {path}') from None
+                raise RuntimeError(f'MobyGames {self.v} {e.code} on {path}') from None   # never the URL: it carries the key
+            except urllib.error.URLError as e:
+                raise RuntimeError(f'MobyGames {self.v} network error on {path}: {e.reason}') from None
+
+    def _match(self, R, names, title):
+        n = R.norm(title); m = None
+        for w in names:
+            if n == w or n == 'the ' + w or 'the ' + n == w: return 'exact'
+            if n.startswith(w + ' ') and set(n[len(w) + 1:].split()) <= R.EDITION_WORDS: m = 'edition_variant'
+        return m
+
+    def _fronts_v1(self, g):
+        out = []
+        for grp in self.get(f"/games/{g['game_id']}/platforms/{self.ps4}/covers").get('cover_groups') or []:
+            cs = [_txt(c) for c in grp.get('countries') or []]
+            for c in grp.get('covers') or []:
+                if _txt(c.get('scan_of')).lower() == 'front cover' and c.get('image'):
+                    out.append((cs, {'image': c['image'], 'width': c.get('width'), 'height': c.get('height')}, ''))
+        return out
+
+    def _fronts_v2(self, g):
+        out = []
+        for grp in g.get('covers') or []:
+            plats = [_txt(p) if not isinstance(p, int) else p for p in grp.get('platforms') or []]
+            if plats and not any(p == self.ps4 or (isinstance(p, str) and p.strip() in ('PlayStation 4', str(self.ps4))) for p in plats):
+                continue                       # a cover group of another platform
+            if not plats and not g.get('_platformFiltered'): continue
+            cs = [_txt(c) for c in grp.get('countries') or []]
+            for im in grp.get('images') or []:
+                url = im.get('image_url') or im.get('original_url')
+                if _txt(im.get('type')).lower() == 'front cover' and url:
+                    out.append((cs, {'image': url, 'width': im.get('width') or im.get('original_width'), 'height': im.get('height') or im.get('original_height')},
+                                '' if plats else 'MobyGames did not state this cover group\'s platform; confirm it is the PS4 release.'))
+        return out
 
     def lookup(self, R, names, title):
         """PS4 games whose title is the census title (or it plus edition words), and each one's front-cover scans,
-        best country first. Returns [(game, cover, country, match)]."""
-        hits = self.get('/games', title=title[:128], platform=self.ps4, format='brief')['games']
+        best country first, at most 3 per game. Returns [(game, cover, country, match, note)]."""
+        if self.v == 'v1': hits = self.get('/games', title=title[:128], platform=self.ps4, format='brief')['games']
+        else: hits = self.get('/games', title=title[:128], platform=self.ps4, include='game_id,title,moby_url,covers')['games']
         out = []
         for g in hits:
-            n = R.norm(g['title']); m = None
-            for w in names:
-                if n == w or n == 'the ' + w or 'the ' + n == w: m = 'exact'; break
-                if n.startswith(w + ' ') and set(n[len(w) + 1:].split()) <= R.EDITION_WORDS: m = m or 'edition_variant'
+            m = self._match(R, names, g.get('title') or '')
             if not m: continue
-            groups = self.get(f"/games/{g['game_id']}/platforms/{self.ps4}/covers").get('cover_groups') or []
-            fronts = []
-            for grp in groups:
-                cs = grp.get('countries') or []
-                rank = min((MOBY_COUNTRY_RANK.get(c, 9) for c in cs), default=9)
-                for c in grp.get('covers') or []:
-                    if (c.get('scan_of') or '').lower() == 'front cover' and c.get('image'):
-                        fronts.append((rank, ', '.join(cs) or 'unknown', c))
-            for rank, country, c in sorted(fronts, key=lambda x: (x[0], -(x[2].get('width') or 0) * (x[2].get('height') or 0)))[:3]:
-                out.append((g, c, country, m))
+            g = {**g, 'game_id': g.get('game_id', g.get('id')), '_platformFiltered': True}
+            fronts = self._fronts_v1(g) if self.v == 'v1' else self._fronts_v2(g)
+            ranked = sorted(fronts, key=lambda f: (min((MOBY_COUNTRY_RANK.get(c, 9) for c in f[0]), default=9), -(f[1]['width'] or 0) * (f[1]['height'] or 0)))
+            for cs, c, note in ranked[:3]:
+                out.append((g, c, ', '.join(cs) or 'unknown country', m, note))
         return out
 
 
@@ -399,10 +437,10 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
             try:
                 hits = moby.lookup(R, names, r['title'])
                 if not hits: add({**t, 'source': 'mobygames', 'result': 'no_match', 'final': True, 'detail': 'no PS4 game with this title, or no front-cover scan'})
-                for g, c, country, m in hits:
+                for g, c, country, m, note in hits:
                     img = c['image'].replace('http://', 'https://', 1)
-                    offer('mobygames', img, {'match': m, 'sourcePage': g['moby_url'].replace('http://', 'https://', 1) + '/covers/', 'region': country, 'note': g['title']},
-                          [] if country.startswith('United States') or country.startswith('Canada') else [f'Scan of the {country} release.'])
+                    offer('mobygames', img, {'match': m, 'sourcePage': (g.get('moby_url') or '').replace('http://', 'https://', 1).rstrip('/') + '/covers/', 'region': country, 'note': g['title']},
+                          ([] if country.startswith('United States') or country.startswith('Canada') else [f'Scan of the {country} release.']) + ([note] if note else []))
             except Exception as e: add({**t, 'source': 'mobygames', 'result': 'error', 'final': False, 'detail': str(e)[:200]})
         if est_idx is not None and 'estarland' in r['retrySources'] and (r['id'], 'estarland') not in done:
             hits = R.estarland_matches(names, est_idx)

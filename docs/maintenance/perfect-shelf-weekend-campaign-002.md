@@ -166,23 +166,35 @@ The owner authorized free API access to TheGamesDB and MobyGames: no payment det
   - Covers come per country group and are labelled `Front Cover`, so the API can return regional PS4 box scans.
 - **TheGamesDB.** `api.thegamesdb.net/key.php` shows a key only to a logged-in forum account, and the forum itself needs a login. No anonymous key or public data dump was found.
 
-**Owner steps, if wanted.** Each one creates an account in your name with your email, so only you can do it.
-1. Register at mobygames.com.
-2. Open https://www.mobygames.com/api/subscribe/ and choose an option only if it is free with no card and no trial.
-3. Save the key in `%USERPROFILE%\.shelfcheck\mobygames-api-key.txt`, or set it as `MOBYGAMES_API_KEY`. Never put it in the repository.
-4. Run `python tools/perfect-shelf-campaign.py round 008 mobygames --step NEW_SOURCE_NEEDED`. It paces itself to one request every 5.2 s; 69 titles need about 140 requests, roughly 15 minutes.
-5. Run the rectifier and do the visual check as usual.
+**Status, 2026-12-12: MobyGames access is PENDING EXTERNAL APPROVAL.**
+- The owner created a MobyGames account and requested complimentary research API access (12 months). MobyGames is reviewing the application.
+- No MobyGames API request has been made, and none will be made without the key.
+- The owner will supply the key securely if the application is approved.
 
-The same steps would work for a TheGamesDB key, but that source is not built yet: TheGamesDB box art is mostly the lead-region front.
+**When the key arrives:**
+1. Save it as `%USERPROFILE%\.shelfcheck\mobygames-api-key.txt`, or in the environment variable `MOBYGAMES_API_KEY`. Never put it in the repository.
+2. Run `python tools/perfect-shelf-campaign.py round 008 mobygames --step NEW_SOURCE_NEEDED`.
+   - It paces itself to one request every 5.2 s, about 75 requests for 69 titles.
+   - v2 returns covers within the game search, so that is roughly 7 minutes.
+3. Run the rectifier and check every image by eye as usual.
 
-**`mobygames` source** (in `tools/perfect-shelf-campaign.py`):
-- Searches PS4 games by title.
-- Keeps exact matches and the title plus edition words.
-- Offers up to 3 `Front Cover` scans per game: US first, then Canada, UK and Australia, larger scans first.
-- Adds a "Scan of the <country> release" note for other regions.
-- Never logs the key.
-- With no key, it stops before touching any log.
-- Checked against a mocked API. It has not run live yet.
+**TheGamesDB** is not built: its box art is mostly the lead-region front, and getting a key needs a forum account.
+
+**`mobygames` source** (`tools/perfect-shelf-campaign.py`):
+- **API version.** It uses v2 by default. Set `MOBYGAMES_API_VERSION=v1` for the legacy API.
+- **v2 shape.** It follows the official Postman collection:
+  - `GET /v2/games?title=&platform=<PS4>&include=game_id,title,moby_url,covers` with `api_key` as a query parameter.
+  - Cover groups carry `countries[]`, `platforms[]` and `images[]`, each image with `type`, `image_url`, `width` and `height`.
+  - The PS4 platform id is read from `/platforms` on the first call, because the docs don't give it.
+- **Matching.** It keeps games whose title is the census title, alone or with edition words.
+- **Covers offered.** Up to 3 `Front Cover` images per game: US first, then Canada, UK and Australia, larger first.
+  - Cover groups of another platform are skipped.
+  - A group with no stated platform is offered with a "confirm it is the PS4 release" note.
+- **Uncertain fields.** The docs show `type` and `platforms` both as strings and as objects, so both forms are accepted.
+- **Key handling.**
+  - The key is never logged, and errors name only the API path.
+  - With no key, the tool stops before touching any log.
+- **Testing.** Checked against mocked v1 and v2 responses. It has not run live yet.
 
 The 93 gallery candidates are unchanged and kept for the owner's Monday review, along with the eStarland lookups.
 
@@ -195,4 +207,5 @@ The 93 gallery candidates are unchanged and kept for the owner's Monday review, 
    - Write the batch as `recovery/replace-002-candidates.json`, run the rectifier on it, check by eye, and open the gallery.
 3. ~~Round 2: NEVER_RESEARCHED~~ (done, checkpoint 3).
 4. **Round 3: NEW_SOURCE_NEEDED.** Publisher stores and Wikipedia are done (checkpoint 3). Publisher stores, Red Art Games, alias images and title variants are done (checkpoints 4–6). Free sources are exhausted; see the owner actions in checkpoint 6. Find a source not yet tried for these titles: a publisher store (other than Limited Run), a retailer listing image or a regional box front. Log every attempt.
-5. After every round: rebuild the ledger, run `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`, commit, and push this branch. Owner-accepted images are promoted on a separate release branch, never from here.
+5. **MobyGames** (pending external approval): when the owner supplies the key, follow checkpoint 7.
+6. After every round: rebuild the ledger, run `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`, commit, and push this branch. Owner-accepted images are promoted on a separate release branch, never from here.
