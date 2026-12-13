@@ -89,6 +89,15 @@
     {productTitle:'Minecraft: Story Mode Complete Adventure',sourceTitle:'Minecraft: Story Mode Complete Adventure',m:79.99,c:'Playstation 4',verifiedSingleIdentityProduct:true}, // covers 783 only; Season Two is not a separate census identity
 {productTitle:"Ace Attorney Investigations Collection",sourceTitle:"Ace Attorney Investigations Collection",m:36.82,c:"JP Playstation 4"}, // Data handoff 2026-12-11
     {productTitle:"The Great Ace Attorney Chronicles",sourceTitle:"The Great Ace Attorney Chronicles",m:40.73,c:"JP Playstation 4"}, // Data batch 002, 2026-12-11
+    {productTitle:"Metal Gear Solid: Master Collection Vol. 1",sourceTitle:"Metal Gear Solid: Master Collection Vol. 1",m:38.52,c:"PAL Playstation 4"}, // Data batch 003, 2026-12-12
+    {productTitle:"Alwa's Collection",sourceTitle:"Alwa's Collection",m:29.29,c:"PAL Playstation 4"}, // Data batch 007, 2026-12-13
+    {productTitle:"Citizens Unite!: Earth x Space",sourceTitle:"Citizens Unite!: Earth x Space",m:11.51,c:"JP Playstation 4"}, // Data batch 007, 2026-12-13
+    {productTitle:"LUNAR Remastered Collection",sourceTitle:"Lunar Remastered Collection",m:36.38,c:"Playstation 4"}, // Data batch 007, 2026-12-13
+    {productTitle:"Vampire: The Masquerade - The New York Bundle",sourceTitle:"Vampire: The Masquerade - The New York Bundle",m:14.51,c:"PAL Playstation 4"}, // Data batch 007, 2026-12-13
+    {productTitle:"Grandia HD Collection",sourceTitle:"Grandia HD Collection",m:168.53,c:"Playstation 4"}, // Data batch 012, 2026-12-13
+    {productTitle:"Gleylancer & Gynoug Combo Pack",sourceTitle:"Gleylancer & Gynoug Combo Pack",m:35.99,c:"Playstation 4"}, // Data batch 012, 2026-12-13
+    {productTitle:"ExZeus: The Complete Collection",sourceTitle:"Exzeus The Complete Collection",m:37.39,c:"Playstation 4"}, // Data batch 012, 2026-12-13
+    {productTitle:"A Boy and His Blob Retro Collection",sourceTitle:"A Boy And His Blob Retro Collection",m:30.76,c:"Playstation 4"}, // Data batch 012, 2026-12-13
     {productTitle:"Five Nights at Freddy's: Core Collection",sourceTitle:"Five Nights at Freddy's [Core Collection]",m:18.12,c:"Playstation 4"}, // Data handoff 2026-12-11
     {productTitle:"Klonoa Phantasy Reverie Series",sourceTitle:"Klonoa Phantasy Reverie Series",m:23.6,c:"PAL Playstation 4"}, // Data handoff 2026-12-11
     {productTitle:"Mass Effect Legendary Edition",sourceTitle:"Mass Effect [Legendary Edition]",m:68.07,c:"Playstation 4"}, // Data handoff 2026-12-11
