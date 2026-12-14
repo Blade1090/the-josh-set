@@ -1,0 +1,2156 @@
+{
+ "about": "Owner decisions on replacement candidates. ACCEPT entries are staged for promotion; nothing here is live artwork.",
+ "batch": "rectify-019",
+ "entries": [
+  {
+   "id": 25,
+   "title": "Aaero",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://images.launchbox-app.com/8dd72cbd-c780-445c-bd6f-877de71bac62.jpg",
+    "sourceSha256": "7f574a5f625239c25b8130a2970b34c4140985912c564591d62686ecaefc0b9a",
+    "method": "crop",
+    "box": [
+     0,
+     0,
+     1205,
+     1508
+    ],
+    "steps": [],
+    "flatten": "alpha over white",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-004/25-7f574a5f62.jpg",
+   "sha256": "871aafbc504ada71a5da90bbadab9ec4b2930286194f1d7678b671c3f85a43aa",
+   "source": "corrected_current",
+   "sourcePage": null,
+   "width": 1205,
+   "height": 1508,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:12.963Z"
+  },
+  {
+   "id": 183,
+   "title": "Bleed",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://images.launchbox-app.com/b0ec8dfb-6ec0-4b93-95ac-6c903510c4fb.jpg",
+    "sourceSha256": "9fac13e3dfdf8ae1e6f30beae674325e6adef897449013e453df4422a7d692c8",
+    "method": "crop",
+    "box": [
+     0,
+     0,
+     1194,
+     1500
+    ],
+    "steps": [],
+    "flatten": "alpha over white",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-004/183-9fac13e3df.jpg",
+   "sha256": "8d4b1975ac962f9184b24abed34c41f64648ebb0deee92cd106fdb4b579119e4",
+   "source": "corrected_current",
+   "sourcePage": null,
+   "width": 1194,
+   "height": 1500,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:13.195Z"
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "supersedes": {
+    "decision": "DEFER",
+    "sha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1",
+    "decidedAt": "2026-12-11",
+    "authorizedBy": "owner",
+    "authorizedAt": "2026-12-14",
+    "record": "audit-out/perfect-shelf/recovery/owner-reconsiderations.json"
+   },
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ae35772c247f24fc05ddc56c4514e87d9124574791dfc12c5fb2e36d0ebca367/1600.jpg",
+    "sourceSha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1",
+    "method": "perspective",
+    "quad": [
+     [
+      17,
+      0
+     ],
+     [
+      949,
+      0
+     ],
+     [
+      949,
+      1199
+     ],
+     [
+      17,
+      1199
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-004/201-1371dba638.jpg",
+   "sha256": "762b88d8ddc99dbe44ed5e1f0a7ddedb858b93aa1255f47e302b82f1611a9782",
+   "source": "corrected_current",
+   "sourcePage": null,
+   "width": 952,
+   "height": 1199,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:13.340Z"
+  },
+  {
+   "id": 300,
+   "title": "Dark Devotion",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/AssetTemplateDarkDevotion.png",
+    "sourceSha256": "14bde3f1dcad573f1c3188916c07418b1ba4d4f33fb6a7a01bc4552b307fb2e3",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/300-14bde3f1dc.jpg",
+   "sha256": "9a2a1b6f84a2232877f6d36185ca3c450108616ab232306a1cb1a30df6ced7e1",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-318-dark-devotion-ps4-preorder",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.511Z"
+  },
+  {
+   "id": 431,
+   "title": "EarthNight",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/EarthNight_PS4.png",
+    "sourceSha256": "39d7f00782d8d606cbec687ad53d52e49b8340a499a80bc2e2cff727414bfe91",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/431-39d7f00782.jpg",
+   "sha256": "71bfeb793943b823899fd45d8f02f0c3fede6431197c51737fc97cce9f698c5a",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-379-earthnight-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.616Z"
+  },
+  {
+   "id": 476,
+   "title": "Fight'N Rage",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/FightNRagePS4.png",
+    "sourceSha256": "311780fafe80f46837e52fae0cd7188866d1b42621356b3fe8cfa586946a3ede",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/476-311780fafe.jpg",
+   "sha256": "6f8581fca4a96af0a4136e27d935681981e7edb29ab06afc951a0ab7cecae355",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-381-fightn-rage-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.687Z"
+  },
+  {
+   "id": 807,
+   "title": "Mutant Mudds Deluxe",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/MuddsD-PS4.png",
+    "sourceSha256": "8b3af22c3131200e3dc141e9d416a6b3a5c00f05f57aa0363fd923aa9937f2c7",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/807-8b3af22c31.jpg",
+   "sha256": "58063293b29c4f1c6a4bbbb3d6cd5b37865c9a72b6f77124fcd88aaeed2a037d",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-54-mutant-mudds-deluxe-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.727Z"
+  },
+  {
+   "id": 808,
+   "title": "Mutant Mudds: Super Challenge",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/MuddsSC-PS4.png",
+    "sourceSha256": "36dc6d4bcc053e1b411db09f3952e4d68ff4d1e9336d86236e0095e8f3041aac",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/808-36dc6d4bcc.jpg",
+   "sha256": "e335d2423e2ad729b077bb9e88c251189db18f27d83c8544a3e55dfd36ddc479",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-56-mutant-mudds-super-challenge-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.748Z"
+  },
+  {
+   "id": 914,
+   "title": "Plague Road",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/PlagueRoad-PS4.png",
+    "sourceSha256": "99780e28acad73870bac54e323e5d81c35223aa8b7daa3cc5083b72875b30755",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/914-99780e28ac.jpg",
+   "sha256": "f3eb0a841c01046a2f4e11013d97ceeacd7d900b1e753c5c7d3e6255bf7505ad",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-72-plague-road-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.859Z"
+  },
+  {
+   "id": 1014,
+   "title": "Rocketbirds 2: Evolution",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/AssetTemplate_Rocketbirds2PS4.png",
+    "sourceSha256": "d06f343ab704f79747cf687eb8d415b987bea88af60b557e2885997233750975",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1014-d06f343ab7.jpg",
+   "sha256": "9f00ed68502a651fc4d2c834c79ed777c46e0da31e275769cad1ca64577a9af2",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-319-rocketbirds-2-evolution-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.949Z"
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/Splasher-PS4.png",
+    "sourceSha256": "17850a24bf1a88d7b5b79ec3524e94892fe12b4b4154b6a1fa7274658c371a19",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1122-17850a24bf.jpg",
+   "sha256": "fe3df5b81c35297bb31520720f9de12847f00cb1778a4b34f07fa95ff6827f0f",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-152-splasher-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:17.049Z"
+  },
+  {
+   "id": 1171,
+   "title": "Sundered",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/Sundered-PS4.png",
+    "sourceSha256": "b7cfc8831800ae5b1c51316b19a57772994861095aa48ef4ccf30b28e88e6d41",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1171-b7cfc88318.jpg",
+   "sha256": "03e2fbcd7903e7a84861ce8079723b84f6684a468faf2a764b64e77f2d5d9a04",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-208-sundered-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.990Z"
+  },
+  {
+   "id": 1185,
+   "title": "SuperMash",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/SuperSmashPS4.png",
+    "sourceSha256": "c7be7a7cafd0fbfd635af940c1603979a4322ef78dbe18c029aa98d2c2afb3da",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1185-c7be7a7caf.jpg",
+   "sha256": "e7cbcddf8e6a86a76a914231b804f158b586395d6a23b1de2c4bcb6cce4138e6",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-367-supermash-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:19.060Z"
+  },
+  {
+   "id": 1203,
+   "title": "Tamashii",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/2fd74cc72738a1604ee45cfb0eff8a04e8a50dda822ad610b9b40ff037b9b6c3/1600.jpg",
+    "sourceSha256": "7d4a6619cac42a4d76f4b7f0cb6576bbc0713eaaf053e9eb368dc341cc287f85",
+    "method": "perspective",
+    "quad": [
+     [
+      50,
+      0.02
+     ],
+     [
+      777.89,
+      2.18
+     ],
+     [
+      773.63,
+      953.07
+     ],
+     [
+      52,
+      953.06
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 10,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1203-7d4a6619ca.jpg",
+   "sha256": "55d539e4e1b30a2037a7e2c6198e0d8ef3cdd6c9f2484f60ba4ea4b158cd87a7",
+   "source": "corrected_pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/playstation-4/tamashii?q=tamashii+playstation+4",
+   "width": 757,
+   "height": 953,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:17.923Z"
+  },
+  {
+   "id": 1225,
+   "title": "The Bunker",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/Bunker-PS4.png",
+    "sourceSha256": "bcbdb3ed1f96e84368efdc2a3276d7304a3a4bd6ab90dca98635ac0fbe8acfe1",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1225-bcbdb3ed1f.jpg",
+   "sha256": "70bcb4a3ebee16d81b63c9df22c50a80200863cef31e93094d89e09507d62a19",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-67-the-bunker-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:19.149Z"
+  },
+  {
+   "id": 1298,
+   "title": "The Swindle",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/Swindle-PS4.png",
+    "sourceSha256": "d4ef5927e59071e9b6275284bcf86fa33d617c7b2c63b42ce2bc12eef771842a",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1298-d4ef5927e5.jpg",
+   "sha256": "1c605af57d4c6fe3fa4ca5b83eec804c9f1e0a0998c72a858235455bc23d0fa2",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-40-the-swindle-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:19.233Z"
+  },
+  {
+   "id": 1375,
+   "title": "Twin Breaker: A Sacred Symbols Adventure",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/08bbca97f6e67a8acc33c82d725c01dfbd7a8e1373f7b222fd8b124023a26f70/1600.jpg",
+    "sourceSha256": "8de765635f2ef49617649dcabd21ca7b4962257a65d67171fb37970686011de5",
+    "method": "perspective",
+    "quad": [
+     [
+      119,
+      -0.62
+     ],
+     [
+      416.2,
+      30.78
+     ],
+     [
+      412.57,
+      455.01
+     ],
+     [
+      125,
+      499.06
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-003/1375-8de765635f.jpg",
+   "sha256": "1bdb01b4911262949e3c02ca036a762e9ae9bec35db55ca4a6de868a099d64bd",
+   "source": "corrected_pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/playstation-4/twin-breaker-a-sacred-symbols-adventure?q=twin+breaker%3A+a+sacred+symbols+adventure+playstation+4",
+   "width": 397,
+   "height": 500,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:18.313Z"
+  },
+  {
+   "id": 1463,
+   "title": "Xenon Valkyrie+",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/XV-PS4.png",
+    "sourceSha256": "d096aaed1669e1e0fda59fe9d3ab264a027ff24618b62d226d37c1dd8575c02b",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1463-d096aaed16.jpg",
+   "sha256": "36959b6fcc6bbefc25f31c8310773541c5235a096caf0e63a136430067479462",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-156-xenon-valkyrie-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:19.274Z"
+  },
+  {
+   "id": 1515,
+   "title": "Late Shift",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/LateShift-PS4.png",
+    "sourceSha256": "2bf32df52adcde51e99b2d1229fe435adbff854ccc182ece63f5cfb21cbfad2f",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1515-2bf32df52a.jpg",
+   "sha256": "38100bc03277f672942d961de82c3e04f782fd89a0dc6c7281569d3ffae70d0d",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-178-late-shift-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.707Z"
+  },
+  {
+   "id": 1608,
+   "title": "Drive!Drive!Drive!",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/Drive-PS4.png",
+    "sourceSha256": "6a12cb41db5d204534920c3c95dac4ff48bc97e1d9994c72dcd65b727212564e",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1608-6a12cb41db.jpg",
+   "sha256": "11380c67bac8c068ca9bb1e2d844cd149949959c005a71fc5994dbc4073f4a05",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-52-drive-drive-drive-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.530Z"
+  },
+  {
+   "id": 1679,
+   "title": "Neverending Nightmares",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/Nightmare.png",
+    "sourceSha256": "98c94e31c9b8c4647aaa590f7fe4e168b7d8e88c249014c5d06689eaa9b41bac",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1679-98c94e31c9.jpg",
+   "sha256": "6cba1b2331eae92b0b5460ceb3a267b75ba3723d9f0fb299f47730acc5897832",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-363-neverending-nightmares-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.816Z"
+  },
+  {
+   "id": 1721,
+   "title": "Screencheat",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/SC-PS4.png",
+    "sourceSha256": "8469772085744114663fcc33f2831065187032ae4040122df64e952cac5afc03",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1721-8469772085.jpg",
+   "sha256": "418d6da12dcb5e5284b3103c83b02d710a03a8988fc9aeb494be902378b2bc9a",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-114-screencheat-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.971Z"
+  },
+  {
+   "id": 1737,
+   "title": "Super GunWorld 2",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/SGW2-PS4.png",
+    "sourceSha256": "4f8699427c1f3387f327fcb2192f2cee27196eb1c2628c5f67ce3ba36d531117",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1737-4f8699427c.jpg",
+   "sha256": "74ffe0fb9608300cdd711113ab97eeece14c1598c7bc0a644c45b52f58143765",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-106-super-gunworld-2-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:19.010Z"
+  },
+  {
+   "id": 1746,
+   "title": "Tharsis",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/Tharsis-PS4.png",
+    "sourceSha256": "bae75fbed6d107d468135e358f200946cc59a4dd2850ce932e5c0106b41cf853",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1746-bae75fbed6.jpg",
+   "sha256": "938f8f1946658112b5f2837beed35afb18d0f41d6f68db58a28f3b71174370f7",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-275-tharsis-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:19.126Z"
+  },
+  {
+   "id": 1769,
+   "title": "Toto Temple Deluxe",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/TT-PS4.png",
+    "sourceSha256": "f624f345b2fa95d595e911da39b2931d643e3bcc9d453f039e4496fca04b7690",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1769-f624f345b2.jpg",
+   "sha256": "bde825e35a3d4d19bf19b712297e221e0c2ea46f003c761187c685cb54f3dc33",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-148-toto-temple-deluxe-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:19.252Z"
+  },
+  {
+   "id": 1821,
+   "title": "Turok 3: Shadow of Oblivion Remastered",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/turok-3-limited-run-games-ps4_91c3b09f-b346-4d40-8d71-94b6cff4baa4.png",
+    "sourceSha256": "c47daec532fd5f6888205875b8480e9582f4be2dd610951e44d7eceb09b10fff",
+    "method": "perspective",
+    "quad": [
+     [
+      328,
+      91.71
+     ],
+     [
+      1047.86,
+      136.49
+     ],
+     [
+      1049.39,
+      1216.54
+     ],
+     [
+      320,
+      1331.21
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1306x1450 render template; crease at the engine refinement (42 px), banner verified edge to edge at hue 240",
+    "creaseRefinePx": 42,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1821-c47daec532.jpg",
+   "sha256": "e6e9d845275543e9afb6d763c978b12654f24d5491b56c883971ddf0c758c474",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-554-turok-3-shadow-of-oblivion-remastered-ps4",
+   "width": 985,
+   "height": 1240,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:18.219Z"
+  },
+  {
+   "id": 1826,
+   "title": "Nobody Saves the World",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/nobody-saves-the-world-limted-run-games-lrg-ps4.png",
+    "sourceSha256": "bd794252a11fdfe090f108fbf5e98a1b4537583a4bc3e03adadec04f91ea9aea",
+    "method": "perspective",
+    "quad": [
+     [
+      324,
+      94.63
+     ],
+     [
+      1046.76,
+      139.55
+     ],
+     [
+      1047.54,
+      1210.79
+     ],
+     [
+      334,
+      1323.44
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1306x1450 render template; crease at the engine refinement (42 px), banner verified edge to edge at hue 240",
+    "creaseRefinePx": 42,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1826-bd794252a1.jpg",
+   "sha256": "95d22c3b46c85331e8409df2cdffa55c1f54e1bebf95bdf6d9cfe6a0b6eeff00",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/nobody-saves-the-world-ps4",
+   "width": 976,
+   "height": 1229,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:15.852Z"
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://www.redartgames.com/4898-large_default/lost-ruins-ps4.jpg",
+    "sourceSha256": "b06d7237a5027ab7c7413e88537f6d19afa63a01bf4ba048c6dbb3aa928e3388",
+    "method": "perspective",
+    "quad": [
+     [
+      301,
+      24
+     ],
+     [
+      681,
+      24
+     ],
+     [
+      681,
+      515
+     ],
+     [
+      299,
+      515
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1850-b06d7237a5.jpg",
+   "sha256": "1476e46ce22955f6f2bb34d1701284550930bdf2a21adadc8e76d53f37badfa2",
+   "source": "corrected_redart",
+   "sourcePage": "https://www.redartgames.com/playstation-4/640-lost-ruins-ps4.html",
+   "width": 390,
+   "height": 491,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:15.387Z"
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://www.redartgames.com/4378-large_default/super-zangyura-ps4.jpg",
+    "sourceSha256": "4e7a409a02857c01d181166c5d2015f8280fec7d482873e0dbf3eef9eca64eef",
+    "method": "perspective",
+    "quad": [
+     [
+      300,
+      24
+     ],
+     [
+      681,
+      24
+     ],
+     [
+      681,
+      515
+     ],
+     [
+      300,
+      515
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 7,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1854-4e7a409a02.jpg",
+   "sha256": "0a41800f6ae943db767e84c28b2e93cd3eed9fc5a8d95d3f47af42009520dc92",
+   "source": "corrected_redart",
+   "sourcePage": "https://www.redartgames.com/playstation-4/587-super-zangyura-ps4.html",
+   "width": 390,
+   "height": 491,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:17.906Z"
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://www.redartgames.com/2393-large_default/godstrike-ps4-pre-order.jpg",
+    "sourceSha256": "87104662b1bcf815df992fccc11f89054ca7106139062ac3d699fe5bb96255c9",
+    "method": "perspective",
+    "quad": [
+     [
+      273,
+      0
+     ],
+     [
+      693,
+      0
+     ],
+     [
+      693,
+      539
+     ],
+     [
+      273,
+      539
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1866-87104662b1.jpg",
+   "sha256": "24f27da857a2e7e57c7c44db84a8cae256790d534a755a5032190c7d197c9e1a",
+   "source": "corrected_redart",
+   "sourcePage": "https://www.redartgames.com/playstation-4/307-godstrike-ps4-pre-order.html",
+   "width": 428,
+   "height": 539,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:15.099Z"
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://www.redartgames.com/1802-large_default/project-starship-ps4-pre-order.jpg",
+    "sourceSha256": "26d82bf42d8676236726c0d9e11faaaadf56b60fa4584d53d8557873a4ef127c",
+    "method": "perspective",
+    "quad": [
+     [
+      275,
+      0
+     ],
+     [
+      693,
+      0
+     ],
+     [
+      693,
+      539
+     ],
+     [
+      273,
+      539
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1908-26d82bf42d.jpg",
+   "sha256": "7ab41b6a4ae3fb7195f1d38819a9e796de2b2bf7fcd04d72e90d6d841525af99",
+   "source": "corrected_redart",
+   "sourcePage": "https://www.redartgames.com/playstation-4/302-project-starship-ps4-pre-order.html",
+   "width": 428,
+   "height": 539,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:16.062Z"
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://www.redartgames.com/3461-large_default/gekido-kintaro-s-revenge.jpg",
+    "sourceSha256": "0e0e3da3fbb52bbe7d360c184990d1f460de20314f415d80e81c817cd3b85d44",
+    "method": "perspective",
+    "quad": [
+     [
+      277,
+      0
+     ],
+     [
+      693,
+      0
+     ],
+     [
+      693,
+      539
+     ],
+     [
+      277,
+      539
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1938-0e0e3da3fb.jpg",
+   "sha256": "77c1347d87a4263bc1401765795b75001267d20bc46f04ce1296a49e1394df54",
+   "source": "corrected_redart",
+   "sourcePage": "https://www.redartgames.com/playstation-4/49-gekido-kintaro-s-revenge-3770011615391.html",
+   "width": 428,
+   "height": 539,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:14.584Z"
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://www.redartgames.com/139-large_default/fullblast-playstation-4.jpg",
+    "sourceSha256": "e514fe3d7abfbec323fab71d1c147ef524bc104854978bab2029366be3357da0",
+    "method": "perspective",
+    "quad": [
+     [
+      273,
+      0
+     ],
+     [
+      693,
+      0
+     ],
+     [
+      693,
+      539
+     ],
+     [
+      273,
+      539
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1942-e514fe3d7a.jpg",
+   "sha256": "1f5a51a79e6bcd5e77c3be1d4b0d6cf93c7826c05492f400f30d22f065bf42b8",
+   "source": "corrected_redart",
+   "sourcePage": "https://www.redartgames.com/playstation-4/38-fullblast-playstation-4-3770011615193.html",
+   "width": 428,
+   "height": 539,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:13.864Z"
+  },
+  {
+   "id": 1964,
+   "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+    "sourceSha256": "52c59c43d2a37a31e0117c8ab1dd31a1db914d7bcd86613c2fb30d17beb0e381",
+    "method": "perspective",
+    "quad": [
+     [
+      393,
+      110.41
+     ],
+     [
+      1931.71,
+      109.61
+     ],
+     [
+      1926.8,
+      2114
+     ],
+     [
+      393,
+      2114
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1964-52c59c43d2.jpg",
+   "sha256": "5b22b3854326ae4720a3d7155176e26c92fc7f4d7475db4d4506a1a09dad1279",
+   "source": "corrected_stores",
+   "sourcePage": "https://strictlylimitedgames.com/products/blast-brigade-vs-the-evil-legion-of-dr-cread-playstation-4",
+   "width": 1591,
+   "height": 2004,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:13.150Z"
+  },
+  {
+   "id": 1970,
+   "title": "Vesper: Zero Light Edition",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-Vesper-Zero-Light-Edition-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+    "sourceSha256": "f8c695b03cf90632582005f6df7ae8a986bc3668435d991882882040c4145879",
+    "method": "perspective",
+    "quad": [
+     [
+      393,
+      110.41
+     ],
+     [
+      1931.71,
+      109.61
+     ],
+     [
+      1926.8,
+      2114
+     ],
+     [
+      393,
+      2114
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1970-f8c695b03c.jpg",
+   "sha256": "3d5aba574cf685754e34c6d1e8b197c0405ee38a34587d51b9f01a2faed7bdbf",
+   "source": "corrected_stores",
+   "sourcePage": "https://strictlylimitedgames.com/products/vesper-zero-light-edition-ps4",
+   "width": 1591,
+   "height": 2004,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:18.461Z"
+  },
+  {
+   "id": 2011,
+   "title": "Night Book",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/57d98bc7a8052d5ee269c41bd8bd659d13525feb8ef033bc41c2f63cf185daa4/1600.jpg",
+    "sourceSha256": "7588caeb67e278370fb6e361279f94973cc7eb0454ffd795d4c8e90a47e40c27",
+    "method": "perspective",
+    "quad": [
+     [
+      163,
+      60.21
+     ],
+     [
+      470,
+      79.41
+     ],
+     [
+      470,
+      542.43
+     ],
+     [
+      156,
+      589.69
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 10,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-003/2011-7588caeb67.jpg",
+   "sha256": "39bb575c7a195026c7249ce40f05da2434f68e0b2b92ce300ed68b1dffd2e9fd",
+   "source": "corrected_pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/playstation-4/night-book?q=night+book+playstation+4",
+   "width": 421,
+   "height": 530,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:15.773Z"
+  },
+  {
+   "id": 2019,
+   "title": "The King of Fighters 2000",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/KOFPS4.png",
+    "sourceSha256": "e9f2d903000db935b8847dd2125430baf85945e6d862ffc421dd2511d5a1196f",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2019-e9f2d90300.jpg",
+   "sha256": "5237559fc2c07bc1cdf487a58b43144d7c167d6d4b20367f44cc9d6a98c8329e",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-386-the-king-of-fighters-2000-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:19.213Z"
+  },
+  {
+   "id": 2030,
+   "title": "Toy Soldiers HD",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/toy-soldiers-hd-ps4-lrg.png",
+    "sourceSha256": "5d0261b2ba298c7ea0da9c0da7ef76338ab327538ea478e5983e3fb458b376c6",
+    "method": "perspective",
+    "quad": [
+     [
+      325,
+      94.69
+     ],
+     [
+      1046.76,
+      139.55
+     ],
+     [
+      1047.54,
+      1210.79
+     ],
+     [
+      335,
+      1323.28
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1306x1450 render template; crease at the engine refinement (43 px), banner verified edge to edge at hue 240",
+    "creaseRefinePx": 43,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2030-5d0261b2ba.jpg",
+   "sha256": "eef392e0f1bfdd01f6aa856876d79f16804fcc4e3bcc2236147a9d47be1a1f2c",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/toy-soldiers-hd-ps4",
+   "width": 976,
+   "height": 1229,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:18.003Z"
+  },
+  {
+   "id": 2241,
+   "title": "Steel Empire Chronicles",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+    "sourceSha256": "08c5202801a76a9f54cd65074bedca48a0ab6a558a752c64f0652015de89821f",
+    "method": "perspective",
+    "quad": [
+     [
+      393,
+      110.41
+     ],
+     [
+      1931.71,
+      109.61
+     ],
+     [
+      1926.8,
+      2114
+     ],
+     [
+      393,
+      2114
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 0,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-005/2241-08c5202801.jpg",
+   "sha256": "d494df430352900e0fa7e02e92e682892e773ad55ec9a003e36bb9b68d3d4f10",
+   "source": "corrected_stores",
+   "sourcePage": "https://strictlylimitedgames.com/products/steel-empire-chronicles-ps4",
+   "width": 1591,
+   "height": 2004,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:17.308Z"
+  },
+  {
+   "id": 2342,
+   "title": "Scourge Bringer",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://www.pixnlove.com/2793-large_default/scourgebringer-ps4.jpg",
+    "sourceSha256": "34f6570199058b721bda07cddb55ee5ddf1c3831bc42e4bf02fae71ffc7baf33",
+    "method": "perspective",
+    "quad": [
+     [
+      83,
+      87.64
+     ],
+     [
+      346,
+      94.01
+     ],
+     [
+      346,
+      594.74
+     ],
+     [
+      82,
+      592.31
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 16,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-004/2342-34f6570199.jpg",
+   "sha256": "5cac4657f086e5b3c27a56c14c42a15d19417ef32c51bb5191e0539537c93012",
+   "source": "corrected_current",
+   "sourcePage": null,
+   "width": 401,
+   "height": 505,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:16.844Z"
+  },
+  {
+   "id": 2420,
+   "title": "Grave Danger",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/37ea9660da1af1e780461fb910b70421dc2a6fb4d2fdfcaf7264804454b09376/1600.jpg",
+    "sourceSha256": "24f7d8545651dc2421a306656bbb6f152bd54024f994583bb6b4545abb9da42d",
+    "method": "crop",
+    "box": [
+     0,
+     0,
+     424,
+     500
+    ],
+    "steps": [],
+    "flatten": "alpha over white",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2420-24f7d85456.jpg",
+   "sha256": "c2e709806904d37d9840e43d322d821ca6917e8314753ea68309c49f0a527170",
+   "source": "corrected_pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/grave-danger?q=grave+danger+playstation+4",
+   "width": 424,
+   "height": 500,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:15.180Z"
+  },
+  {
+   "id": 2533,
+   "title": "Bounty Battle",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/87d40f086c127f453155bb301e3dcf4e65b7cc7e8ddb7c98c3e3997b5cacb509/1600.jpg",
+    "sourceSha256": "6e3edd0c824e9a97e88b0d0829797c69079019351b76bb1c16595d966f0fa27c",
+    "method": "crop",
+    "box": [
+     70,
+     0,
+     589,
+     650
+    ],
+    "steps": [
+     "trim uniform border/padding"
+    ],
+    "flatten": "alpha over white",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2533-6e3edd0c82.jpg",
+   "sha256": "9fec265e70115126ca15e24464ddbdde2271a640c2d432652ef3e19062a330d6",
+   "source": "corrected_pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/bounty-battle?q=bounty+battle+playstation+4",
+   "width": 519,
+   "height": 650,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:13.316Z"
+  },
+  {
+   "id": 2718,
+   "title": "Sam & Max: Beyond Time And Space",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/files/sam-and-max-beyond-time-and-space-limited-run-games-ps4.png",
+    "sourceSha256": "c484498ac02b7013bea8ce5f784513228c56127571769e41e628b08bb3be7e11",
+    "method": "perspective",
+    "quad": [
+     [
+      324,
+      94.63
+     ],
+     [
+      1046.76,
+      139.55
+     ],
+     [
+      1047.54,
+      1210.79
+     ],
+     [
+      334,
+      1323.44
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1306x1450 render template; crease at the engine refinement (42 px), banner verified edge to edge at hue 240",
+    "creaseRefinePx": 42,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2718-c484498ac0.jpg",
+   "sha256": "cf72823ce58e42c13e69f2168d850139222e2ae3eca24868844871f274f06d91",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-569-sam-max-beyond-time-and-space-ps4",
+   "width": 976,
+   "height": 1229,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:16.132Z"
+  },
+  {
+   "id": 3068,
+   "title": "Oxenfree",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0912/7444/products/Oxenfree-PS4.png",
+    "sourceSha256": "cdbbcb0bed937ef803e0c11d4d24d5bd83343971752f3ad1c299df2a9975541f",
+    "method": "perspective",
+    "quad": [
+     [
+      366,
+      154.53
+     ],
+     [
+      1075,
+      198.71
+     ],
+     [
+      1075,
+      1239.96
+     ],
+     [
+      366,
+      1351.9
+     ]
+    ],
+    "aspect": 0.794,
+    "boundary": "manual",
+    "boundaryWhy": "Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14",
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/3068-cdbbcb0bed.jpg",
+   "sha256": "7a0af02ab7818fd6677f6839d8e9fdceac5f1e78adf0d096ddbeeb3160d2e53c",
+   "source": "corrected_limitedrun",
+   "sourcePage": "https://limitedrungames.com/products/limited-run-37-oxenfree-ps4",
+   "width": 950,
+   "height": 1197,
+   "screen": "FLAG",
+   "verifiedAt": "2026-12-14T15:43:18.836Z"
+  },
+  {
+   "id": 3112,
+   "title": "Monopoly Madness",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/6b0109963bac5e728d1fe95e55bdf931f8ab0af543019e55615a6ac0d1a7cd5e/1600.jpg",
+    "sourceSha256": "a38e33ba2fff1079836acb6b4871e06122b02e8a1830217d0002c689cd975c1a",
+    "method": "crop",
+    "box": [
+     0,
+     38,
+     457,
+     602
+    ],
+    "steps": [
+     "trim uniform border/padding"
+    ],
+    "flatten": "alpha over white",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-019/3112-a38e33ba2f.jpg",
+   "sha256": "3d279e90b647be30dca876eee073cd11aa21fdf90b9ccddcd3e5faa92fc49758",
+   "source": "corrected_pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/monopoly-madness",
+   "width": 457,
+   "height": 564,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:15.635Z"
+  },
+  {
+   "id": 3179,
+   "title": "Sonic Racing: CrossWorlds",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/azoxx4xzzcuu2p72/1600.jpg",
+    "sourceSha256": "2abcf32dcd701860c88c0d95f13ffbc7d62f4b4303cd5bcc10ed626acbc02658",
+    "method": "perspective",
+    "quad": [
+     [
+      45,
+      3.05
+     ],
+     [
+      1167.07,
+      1.64
+     ],
+     [
+      1163.57,
+      1489.98
+     ],
+     [
+      60,
+      1490.08
+     ]
+    ],
+    "aspect": 0.794,
+    "creaseRefinePx": 18,
+    "transform": "perspective, bicubic, 0.4% inset",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3179-2abcf32dcd.jpg",
+   "sha256": "8182a17423b0bed4e0545d56905486ab5ada71a41d8df0f198cd8d27183abfbe",
+   "source": "corrected_pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/sonic-racing-crossworlds",
+   "width": 1181,
+   "height": 1488,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:17.029Z"
+  },
+  {
+   "id": 3184,
+   "title": "Super Robot Wars V",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/ca38e644efb73b12e1a82cf45b37a6928927fac5609ce6f69c4efa74370250eb/1600.jpg",
+   "sha256": "e6f842d5356214a2c50ef555b22d59c38ab9b7c2c32a3de534dd9745d9e68c86",
+   "source": "pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/playstation-4/super-robot-wars-v",
+   "width": 508,
+   "height": 640,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:17.379Z"
+  },
+  {
+   "id": 3185,
+   "title": "Super Robot Wars X",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/0169d5b7ca17ab472e36bd7c4d7ccacdc15893ac54df1805ca6d0bb9e5fb15a7/1600.jpg",
+    "sourceSha256": "de085206c147d47b54a3715e32484207e8d0ab1eb5a0f166fc56887ec0ea1986",
+    "method": "crop",
+    "box": [
+     3,
+     0,
+     1229,
+     1500
+    ],
+    "steps": [],
+    "flatten": "alpha over white",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3185-de085206c1.jpg",
+   "sha256": "6b2e4c8a1e2aa615bb842eb943f796b253de9adb40c517a5455fec91a2e8f96b",
+   "source": "corrected_pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/asian-english-playstation-4/super-robot-wars-x",
+   "width": 1226,
+   "height": 1500,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:17.489Z"
+  },
+  {
+   "id": 3189,
+   "title": "TSUKIHIME -A piece of blue glass moon-",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/204c20adeb081232790a4bd2157e8b5b61e255ffdb691ac74e138085587aad28/1600.jpg",
+   "sha256": "8eb18a14214617bcd2117f37d6fa396459d1be4d5f5c9678291acc602b455d99",
+   "source": "pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/jp-playstation-4/tsukihime-a-piece-of-blue-glass-moon",
+   "width": 1184,
+   "height": 1500,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:18.103Z"
+  },
+  {
+   "id": 3196,
+   "title": "Manifold Garden",
+   "decision": "ACCEPT",
+   "note": null,
+   "decidedAt": "2026-12-14",
+   "decidedBy": "owner",
+   "export": "2026-12-14-candidates-rectify-019.json",
+   "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+   "recipe": {
+    "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ef81d657eaf60a7c64d97cf0150d1dc1bb1026e9eab2879dbf3aec927532ced2/1600.jpg",
+    "sourceSha256": "bee7ec5d36503e675e821fa97590d99978da15542de539579aedf335bac7fd9c",
+    "method": "crop",
+    "box": [
+     152,
+     0,
+     1352,
+     1500
+    ],
+    "steps": [
+     "trim uniform border/padding"
+    ],
+    "flatten": "alpha over white",
+    "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+   },
+   "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3196-bee7ec5d36.jpg",
+   "sha256": "9f800e286195cc87bc5c66eda4573bf73117d2beec4a99147fe8e12f782fc169",
+   "source": "corrected_pricecharting",
+   "sourcePage": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden?q=manifold+garden+playstation+4",
+   "width": 1200,
+   "height": 1500,
+   "screen": "PASS",
+   "verifiedAt": "2026-12-14T15:43:15.510Z"
+  }
+ ],
+ "updatedAt": "2026-12-14T15:43:19.274Z"
+}

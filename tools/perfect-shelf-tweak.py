@@ -460,6 +460,18 @@ def _priority(cur):
     if (cur or {}).get('display') in ('NONE', None) or (cur or {}).get('source') == 'MISSING': return 0
     return {'key_art_only': 1, 'missing_ps4_banner': 2}.get((cur or {}).get('autoReason'), 3)
 
+def _owner_deferred():
+    """Identities whose current owner decision in the approval ledger is DEFER."""
+    led = json.load(open('audit-out/cover-approval-ledger.json', encoding='utf-8'))
+    return {e['id'] for e in led['entries'] if e.get('decision') == 'DEFER' and e.get('decidedBy', 'owner') == 'owner'}
+
+
+def _reconsidered(batch):
+    """Identities the owner explicitly asked to reconsider in this batch (recovery/owner-reconsiderations.json)."""
+    f = f'{REC}/owner-reconsiderations.json'
+    return {r['id'] for r in json.load(open(f, encoding='utf-8'))['entries'] if r.get('batch') == batch} if os.path.exists(f) else set()
+
+
 def main_rectify(ids, src_batch=None, perspective_only=False, only=None):
     """Pilot: corrected versions of images already in the replacement batch (no new research).
     Sources per identity: after an owner NONE_SUITABLE, the candidates the owner rejected; otherwise
@@ -492,6 +504,11 @@ def main_rectify(ids, src_batch=None, perspective_only=False, only=None):
     if auto:   # every identity with retained candidates that is still without owner-approved art
         ids = {u['id'] for u in rep['units'] if u['candidates'] and u['id'] in live and u['id'] not in approved
                and not any(d.get('decision') == 'ACCEPT' for _, d in history.get(u['id'], []))}
+        # An identity the owner DEFERRED is never re-offered unless the owner asked to reconsider it for this batch.
+        deferred, reconsider = _owner_deferred(), _reconsidered(out_batch)
+        skipped = sorted(i for i in ids if i in deferred and i not in reconsider)
+        if skipped: print(f'skipping {len(skipped)} owner-deferred identities (no reconsideration request): {skipped}')
+        ids -= set(skipped)
         # ...plus a refined version of each approved perspective correction made before the crease refinement
         # (same source image), offered to the owner as a refinement of that approval, never applied silently.
         for i, m in approved.items():

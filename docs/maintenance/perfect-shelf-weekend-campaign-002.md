@@ -348,3 +348,18 @@ Raw angled, padded or mockup images are no longer offered.
   - 2 wrong platform or product.
 - **Test change:** the gallery test now allows a consolidated gallery to carry forward an image the owner never decided on.
   It checks galleries in numeric order. Owner-decided images are still never re-offered. 54/54 pass.
+
+## Checkpoint 11 (2026-12-14): rectify-019 accepted (50/50)
+- **Owner decision:** the owner accepted all 50 rectify-019 identities. The export is archived as
+  `decisions/2026-12-14-candidates-rectify-019.json`. Imported into `recovery/rectify-019-owner-decisions.json`: 50 applied,
+  0 rejected.
+- **Braveland Trilogy (#201):**
+  - On 2026-12-11 the owner set DEFER on the uncorrected image, and the importer at first refused the new ACCEPT.
+  - The owner then explicitly authorized superseding it. The authorization is recorded in `recovery/owner-reconsiderations.json`,
+    tied to the identity, the deferred sha256, the batch and the exact accepted image.
+  - The decision entry records `supersedes`. At promotion, the ledger keeps the DEFER in `history`.
+- **New safeguard:**
+  - `perfect-shelf-tweak.py --rectify auto` skips identities with an owner DEFER, unless that batch has a reconsideration request.
+  - The recovery test fails any gallery from rectify-019 on that re-offers a deferred identity without one.
+    A negative check confirmed it catches Braveland when the record is removed.
+  - The importer accepts a DEFER supersession only through a matching record. Nothing else changed.

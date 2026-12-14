@@ -515,6 +515,19 @@ await test('campaign: no image (sha256) is offered in two galleries, and new gal
   }
 });
 
+await test('campaign: from rectify-019 on, a gallery never re-offers an owner-deferred identity without an explicit reconsideration for that batch', () => {
+  const dir = 'audit-out/perfect-shelf/recovery', led = JSON.parse(fs.readFileSync('audit-out/cover-approval-ledger.json', 'utf8'));
+  const rf = `${dir}/owner-reconsiderations.json`, recon = fs.existsSync(rf) ? JSON.parse(fs.readFileSync(rf, 'utf8')).entries : [];
+  const defers = [...led.entries, ...(led.history || [])].filter((e) => e.decision === 'DEFER' && (e.decidedBy || 'owner') === 'owner');
+  for (const f of fs.readdirSync(dir).filter((f) => /^(replace|rectify)-\d+-candidates\.json$/.test(f) && Number(f.match(/-(\d+)-/)[1]) >= 19)) {
+    const g = JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')), batch = f.replace('-candidates.json', ''), built = (g.summary?.generatedAt || '9999').slice(0, 10);
+    for (const u of g.units) {
+      const d = defers.find((e) => e.id === u.id && e.decidedAt <= built);
+      if (d) assert.ok(recon.some((r) => r.id === u.id && r.batch === batch), `${f} re-offers ${u.id} ${u.title}, deferred by the owner on ${d.decidedAt}, with no reconsideration request`);
+    }
+  }
+});
+
 await test('campaign: no gallery offers an image that a campaign log excluded after visual review', () => {
   const logs = fs.existsSync('audit-out/perfect-shelf/campaign') ? fs.readdirSync('audit-out/perfect-shelf/campaign').filter((f) => /^research-log-\d+\.json$/.test(f)) : [];
   const bad = new Set(logs.flatMap((f) => JSON.parse(fs.readFileSync(`audit-out/perfect-shelf/campaign/${f}`, 'utf8')).entries)

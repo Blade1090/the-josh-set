@@ -1,0 +1,16 @@
+{
+ "about": "Explicit owner reconsiderations of earlier owner decisions. A gallery may only re-offer an identity the owner DEFERRED when it is listed here for that batch (tools/perfect-shelf-tweak.py, tools/perfect-shelf-recovery-test.mjs). An ACCEPT may only supersede an earlier owner DEFER when an entry with authorizes=supersede matches the identity, the deferred image sha256, the batch and the exact accepted image (tools/perfect-shelf-recovery-accept.mjs). The superseded decision stays in the ledger history.",
+ "entries": [
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "batch": "rectify-019",
+   "authorizes": "supersede",
+   "supersedes": { "decision": "DEFER", "sha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1", "decidedAt": "2026-12-11" },
+   "acceptSha256": "762b88d8ddc99dbe44ed5e1f0a7ddedb858b93aa1255f47e302b82f1611a9782",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-14",
+   "statement": "I explicitly authorize superseding my December 11 DEFER decision for Braveland Trilogy (#201). My approval of the corrected artwork today is intentional and is my current curator decision. Preserve the original DEFER in the historical ledger for audit purposes and record today's ACCEPT as superseding it."
+  }
+ ]
+}
