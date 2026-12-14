@@ -164,6 +164,9 @@ browser's own byte check of `sw.js` did not always install the new worker.
   - With the file restored, the next check upgraded the device without clearing data.
   - Personal data was byte-identical throughout, and the app started offline as v242 afterwards.
 
+Known limitation: on a fresh install (no controlling worker yet) the status cannot verify the offline copy. See
+"Known limitations" in `2026-12-14-release-candidate-v242.md`.
+
 ## Release procedure (every release)
 1. Bump the release name in **three places, to the same value**:
    - `const C="shelfcheck-vNNN"` in `sw.js`;

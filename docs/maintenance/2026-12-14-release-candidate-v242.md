@@ -72,6 +72,31 @@ No census, INCLUDED/EXCLUDED, pricing, HLTB, dossier or personal-data changes. P
   All 670 layer entries match the displayed URL.
 - **Offline.** With the server stopped, the app started offline as v242.
 
+## Known limitations (documented for future maintenance; not changed in v242)
+1. **Artwork audit race on shared image URLs** (`tools/cover-visual-audit.py`).
+   - **What happens.** Several identities can share one cover URL; a compilation's package front is shared by every game
+     in it. The audit fetches images in parallel and keeps one fingerprint entry per URL in `FINGERPRINTS[url]`. The entry
+     is stored before the detector fields (`detector`, `detectorFlags`) are added. If another worker reads it in between,
+     that identity's row gets no detector result: `verified` is null and the row counts as "displayedUnverified".
+   - **Effect.** Fresh runs can differ from one another, and the regression gate prints
+     "verification lost with URL unchanged" for identities whose image did not change. Display tiers and GOOD are not
+     affected; the gate still reports SUBSET_OK. In the v242 run this hit 162, 2103 and 3119, and all three measure
+     FLAT_FRONT when re-checked alone.
+   - **Fix later.** Compute the detector before publishing the entry, or fetch each distinct URL once (for example with a
+     per-URL lock or future) and copy the finished result to every identity. Until then, treat that gate line as
+     "re-measure before concluding"; if the sha256 is unchanged, it is not a regression.
+2. **Update status on a fresh install** (`app-update-v001.js`, `check()`).
+   - **What happens.** On a first visit, or right after site data is cleared, no service worker controls the page yet.
+     `check()` cannot ask a worker for its build, so it returns `current` with `worker: null`. The menu then says
+     "Up to date: vNNN is the published release, and the offline copy is vNNN too". The offline copy may still be
+     downloading, or may have failed: install is all-or-nothing, and a page is controlled only from its next load.
+   - **Effect.** This is cosmetic for update purposes, since the page already runs the published code, but the
+     offline-copy wording is not verified in that state.
+   - **Fix later.** When `sw.controller` is null, ask `registration.active` (or `installing`/`waiting`) for its build and
+     word the status as "offline copy installing" or "not yet available", instead of falling back to `BUILD`.
+   - **Tests.** `tools/pwa-update-test.mjs` covers this state only as "first visit … up to date", so a fix should update
+     that test too.
+
 ## Before deploying
 Follow "Release procedure" in `2026-12-14-pwa-update-hotfix.md`. After deploying, CHECK FOR UPDATES on an installed device
 should report v242 for both the page and the offline copy.
