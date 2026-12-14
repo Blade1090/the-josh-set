@@ -80,9 +80,12 @@ function priceVerdict(x,askedPrice){
   // negative or zero there relative to the tighter 75% band, so this branch can't fire for it).
   if((tier==='HIGH'||tier==='OVERPRICED')&&diffCents<=200)tier='FAIR';
   const pctDiff=Math.round(Math.abs(diffCents)/marketCents*100);
-  return{tier,market:marketCents/100,asked:askedCents/100,diffCents,diff:diffCents/100,pctDiff};
+  // Owner-approved (2026-12-14) Model A qualifier: same math, but say when the market figure is a package price.
+  const pkg=pr?.productInherited?{title:pr.productTitle,games:pr.productGames||0}:null;
+  return{tier,market:marketCents/100,asked:askedCents/100,diffCents,diff:diffCents/100,pctDiff,pkg};
 }
-function verdictPriceLine(v){return `${money(v.asked)} store · ${money(v.market)} market`}
+function verdictPriceLine(v){return `${money(v.asked)} store · ${money(v.market)} ${v.pkg?'package price':'market'}`}
+function verdictPackageLine(v){return v.pkg?`Package price: the market figure is the CIB price of ${v.pkg.title}${v.pkg.games>1?` (${v.pkg.games} games)`:''}, which includes this game. There is no standalone price for it.`:''}
 function verdictDiffLine(v){if(Math.abs(v.diffCents)<1)return 'Matches market price exactly.';const dir=v.diffCents<0?'under market':'over market',word=v.diffCents<0?'cheaper':'more';return `${money(Math.abs(v.diff))} ${dir} · ${v.pctDiff}% ${word}`}
 // Supporting context only -- HLTB/dossier/compilation info that must never change the price
 // tier above, reusing dossiers.js's existing storeFacts()/dossierQuality() gating exactly as
@@ -112,7 +115,7 @@ function runBuyAdvice(){
   const ownedBanner=owned?'<div class="buy-owned-banner">🔵 ALREADY OWNED</div>':'';
   const priceBlock=v.tier==='UNKNOWN'
     ?`<p>No verified CIB market price yet for ${esc(buyChoice.title)} -- ShelfCheck won't guess at $${p.toFixed(2)}. Use your own judgment.</p>`
-    :`<p class="buy-price-line">${esc(verdictPriceLine(v))}</p><p class="buy-diff-line">${esc(verdictDiffLine(v))}</p>`;
+    :`<p class="buy-price-line">${esc(verdictPriceLine(v))}</p><p class="buy-diff-line">${esc(verdictDiffLine(v))}</p>${v.pkg?`<p class="buy-package-line muted">${esc(verdictPackageLine(v))}</p>`:''}`;
   const context=buyContextLines(buyChoice);
   const contextHtml=context.length?`<div class="buy-context"><small>ALSO WORTH KNOWING</small><ul>${context.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`:'';
   out.innerHTML=`${ownedBanner}<div class="buy-answer ${meta.tone}"><small>SHELFCHECK SAYS</small><strong>${meta.emoji} ${meta.label}</strong>${priceBlock}<button id="buyDetails">OPEN FULL DOSSIER</button></div>${contextHtml}`;

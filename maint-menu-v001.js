@@ -26,11 +26,11 @@
     // Recovery scripts all merge into the same runtime title map. Dynamic scripts are normally
     // async, which made source precedence depend on network timing. Force ordered execution and
     // load lowest-priority recovery first so runtime order matches tools/cover-source-audit.mjs:
-    // LaunchBox > PriceCharting > validated physical-product inheritance > curated/base sources.
+    // Owner-approved (Perfect Shelf) > LaunchBox > PriceCharting > validated physical-product inheritance > curated/base sources.
     if(!document.querySelector('script[data-shelfcheck-product-inherit-covers]')){
       const s=document.createElement('script');
       s.async=false;
-      s.src='cover-product-inherit.js?v=1';
+      s.src='cover-product-inherit.js?v=4';
       s.dataset.shelfcheckProductInheritCovers='1';
       s.onerror=()=>console.warn('ShelfCheck: product-cover inheritance layer unavailable.');
       document.body.appendChild(s);
@@ -39,7 +39,7 @@
     if(!document.querySelector('script[data-shelfcheck-pricecharting-covers]')){
       const s=document.createElement('script');
       s.async=false;
-      s.src='cover-pricecharting-retail.js?v=2';
+      s.src='cover-pricecharting-retail.js?v=5';
       s.dataset.shelfcheckPricechartingCovers='1';
       s.onerror=()=>console.warn('ShelfCheck: PriceCharting cover recovery layer unavailable.');
       document.body.appendChild(s);
@@ -51,6 +51,17 @@
       s.src='cover-launchbox-retail.js?v=3';
       s.dataset.shelfcheckLaunchboxCovers='1';
       s.onerror=()=>console.warn('ShelfCheck: LaunchBox cover recovery layer unavailable.');
+      document.body.appendChild(s);
+    }
+
+    // Operation Perfect Shelf owner-approved covers: loaded last, so the owner's visual approval wins
+    // over every automated source (tools/perfect-shelf-promote.mjs).
+    if(!document.querySelector('script[data-shelfcheck-perfect-shelf-covers]')){
+      const s=document.createElement('script');
+      s.async=false;
+      s.src='cover-perfect-shelf.js?v=3';
+      s.dataset.shelfcheckPerfectShelfCovers='1';
+      s.onerror=()=>console.warn('ShelfCheck: owner-approved cover layer unavailable.');
       document.body.appendChild(s);
     }
 

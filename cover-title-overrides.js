@@ -1,6 +1,8 @@
 // ShelfCheck curator-approved physical PS4 front-cover corrections.
 // These override automated GameEye/IGDB art when the automated source is generic/key art or the wrong physical presentation.
 window.SHELFCHECK_TITLE_COVERS={
+  "we love katamari reroll royal reverie":"https://now.estarland.com/images/products/52/73252/PS4-We-Love-Katamari-Reroll-and-Royal-Reverie-large-image.jpg",
+  "diofield chronicle":"https://now.estarland.com/images/products/33/70533/PS4-Diofield-Chronicle-large-image.jpg",
   "persona 5 strikers":"https://gamefaqs.gamespot.com/a/box/8/1/0/779810_front.jpg",
   "riders republic":"https://i5.walmartimages.com/seo/Riders-Republic-Ubisoft-PS4_4b5a4e5a-4786-4fb8-95a8-1ebe1f53e24d.3ad35728f1e8e9e6a9ec7b578a54cd9e.jpeg",
   "overwatch":"https://i5.walmartimages.com/asr/37c45021-b5a7-471e-bc5c-0339c0b84cab.e048d0fb3d8e51c87d1f948ba2ac8a65.jpeg",
@@ -38,7 +40,7 @@ window.SHELFCHECK_TITLE_COVERS={
   "lone survivor the directors cut":"https://www.retroplace.com/en/games/pics/ps4/packshots/162836--lone-survivor-the-directors-cut.png",
   "n":"https://limitedrungames.com/cdn/shop/products/NPP-PS4.png?height=1080&v=1502744581",
   "ninja jajamaru legendary ninja collection":"https://gamefaqs.gamespot.com/a/box/3/9/0/904390_front.jpg",
-  "black desert":"https://www.gamereactor.it/media/48/blackdesertprestige_3244863.png",
+  "black desert":"https://now.estarland.com/images/products/44/62344/PS4-Black-Desert-Prestige-Edition-large-image.jpg",
   "bleed":"https://retromtl.com/cdn/shop/files/DSCN5598-2_3311199c-bf6a-419f-be0a-dcce97f1306f_1200x1200.jpg?v=1697567267",
   "blood bowl 2":"https://i.ebayimg.com/images/g/2ckAAOSwP0toKmrY/s-l500.jpg",
   "blue rider":"https://images.launchbox-app.com/713b5678-7819-45ae-ade2-91a6cecca60f.jpg",

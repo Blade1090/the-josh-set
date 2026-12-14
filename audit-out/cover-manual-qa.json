@@ -1,24 +1,321 @@
 {
-  "updatedAt": "2026-09-25T10:40:00-04:00",
+  "updatedAt": "2026-12-14",
   "notes": "Art Department QA synchronized to the live physical-only census. All actionable cover REVIEW cases from the audited queue are now either fixed, intentionally retained as verified physical FALLBACK art, or canonically excluded from the census when no qualifying physical PS4 release exists.",
   "confirmed_bad": [],
   "fallback": [
-    {"title":"ADK Tamashii","reason":"real physical product shot, but angled instead of clean straight-on front"},
-    {"title":"Aaero","reason":"real physical product shot, but angled instead of clean straight-on front"},
-    {"title":"N++","reason":"official Limited Run physical package render, angled rather than a flat front scan"},
-    {"title":"Bleed","reason":"verified physical PS4 case photo, but product-photo framing is not a clean flat cover scan"},
-    {"title":"Braveland Trilogy","reason":"official Red Art Games physical package render, angled rather than a flat front scan"},
-    {"title":"Scourge Bringer","reason":"official Pix'n Love physical PS4 product shot; angled rather than a flat front scan"},
-    {"title":"Below","reason":"official Meridiem Games physical PS4 boxed-edition product render; clean retail package but not a flat front scan"},
-    {"title":"Redout","reason":"verified Redout: Lightspeed Edition physical PS4 retail case image; physical front is usable but source is a photographed retail case rather than a flat scan"}
+    {
+      "title": "ADK Tamashii",
+      "reason": "real physical product shot, but angled instead of clean straight-on front"
+    },
+    {
+      "title": "N++",
+      "reason": "official Limited Run physical package render, angled rather than a flat front scan"
+    },
+    {
+      "title": "Below",
+      "reason": "official Meridiem Games physical PS4 boxed-edition product render; clean retail package but not a flat front scan"
+    },
+    {
+      "title": "Redout",
+      "reason": "verified Redout: Lightspeed Edition physical PS4 retail case image; physical front is usable but source is a photographed retail case rather than a flat scan"
+    }
   ],
   "fixed": [
-    {"title":"A Boy and His Blob"},{"title":"2Dark"},{"title":"Alchemic Jousts"},{"title":"Alienation"},{"title":"Anima: Gate of Memories - The Nameless Chronicles"},{"title":"Ara Fell: Enhanced Edition"},{"title":"ArmaGallant: Decks of Destiny"},{"title":"Asdivine Hearts"},{"title":"Atari Flashback Classics: Volume 1"},{"title":"8-Bit Adventure Anthology: Volume One"},{"title":"Bayonetta"},{"title":"AVICII Invector"},{"title":"Baldur's Gate and Baldur's Gate II: Enhanced Editions"},{"title":"BioShock Remastered"},{"title":"BioShock 2 Remastered"},{"title":"BioShock Infinite: Complete Edition"},{"title":"Need for Speed"},{"title":"Sayonara Wild Hearts"},{"title":"Blazing Beaks"},{"title":"Penguin Wars"},{"title":"Our World Is Ended."},{"title":"One Punch Man: A Hero Nobody Knows"},{"title":"Zero Strain"},{"title":"Hardcore Mecha"},{"title":"The Flame in the Flood: Complete Edition"},{"title":"Bridge Constructor"},{"title":"Void Bastards"},{"title":"The Journey Down: Chapter Two"},{"title":"Lone Survivor: The Director's Cut"},{"title":"Ninja JaJaMaru Legendary Ninja Collection"},{"title":"Black Desert"},{"title":"Blood Bowl 2"},{"title":"Blue Rider"},{"title":"Bomber Crew"},{"title":"Bubsy: The Woolies Strike Back"},{"title":"Capcom Beat 'Em Up Bundle"},{"title":"Chariot"},{"title":"Coffee Talk"},{"title":"Code:Realize - Bouquet of Rainbows"},{"title":"Alternate Jake Hunter: Daedalus - The Awakening of Golden Jazz"},{"title":"The Elder Scrolls V: Skyrim Special Edition"},{"title":"The Church in the Darkness"},{"title":"Shoppe Keep"},{"title":"Big Pharma"},
-    {"title":"Streets of Red"},{"title":"Bit.Trip Presents...Runner2: Future Legend of Rhythm Alien"},{"title":"Dragon Ball: The Breakers"},{"title":"Gear Club Unlimited 2"},{"title":"Noob: Les Sans-Factions"},{"title":"Oddworld: Abe's Oddysee - New 'n' Tasty"},{"title":"Shenmue I"},{"title":"SturmFront - The Mutant War: Übel Edition"},{"title":"Söldner-X 2: Final Prototype Definitive Edition"},{"title":"The Walking Dead: Michonne - A Telltale Miniseries"},
-    {"title":"Cannon Dancer"},{"title":"Worms Anniversary Edition"},{"title":"Embr: Uber Firefighters"},{"title":"Lapis Re Abyss"},{"title":"Little Dragons Cafe"},{"title":"Wobbledogs"},{"title":"UFO Robot Grendizer"},{"title":"XIII (Remake)"},{"title":"The First Tree: Console Edition"},{"title":"Trouble Witches Final: Episode 1 - Daughters of Amalgam"},{"title":"Zero: Tsukihami No Kamen"},
-    {"title":"One Piece Unlimited World Red"},{"title":"Quintessential Quintuplets Fives Memories With You"},{"title":"Get Star / Guardian"},{"title":"Kyukyoku Tiger / Twin Cobra"},{"title":"Malnazidos"},{"title":"Q.U.B.E."},{"title":"Resonance of Fate 4K / HD Edition"},{"title":"Stranded Sails: Explorers of the Cursed Islands"},{"title":"Tadeo Jones: La Tabla Esmeralda"},{"title":"Tales from the Borderlands: A Telltale Game Series"},{"title":"Tomb Raider"},{"title":"Tomb Raider II"},{"title":"Tomb Raider III: Adventures of Lara Croft"},{"title":"Tomb Raider: Chronicles"},{"title":"Tomb Raider: The Angel of Darkness"},{"title":"Tomb Raider: The Last Revelation"},{"title":"Tony Hawk's Pro Skater 3 + 4"},{"title":"Wonderland TOD-Reloaded"},
-    {"title":"Rolling Gunner"},{"title":"Tokyo Twilight Ghost Hunters"},{"title":"Cyanide & Happiness - Freakpocalypse (Episode 1)"},{"title":"GRIP: Combat Racing"},{"title":"Kingdom Hearts HD I.5 + II.5 Remix"},
-    {"title":"Now That's What I Call Sing"},{"title":"Fahrenheit"},{"title":"Ganryu 2: Hakuma Kojiro"},{"title":"Neptunia VS Titan Dogoo"},{"title":"Warui Ousama To Rippana Yuusha"}
+    {
+      "title": "A Boy and His Blob"
+    },
+    {
+      "title": "2Dark"
+    },
+    {
+      "title": "Alchemic Jousts"
+    },
+    {
+      "title": "Alienation"
+    },
+    {
+      "title": "Anima: Gate of Memories - The Nameless Chronicles"
+    },
+    {
+      "title": "Ara Fell: Enhanced Edition"
+    },
+    {
+      "title": "ArmaGallant: Decks of Destiny"
+    },
+    {
+      "title": "Asdivine Hearts"
+    },
+    {
+      "title": "Atari Flashback Classics: Volume 1"
+    },
+    {
+      "title": "8-Bit Adventure Anthology: Volume One"
+    },
+    {
+      "title": "Bayonetta"
+    },
+    {
+      "title": "AVICII Invector"
+    },
+    {
+      "title": "Baldur's Gate and Baldur's Gate II: Enhanced Editions"
+    },
+    {
+      "title": "BioShock Remastered"
+    },
+    {
+      "title": "BioShock 2 Remastered"
+    },
+    {
+      "title": "BioShock Infinite: Complete Edition"
+    },
+    {
+      "title": "Need for Speed"
+    },
+    {
+      "title": "Sayonara Wild Hearts"
+    },
+    {
+      "title": "Blazing Beaks"
+    },
+    {
+      "title": "Penguin Wars"
+    },
+    {
+      "title": "Our World Is Ended."
+    },
+    {
+      "title": "One Punch Man: A Hero Nobody Knows"
+    },
+    {
+      "title": "Zero Strain"
+    },
+    {
+      "title": "Hardcore Mecha"
+    },
+    {
+      "title": "The Flame in the Flood: Complete Edition"
+    },
+    {
+      "title": "Bridge Constructor"
+    },
+    {
+      "title": "Void Bastards"
+    },
+    {
+      "title": "The Journey Down: Chapter Two"
+    },
+    {
+      "title": "Lone Survivor: The Director's Cut"
+    },
+    {
+      "title": "Ninja JaJaMaru Legendary Ninja Collection"
+    },
+    {
+      "title": "Black Desert"
+    },
+    {
+      "title": "Blood Bowl 2"
+    },
+    {
+      "title": "Blue Rider"
+    },
+    {
+      "title": "Bomber Crew"
+    },
+    {
+      "title": "Bubsy: The Woolies Strike Back"
+    },
+    {
+      "title": "Capcom Beat 'Em Up Bundle"
+    },
+    {
+      "title": "Chariot"
+    },
+    {
+      "title": "Coffee Talk"
+    },
+    {
+      "title": "Code:Realize - Bouquet of Rainbows"
+    },
+    {
+      "title": "Alternate Jake Hunter: Daedalus - The Awakening of Golden Jazz"
+    },
+    {
+      "title": "The Elder Scrolls V: Skyrim Special Edition"
+    },
+    {
+      "title": "The Church in the Darkness"
+    },
+    {
+      "title": "Shoppe Keep"
+    },
+    {
+      "title": "Big Pharma"
+    },
+    {
+      "title": "Streets of Red"
+    },
+    {
+      "title": "Bit.Trip Presents...Runner2: Future Legend of Rhythm Alien"
+    },
+    {
+      "title": "Dragon Ball: The Breakers"
+    },
+    {
+      "title": "Gear Club Unlimited 2"
+    },
+    {
+      "title": "Noob: Les Sans-Factions"
+    },
+    {
+      "title": "Oddworld: Abe's Oddysee - New 'n' Tasty"
+    },
+    {
+      "title": "Shenmue I"
+    },
+    {
+      "title": "SturmFront - The Mutant War: Übel Edition"
+    },
+    {
+      "title": "Söldner-X 2: Final Prototype Definitive Edition"
+    },
+    {
+      "title": "The Walking Dead: Michonne - A Telltale Miniseries"
+    },
+    {
+      "title": "Cannon Dancer"
+    },
+    {
+      "title": "Worms Anniversary Edition"
+    },
+    {
+      "title": "Embr: Uber Firefighters"
+    },
+    {
+      "title": "Lapis Re Abyss"
+    },
+    {
+      "title": "Little Dragons Cafe"
+    },
+    {
+      "title": "Wobbledogs"
+    },
+    {
+      "title": "UFO Robot Grendizer"
+    },
+    {
+      "title": "XIII (Remake)"
+    },
+    {
+      "title": "The First Tree: Console Edition"
+    },
+    {
+      "title": "Trouble Witches Final: Episode 1 - Daughters of Amalgam"
+    },
+    {
+      "title": "Zero: Tsukihami No Kamen"
+    },
+    {
+      "title": "One Piece Unlimited World Red"
+    },
+    {
+      "title": "Quintessential Quintuplets Fives Memories With You"
+    },
+    {
+      "title": "Get Star / Guardian"
+    },
+    {
+      "title": "Kyukyoku Tiger / Twin Cobra"
+    },
+    {
+      "title": "Malnazidos"
+    },
+    {
+      "title": "Q.U.B.E."
+    },
+    {
+      "title": "Resonance of Fate 4K / HD Edition"
+    },
+    {
+      "title": "Stranded Sails: Explorers of the Cursed Islands"
+    },
+    {
+      "title": "Tadeo Jones: La Tabla Esmeralda"
+    },
+    {
+      "title": "Tales from the Borderlands: A Telltale Game Series"
+    },
+    {
+      "title": "Tomb Raider"
+    },
+    {
+      "title": "Tomb Raider II"
+    },
+    {
+      "title": "Tomb Raider III: Adventures of Lara Croft"
+    },
+    {
+      "title": "Tomb Raider: Chronicles"
+    },
+    {
+      "title": "Tomb Raider: The Angel of Darkness"
+    },
+    {
+      "title": "Tomb Raider: The Last Revelation"
+    },
+    {
+      "title": "Tony Hawk's Pro Skater 3 + 4"
+    },
+    {
+      "title": "Wonderland TOD-Reloaded"
+    },
+    {
+      "title": "Rolling Gunner"
+    },
+    {
+      "title": "Tokyo Twilight Ghost Hunters"
+    },
+    {
+      "title": "Cyanide & Happiness - Freakpocalypse (Episode 1)"
+    },
+    {
+      "title": "GRIP: Combat Racing"
+    },
+    {
+      "title": "Kingdom Hearts HD I.5 + II.5 Remix"
+    },
+    {
+      "title": "Now That's What I Call Sing"
+    },
+    {
+      "title": "Fahrenheit"
+    },
+    {
+      "title": "Ganryu 2: Hakuma Kojiro"
+    },
+    {
+      "title": "Neptunia VS Titan Dogoo"
+    },
+    {
+      "title": "Warui Ousama To Rippana Yuusha"
+    },
+    {
+      "title": "Aaero",
+      "reason": "fixed 2026-12-14: replaced by an owner-approved corrected front (Perfect Shelf rectify-019, covers/ps4/25.jpg, sha256 871aafbc504ada71); earlier fallback label: real physical product shot, but angled instead of clean straight-on front"
+    },
+    {
+      "title": "Bleed",
+      "reason": "fixed 2026-12-14: replaced by an owner-approved corrected front (Perfect Shelf rectify-019, covers/ps4/183.jpg, sha256 8d4b1975ac962f91); earlier fallback label: verified physical PS4 case photo, but product-photo framing is not a clean flat cover scan"
+    },
+    {
+      "title": "Braveland Trilogy",
+      "reason": "fixed 2026-12-14: replaced by an owner-approved corrected front (Perfect Shelf rectify-019, covers/ps4/201.jpg, sha256 762b88d8ddc99dbe); earlier fallback label: official Red Art Games physical package render, angled rather than a flat front scan"
+    },
+    {
+      "title": "Scourge Bringer",
+      "reason": "fixed 2026-12-14: replaced by an owner-approved corrected front (Perfect Shelf rectify-019, covers/ps4/2342.jpg, sha256 5cac4657f086e5b3); earlier fallback label: official Pix'n Love physical PS4 product shot; angled rather than a flat front scan"
+    }
   ],
   "eligibility": []
 }

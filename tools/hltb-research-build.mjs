@@ -31,6 +31,16 @@
 //     stale: the id must be a census identity and the title must be its title or one of its aliases.
 //     If the census cannot be loaded, explicit decisions authorize nothing.
 //   - on any violation the build exits 1 and writes nothing.
+//
+// Owner-read HLTB timings (2026-12-14, Wikidata-assisted pass approved by Josh). HowLongToBeat forbids
+// automated retrieval, so a person reads the page and records ADD_OWNER_HLTB:
+//   { id, title, action:'ADD_OWNER_HLTB', hltbId, main, extras?, completionist?, versionCheck, evidence, reviewer }
+// Validated like the other explicit decisions (census id + title/alias, non-empty evidence), plus: integer
+// hltbId named in the evidence as howlongtobeat.com/game/<hltbId>; main a positive number, extras and
+// completionist positive or null; versionCheck WIKIDATA_PS4_LISTED or CURATOR_CONFIRMED (exact game and
+// version checked before import); a non-empty human reviewer; and the identity must have no verified
+// timing yet (use CHANGE_VERIFIED to replace one). Rows are written with q OWNER_HLTB and are protected
+// by the same guard as every other verified row.
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -55,9 +65,10 @@ if (!prevLayer) { console.error(`Cannot parse ${layerPath}; refusing to overwrit
 const problems = [];
 const recorded = book.decisions.filter((d) => d.action === 'ADD_GAMEYE');
 // Explicit REJECT_VERIFIED / CHANGE_VERIFIED decisions: only valid, unconflicted ones authorize anything.
-const rejects = new Map(), changes = new Map();
+const rejects = new Map(), changes = new Map(), ownerAdds = new Map();
+const VERIFIED_Q = new Set(['AUTO_OK', 'WEB_OK', 'MANUAL_OK', 'INHERITED_OK', 'GAMEYE_HLTB', 'OWNER_HLTB']);
 {
-  const explicitDecisions = book.decisions.filter((x) => ['REJECT_VERIFIED', 'CHANGE_VERIFIED'].includes(x.action));
+  const explicitDecisions = book.decisions.filter((x) => ['REJECT_VERIFIED', 'CHANGE_VERIFIED', 'ADD_OWNER_HLTB'].includes(x.action));
   // Identity map: the finalized runtime census, which every rebuild can regenerate from the repository.
   let census = null;
   if (explicitDecisions.length) {
@@ -83,12 +94,24 @@ const rejects = new Map(), changes = new Map();
       if (vals.some((v) => v != null && !(typeof v === 'number' && Number.isFinite(v) && v > 0))) why.push('hour values must be positive numbers or null');
       if (!vals.some((v) => v != null)) why.push('no replacement hours (a change cannot delete; use REJECT_VERIFIED)');
     }
+    if (d.action === 'ADD_OWNER_HLTB') {
+      const pos = (v) => typeof v === 'number' && Number.isFinite(v) && v > 0;
+      if (!pos(d.main)) why.push('main must be a positive number');
+      if ([d.extras, d.completionist].some((v) => v != null && !pos(v))) why.push('extras/completionist must be positive numbers or null');
+      if (!Number.isInteger(d.hltbId) || d.hltbId <= 0) why.push('hltbId must be a positive integer');
+      else if (typeof d.evidence === 'string' && !d.evidence.includes(`howlongtobeat.com/game/${d.hltbId}`)) why.push(`evidence must cite howlongtobeat.com/game/${d.hltbId}`);
+      if (!['WIKIDATA_PS4_LISTED', 'CURATOR_CONFIRMED'].includes(d.versionCheck)) why.push('versionCheck must be WIKIDATA_PS4_LISTED or CURATOR_CONFIRMED');
+      if (typeof d.reviewer !== 'string' || !d.reviewer.trim()) why.push('missing reviewer');
+      const prevRow = prevLayer.find((row) => row[0] === norm(census?.byId.get(d.id)?.title ?? d.title));
+      const auditRow = rowsById.get(d.id);
+      if ((prevRow && VERIFIED_Q.has(prevRow[5]) && prevRow[5] !== 'OWNER_HLTB') || (auditRow && auditRow.class === 'VERIFIED' && !(prevRow && prevRow[5] === 'OWNER_HLTB'))) why.push('identity already has a verified timing (use CHANGE_VERIFIED)');
+    }
     if (why.length) { problems.push(`malformed ${label}: ${why.join('; ')}`); continue; }
     byId.set(d.id, [...(byId.get(d.id) || []), d]);
   }
   for (const [id, ds] of byId) {
     if (ds.length > 1) { problems.push(`conflicting explicit decisions for id ${id}: ${ds.map((d) => d.action).join(', ')}`); continue; }
-    (ds[0].action === 'REJECT_VERIFIED' ? rejects : changes).set(id, ds[0]);
+    (ds[0].action === 'REJECT_VERIFIED' ? rejects : ds[0].action === 'ADD_OWNER_HLTB' ? ownerAdds : changes).set(id, ds[0]);
   }
 }
 const explicitIds = new Set([...rejects.keys(), ...changes.keys()]);
@@ -123,6 +146,10 @@ const layer = [];
 for (const d of book.decisions) {
   const r = rowsById.get(d.id);
   const title = r?.title ?? d.title;
+  if (ownerAdds.get(d.id) === d) {
+    layer.push([norm(title), title, d.main, d.extras ?? null, d.completionist ?? null, 'OWNER_HLTB', d.matchedTitle ?? null, `HLTB:${d.hltbId}`]);
+    continue;
+  }
   if (d.action === 'ADD_GAMEYE' || changes.get(d.id) === d) {
     layer.push([norm(title), title, d.main ?? null, d.extras ?? null, d.completionist ?? null, 'GAMEYE_HLTB', d.matchedTitle, d.gameyeId ? `GAMEYE:${d.gameyeId}` : d.evidence]);
     continue;
@@ -138,7 +165,7 @@ for (const d of book.decisions) {
 }
 
 // Guard: nothing verified may disappear or change without an explicit evidenced decision.
-const VERIFIED = new Set(['AUTO_OK', 'WEB_OK', 'MANUAL_OK', 'INHERITED_OK', 'GAMEYE_HLTB']);
+const VERIFIED = VERIFIED_Q;
 const keyOf = (d) => norm(rowsById.get(d.id)?.title ?? d.title);
 const exemptKeys = new Set([...rejects.values()].map(keyOf)); // only a valid REJECT_VERIFIED may remove a row
 const changeByKey = new Map([...changes.values()].map((d) => [keyOf(d), d]));
@@ -168,7 +195,7 @@ const js = `// ShelfCheck v1.05 HLTB research layer. Generated by tools/hltb-res
 // GAMEYE_HLTB rows are HowLongToBeat hours mirrored by GameEye for an exact PS4 title match.
 // Rows never overwrite verified timing: they fill empty records, upgrade reviewed LIKELY rows,
 // or remove a mapping a curator rejected.
-(()=>{const rows=${JSON.stringify(layer)};const VERIFIED=new Set(['AUTO_OK','WEB_OK','MANUAL_OK','INHERITED_OK','GAMEYE_HLTB']);const timed=d=>d&&[d.a,d.e,d.c].some(v=>v!=null);let tries=0,t=setInterval(()=>{if(typeof HLTB==='undefined'||typeof norm!=='function'||!hltbReady){if(++tries>200)clearInterval(t);return}clearInterval(t);let n=0;for(const [k,title,a,e,c,q,m,src] of rows){const old=HLTB.get(k);if(timed(old)&&VERIFIED.has(old.q))continue;if(q==='MANUAL_OK'||q==='INHERITED_OK'){if(timed(old)){HLTB.set(k,{...old,q,src});n++}continue}if(q==='REJECTED_MAPPING'||q==='HLTB_NO_VERIFIED_MATCH'){HLTB.set(k,{t:title,q,rejected:m,note:src});n++;continue}if(timed(old))continue;const d={...(old||{}),t:title,m,q,src};if(a!=null)d.a=a;if(e!=null)d.e=e;if(c!=null)d.c=c;HLTB.set(k,d);n++}console.info('ShelfCheck HLTB v1.05 research layer applied:',n,'records');},50)})();
+(()=>{const rows=${JSON.stringify(layer)};const VERIFIED=new Set(['AUTO_OK','WEB_OK','MANUAL_OK','INHERITED_OK','GAMEYE_HLTB','OWNER_HLTB']);const timed=d=>d&&[d.a,d.e,d.c].some(v=>v!=null);let tries=0,t=setInterval(()=>{if(typeof HLTB==='undefined'||typeof norm!=='function'||!hltbReady){if(++tries>200)clearInterval(t);return}clearInterval(t);let n=0;for(const [k,title,a,e,c,q,m,src] of rows){const old=HLTB.get(k);if(timed(old)&&VERIFIED.has(old.q))continue;if(q==='MANUAL_OK'||q==='INHERITED_OK'){if(timed(old)){HLTB.set(k,{...old,q,src});n++}continue}if(q==='REJECTED_MAPPING'||q==='HLTB_NO_VERIFIED_MATCH'){HLTB.set(k,{t:title,q,rejected:m,note:src});n++;continue}if(timed(old))continue;const d={...(old||{}),t:title,m,q,src};if(a!=null)d.a=a;if(e!=null)d.e=e;if(c!=null)d.c=c;HLTB.set(k,d);n++}console.info('ShelfCheck HLTB v1.05 research layer applied:',n,'records');},50)})();
 `;
 if (!CHECK) {
   fs.writeFileSync(decPath, JSON.stringify(book, null, 1));

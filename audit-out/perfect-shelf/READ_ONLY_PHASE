@@ -1,0 +1,4 @@
+Operation Perfect Shelf (issue #147) read-only phase.
+While this file exists, .github/workflows/cover-visual-audit.yml runs the cover audit and uploads its
+results but does not commit audit-out/cover-runtime-qa.json to any branch, so no runtime quality change
+lands without a reviewed commit. Delete this file (in a reviewed PR) to restore automatic publishing.

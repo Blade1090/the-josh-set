@@ -35,9 +35,14 @@
         for(const a of s.aliases){const k=norm(a);if(!bucket.includes(k))bucket.push(k);if(Array.isArray(DATA.a)&&!DATA.a.some(r=>r?.[1]===x.id&&norm(r?.[0])===k))DATA.a.push([a,x.id]);}
         x.search=key+' '+bucket.join(' ');
       }
-      if(!DATA.p.some(p=>norm(p?.[0])===key||norm(p?.[1])===key))DATA.p.push([s.title,s.title,[x.id]]);
-      if(!productMap.has(key))productMap.set(key,{key,title:s.title,ids:[x.id]});
-      if(!reverseProducts.has(x.id))reverseProducts.set(x.id,[s.title]);
+      // A game that exists physically only inside a multi-game package gets no own-title product row: such a row
+      // would list a standalone disc that does not exist (fixed 2026-12-12 with Data batch 003).
+      const packageOnly=PRODUCTS.some(p=>p.ids.length>1&&p.ids.includes(x.id));
+      if(!packageOnly){
+        if(!DATA.p.some(p=>norm(p?.[0])===key||norm(p?.[1])===key))DATA.p.push([s.title,s.title,[x.id]]);
+        if(!productMap.has(key))productMap.set(key,{key,title:s.title,ids:[x.id]});
+        if(!reverseProducts.has(x.id))reverseProducts.set(x.id,[s.title]);
+      }
       results.push({id:s.id,title:s.title,status:'ADDED'});
     }
     for(const pkg of PRODUCTS){

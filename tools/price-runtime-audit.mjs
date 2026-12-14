@@ -36,6 +36,12 @@ const CENSUS_MUTATORS = censusMutators(REPO);
 // the known, documented model-fix.js gap (see the file header).
 const PRICE_LAYER = /^(price-(import|alias|final|online|negative-space|direct|new-games|whole-census|batch-\d+|fix|product-inherited|no-reliable-data)-?|public-prices-full-)/;
 const PRICE_FILES = indexScripts(REPO).filter((f) => PRICE_LAYER.test(f));
+// Price layers that page scripts append at runtime (maint-menu-v001.js -> price-maintenance-v001.js,
+// josh-reject-v001.js -> price-nrd-cleanup-v091.js), in page order. They run after every index.html
+// script, as in the browser. Missing them made 32 priced identities read as NO_RELIABLE_DATA (2026-12-14 fix).
+const MAINT_PRICE_FILES = indexScripts(REPO).filter((f) => fs.existsSync(path.join(REPO, f)))
+  .flatMap((f) => [...readFile(f).matchAll(/\.src\s*=\s*['"](price-[^'"?]+)/g)].map((m) => m[1]))
+  .filter((f, i, a) => a.indexOf(f) === i && fs.existsSync(path.join(REPO, f)));
 
 function norm(s) {
   return String(s ?? '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
@@ -91,7 +97,7 @@ async function main() {
   const productMap = new Map(), reverseProducts = new Map();
 
   const fakeEl = { textContent: '', dataset: {}, querySelectorAll: () => [], querySelector: () => null, addEventListener: () => {}, appendChild: () => {}, style: {} };
-  const fakeDocument = { querySelector: () => fakeEl, querySelectorAll: () => [], createElement: () => ({ ...fakeEl }), addEventListener: () => {}, readyState: 'complete', head: { appendChild: () => {} }, body: { appendChild: () => {} } };
+  const fakeDocument = { getElementById: () => null, querySelector: () => fakeEl, querySelectorAll: () => [], createElement: () => ({ ...fakeEl }), addEventListener: () => {}, readyState: 'complete', head: { appendChild: () => {} }, body: { appendChild: () => {} } };
   let stateCache = { owned: [], products: [], prices: [] };
   let dataReadyResolveFn;
 
@@ -135,17 +141,25 @@ async function main() {
 
   // Run every census-mutating script (real runtime order), then finalize exactly like
   // census-finalize.js does -- add phase, then exclude phase, exactly once.
+  // model-fix.js (loaded right after app.js) defines ensureMergedProducts(), the product index that
+  // price-product-inherited-v086.js (Model A) prices compilation components through. Without it this
+  // harness reported every package-priced identity as PRICE PENDING (2026-12-14 fix).
+  vm.runInContext(readFile('model-fix.js'), ctx, { filename: 'model-fix.js', displayErrors: true });
+  ctx.render = function () {}; // keep only its data helpers; its UI render needs the real DOM
   for (const f of CENSUS_MUTATORS) vm.runInContext(readFile(f), ctx, { filename: f, displayErrors: true });
-  for (const fn of ctx.censusQueue.add) fn();
-  for (const fn of ctx.censusQueue.exclude) fn();
-  ctx.DATA.n = ctx.items.filter((x) => x.set === 'INCLUDED').length;
-  ctx.censusFinalized = true;
+  // Run the REAL census-finalize.js (language cuts, identity-model repairs) instead of re-implementing
+  // only its add/exclude loop; the re-implementation over-counted INCLUDED by 5 (2026-12-14 fix).
   dataReadyResolveFn();
+  vm.runInContext(readFile('census-finalize.js'), ctx, { filename: 'census-finalize.js', displayErrors: true });
+  for (let i = 0; i < 400 && !ctx.censusFinalized; i++) await new Promise((r) => setTimeout(r, 5));
+  if (!ctx.censusFinalized) throw new Error('census-finalize.js did not complete');
 
   const includedCount = ctx.items.filter((x) => x.set === 'INCLUDED').length;
 
   // Price pipeline, in real runtime order.
   for (const f of PRICE_FILES) vm.runInContext(readFile(f), ctx, { filename: f, displayErrors: true });
+  // Runtime-appended price layers (see MAINT_PRICE_FILES).
+  for (const f of MAINT_PRICE_FILES) vm.runInContext(readFile(f), ctx, { filename: f, displayErrors: true });
   // price-online-v041.js decompresses a real (local, deterministic-outcome) compressed
   // snapshot asynchronously -- let that settle before measuring.
   await new Promise((r) => setTimeout(r, 1500));
@@ -202,6 +216,7 @@ async function main() {
     owned: stats(owned),
     needed: stats(needed),
     products: productsStats,
+    packagePriced: (() => { const v = included.map((x) => ctx.priceFor?.(x)).filter((p) => p?.productInherited && isUsable(p.m)); return { count: v.length, packages: new Set(v.map((p) => p.productTitle)).size }; })(),
     ownedPending,
     neededPendingCount: pendingFull.length - ownedPending.length,
     pendingFull,
@@ -221,6 +236,7 @@ async function main() {
   console.log(`NEEDED: ${JSON.stringify(result.needed)}`);
   console.log(`OWNED pending: ${ownedPending.length} (${ownedPending.filter((x) => x.compilationComponent).length} compilation components)`);
   console.log(`products: ${JSON.stringify(result.products)}`);
+  console.log(`model A (package-priced identities): ${result.packagePriced.count} via ${result.packagePriced.packages} packages`);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
