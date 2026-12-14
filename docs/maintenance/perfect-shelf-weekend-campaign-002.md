@@ -322,3 +322,29 @@ The owner asked for every displayed cover to be screened for an angled or slante
 4. **Round 3: NEW_SOURCE_NEEDED.** Publisher stores and Wikipedia are done (checkpoint 3). Publisher stores, Red Art Games, alias images and title variants are done (checkpoints 4–6). Free sources are exhausted; see the owner actions in checkpoint 6. Find a source not yet tried for these titles: a publisher store (other than Limited Run), a retailer listing image or a regional box front. Log every attempt.
 5. **MobyGames** (pending external approval): when the owner supplies the key, follow checkpoint 7.
 6. After every round: rebuild the ledger, run `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`, commit, and push this branch. Owner-accepted images are promoted on a separate release branch, never from here.
+
+## Checkpoint 10 (2026-12-14): remaining earlier candidates corrected before review
+The owner asked that the remaining earlier candidates go through the perspective-correction engine before review.
+Raw angled, padded or mockup images are no longer offered.
+- **Engine run:** `python tools/perfect-shelf-tweak.py 019 --rectify auto --from 018`. Every replace-018 source went through
+  perspective correction and then the flat-front crop.
+- **Limited Run render templates.** Most refusals were two fixed Limited Run case renders. In both, the case sits in the same pose every time.
+  - **1383x1536 template** (Oxenfree, Plague Road and 23 others). It uses the Regions of Ruin recorded boundary already in `MANUAL_FRONT`.
+    - It is applied only where a per-image check confirms that the background is just outside the right and top edges and the case is
+      just inside on every sampled row.
+    - Eight renders in other poses failed that check and are not offered.
+    - On this template the Limited Run logo is printed over the bottom-right case corner, roughly 50x40 px. It is never retouched,
+      so those candidates are screen-FLAGGED (`promo_logo_in_corner`) and their card note says why.
+  - **1306x1450 template** (Toy Soldiers HD, Turok 3, Sam & Max, Nobody Saves the World). The automatic quad was right, but the
+    banner check used the 225 hue limit. These now use the engine's own crease refinement as a recorded `creaseShiftPx`. Banner verified
+    edge to edge; no logo on the case.
+- **Regenerated gallery `rectify-019`:** 50 identities and 54 candidates (29 with a passing candidate, 21 flagged only).
+  - It includes the 19 rectify-018 units, carried forward unchanged.
+  - It includes two already-clean flat fronts offered as they are: Super Robot Wars V and TSUKIHIME.
+  - `replace-018` and `rectify-018` moved to `recovery/superseded/`. Neither was reviewed, and the owner should not review them.
+- **Manual intervention:** `recovery/rectify-019-manual-intervention.json` lists 45 identities with the engine's reasons:
+  - 31 photos or non-flat renders with no clean case outline;
+  - 12 sources too small for a 300 px front;
+  - 2 wrong platform or product.
+- **Test change:** the gallery test now allows a consolidated gallery to carry forward an image the owner never decided on.
+  It checks galleries in numeric order. Owner-decided images are still never re-offered. 54/54 pass.

@@ -496,13 +496,19 @@ await test('pilot: gallery labels corrected versions and the accept tool takes r
 // ---- campaign galleries: numbered, incremental, no image offered twice ---------------------------------------
 await test('campaign: no image (sha256) is offered in two galleries, and new galleries never offer the image shown now', () => {
   const dir = 'audit-out/perfect-shelf/recovery', seen = new Map();
+  const decided = new Set(fs.readdirSync(dir).filter((f) => /-owner-decisions\.json$/.test(f))
+    .flatMap((f) => JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')).entries.map((e) => e.id)));
   const queue = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/review-queue.json', 'utf8'));
   const shown = new Map(queue.units.flatMap((u) => u.identities.map((x) => [x.id, x.url ? u.sha256 : null])));
-  for (const f of fs.readdirSync(dir).filter((f) => /^(tweak|replace|rectify)-\d+-candidates\.json$/.test(f)).sort()) {
+  const num = (f) => Number(f.match(/-(\d+)-/)[1]);
+  for (const f of fs.readdirSync(dir).filter((f) => /^(tweak|replace|rectify)-\d+-candidates\.json$/.test(f)).sort((a, b) => num(a) - num(b) || a.localeCompare(b))) {
     const n = Number(f.match(/-(\d+)-/)[1]);
     for (const u of JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')).units) for (const c of u.candidates) {
       const key = `${u.id}:${c.sha256}`;
-      assert.ok(!seen.has(key), `${f} re-offers ${u.id} ${c.sha256.slice(0, 10)} first offered in ${seen.get(key)}`);
+      // A consolidated gallery may carry forward an image from an earlier gallery the owner never decided on
+      // (unit or candidate names its sourceGallery). Anything the owner already decided is never offered again.
+      const carried = (u.sourceGallery || c.sourceGallery) && !decided.has(u.id);
+      assert.ok(!seen.has(key) || carried, `${f} re-offers ${u.id} ${c.sha256.slice(0, 10)} first offered in ${seen.get(key)}`);
       seen.set(key, f);
       if (n >= 2 && f.startsWith('replace')) assert.notEqual(c.sha256, shown.get(u.id), `${f} offers the image already shown for ${u.id}`);
     }

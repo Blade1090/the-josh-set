@@ -156,6 +156,7 @@ def attribution_for(url, sha, box):
 # real pixels (bicubic); nothing is generated or filled in. A render is refused when its outline is not a
 # clean case (collector's boxes, publisher watermarks over the case, cut-off corners), when the corrected
 # front fails the PS4 banner check, or when any corner would need pixels that are not in the image.
+LOGO_IN_CORNER = {'d06f343ab704f797','17850a24bf1a88d7','b7cfc8831800ae5b','c7be7a7cafd0fbfd','bcbdb3ed1f96e843','d4ef5927e59071e9','d096aaed1669e1e0','2bf32df52adcde51','6a12cb41db5d2045','3b7905638c7e03b5','98c94e31c9b8c464','8469772085744114','4f8699427c1f3387','bae75fbed6d107d4','f624f345b2fa95d5','d1a81cce9030ea0f','e9f2d903000db935','14bde3f1dcad573f','501bb720cc4ac414','cdbbcb0bed937ef8','39d7f00782d8d606','311780fafe80f468','8b3af22c3131200e','36dc6d4bcc053e1b','99780e28acad7387'}  # Limited Run logo crosses the bottom-right rim: candidate flagged, never retouched
 PS4_FRONT_ASPECT = 0.794  # PS4 retail case front, 135 x 170 mm
 
 def _fit(points):
@@ -366,6 +367,42 @@ def banner_full_width(im, hue_max=225):
 # cannot read. Corners are placed on the source by inspection and recorded with the reason; the same banner,
 # size and aspect checks then apply. Nothing is removed from or added to the printed cover.
 MANUAL_FRONT = {
+    # 2026-12-14 remaining-candidate pass (owner request: correct the packaging renders before review).
+    # Limited Run 1383x1536 render template: same case pose as Regions of Ruin above (verified per image: background just outside
+    # the right and top edges, case just inside, on every sampled row). The Limited Run logo crosses the bottom-right case rim on
+    # these renders; it is never removed, so their corrected candidates are FLAGGED for the owner (see LOGO_IN_CORNER).
+    'd06f343ab704f797': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '17850a24bf1a88d7': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'b7cfc8831800ae5b': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'c7be7a7cafd0fbfd': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'bcbdb3ed1f96e843': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'd4ef5927e59071e9': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'd096aaed1669e1e0': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '2bf32df52adcde51': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '6a12cb41db5d2045': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '3b7905638c7e03b5': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '98c94e31c9b8c464': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '8469772085744114': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '4f8699427c1f3387': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'bae75fbed6d107d4': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'f624f345b2fa95d5': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'd1a81cce9030ea0f': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'e9f2d903000db935': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '14bde3f1dcad573f': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '501bb720cc4ac414': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    'cdbbcb0bed937ef8': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '39d7f00782d8d606': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '311780fafe80f468': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '8b3af22c3131200e': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '36dc6d4bcc053e1b': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    '99780e28acad7387': {'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)], 'why': 'Limited Run 1383x1536 render template (as Regions of Ruin); alignment verified 2026-12-14'},
+    # Limited Run 1306x1450 render template: the automatic quad is right (crease at the engine's own refined position), but the
+    # template's banner blue sits between the automatic (225) and recorded-boundary (240) hue limits. Checked by eye 2026-12-14.
+    'bd794252a11fdfe0': {'creaseShiftPx': 42, 'why': 'Limited Run 1306x1450 render template; crease at the engine refinement (42 px), banner verified edge to edge at hue 240'},
+    'c484498ac02b7013': {'creaseShiftPx': 42, 'why': 'Limited Run 1306x1450 render template; crease at the engine refinement (42 px), banner verified edge to edge at hue 240'},
+    '5d0261b2ba298c7e': {'creaseShiftPx': 43, 'why': 'Limited Run 1306x1450 render template; crease at the engine refinement (43 px), banner verified edge to edge at hue 240'},
+    '82c2e2eaa979cf45': {'creaseShiftPx': 37, 'why': 'Limited Run 1306x1450 render template; crease at the engine refinement (37 px), banner verified edge to edge at hue 240'},
+    'c47daec532fd5f68': {'creaseShiftPx': 42, 'why': 'Limited Run 1306x1450 render template; crease at the engine refinement (42 px), banner verified edge to edge at hue 240'},
     '66a06039175036f0': {   # Regions of Ruin, Limited Run render (1383x1536, transparent background)
         'quad': [(366, 154.53), (1075.0, 198.71), (1075.0, 1239.96), (366, 1351.9)],
         'why': 'The automatic outline merges the case with the publisher logo printed on the background below it, and its '
@@ -525,11 +562,14 @@ def main_rectify(ids, src_batch=None, perspective_only=False, only=None):
             results.append({**rec, 'result': method, 'preview': path})
             sp, sr = R.ps4_banner_score(rim)
             cands.append({'source': f'corrected_{c["source"]}', 'match': c.get('match'), 'imageUrl': path, 'sha256': hashlib.sha256(data).hexdigest(),
-                          'width': rim.size[0], 'height': rim.size[1], 'screen': 'PASS' if sp >= 0.72 and sr >= 0.08 else 'FLAG', 'screenFlags': [] if sp >= 0.72 and sr >= 0.08 else ['weak_ps4_banner'],
+                          'width': rim.size[0], 'height': rim.size[1], 'screen': 'PASS' if sp >= 0.72 and sr >= 0.08 and c['sha256'][:16] not in LOGO_IN_CORNER else 'FLAG',
+                          'screenFlags': ([] if sp >= 0.72 and sr >= 0.08 else ['weak_ps4_banner']) + (['promo_logo_in_corner'] if c['sha256'][:16] in LOGO_IN_CORNER else []),
                           'bannerColumnSpan': round(sp, 4), 'bannerPixelRatio': round(sr, 4), 'sourcePage': c.get('sourcePage'),
                           'note': (f"Refines the image you approved in {refine[u['id']]['batch']}: same source, left edge moved past the spine. " if u['id'] in refine else '')
                                   + ('Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions'
-                                   if method == 'perspective' else 'Cropped: padding and case edges removed, same pixels') + f'. Derived from an image {verdict}.',
+                                   if method == 'perspective' else 'Cropped: padding and case edges removed, same pixels') + f'. Derived from an image {verdict}.'
+                                  + (' FLAGGED: the Limited Run logo printed on the render crosses the bottom-right case corner (about 50 x 40 px). It was not'
+                                     ' removed: that would need retouching or cutting artwork. Accept only if the mark is acceptable.' if c['sha256'][:16] in LOGO_IN_CORNER else ''),
                           'upgradeNotes': [n for k, n in PILOT_SOURCE_NOTES.items() if c['sha256'].startswith(k)],
                           'derivedFrom': {'imageUrl': c['imageUrl'], 'sha256': c['sha256'], 'source': c['source'], 'ownerVerdict': verdict},
                           'shape': metrics, 'recipe': recipe,
