@@ -287,6 +287,25 @@ The owner asked for every displayed cover to be screened for an angled or slante
   and not promoted.
 - **rectify-014-015:** the owner accepted all 108. The export is archived and imported with 108 applied and 0 rejected. These are staged
   and not promoted.
+- **rectify-016-017:** the owner accepted all 32. The export is archived and imported with 32 applied and 0 rejected.
+- **All 397 promoted on the release candidate** (2026-12-14, owner approval: "Rectify 008–017 are approved in their entirety").
+  - Commit 2ae56f6 on `release/rc-2026-12-14`: layer 169 → 566, ledger APPROVE 680, regression gate 0 lost.
+  - Report: `docs/maintenance/2026-12-14-perfect-shelf-release-397.md` on that branch.
+  - This campaign branch keeps the decisions; it does not hold the promoted layer.
+- **Remaining earlier candidates, consolidated (owner request).**
+
+  | Gallery | Identities | Candidates | Source galleries |
+  |---|---|---|---|
+  | `replace-018` | 83 | 107 | replace-001, replace-002, replace-006 |
+  | `rectify-018` | 19 | 19 | rectify-003 to rectify-006 |
+
+  - There are **95 distinct identities**.
+  - Seven identities are offered in both galleries, because their replacement and corrected images are different pictures: Splasher,
+    Lost Ruins, Super Zangyura, Godstrike, Project Starship, Fullblast and Scourge Bringer. The promoter refuses an identity accepted in
+    two batches, so only one choice can win.
+  - Units are copied unchanged, with `sourceGallery`. Nothing already decided or in the approved layer is offered. The rectify-004
+    corrections still derive from the covers displayed now, and all 19 local previews are present with matching sha256.
+  - Open with `tools\open-cover-review.cmd replace 018` and `tools\open-cover-review.cmd rectify 018`. Promotion: `perfect-shelf-promote.mjs 018`.
 - **Test invariant made staging-aware.** "The layer holds exactly the owner ACCEPTs" now applies to promoted batches; a batch whose
   ACCEPTs are only staged (rectify-008) must have none of its images in the layer (tests 54/54). `perfect-shelf-promote.mjs` and the
   test accept combined names (`009-011`). Dry run `node tools/perfect-shelf-promote.mjs 008 --dry-run`: 0 problems. Promotion awaits
