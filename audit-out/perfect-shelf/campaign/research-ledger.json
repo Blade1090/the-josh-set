@@ -1,6 +1,6 @@
 {
  "about": "Cumulative Perfect Shelf research ledger. A (identity, source) pair with a final outcome is not searched again; an offered sha256 is not offered again. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-14T14:15:56+00:00",
+ "generatedAt": "2026-12-14T22:50:50+00:00",
  "logs": [
   "audit-out/perfect-shelf/recovery/research-log.json",
   "audit-out/perfect-shelf/campaign\\research-log-002.json",
@@ -18,7 +18,8 @@
   "audit-out/perfect-shelf/campaign\\research-log-014.json",
   "audit-out/perfect-shelf/campaign\\research-log-015.json",
   "audit-out/perfect-shelf/campaign\\research-log-016.json",
-  "audit-out/perfect-shelf/campaign\\research-log-017.json"
+  "audit-out/perfect-shelf/campaign\\research-log-017.json",
+  "audit-out/perfect-shelf/campaign\\research-log-020.json"
  ],
  "identities": {
   "14": {
@@ -174,9 +175,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-004/25-7f574a5f62.jpg",
      "derivedFromSha256": "7f574a5f625239c25b8130a2970b34c4140985912c564591d62686ecaefc0b9a",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "871aafbc504ada71a5da90bbadab9ec4b2930286194f1d7678b671c3f85a43aa",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/25-7f574a5f62.jpg",
+     "derivedFromSha256": "7f574a5f625239c25b8130a2970b34c4140985912c564591d62686ecaefc0b9a",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "36": {
    "research": [
@@ -250,6 +265,57 @@
      "at": "2026-12-13T01:43:39+00:00",
      "result": "no_variant",
      "detail": "title has no shorter form",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "43": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:25+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/d169dbc69d8aea15aa1e1aa22fcafca2ad503a29316a157bacfaf0ee78cf3aa2/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:25+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f21ca818c89b4e9c5136e7a728e25f4f1326c2c3f0315f32a370989c7dbdaad0/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "a17f12d37d6f0ddf2c77d5ffd377a40f4007efc2b113f395a1b661bd07e1a7ff",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/f21ca818c89b4e9c5136e7a728e25f4f1326c2c3f0315f32a370989c7dbdaad0/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "45": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:29+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/0ac67fce2f5c257b5ec187eff3074826b398c0d8112e01e2827c2403699971ff/1600.jpg",
      "final": true
     }
    ],
@@ -489,6 +555,65 @@
     }
    ]
   },
+  "123": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:34+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f2ec61ccd1cba9dfa41a66ce4b0a0b6a57505819afead6d38979e0ec34bf5b7a/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "136": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:37+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/a4895374acffa1462769f933dcff68224ebcfdf5d8687ee02e8b35effb5393d4/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:37+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/076376530e2e3e0e05d29c7d97e45eecf8c6c96e01cf72b72a0617d61f4a9128/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "e5997f6865462cf2275d1facb3099e5ccd2c6b951bd517884d2f76bcf68db49e",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/076376530e2e3e0e05d29c7d97e45eecf8c6c96e01cf72b72a0617d61f4a9128/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "346786cf876ae504b907139acea40b141298de57831dbcdf7edc8b174c6fe663",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/a4895374acffa1462769f933dcff68224ebcfdf5d8687ee02e8b35effb5393d4/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "148": {
    "research": [],
    "offered": [
@@ -651,6 +776,20 @@
     }
    ]
   },
+  "178": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:41+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Blaster Master Zero 2; Blaster Master Zero 1 & 2 [Collector's Edition]; Blaster Master Zero 2 [Classic Edition]",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "183": {
    "research": [
     {
@@ -718,9 +857,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-004/183-9fac13e3df.jpg",
      "derivedFromSha256": "9fac13e3dfdf8ae1e6f30beae674325e6adef897449013e453df4422a7d692c8",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "8d4b1975ac962f9184b24abed34c41f64648ebb0deee92cd106fdb4b579119e4",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/183-9fac13e3df.jpg",
+     "derivedFromSha256": "9fac13e3dfdf8ae1e6f30beae674325e6adef897449013e453df4422a7d692c8",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "185": {
    "research": [],
@@ -1061,9 +1214,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-004/201-1371dba638.jpg",
      "derivedFromSha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "762b88d8ddc99dbe44ed5e1f0a7ddedb858b93aa1255f47e302b82f1611a9782",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/201-1371dba638.jpg",
+     "derivedFromSha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "205": {
    "research": [],
@@ -1105,6 +1272,20 @@
     }
    ]
   },
+  "209": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:44+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/d22b2871e10f931c8c6992ec0e13caa34890bbb122b10a502d0b11a5ad81031c/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "224": {
    "research": [],
    "offered": [
@@ -1120,6 +1301,43 @@
    "decisions": [
     {
      "batch": "rectify-009-011",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "234": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:48+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96ZTFZmR88lG_5xC3pFDW9zN8SImNXegETwF2WkXEvTRaGUOUEjEwq3ul8_9-Ds0sPNHuvOCt_LPWe2sCiBmoN5kP9B4Tb3ghUZW1Lo1IkYpG2WR1expQjd19drrHijyBRYiUdhTkjEtXqIbnUXbJ-h0y746A/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:48+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/9548008e2850304898e8c01f7ee99c146a2e27d9e26e3c23b2e66548bc16a64e/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "22339151579d8bc01d83bd35892fc08ad6cf57d28ab59ebf90b5484404b73511",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/9548008e2850304898e8c01f7ee99c146a2e27d9e26e3c23b2e66548bc16a64e/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
      "decision": "ACCEPT",
      "note": null
     }
@@ -1538,6 +1756,14 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/68fe2d23-c5e6-4221-a2a3-78583f0193cd.webp (324aa027c583): spine strip with spine logo/text left of the front",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:52+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/60ad7ff24469db1429be9be8f6b5536a2322b8b66036b90efbe9fc247f751377/1600.jpg",
+     "final": true
     }
    ],
    "offered": [],
@@ -1603,6 +1829,20 @@
      "note": null
     }
    ]
+  },
+  "297": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:55+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/29c81e348263b528fc97117a239e471f80c4bc169d98d826435488668c217b37/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "298": {
    "research": [
@@ -1814,6 +2054,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "9a2a1b6f84a2232877f6d36185ca3c450108616ab232306a1cb1a30df6ced7e1",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/300-14bde3f1dc.jpg",
+     "derivedFromSha256": "14bde3f1dcad573f1c3188916c07418b1ba4d4f33fb6a7a01bc4552b307fb2e3",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "14bde3f1dcad573f1c3188916c07418b1ba4d4f33fb6a7a01bc4552b307fb2e3",
      "source": "limitedrun",
@@ -1830,7 +2078,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "321": {
    "research": [],
@@ -1911,8 +2165,36 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96h2dWcIvUdPwd04w-_Ngwul6zBSxUGEGV4lHQOO37lknmrPW3NJPW1kbq3wnfSed2ckqFaWTe7WijN71bxTrF76Bu1NN5D2H7qMWwv2LRwPpqt9J1d4T_a_J9C8xbhaswTyQHld-ecIskLvd13gXDYIS24IA/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "4056be3bfb3f1141c37ebd33cc953e1640ea40474d7289d88c2d7dba6d20654c",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96h2dWcIvUdPwd04w-_Ngwul6zBSxUGEGV4lHQOO37lknmrPW3NJPW1kbq3wnfSed2ckqFaWTe7WijN71bxTrF76Bu1NN5D2H7qMWwv2LRwPpqt9J1d4T_a_J9C8xbhaswTyQHld-ecIskLvd13gXDYIS24IA/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
     }
    ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "335": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:39:59+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/da1031a9cc4ce2eb811b83ededf7ef17ab07271fe925eed6ab7344b914f18fc1/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
    "decisions": []
   },
   "350": {
@@ -1954,6 +2236,20 @@
      "note": null
     }
    ]
+  },
+  "386": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:04+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Playstation 4 Pro 1TB Console; Playstation 4 500GB Black Console; Playstation 4 1TB Slim Console; Playstation 4 500GB Slim Console; Playstation 4 Pro 1TB Spiderman Console; Sony PlayStation 4 500GB Console Uncharted 4 Limited Edition",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "396": {
    "research": [
@@ -2194,6 +2490,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "71bfeb793943b823899fd45d8f02f0c3fede6431197c51737fc97cce9f698c5a",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/431-39d7f00782.jpg",
+     "derivedFromSha256": "39d7f00782d8d606cbec687ad53d52e49b8340a499a80bc2e2cff727414bfe91",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "39d7f00782d8d606cbec687ad53d52e49b8340a499a80bc2e2cff727414bfe91",
      "source": "limitedrun",
@@ -2202,7 +2506,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "432": {
    "research": [],
@@ -2223,6 +2533,57 @@
      "note": null
     }
    ]
+  },
+  "434": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:06+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/168504217beda228d901ca6fa4fbdd86488e01e0621c0ec72af74b5b87951a81/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "59ac3aaf153bebb16344b7053b43df4512ed99d56d2b314ed78690509311a94b",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/168504217beda228d901ca6fa4fbdd86488e01e0621c0ec72af74b5b87951a81/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "435": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:10+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv960CB3Sgnqjflmlg02k5TawNtGeAvN24j5nPcrLLzuzqCiYcT-TiTBpaXIMsjRzO1Eg4gqCDOvC0l0ofhvsv6ah13gFpfhq5ECV5bEkpNGUWcqp3zxrN5C_oRPfNO7YREJYBl1Bj5weBaEgJHSYGpEAZLhj_A/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:10+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/598d171c8c601a42c9a4e68719ad7a69c3fbbc05272d1c533bc650bec41f8452/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "438": {
    "research": [],
@@ -2304,6 +2665,14 @@
      "at": "2026-12-13T03:52:03+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/eb51d3c25ca4aa4bb84b7f808b534758150c37425252771220a22ec0f61687d4/1600.jpg (3ecb9e7e5a58): spine strip with spine logo/text left of the front",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/eb51d3c25ca4aa4bb84b7f808b534758150c37425252771220a22ec0f61687d4/1600.jpg (3ecb9e7e5a58): spine_strip_left_of_front_after_correction",
      "final": true
     }
    ],
@@ -2693,6 +3062,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "6f8581fca4a96af0a4136e27d935681981e7edb29ab06afc951a0ab7cecae355",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/476-311780fafe.jpg",
+     "derivedFromSha256": "311780fafe80f46837e52fae0cd7188866d1b42621356b3fe8cfa586946a3ede",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "311780fafe80f46837e52fae0cd7188866d1b42621356b3fe8cfa586946a3ede",
      "source": "limitedrun",
@@ -2709,7 +3086,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "505": {
    "research": [],
@@ -2837,6 +3220,28 @@
      "note": null
     }
    ]
+  },
+  "583": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:13+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94-AI2rB13E37pwg5HMHaR5QAFsOmC50HxGLvzOMHX0UtvqhERnb5kCFeM2KUSXqr3tID2Bi2f35wbCrJ_4ldKTmxNOnlRguC6nYtZwgV8d3AKFJGFolKVeH_dsNcY0cSCVgvAbThYons8AdQkDey3wZ672pw/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:14+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/lurkh3a7mygy4uhz/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "584": {
    "research": [],
@@ -2967,6 +3372,35 @@
     }
    ]
   },
+  "615": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:18+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/5e04cb5ca7ba4f9d343da50f340438279b622a7dcdaaf295657816d5af01f265/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "3c8cfcf17dc7577153d52e5656832edc5a57b782c40dbb326cdb7b5a29303755",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/5e04cb5ca7ba4f9d343da50f340438279b622a7dcdaaf295657816d5af01f265/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "632": {
    "research": [],
    "offered": [
@@ -3027,6 +3461,20 @@
     }
    ]
   },
+  "644": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:21+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95BUFkpILnJkpIGjoXnv-lvXqj--d47WfDHu6O62nUQOHq6hqLRC2Kx6DVFKroaD9-r4980ewH_bAxmplRzk6j9dEh1YU5PxB5A1Tp8s5MACzCC2YvKj2BYpxH7aHFNJ_msQqYQAjsQ4DsGymC3YmpCXp7rKg/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "655": {
    "research": [
     {
@@ -3085,6 +3533,20 @@
     }
    ]
   },
+  "686": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:25+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/nws47yrpywu5ieny/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "688": {
    "research": [
     {
@@ -3094,10 +3556,33 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/02b4ee2d-70b5-40c7-b0db-42871d4772b3.webp (5cfe85629be6): left of the front cut off (rating box and title partly lost)",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:29+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/09c72b76fd632b2c1681ad333a28ec94b1fbb4df3ffe1375c65f243a1c1d1cb7/1600.jpg",
+     "final": true
     }
    ],
-   "offered": [],
-   "decisions": []
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "03daadfa5704cb3a781bdbb7541f5b799dcb43bc17343b43abd5cdd2af20f939",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/688-5cfe85629b.jpg",
+     "derivedFromSha256": "5cfe85629be6a4d0ff088c1403c50ef37508fe78ec2c53900e9ffebaa2d108c7",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "690": {
    "research": [],
@@ -3139,6 +3624,28 @@
     }
    ]
   },
+  "728": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:32+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/66d4ad770f19de3e270a3f8785782609b665b103757e77e8d922b1df5a1f16b6/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:33+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/9a0d9649060390cc53ef3b6b8f022ff7ee6c9337a35e2136f9c9ad2751d31fc6/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "732": {
    "research": [
     {
@@ -3147,6 +3654,22 @@
      "at": "2026-12-13T03:52:03+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0f0aa5a7-3d5b-458d-80e1-1c6975096635.webp (e6df60a729ba): spine strip with spine logo/text left of the front",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:37+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/774b2b39289ee0df1bb366d7b6809b41c0d6f3f106fad55106b92dd43ceb12f7/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0f0aa5a7-3d5b-458d-80e1-1c6975096635.webp (e6df60a729ba): spine_strip_left_of_front_after_correction",
      "final": true
     }
    ],
@@ -3161,6 +3684,22 @@
      "at": "2026-12-13T03:52:03+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0b0e69aa-0709-4811-986e-9fb654171e1b.webp (e963ac8b25c2): spine strip with spine logo/text left of the front",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:40+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97AE0VcqOj78pRphlfjnIMskMzMa3gmM8sKLxhLRFcKHS7JIJfPQctaYcGPDStvWh-fQVrL9oHuargq2wKOqJElZ5ezQlCUwEM4Jqzy6vGiI1O9nv0lhd1ES5V_hWNg5Q_VeaO8j7GGeY4XfaZBJxdFCyIbUA/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0b0e69aa-0709-4811-986e-9fb654171e1b.webp (e963ac8b25c2): spine_strip_left_of_front_after_correction",
      "final": true
     }
    ],
@@ -3457,6 +3996,43 @@
     }
    ]
   },
+  "791": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:44+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94II05JAOIVYWfp8cth8DUsinYNQwcTHbxepbVA4Ds_WkPiD_awAYFFoBVRCs1wZJhIZEaynMmlm8Q91iFl4WM9Giszc5T5596NWKGdJsDmit4jao41J2Ws_UwJt93cLaRrpA10o8PwFcEsi3jXK1wTVnEaYQ/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:44+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94e4H7cZHnRdB3gEceeKjEWNQpFz54XxGv9sWfN4GO9-0dX0wWmkhzdM1r1WuuYvwl4Str9UoxtToA0_7j9csoYKMQdN4OizcPxFQXIPYS3_zRdc8MOxkYY3rIqCTOBdRfkppiraol2_armABTlFDBjuiZwiA/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "ce31dd75c74a5b0fcf76a62569554a8424d65536240f7abf3c8b278e8a8745b1",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94e4H7cZHnRdB3gEceeKjEWNQpFz54XxGv9sWfN4GO9-0dX0wWmkhzdM1r1WuuYvwl4Str9UoxtToA0_7j9csoYKMQdN4OizcPxFQXIPYS3_zRdc8MOxkYY3rIqCTOBdRfkppiraol2_armABTlFDBjuiZwiA/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "803": {
    "research": [],
    "offered": [
@@ -3530,6 +4106,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "58063293b29c4f1c6a4bbbb3d6cd5b37865c9a72b6f77124fcd88aaeed2a037d",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/807-8b3af22c31.jpg",
+     "derivedFromSha256": "8b3af22c3131200e3dc141e9d416a6b3a5c00f05f57aa0363fd923aa9937f2c7",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "8b3af22c3131200e3dc141e9d416a6b3a5c00f05f57aa0363fd923aa9937f2c7",
      "source": "limitedrun",
@@ -3538,7 +4122,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "808": {
    "research": [
@@ -3593,6 +4183,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "e335d2423e2ad729b077bb9e88c251189db18f27d83c8544a3e55dfd36ddc479",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/808-36dc6d4bcc.jpg",
+     "derivedFromSha256": "36dc6d4bcc053e1b411db09f3952e4d68ff4d1e9336d86236e0095e8f3041aac",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "36dc6d4bcc053e1b411db09f3952e4d68ff4d1e9336d86236e0095e8f3041aac",
      "source": "limitedrun",
@@ -3609,7 +4207,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "814": {
    "research": [],
@@ -3935,6 +4539,20 @@
     }
    ]
   },
+  "831": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:47+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/3ebf4585ae9e35a36b678d743a46f7a45f24bc569d07f704f6a59028eaccb625/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "832": {
    "research": [
     {
@@ -3943,6 +4561,22 @@
      "at": "2026-12-13T03:40:59+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/282f482269deba1ce88788016c87b4cc7d79a17d58ddf86d6933acb00abdcec8/1600.jpg (1a9b1ea224a6): spine sliver and corner notch remain at the top left; low resolution",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:50+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Neuro Voider; Neuro Voider",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/282f482269deba1ce88788016c87b4cc7d79a17d58ddf86d6933acb00abdcec8/1600.jpg (1a9b1ea224a6): spine_strip_left_of_front_after_correction",
      "final": true
     }
    ],
@@ -3968,6 +4602,34 @@
      "note": null
     }
    ]
+  },
+  "851": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:54+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: No More Heroes 3 [Day 1 Edition]",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "858": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:40:57+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96g4t3V76KMnqXlcxV0xCL1BbD6IYk466GBzWE-Xt4x2vvd2_gqGwLqUWw2ftVfZknqNSokkc6JB7qNBi8bgQhKIrwTYyKb4sn61tSn6g-A2qsazUyRNYYrGjTYg07zytKqhUQgPCnV4fz3qOL4jYGf17hK7g/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "872": {
    "research": [
@@ -4166,6 +4828,35 @@
     }
    ]
   },
+  "882": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:00+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/5884d5bad9c678e6600b7fcf4d6779122f358464029d55d3582f8543edd2b534/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "d513af9ec0156d259a365c7090544e7b670f3a0f5beac787be9f13d515b34d07",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/5884d5bad9c678e6600b7fcf4d6779122f358464029d55d3582f8543edd2b534/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "886": {
    "research": [],
    "offered": [
@@ -4299,6 +4990,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "f3eb0a841c01046a2f4e11013d97ceeacd7d900b1e753c5c7d3e6255bf7505ad",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/914-99780e28ac.jpg",
+     "derivedFromSha256": "99780e28acad73870bac54e323e5d81c35223aa8b7daa3cc5083b72875b30755",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "99780e28acad73870bac54e323e5d81c35223aa8b7daa3cc5083b72875b30755",
      "source": "limitedrun",
@@ -4315,7 +5014,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "925": {
    "research": [],
@@ -4356,6 +5061,20 @@
      "note": null
     }
    ]
+  },
+  "960": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:04+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96KfmLTZuTYeh6dwdxv9f_57VS_ZqdFIl1aKxBtjJBtUYqj2G7fQHM6M1aZHJr69ZySasQ4r1ulCdFAEhh5fUt4dAMk5bDjiSz_SZurF-TJ--YfIpxwXmCovnmAahGAOXkwDC2nnhaXd_70KSf5sd5eFhKjVg/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "963": {
    "research": [],
@@ -4674,6 +5393,43 @@
     }
    ]
   },
+  "1000": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:07+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96nhn0aI2GcboUQ0aLchxDZhmImgtTf3GqkEV4_btW6HN4VaDhNpCf-YvC_9npYtUqrGGW3HQNvk7hzXOWSTQU1afnRy4LyCAV4dO6KZO1TA6HFRETgHpDUgcfZ8ACO4WsRORGfzluJZikXTdRUMcxy-gE6qA/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:08+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/kaa6ww43xvgsj3bx/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "172d507f6f93eda0082d0d736550ece2a78335cadf57bcd9c2893127c656626e",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/kaa6ww43xvgsj3bx/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
+     "note": null
+    }
+   ]
+  },
   "1004": {
    "research": [
     {
@@ -4682,6 +5438,22 @@
      "at": "2026-12-13T03:40:59+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3ac7a83f-7954-42aa-bf39-2d5861fcc6e4.webp (ca8b18ee31d2): spine strip remains at the left edge",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:12+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ff98fc351df824810d24de4396881210273580b1d916944c9c3616e401ff8c48/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3ac7a83f-7954-42aa-bf39-2d5861fcc6e4.webp (ca8b18ee31d2): spine_strip_left_of_front_after_correction",
      "final": true
     }
    ],
@@ -4745,6 +5517,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "9f00ed68502a651fc4d2c834c79ed777c46e0da31e275769cad1ca64577a9af2",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1014-d06f343ab7.jpg",
+     "derivedFromSha256": "d06f343ab704f79747cf687eb8d415b987bea88af60b557e2885997233750975",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "d06f343ab704f79747cf687eb8d415b987bea88af60b557e2885997233750975",
      "source": "limitedrun",
@@ -4753,6 +5533,26 @@
      "verdict": "awaiting review"
     }
    ],
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1016": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:16+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv961elPFLWjEhm6Cumh61tHwYKoDaLKaOrrj8iQ8VsUmvyEVAVB1B6ZazdnNxWSD_V2WMCQiGGpT5jCx7JsVlzOiovqzv4hqxfC2aqlfHfA6wT6M871Y-oYucBUai9T4UyetOXkos9gk3xyVO_hKwfv8XCyjzQ/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
    "decisions": []
   },
   "1022": {
@@ -4814,6 +5614,20 @@
      "note": null
     }
    ]
+  },
+  "1034": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:19+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/e6c0cfc3aa8264a5ea89c90465a1f70b5d4749001e33c2cc7ce2b862fc7651b6/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1039": {
    "research": [
@@ -4936,6 +5750,51 @@
    "offered": [],
    "decisions": []
   },
+  "1050": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:23+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/2a9bf283a5e2148a8ef647f439c808b7a03a075d64609393fe4452bbaf9c453f/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:23+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97ffr0kGup7Xsaybq8n-VPqvLSosWluV72f5MGIkAYeI60J4DjV1hqsTEFxQpPybgeBaGn2CE8rrgBOXGUJTv86HtOijlCe3zIVIpNZxkuM2zBweloaoNN4h53ugR-rNRlPHHyMc9CcuTTrE_Rm3WDloC_XNQ/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "139473c405c060fa3380fd502027c832895d9e3167c93174bff959d48b698f88",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/2a9bf283a5e2148a8ef647f439c808b7a03a075d64609393fe4452bbaf9c453f/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "9a1d65de2efed42f335d262e73875ba5ed9ef653a63ba55b78ad02268a79d5ac",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97ffr0kGup7Xsaybq8n-VPqvLSosWluV72f5MGIkAYeI60J4DjV1hqsTEFxQpPybgeBaGn2CE8rrgBOXGUJTv86HtOijlCe3zIVIpNZxkuM2zBweloaoNN4h53ugR-rNRlPHHyMc9CcuTTrE_Rm3WDloC_XNQ/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "1060": {
    "research": [
     {
@@ -4995,9 +5854,23 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv949dDHI7fhNsfNjC4_0oelNc4K4LsY3Jg7byx7SYfwpgS_GTMGqkHx90tLKxmlVBfcTgl0YckPLSlbrhSnjt2rm1Oa4M-8L5vn_WYJtGh3PGvLoXEqhdgEB7phe8207RmDUX8fenvJsvKs_tQwg3pejOjXdYA/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "83a665d91802847ee404baa7b1d1cfa621ca7d097439638dbc63d9fd62dfcee0",
+     "source": "weekend-cover-remediation",
+     "imageUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/45933-1.jpg",
+     "derivedFromSha256": null,
+     "verdict": "rejected"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "NONE_SUITABLE",
+     "note": null
+    }
+   ]
   },
   "1061": {
    "research": [
@@ -5158,6 +6031,20 @@
      "note": null
     }
    ]
+  },
+  "1083": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:27+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/fef9180ee90415638f3e32cb04f1a7b3b2f8dfc6aa94d4855dcbbeb551b5c5b4/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1086": {
    "research": [
@@ -5343,6 +6230,43 @@
     {
      "batch": "rectify-009-011",
      "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1104": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:31+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97eSVwdBstNrYg7hPRjrwMTvJt5L9pfzxdZw8Ul6LTxlLj9YLYpsc8fRhCBQaXkozVso71t_VGGq04sWDFLd8zscnwyoiC5dMZ1oeRgnhpshXPBjVn82erUxQ52ejXT9lhN6vUcUiJ4JUA0Pp9SLHsa69W9xQ/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:31+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/atj3uouoi54sgvpg/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "35a706c6f3c0ead25593d9dc5f7fa9dba0b13ed6b1a596883923e72ac153ee8a",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/atj3uouoi54sgvpg/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
      "note": null
     }
    ]
@@ -5580,6 +6504,22 @@
      "verdict": "awaiting review"
     },
     {
+     "batch": "rectify-019",
+     "sha256": "fe3df5b81c35297bb31520720f9de12847f00cb1778a4b34f07fa95ff6827f0f",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1122-17850a24bf.jpg",
+     "derivedFromSha256": "17850a24bf1a88d7b5b79ec3524e94892fe12b4b4154b6a1fa7274658c371a19",
+     "verdict": "accepted"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "b9ca64d16f676d6b34cfdeaec57cc622bad638797c5156083efe5024df4ec831",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1122-2f3894fcba.jpg",
+     "derivedFromSha256": "2f3894fcba45a106237d5c8423334e449e18fd619f9d0af94050c21eaf52ae6d",
+     "verdict": "not chosen (another accepted)"
+    },
+    {
      "batch": "replace-001",
      "sha256": "17850a24bf1a88d7b5b79ec3524e94892fe12b4b4154b6a1fa7274658c371a19",
      "source": "limitedrun",
@@ -5596,7 +6536,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1140": {
    "research": [
@@ -5735,6 +6681,43 @@
     }
    ]
   },
+  "1167": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:34+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv953p6LO7yZlYnD4Zt2SJI7qXXdqMGiX5yOGhr74ZTwKHAUu_PhqDdJkCd9y8NiZ6MnHoFLM7VdRANPKeG-QEDhAnHNwtO6Ert28hb70UUSJqrMQfIDL-epZKNCZPvpdFpK7Qu_TB4byxHKvsCY36BnzdDL61A/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:35+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/38656f8ad143d9bfd81f1e2cbaf8c89da106f52142e8c1fd9acf26542284b3cc/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "3ce56a2350b96d7cfcc43ea143ce16a84d9b1feb44ce6936bc839b6521b8b193",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv953p6LO7yZlYnD4Zt2SJI7qXXdqMGiX5yOGhr74ZTwKHAUu_PhqDdJkCd9y8NiZ6MnHoFLM7VdRANPKeG-QEDhAnHNwtO6Ert28hb70UUSJqrMQfIDL-epZKNCZPvpdFpK7Qu_TB4byxHKvsCY36BnzdDL61A/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
+     "note": null
+    }
+   ]
+  },
   "1171": {
    "research": [
     {
@@ -5788,6 +6771,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "03e2fbcd7903e7a84861ce8079723b84f6684a468faf2a764b64e77f2d5d9a04",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1171-b7cfc88318.jpg",
+     "derivedFromSha256": "b7cfc8831800ae5b1c51316b19a57772994861095aa48ef4ccf30b28e88e6d41",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "b7cfc8831800ae5b1c51316b19a57772994861095aa48ef4ccf30b28e88e6d41",
      "source": "limitedrun",
@@ -5804,7 +6795,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1176": {
    "research": [],
@@ -5879,6 +6876,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "e7cbcddf8e6a86a76a914231b804f158b586395d6a23b1de2c4bcb6cce4138e6",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1185-c7be7a7caf.jpg",
+     "derivedFromSha256": "c7be7a7cafd0fbfd635af940c1603979a4322ef78dbe18c029aa98d2c2afb3da",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "c7be7a7cafd0fbfd635af940c1603979a4322ef78dbe18c029aa98d2c2afb3da",
      "source": "limitedrun",
@@ -5895,7 +6900,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1186": {
    "research": [],
@@ -5970,6 +6981,35 @@
     }
    ]
   },
+  "1198": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:39+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Borderlands: The Handsome Collection; Borderlands 3; The Walking Dead: The Telltale Definitive Series; Game of Thrones A Telltale Games Series; The Walking Dead: The Telltale Definitive Series [Collector's Edition]; Batman: The Telltale Series",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "87df3a74bfc6f0a6531714fa6388dfc0d00287f9ba3eea0dfd578f9fadafb90c",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/1198-a412c28b45.jpg",
+     "derivedFromSha256": "a412c28b457bc421627b234c589d15c86b88b73b7a5ec586cfba41fbaeaf910e",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "1203": {
    "research": [
     {
@@ -6031,6 +7071,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "55d539e4e1b30a2037a7e2c6198e0d8ef3cdd6c9f2484f60ba4ea4b158cd87a7",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1203-7d4a6619ca.jpg",
+     "derivedFromSha256": "7d4a6619cac42a4d76f4b7f0cb6576bbc0713eaaf053e9eb368dc341cc287f85",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-002",
      "sha256": "7d4a6619cac42a4d76f4b7f0cb6576bbc0713eaaf053e9eb368dc341cc287f85",
      "source": "pricecharting",
@@ -6039,7 +7087,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1225": {
    "research": [
@@ -6094,6 +7148,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "70bcb4a3ebee16d81b63c9df22c50a80200863cef31e93094d89e09507d62a19",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1225-bcbdb3ed1f.jpg",
+     "derivedFromSha256": "bcbdb3ed1f96e84368efdc2a3276d7304a3a4bd6ab90dca98635ac0fbe8acfe1",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "bcbdb3ed1f96e84368efdc2a3276d7304a3a4bd6ab90dca98635ac0fbe8acfe1",
      "source": "limitedrun",
@@ -6110,7 +7172,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1227": {
    "research": [
@@ -6196,6 +7264,20 @@
      "note": null
     }
    ]
+  },
+  "1229": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:41+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/4bb1faa2a02fc253d1ccab64485a1f68572ebd934d16197f1a84ce97d524ec0f/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1230": {
    "research": [
@@ -6440,6 +7522,34 @@
     }
    ]
   },
+  "1277": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:44+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f90a0ba149e810117177b2fce2ab439ff0d89f7e151b498f9c3ab7065aeb1ee1/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "1278": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:48+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: The Mummy Demastered [Collector's Edition]; The Mummy Demastered [Limited Run]",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1294": {
    "research": [],
    "offered": [
@@ -6513,6 +7623,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "1c605af57d4c6fe3fa4ca5b83eec804c9f1e0a0998c72a858235455bc23d0fa2",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1298-d4ef5927e5.jpg",
+     "derivedFromSha256": "d4ef5927e59071e9b6275284bcf86fa33d617c7b2c63b42ce2bc12eef771842a",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "d4ef5927e59071e9b6275284bcf86fa33d617c7b2c63b42ce2bc12eef771842a",
      "source": "limitedrun",
@@ -6521,7 +7639,58 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1300": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:51+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/tt2w47kdrhrvl7jo/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:51+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95bgfE7xB6HtjzBdFNLNbNNfHJstFaKBQIVYTuA-XwoyxnihM5x4AkH8_8TGpSo_9IbwOsy6F5EpcWAB4pV52EXXe5a4F6oyfSPfBZFpZ7KJCWrkLICUSI7y0O3KWDHdgmigoJxbyFzMZn0zS0Z_8-ZjCYzmA/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "c1f9bef1d857c145f10e43b6fadd65ebf33b20824503c288ee0a36eb529bfe62",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95bgfE7xB6HtjzBdFNLNbNNfHJstFaKBQIVYTuA-XwoyxnihM5x4AkH8_8TGpSo_9IbwOsy6F5EpcWAB4pV52EXXe5a4F6oyfSPfBZFpZ7KJCWrkLICUSI7y0O3KWDHdgmigoJxbyFzMZn0zS0Z_8-ZjCYzmA/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "9d4c151eefeb70861959011b7fea7ac3b804b5d5d3964a8c955ca90ed837d3e4",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/tt2w47kdrhrvl7jo/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1317": {
    "research": [
@@ -6604,6 +7773,43 @@
     {
      "batch": "rectify-002",
      "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1334": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:55+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95R30bTy9cqTRsDV2HpR5IcNtQAUlEiv5IT0AgqSwfx159Po73aIt7FMvwJDAy6EplC9dsRKire1_hMt2U75bDu4TWhOoSeXw3qhTRKWA9CNDsdw05JLy3OZqp9ruV8S5H96TDwbcd_jvhJI7MfK-Yk3Sy_nA/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:55+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/7b53d36f158b340c0fe03eea2e95b44f04af7820877bd7f9a4106106d0bac542/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "b6527944e8409142c667a712a27341e4981689c7366a08b74953bab613257123",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/7b53d36f158b340c0fe03eea2e95b44f04af7820877bd7f9a4106106d0bac542/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
      "note": null
     }
    ]
@@ -6780,6 +7986,43 @@
     }
    ]
   },
+  "1371": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:59+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96hQmJaWIWiNCoGa64jPb_0ehlE2UEQnZB1nM-XP-xl7MUZdTI9YaYNvIB-YzHNpjAVLvX7_vas1NpM9KTTMzSTnimSCAe1CzwPgkBsQ5cUEO49yihDUMXMCO7i8hH2lGcOHa16AhP0SzZi5twtzzOMx6SPCw/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:41:59+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ad8fee9971713f16f5d684a0e167fe24453eceaa25a3770f1dfcd49558f6bff3/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "23c140647ac3fa2387181d12a3b6cdbdf3821f08824e65be75519aa4c17d2a77",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/ad8fee9971713f16f5d684a0e167fe24453eceaa25a3770f1dfcd49558f6bff3/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
+     "note": null
+    }
+   ]
+  },
   "1375": {
    "research": [
     {
@@ -6855,9 +8098,60 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-003/1375-8de765635f.jpg",
      "derivedFromSha256": "8de765635f2ef49617649dcabd21ca7b4962257a65d67171fb37970686011de5",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "1bdb01b4911262949e3c02ca036a762e9ae9bec35db55ca4a6de868a099d64bd",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/1375-8de765635f.jpg",
+     "derivedFromSha256": "8de765635f2ef49617649dcabd21ca7b4962257a65d67171fb37970686011de5",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1378": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:02+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97eGk4m1k0d-PhA2kLYMrVpLEcRXr2nwD-fKKHJxTbKQp2MydCoHxQwejCduh5FK50kmCxuM6grNTiAah4q-IM3lBxXOBoRqw-NaprZaLh6xZjAIN2K-XDlDuWorHmAZH6IKEI2R1hJ0ImQynXXp9MLKtGXkw/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:03+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/56b877ec30881295994df0a2eb7ac8a82b2eef518c7d59f34aa5d405a8d78aa8/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "1f0559f9f990af9fefb4a6b8a078de3e63dd01a93f56d30b6b3501210ea86644",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/56b877ec30881295994df0a2eb7ac8a82b2eef518c7d59f34aa5d405a8d78aa8/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
+     "note": null
+    }
+   ]
   },
   "1402": {
    "research": [
@@ -6926,9 +8220,31 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/dc721463656a0b04953f48f3af921dd049918300753b937fcc1292b92487de01/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "2bc6288df57e3b5a0489a1a02a65a3867bc81748d73571fcb40dd47d3849cd0d",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/dc721463656a0b04953f48f3af921dd049918300753b937fcc1292b92487de01/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "31490c9fa2db5848ca0a07a456269615fe93d3cc41e68f395ee15d517656771f",
+     "source": "weekend-cover-remediation",
+     "imageUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/54470-1.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1406": {
    "research": [],
@@ -7023,6 +8339,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "36959b6fcc6bbefc25f31c8310773541c5235a096caf0e63a136430067479462",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1463-d096aaed16.jpg",
+     "derivedFromSha256": "d096aaed1669e1e0fda59fe9d3ab264a027ff24618b62d226d37c1dd8575c02b",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "d096aaed1669e1e0fda59fe9d3ab264a027ff24618b62d226d37c1dd8575c02b",
      "source": "limitedrun",
@@ -7039,7 +8363,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1468": {
    "research": [],
@@ -7096,6 +8426,88 @@
    "decisions": [
     {
      "batch": "rectify-012-013",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1472": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:06+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95WTmzmeZaivZb3Lx_gfNOeq3QQESh7LGbDK6Idvl9OaqXq3xhPbiOuzkPa8m6xVGJdvuuZ8RPJzYlZrQwKlsM5T4mNws3S7lVyriwOyunpSRY9dTlTQlWppm_UIWH8FRj5WuY3cUzX2lw3QAAX1grChhyykA/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:06+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv959cMAKFnPqPFLlHun34bJ-tO9_eH8HAbp5fRfBPgYNOfl5gncm4N-pGVCx8pg4FO72YjvAJqQatIpyAo0FLfk4ybq05BQobVoHs0xMfN9MBGwP-aEYJZChExnPI8HxArwk2JSNfeTUVbss7kFbC0UU4B5ZSQ/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "8a162a9bfaaebea2be2ad68589e0024f9bc437a057f23796af66882ae96db0c8",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv959cMAKFnPqPFLlHun34bJ-tO9_eH8HAbp5fRfBPgYNOfl5gncm4N-pGVCx8pg4FO72YjvAJqQatIpyAo0FLfk4ybq05BQobVoHs0xMfN9MBGwP-aEYJZChExnPI8HxArwk2JSNfeTUVbss7kFbC0UU4B5ZSQ/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "e4ad7d1fc7b72fdefc72be73a53a57224495ea73ba2d8463b6ce872d8132e768",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95WTmzmeZaivZb3Lx_gfNOeq3QQESh7LGbDK6Idvl9OaqXq3xhPbiOuzkPa8m6xVGJdvuuZ8RPJzYlZrQwKlsM5T4mNws3S7lVyriwOyunpSRY9dTlTQlWppm_UIWH8FRj5WuY3cUzX2lw3QAAX1grChhyykA/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1485": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:10+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97QoxLF-9fMLqaVuIeapMvUDAV43p45ydKeIvbAIwm7AdKo5jmdCeIgbNBFq7WyZb6n3x_EED_K_aG8ok8-Dnj4itNELdliNKpfLC_UNvqLd0dNG-m3S1UE9UhYJLwZWDTTj53I7ihhQI4DKZTA7Dk3eMg7mQ/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:10+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f4a52570c2923a7d8e94559a1ee315495064b38b79d77516fa292fa4b6969609/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "d0a50f036896bf09e51121e46b3942e6f0da50fc294ab81a9ea3e47de826194f",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/f4a52570c2923a7d8e94559a1ee315495064b38b79d77516fa292fa4b6969609/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
      "decision": "ACCEPT",
      "note": null
     }
@@ -7191,6 +8603,20 @@
      "note": null
     }
    ]
+  },
+  "1496": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:14+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96ZHYzYngX9hs5QnH-GQvgEgu4BLC5mRzYTWoocQLnH2I-Rxj7KfX307CSSYKARVKP29zuNd9ueQZTG2XTGXy4io8gMvC77Li1XE-Oi5N5IjnL8AQNrHr_0MqyPI-_lljCstW5a-VhAzzzJbPtdujP6VyjBbw/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1497": {
    "research": [
@@ -7435,6 +8861,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "38100bc03277f672942d961de82c3e04f782fd89a0dc6c7281569d3ffae70d0d",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1515-2bf32df52a.jpg",
+     "derivedFromSha256": "2bf32df52adcde51e99b2d1229fe435adbff854ccc182ece63f5cfb21cbfad2f",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "2bf32df52adcde51e99b2d1229fe435adbff854ccc182ece63f5cfb21cbfad2f",
      "source": "limitedrun",
@@ -7443,7 +8877,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1522": {
    "research": [],
@@ -7525,6 +8965,28 @@
     }
    ]
   },
+  "1530": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:18+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/2422d4f82eeb3122da785ac2fdce3c798cbcd3196f7de54f9e08561f8527c743/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/2422d4f82eeb3122da785ac2fdce3c798cbcd3196f7de54f9e08561f8527c743/1600.jpg (29535f059957): promotional sticker printed over the art",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1531": {
    "research": [],
    "offered": [
@@ -7584,6 +9046,20 @@
      "note": null
     }
    ]
+  },
+  "1537": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:22+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: The Forgotten City",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1542": {
    "research": [
@@ -7785,8 +9261,23 @@
      "final": true
     }
    ],
-   "offered": [],
-   "decisions": []
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "d23d79b2903cca50a164dcec0291bcbbdca71eac959afb3ff9f6e544427285e6",
+     "source": "weekend-cover-remediation",
+     "imageUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/100275-1.jpg",
+     "derivedFromSha256": null,
+     "verdict": "rejected"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "NONE_SUITABLE",
+     "note": null
+    }
+   ]
   },
   "1546": {
    "research": [],
@@ -7808,6 +9299,20 @@
     }
    ]
   },
+  "1557": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:24+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/abc08106ab5e7cf37508bfca8bf3039d5b3c8bb48f68716f66ade97e7445e8bc/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1558": {
    "research": [
     {
@@ -7816,6 +9321,22 @@
      "at": "2026-12-13T03:52:02+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/584cb586-ebfc-46a0-9804-ca0f62ac0e1e.webp (fa66816302c0): spine strip with spine logo/text left of the front",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:28+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/52f4cd9b7a2cfd9756fb4c29800b7269da36beb9dbf5d5bf853f77c4957230eb/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/584cb586-ebfc-46a0-9804-ca0f62ac0e1e.webp (fa66816302c0): spine_strip_left_of_front_after_correction",
      "final": true
     }
    ],
@@ -7890,6 +9411,22 @@
      "at": "2026-12-13T03:52:02+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/15bcd041-b6d1-4bac-99e9-c306d2ebe80f.webp (ee652df9495d): spine strip with spine logo/text left of the front",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:32+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/d1a6431231cf2f455fe31bfd7aec6807eed8f34321d38d0b014757fd1c8c2209/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/15bcd041-b6d1-4bac-99e9-c306d2ebe80f.webp (ee652df9495d): spine_strip_left_of_front_after_correction",
      "final": true
     }
    ],
@@ -8013,10 +9550,33 @@
      "result": "no_match",
      "detail": "no exact PS4 product for: Back to the Future",
      "final": true
+    },
+    {
+     "source": "weekend-cover-remediation",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.thegamesdb.net/images/original/boxart/front/37476-1.jpg (715101b0d188): NOT FINAL ART text on the front",
+     "final": true
     }
    ],
-   "offered": [],
-   "decisions": []
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "6e156710e5d683d6429280ea4c909aa5dc442b6feb991288a85b3ed6e9784430",
+     "source": "pricecharting-vetted-edition-recovery",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/f46bbc9c00c66679405d3de0be1a1d83be69adb35de6703be285aa157d8d2646/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1581": {
    "research": [],
@@ -8127,6 +9687,34 @@
     }
    ]
   },
+  "1594": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:35+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/cddc908494d2033a6a86fae9b5225fed43af769413f586d96f95107a0228d3e2/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "1598": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:39+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/28667e4bd3ec25c8919bd53c1381450540a7bd765be35ed0adb5be12f57117be/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1600": {
    "research": [
     {
@@ -8214,6 +9802,22 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e7ed4ae3-6f19-4b33-9ad9-6e700022ff4a.webp (3eee6b668644): spine strip with spine logo/text left of the front",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:43+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95kC62aSEqLb_kiCRhr__Td5KAHwUjTrHmzKNQaeTzR7ol33GTzf5aVCFhPYXH5GIdIaXRzBf-OH55hx68cgbxEF5hUYmpQYjSJGwF3ZgFLmTVMmvWId3rAYSQncp1sfVUCPNx-URagh5C8gbvGgh7BGxMLpA/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e7ed4ae3-6f19-4b33-9ad9-6e700022ff4a.webp (3eee6b668644): spine_strip_left_of_front_after_correction",
+     "final": true
     }
    ],
    "offered": [],
@@ -8272,6 +9876,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "11380c67bac8c068ca9bb1e2d844cd149949959c005a71fc5994dbc4073f4a05",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1608-6a12cb41db.jpg",
+     "derivedFromSha256": "6a12cb41db5d204534920c3c95dac4ff48bc97e1d9994c72dcd65b727212564e",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "6a12cb41db5d204534920c3c95dac4ff48bc97e1d9994c72dcd65b727212564e",
      "source": "limitedrun",
@@ -8280,7 +9892,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1609": {
    "research": [],
@@ -8885,6 +10503,36 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fced42d6-8fcb-4471-905f-0a8a4e928143.webp (b59f399f21d3): spine strip with spine logo/text left of the front",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:46+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95oOitA4kxSbBBrJ8rDCakeBFZanNG2_w9O7RLVG7ANrdgvpYmdNnLM62WSi1LcPfwrnxdKspjs262Ik-Gtmxf9bEV8BSdNtatmK_5NB7zTMqClOcIvt_Rdm3CG2AzGaCj5E-OGZ7TRI7VvbhSWvOoCkJbeig/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fced42d6-8fcb-4471-905f-0a8a4e928143.webp (b59f399f21d3): spine_strip_left_of_front_after_correction",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "1649": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:50+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: La-Mulana 1 & 2; La-Mulana 1 & 2 [Hidden Treasures Edition]; La Mulana 1 & 2 [Hidden Treasures Edition]; La-Mulana 1 & 2 [Standard Edition]; La Mulana 2",
+     "final": true
     }
    ],
    "offered": [],
@@ -8910,6 +10558,20 @@
     }
    ]
   },
+  "1652": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:53+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97qMv7feYrY2R0RNzAKqkHZ_xj2rm4wYyV1RknqLgwy1wuW3qN4DEvBUb-Lha0FqhGOCGuoYwVxD-41ngWja5qQcB8AUI-os3CLFmR849q_nn2-inc19CiiBz9Ey1xz3AAwzl5AndcSc04HE-vLMtwcpzCP_g/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1653": {
    "research": [
     {
@@ -8919,10 +10581,33 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a8beea02-a326-4e3f-ae9f-a28d792b56a6.webp (426e2c1776ab): spine strip with spine logo/text left of the front",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:42:57+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/c63b976b6d938dcf8be1d653fb92dd8e782da7388f564b5c5ea99e398c28a5a9/1600.jpg",
+     "final": true
     }
    ],
-   "offered": [],
-   "decisions": []
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "e3cb32f1d792e7030f89301c7f88737a3771f03eb7ac30036c4d0123c366924b",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/1653-426e2c1776.jpg",
+     "derivedFromSha256": "426e2c1776abf77d79884b51e21cb1bd0cc343bfc7bf8560ccbe96e894489ec9",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1661": {
    "research": [
@@ -9383,6 +11068,22 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "6cba1b2331eae92b0b5460ceb3a267b75ba3723d9f0fb299f47730acc5897832",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1679-98c94e31c9.jpg",
+     "derivedFromSha256": "98c94e31c9b8c4647aaa590f7fe4e168b7d8e88c249014c5d06689eaa9b41bac",
+     "verdict": "accepted"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "9b6d1f2dd37a63acdd216e7220cf91f13bf24b786cada9566b4c352dc8ba291e",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1679-3b7905638c.jpg",
+     "derivedFromSha256": "3b7905638c7e03b546c31e7405384721750e882e43ca8fa8e470edc7eba6efbb",
+     "verdict": "not chosen (another accepted)"
+    },
+    {
      "batch": "replace-001",
      "sha256": "98c94e31c9b8c4647aaa590f7fe4e168b7d8e88c249014c5d06689eaa9b41bac",
      "source": "limitedrun",
@@ -9399,7 +11100,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1681": {
    "research": [],
@@ -9420,6 +11127,20 @@
      "note": null
     }
    ]
+  },
+  "1683": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:01+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/eb334481c975e55476cf2434e95ca7ec235876fb435db9e6aaa3385aab4cba89/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1685": {
    "research": [
@@ -9637,6 +11358,20 @@
     }
    ]
   },
+  "1694": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:05+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/y4xx5kq4rhlnknap/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1695": {
    "research": [
     {
@@ -9833,6 +11568,20 @@
      "note": null
     }
    ]
+  },
+  "1702": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:09+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/a5e442bd049e45d5f5f7efb405bc3a8f5ead187ed5bcf3c3738e22a02cea8c2c/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1709": {
    "research": [],
@@ -10198,6 +11947,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "418d6da12dcb5e5284b3103c83b02d710a03a8988fc9aeb494be902378b2bc9a",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1721-8469772085.jpg",
+     "derivedFromSha256": "8469772085744114663fcc33f2831065187032ae4040122df64e952cac5afc03",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "8469772085744114663fcc33f2831065187032ae4040122df64e952cac5afc03",
      "source": "limitedrun",
@@ -10206,7 +11963,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1723": {
    "research": [
@@ -10377,9 +12140,23 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/55b2a8880063f7031b9d087ddd4cb9e3aa9cb1aeda9e800079b04d4263a61b07/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "28ad03f14c39a0cf3aca9d7e47aa0ae55f061a940a71e20107e20fd8052a87f2",
+     "source": "weekend-cover-remediation",
+     "imageUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/115494-1.jpg",
+     "derivedFromSha256": null,
+     "verdict": "rejected"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "NONE_SUITABLE",
+     "note": null
+    }
+   ]
   },
   "1728": {
    "research": [
@@ -10785,6 +12562,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "74ffe0fb9608300cdd711113ab97eeece14c1598c7bc0a644c45b52f58143765",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1737-4f8699427c.jpg",
+     "derivedFromSha256": "4f8699427c1f3387f327fcb2192f2cee27196eb1c2628c5f67ce3ba36d531117",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "4f8699427c1f3387f327fcb2192f2cee27196eb1c2628c5f67ce3ba36d531117",
      "source": "limitedrun",
@@ -10793,7 +12578,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1738": {
    "research": [
@@ -11040,6 +12831,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "938f8f1946658112b5f2837beed35afb18d0f41d6f68db58a28f3b71174370f7",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1746-bae75fbed6.jpg",
+     "derivedFromSha256": "bae75fbed6d107d468135e358f200946cc59a4dd2850ce932e5c0106b41cf853",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "bae75fbed6d107d468135e358f200946cc59a4dd2850ce932e5c0106b41cf853",
      "source": "limitedrun",
@@ -11048,7 +12847,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1753": {
    "research": [
@@ -11133,9 +12938,23 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96jidSUwtKwUM6mZLbIaNp5pvjeRbkDfVaLpjDyIt3LtyDhMxJtkMYw6nNS1lb_TTuATBEHl-kkBOodOdhNEZpyqycp2q5zCJSVWoD1gCZ7wNBeoY0vAdPWgN6ufvuh56Hg_EN_NcZgE_gpu6s6yOQMv7-AKQ/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "ea0899bc9eef3d53478004a397beffad62039582df89e5b1be78380da02c386d",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96jidSUwtKwUM6mZLbIaNp5pvjeRbkDfVaLpjDyIt3LtyDhMxJtkMYw6nNS1lb_TTuATBEHl-kkBOodOdhNEZpyqycp2q5zCJSVWoD1gCZ7wNBeoY0vAdPWgN6ufvuh56Hg_EN_NcZgE_gpu6s6yOQMv7-AKQ/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1754": {
    "research": [
@@ -11538,6 +13357,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "bde825e35a3d4d19bf19b712297e221e0c2ea46f003c761187c685cb54f3dc33",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1769-f624f345b2.jpg",
+     "derivedFromSha256": "f624f345b2fa95d595e911da39b2931d643e3bcc9d453f039e4496fca04b7690",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "f624f345b2fa95d595e911da39b2931d643e3bcc9d453f039e4496fca04b7690",
      "source": "limitedrun",
@@ -11546,7 +13373,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1773": {
    "research": [],
@@ -11751,6 +13584,35 @@
     }
    ]
   },
+  "1790": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:12+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/1aebfa337d40dec34eec78528eaecdc097fbfad69e8f0ba62227719b3bf4acb9/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "aca724996d09e5a73287ec8c177569545bfabcd1a0f9dc051719d6f859b9b114",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/1aebfa337d40dec34eec78528eaecdc097fbfad69e8f0ba62227719b3bf4acb9/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
+     "note": null
+    }
+   ]
+  },
   "1791": {
    "research": [],
    "offered": [
@@ -11900,6 +13762,49 @@
    "decisions": [
     {
      "batch": "rectify-009-011",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1799": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:17+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Playstation 4 Pro 1TB Console; Playstation 4 500GB Black Console; Playstation 4 1TB Slim Console; Playstation 4 500GB Slim Console; Playstation 4 Pro 1TB Spiderman Console; Sony PlayStation 4 500GB Console Uncharted 4 Limited Edition",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "1802": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:19+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/46e2ac27f2e7e48674a3da4e59b06545525228b6ca743652f0582db77ff3d46d/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "3643d834063a0c06416e7a028e866afd250f7bd8c33a0b5cef4dfc3a6ad25327",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/1802-419e76478e.jpg",
+     "derivedFromSha256": "419e76478e9e136f9453eba1def1532cf823c2630e75df3749f468d60df81f81",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
      "decision": "ACCEPT",
      "note": null
     }
@@ -12382,6 +14287,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "e6e9d845275543e9afb6d763c978b12654f24d5491b56c883971ddf0c758c474",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1821-c47daec532.jpg",
+     "derivedFromSha256": "c47daec532fd5f6888205875b8480e9582f4be2dd610951e44d7eceb09b10fff",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "c47daec532fd5f6888205875b8480e9582f4be2dd610951e44d7eceb09b10fff",
      "source": "limitedrun",
@@ -12390,7 +14303,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1823": {
    "research": [],
@@ -12493,6 +14412,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "95d22c3b46c85331e8409df2cdffa55c1f54e1bebf95bdf6d9cfe6a0b6eeff00",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/1826-bd794252a1.jpg",
+     "derivedFromSha256": "bd794252a11fdfe090f108fbf5e98a1b4537583a4bc3e03adadec04f91ea9aea",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "bd794252a11fdfe090f108fbf5e98a1b4537583a4bc3e03adadec04f91ea9aea",
      "source": "limitedrun",
@@ -12517,7 +14444,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1827": {
    "research": [
@@ -12611,6 +14544,20 @@
      "note": null
     }
    ]
+  },
+  "1828": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:22+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/d9a0299e2e7aafbb491d3ab4e31b0f22da868e5d1bace16635b7d3e630486326/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1829": {
    "research": [],
@@ -12918,6 +14865,43 @@
    "decisions": [
     {
      "batch": "rectify-012-013",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1844": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:26+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/rigmzw2qbu5xllxu/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:26+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f1fee9ad8e8082bfa2a5c18d38a9c1ebc99f65ddc6c8263d2f6527c614c64f27/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "07b9ad9071b7bfad5cc17ac2c8b46d7801e0626f68cfe2f740ef27b423fb5d31",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/f1fee9ad8e8082bfa2a5c18d38a9c1ebc99f65ddc6c8263d2f6527c614c64f27/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
      "decision": "ACCEPT",
      "note": null
     }
@@ -13694,6 +15678,14 @@
      "verdict": "awaiting review"
     },
     {
+     "batch": "rectify-019",
+     "sha256": "1476e46ce22955f6f2bb34d1701284550930bdf2a21adadc8e76d53f37badfa2",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1850-b06d7237a5.jpg",
+     "derivedFromSha256": "b06d7237a5027ab7c7413e88537f6d19afa63a01bf4ba048c6dbb3aa928e3388",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "abbfa48e2a666d6bb64ba4f02a8c2237a8c0f6cadabfd08743ff803d7f2fc016",
      "source": "pricecharting",
@@ -13702,7 +15694,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1851": {
    "research": [],
@@ -14083,6 +16081,14 @@
      "verdict": "awaiting review"
     },
     {
+     "batch": "rectify-019",
+     "sha256": "0a41800f6ae943db767e84c28b2e93cd3eed9fc5a8d95d3f47af42009520dc92",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1854-4e7a409a02.jpg",
+     "derivedFromSha256": "4e7a409a02857c01d181166c5d2015f8280fec7d482873e0dbf3eef9eca64eef",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "97315b8a4b094964508cf34e6a80b9a6b983db3c93d44037b2da12f063a8dcb4",
      "source": "pricecharting",
@@ -14091,7 +16097,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1855": {
    "research": [],
@@ -14132,6 +16144,34 @@
      "note": null
     }
    ]
+  },
+  "1858": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:29+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f6aa198feab57fea48651b6b04e0b75560824af13f0a352c70ab67d8fe8f1d6e/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "1860": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:33+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/3b2a015c8ea7f0a56cf3b731906f4fd484fb294e4d2a10f2fe2a1491d979765f/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1861": {
    "research": [],
@@ -14438,6 +16478,14 @@
      "verdict": "awaiting review"
     },
     {
+     "batch": "rectify-019",
+     "sha256": "24f27da857a2e7e57c7c44db84a8cae256790d534a755a5032190c7d197c9e1a",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1866-87104662b1.jpg",
+     "derivedFromSha256": "87104662b1bcf815df992fccc11f89054ca7106139062ac3d699fe5bb96255c9",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-002",
      "sha256": "d34158bb2d6c49069c91c79bea167e9008f003d39d7328b95d585f3137b8fd2b",
      "source": "pricecharting",
@@ -14446,6 +16494,26 @@
      "verdict": "awaiting review"
     }
    ],
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "1867": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:37+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/6ec36b826795bd1ad157567e68db8a0c2b14c4e43f8da1f85e54385824499773/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
    "decisions": []
   },
   "1868": {
@@ -14684,6 +16752,20 @@
      "note": null
     }
    ]
+  },
+  "1878": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:40+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/6e532b3278e8e412272ce1967c693910d0faf696f4c850841ba1c2c5f3ec52d3/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1881": {
    "research": [
@@ -14984,6 +17066,51 @@
    ],
    "offered": [],
    "decisions": []
+  },
+  "1883": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:44+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/19f808f26c510fc936a75881907288ccc768a60a874cde1a6c3dc419e09cf531/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:44+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/7ywtlhojcgt5cijg/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "1d50efbaa9b198659832c96d2417edd131dbd32d49d1cd7870c983c73ed54a7d",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/7ywtlhojcgt5cijg/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "4e16576ff6f1341abc1bd0ce367cc4a751a8d7447b97abca1f624c8d9f0d909c",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/19f808f26c510fc936a75881907288ccc768a60a874cde1a6c3dc419e09cf531/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1885": {
    "research": [
@@ -15386,6 +17513,20 @@
     }
    ]
   },
+  "1904": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:48+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/70f99bdc9077255c72e5fca56cb029781d5f3a93e8df41d90055ebea4939d56a/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1906": {
    "research": [
     {
@@ -15723,6 +17864,14 @@
      "verdict": "awaiting review"
     },
     {
+     "batch": "rectify-019",
+     "sha256": "7ab41b6a4ae3fb7195f1d38819a9e796de2b2bf7fcd04d72e90d6d841525af99",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1908-26d82bf42d.jpg",
+     "derivedFromSha256": "26d82bf42d8676236726c0d9e11faaaadf56b60fa4584d53d8557873a4ef127c",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "9d6b45cffd5cf784ef7859a15a9bf1776cce1851b1aaf81dae9107038235c265",
      "source": "pricecharting",
@@ -15731,7 +17880,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1909": {
    "research": [],
@@ -15752,6 +17907,20 @@
      "note": null
     }
    ]
+  },
+  "1913": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:52+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/7c98e0e4da8f9749d35559260195e86edf8cc6346c4d1dbf3ee34bfdd0fa793e/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1916": {
    "research": [],
@@ -16105,9 +18274,23 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/togo3lyvpujf7uw5/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "8ad0f895657fde005e606e58b8cf1a193d76c52dcaff0e4f022d2f4b81f3e8d0",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/togo3lyvpujf7uw5/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1924": {
    "research": [],
@@ -16169,6 +18352,20 @@
     }
    ]
   },
+  "1928": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:43:56+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/19e70d2402f1363bd3b86d4ffa0cdffd1301f131db57064ca0ac65280a3b8877/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1929": {
    "research": [],
    "offered": [
@@ -16208,6 +18405,20 @@
      "note": null
     }
    ]
+  },
+  "1931": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:00+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/51720576930f33f89771ee44461bfcb1600d1583c73db92d02fd822cfda2f6f2/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "1934": {
    "research": [
@@ -16571,9 +18782,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1938-0e0e3da3fb.jpg",
      "derivedFromSha256": "0e0e3da3fbb52bbe7d360c184990d1f460de20314f415d80e81c817cd3b85d44",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "77c1347d87a4263bc1401765795b75001267d20bc46f04ce1296a49e1394df54",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1938-0e0e3da3fb.jpg",
+     "derivedFromSha256": "0e0e3da3fbb52bbe7d360c184990d1f460de20314f415d80e81c817cd3b85d44",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1940": {
    "research": [],
@@ -16804,6 +19029,14 @@
      "verdict": "awaiting review"
     },
     {
+     "batch": "rectify-019",
+     "sha256": "1f5a51a79e6bcd5e77c3be1d4b0d6cf93c7826c05492f400f30d22f065bf42b8",
+     "source": "corrected_redart",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1942-e514fe3d7a.jpg",
+     "derivedFromSha256": "e514fe3d7abfbec323fab71d1c147ef524bc104854978bab2029366be3357da0",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "cebc15d488facfdbb1e6198393a95eb9acfc47b288f32265ad38e2026d1bd824",
      "source": "pricecharting",
@@ -16812,7 +19045,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1944": {
    "research": [],
@@ -17551,9 +19790,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1964-52c59c43d2.jpg",
      "derivedFromSha256": "52c59c43d2a37a31e0117c8ab1dd31a1db914d7bcd86613c2fb30d17beb0e381",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "5b22b3854326ae4720a3d7155176e26c92fc7f4d7475db4d4506a1a09dad1279",
+     "source": "corrected_stores",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1964-52c59c43d2.jpg",
+     "derivedFromSha256": "52c59c43d2a37a31e0117c8ab1dd31a1db914d7bcd86613c2fb30d17beb0e381",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1966": {
    "research": [],
@@ -17768,9 +20021,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1970-f8c695b03c.jpg",
      "derivedFromSha256": "f8c695b03cf90632582005f6df7ae8a986bc3668435d991882882040c4145879",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "3d5aba574cf685754e34c6d1e8b197c0405ee38a34587d51b9f01a2faed7bdbf",
+     "source": "corrected_stores",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1970-f8c695b03c.jpg",
+     "derivedFromSha256": "f8c695b03cf90632582005f6df7ae8a986bc3668435d991882882040c4145879",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1971": {
    "research": [
@@ -18067,6 +20334,34 @@
    ],
    "decisions": []
   },
+  "1981": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:05+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/546402f0c8418d5df06d88a17436e985b42211af67663ba8355fa9545ed66b98/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "1984": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:09+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/84f258686c7358c94c8086be37c836544b173bfa70a312ddff99c3313097c6e4/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "1985": {
    "research": [
     {
@@ -18075,6 +20370,22 @@
      "at": "2026-12-13T03:52:03+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/a70dcfe995b10d5e2c4487b4d737c83825277403ee60872ce566adac79a00988/1600.jpg (452f766d0094): spine strip with spine logo/text left of the front",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:14+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/a70dcfe995b10d5e2c4487b4d737c83825277403ee60872ce566adac79a00988/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/a70dcfe995b10d5e2c4487b4d737c83825277403ee60872ce566adac79a00988/1600.jpg (452f766d0094): spine_strip_left_of_front_after_correction",
      "final": true
     }
    ],
@@ -18212,6 +20523,20 @@
    ],
    "decisions": []
   },
+  "2000": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:17+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/b19cc9b2a8ca34acf0ff79d96a8f04c20a3aee8ddf6f2c347a69d2d7539e5791/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2001": {
    "research": [
     {
@@ -18335,6 +20660,42 @@
     }
    ]
   },
+  "2003": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:21+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/2a8d6ea79f39152a605fd2b92b3183b731ee2f4a13ce902abbda3445bbf4e45f/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "2004": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:24+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/98af184bf7c80ac8327d24b96ebafa92adaacdab5dba0e8fc0820806655849b4/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/98af184bf7c80ac8327d24b96ebafa92adaacdab5dba0e8fc0820806655849b4/1600.jpg (ce309214f77d): Rating Pending (pre-release) art, not the shipped front",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2005": {
    "research": [],
    "offered": [
@@ -18374,6 +20735,20 @@
      "note": null
     }
    ]
+  },
+  "2007": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:28+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/223a0dabfcf6155613e69174137a1ddcbfd4599428f9779a1a14beef17d6a2bb/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2008": {
    "research": [],
@@ -18490,9 +20865,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-003/2011-7588caeb67.jpg",
      "derivedFromSha256": "7588caeb67e278370fb6e361279f94973cc7eb0454ffd795d4c8e90a47e40c27",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "39bb575c7a195026c7249ce40f05da2434f68e0b2b92ce300ed68b1dffd2e9fd",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/2011-7588caeb67.jpg",
+     "derivedFromSha256": "7588caeb67e278370fb6e361279f94973cc7eb0454ffd795d4c8e90a47e40c27",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2012": {
    "research": [],
@@ -18688,6 +21077,14 @@
      "result": "no_variant",
      "detail": "title has no shorter form",
      "final": true
+    },
+    {
+     "source": "weekend-cover-remediation",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/fff79ec60d6174a406620e593534ba22e31c741690343fa8e866578e2637babe/1600.jpg (0daf55a33b24): SAMPLE watermark on the front",
+     "final": true
     }
    ],
    "offered": [],
@@ -18754,6 +21151,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "5237559fc2c07bc1cdf487a58b43144d7c167d6d4b20367f44cc9d6a98c8329e",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2019-e9f2d90300.jpg",
+     "derivedFromSha256": "e9f2d903000db935b8847dd2125430baf85945e6d862ffc421dd2511d5a1196f",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "d1a81cce9030ea0f5e80888d641a55aaccdcb9fc612d02a129640d0b728bcfcb",
      "source": "limitedrun",
@@ -18770,6 +21175,26 @@
      "verdict": "awaiting review"
     }
    ],
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2020": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:32+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/6c45bc0acde3c8a2f4b170da298457c0754107e3b872a364096c9e8acc101fa5/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
    "decisions": []
   },
   "2022": {
@@ -19164,6 +21589,22 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "eef392e0f1bfdd01f6aa856876d79f16804fcc4e3bcc2236147a9d47be1a1f2c",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2030-5d0261b2ba.jpg",
+     "derivedFromSha256": "5d0261b2ba298c7ea0da9c0da7ef76338ab327538ea478e5983e3fb458b376c6",
+     "verdict": "accepted"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "3b8ea0aec827ef2bc80f832e6a46a5fb3859ff7b1f4e49f34e614612e34d72a8",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2030-82c2e2eaa9.jpg",
+     "derivedFromSha256": "82c2e2eaa979cf4566bba7a6b0d56dba76baf0da36ea6afdf6949801fe014c38",
+     "verdict": "not chosen (another accepted)"
+    },
+    {
      "batch": "replace-001",
      "sha256": "5d0261b2ba298c7ea0da9c0da7ef76338ab327538ea478e5983e3fb458b376c6",
      "source": "limitedrun",
@@ -19180,7 +21621,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2031": {
    "research": [
@@ -19190,6 +21637,36 @@
      "at": "2026-12-13T03:40:59+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cd847096-3e8c-4a4e-9b56-5a635ff30d01.webp (950514217b3e): spine strip and red spine label remain at the left edge",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:36+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ca65936fd2c27d07ded10e03ece50e3a59adb784e222dd53f4be61dfa7a51f49/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cd847096-3e8c-4a4e-9b56-5a635ff30d01.webp (950514217b3e): spine_strip_left_of_front_after_correction",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "2032": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:41+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ouzvhacbjbhcprsp/1600.jpg",
      "final": true
     }
    ],
@@ -19507,6 +21984,22 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/6450516669c044049afb7181fb023c6a9f85423059d1cdc4a7e93cc08bf86c37/1600.jpg (b9dff79c9fd9): spine strip with spine title remains at the left edge",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:45+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/6450516669c044049afb7181fb023c6a9f85423059d1cdc4a7e93cc08bf86c37/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/6450516669c044049afb7181fb023c6a9f85423059d1cdc4a7e93cc08bf86c37/1600.jpg (b9dff79c9fd9): spine_strip_left_of_front_after_correction",
+     "final": true
     }
    ],
    "offered": [],
@@ -19666,6 +22159,28 @@
     }
    ]
   },
+  "2044": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:48+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/7f483095046c1a4f09023d7761ca013eb007ee740541bd7906604e0a18ce0783/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:49+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/fea2397b9941460fbf26586e34bf6060cb9b9f4d0c03af116d71940a4fc559b8/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2045": {
    "research": [],
    "offered": [
@@ -19685,6 +22200,20 @@
      "note": null
     }
    ]
+  },
+  "2046": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:52+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/81c1cda863b82d629e13e9b6ed8f44140078b1e1c5381c8843507a00bf407f25/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2047": {
    "research": [],
@@ -20013,9 +22542,23 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/404c909d8504676c5bf1fa3b9be4f3348bfcc52d86663fc39d70a5ad76e9ffcd/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "d650f8456e71c2a1e4b91edbafaab3f8b85dbeada05fda3fafdec3cacdc9ad19",
+     "source": "weekend-cover-remediation",
+     "imageUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/118666-1.jpg",
+     "derivedFromSha256": null,
+     "verdict": "rejected"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "NONE_SUITABLE",
+     "note": null
+    }
+   ]
   },
   "2062": {
    "research": [],
@@ -20195,6 +22738,20 @@
     }
    ]
   },
+  "2076": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:56+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/9d4257f4ab67eb60716fe89434a2e53ba15ead1edaa6a74c3a697ac31018ce23/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2077": {
    "research": [
     {
@@ -20284,6 +22841,79 @@
      "note": null
     }
    ]
+  },
+  "2079": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:44:59+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Injustice: Gods Among Us [Ultimate Edition]; Wolf Among Us; Among Us [Imposter Edition]; Among Us: Crewmate Edition; Among Us [Ejected Edition]; Injustice: Gods Among Us Ultimate Edition [Playstation Hits]",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "2081": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:02+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/3978dcda582ab67eb2414671fd79c79a973656d8801fa1ffff9252effaf06349/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:02+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/3ac886c3722cdb5208fab47ea58f9d3c890805cc47afe153421b469185841de4/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "edd833b346e3060b9f530a4dfff3671043d688beff2bf9b05d83a30500f03660",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/3ac886c3722cdb5208fab47ea58f9d3c890805cc47afe153421b469185841de4/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2082": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:06+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/93416f147c48d6c7cd4f3b742038387e39bd547ae54d029c3eee3e27b204ec7b/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:06+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/98bbe9c29c3130aeba5fc742099655761b49979d38b4b117c6122e710f17a46f/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2087": {
    "research": [],
@@ -20488,9 +23118,23 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/cab49183235a0309f82c72d0d2978609f873c827ef7253a3eb51874a4bb00e15/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "c0feb419a4f21b71ff0b23925f24a6eadff7a1cb46fa99331b9fb4567d23e450",
+     "source": "weekend-cover-remediation",
+     "imageUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/104537-1.jpg",
+     "derivedFromSha256": null,
+     "verdict": "rejected"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "NONE_SUITABLE",
+     "note": null
+    }
+   ]
   },
   "2097": {
    "research": [
@@ -20980,6 +23624,20 @@
     }
    ]
   },
+  "2110": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:10+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ebf1d5a4bf1bad00e17c9e1d45d7a41a94858a2830ea0be58d7d3bccd9f0e2a3/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2112": {
    "research": [],
    "offered": [
@@ -21090,6 +23748,34 @@
      "note": null
     }
    ]
+  },
+  "2195": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:14+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Rise of the Tomb Raider: 20 Year Celebration; Tomb Raider: Definitive Edition; Shadow of The Tomb Raider; Shadow of the Tomb Raider [Limited Steelbook Edition]; Rise of the Tomb Raider [Art Book Edition]; Rise of the Tomb Raider: 20 Year Celebration",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "2196": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:18+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Rise of the Tomb Raider: 20 Year Celebration; Tomb Raider: Definitive Edition; Shadow of The Tomb Raider; Shadow of the Tomb Raider [Limited Steelbook Edition]; Rise of the Tomb Raider [Art Book Edition]; Lara Croft and the Temple of Osiris",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2197": {
    "research": [],
@@ -21543,9 +24229,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-005/2241-08c5202801.jpg",
      "derivedFromSha256": "08c5202801a76a9f54cd65074bedca48a0ab6a558a752c64f0652015de89821f",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "d494df430352900e0fa7e02e92e682892e773ad55ec9a003e36bb9b68d3d4f10",
+     "source": "corrected_stores",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/2241-08c5202801.jpg",
+     "derivedFromSha256": "08c5202801a76a9f54cd65074bedca48a0ab6a558a752c64f0652015de89821f",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2242": {
    "research": [
@@ -21755,6 +24455,79 @@
      "note": null
     }
    ]
+  },
+  "2250": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:21+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/cfd5101afca3595221c2f0c88ed79bf690ce049ae7039d838331230855ae3419/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:21+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/309c8b5f6113cf0e49d1da69f3386950c403d1d32affc0a36ec5a6f678b106c1/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "e72c0c45fe13fe840d62eda3910db6273e65eacfd78306f5b413e5d5d39c8801",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/cfd5101afca3595221c2f0c88ed79bf690ce049ae7039d838331230855ae3419/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2253": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:24+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/c13a2213fd4a844f40513fa135da5fc3ac3bc1947de0639f3ead3c7d6a0edde8/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:25+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/e9a5e8ff4a46548d40f33752ed9136e374be7a3da48029b04a136aad6122510a/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "2255": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:28+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/6870398d0401af0a9fd9d53dedb576b19a544cc6b44dee5ad35dd6d9173aa816/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2256": {
    "research": [],
@@ -22056,9 +24829,31 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/lxpk5ebplbvhv43k/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "b478e5d49897b1c7b9bed489e21a515539ace893c095241b3758c5ab5e8e23eb",
+     "source": "weekend-cover-remediation",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/i7ptn3rdde4zxlda/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "264ba5ac7c438a541db22ce43b8eb683a2c12e9696c72783fe669bb82a7346c1",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/lxpk5ebplbvhv43k/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2273": {
    "research": [],
@@ -22079,6 +24874,34 @@
      "note": null
     }
    ]
+  },
+  "2275": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:33+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/m453d64peaivrdpo/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "2276": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:37+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/297ec657d531e972da69f4c837392501cdee79d2fd15e4be8e4062cf086e773e/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2277": {
    "research": [],
@@ -22139,6 +24962,34 @@
      "note": null
     }
    ]
+  },
+  "2288": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:41+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/1831e1eedf521c4c987eecc73994d7f61cd9be9d74a17bc5019b8f291ba9880a/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "2290": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:45+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/c4747a768beef76dbbe6ecc00a6c140ec21171fe4ddf784f9a1aedbd47840b62/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2291": {
    "research": [
@@ -22412,6 +25263,51 @@
     }
    ]
   },
+  "2300": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:48+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/2fd6d2yeupsmjuch/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:48+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/2j7stzp5aw3ez3ao/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "5696c6e4d5535f7e6ef4145e6917e1d03d5a032b0adf56d8a4ea8d7bb661a9d2",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/2fd6d2yeupsmjuch/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "f3cff63788ba4e64dacd1ea8e84ac830831a76bb284761b64e9d95cda648869e",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/2j7stzp5aw3ez3ao/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "2301": {
    "research": [],
    "offered": [
@@ -22566,6 +25462,35 @@
    "decisions": [
     {
      "batch": "rectify-002",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2307": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:52+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/woe5trpko4vazafi/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "e561544130f993453dcdada8ae19389af0e3bf794cd21597322d67f8c076396a",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/woe5trpko4vazafi/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
      "decision": "ACCEPT",
      "note": null
     }
@@ -22931,6 +25856,22 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139120_acc188c3-9b2c-40b9-b437-c74550fee743.webp (fd5d521f46c1): spine strip remains at the left edge",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:56+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/e6ae7e1e436128d8e029a26405c5337f288689f1997993fb1d586822ec1fbc19/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139120_acc188c3-9b2c-40b9-b437-c74550fee743.webp (fd5d521f46c1): spine_strip_left_of_front_after_correction",
+     "final": true
     }
    ],
    "offered": [],
@@ -23191,6 +26132,14 @@
      "verdict": "awaiting review"
     },
     {
+     "batch": "rectify-019",
+     "sha256": "5cac4657f086e5b3c27a56c14c42a15d19417ef32c51bb5191e0539537c93012",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/2342-34f6570199.jpg",
+     "derivedFromSha256": "34f6570199058b721bda07cddb55ee5ddf1c3831bc42e4bf02fae71ffc7baf33",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "6dec231200378c5147806b11142dbc70be1ec497d98a8d35b09235bf7fd37049",
      "source": "pricecharting",
@@ -23199,7 +26148,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2343": {
    "research": [
@@ -24139,9 +27094,60 @@
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/4edcfcb83c3be87c26c7adf8b44a040529d95d868db2337ea16caf5f79a4a23a/1600.jpg",
      "derivedFromSha256": null,
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "8fbce0f39d918e5189823f81e65cd73f6a6307adc460613d6a57fbfa0458e32f",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/4edcfcb83c3be87c26c7adf8b44a040529d95d868db2337ea16caf5f79a4a23a/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2412": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:59+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/cbaea598c9f8b113db048b3b46a13a67b3c10ffce0e7586f4ded6d2ef04cf583/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:45:59+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/7f14c549ba8f46ab162d4c845bc2dd77304ffed9b9c55da1f667088b6056a308/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "a8e072048d45fe2edbf59e27a3c3dc16f34ad0355252a01888a8edede1fae5b0",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/7f14c549ba8f46ab162d4c845bc2dd77304ffed9b9c55da1f667088b6056a308/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2413": {
    "research": [],
@@ -24420,6 +27426,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "c2e709806904d37d9840e43d322d821ca6917e8314753ea68309c49f0a527170",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2420-24f7d85456.jpg",
+     "derivedFromSha256": "24f7d8545651dc2421a306656bbb6f152bd54024f994583bb6b4545abb9da42d",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-002",
      "sha256": "24f7d8545651dc2421a306656bbb6f152bd54024f994583bb6b4545abb9da42d",
      "source": "pricecharting",
@@ -24428,7 +27442,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2423": {
    "research": [],
@@ -24625,6 +27645,22 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/6638ccdc8e9921ec30da92512862459f3d0f5dee754ce64a85bce66dd3a2a4b2/1600.jpg (1631b2273b27): spine strip with spine logo left of the front",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:03+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/6638ccdc8e9921ec30da92512862459f3d0f5dee754ce64a85bce66dd3a2a4b2/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/6638ccdc8e9921ec30da92512862459f3d0f5dee754ce64a85bce66dd3a2a4b2/1600.jpg (1631b2273b27): spine_strip_left_of_front_after_correction",
+     "final": true
     }
    ],
    "offered": [],
@@ -24649,6 +27685,20 @@
      "note": null
     }
    ]
+  },
+  "2442": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:08+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/80c6e6b38a168a674954a8b8bc0fa45082d189e8c7e4d8b68800c7a89750c409/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2443": {
    "research": [
@@ -24723,6 +27773,34 @@
      "note": "tweak"
     }
    ]
+  },
+  "2446": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:12+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/45uxsjs2nt32nftf/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "2447": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:15+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95skF6_BxNS858_5ZYK5xpaUC1stVbs48NzHVJoYXY2EW_5wWhdpC4ACJ9v6tvKQ2zuO6pFBCcX7U53AOpkkyrB9rBqRCft7ux7EM0hUIr9sphr7J2jy51Yc-x_w9Q0OREdRwFbhVTGgfzTTKFmEtDQ5-ghFQ/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2448": {
    "research": [],
@@ -24852,6 +27930,20 @@
      "note": null
     }
    ]
+  },
+  "2452": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:19+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/zdrorcpkxkktpvm6/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2454": {
    "research": [
@@ -25362,6 +28454,20 @@
     }
    ]
   },
+  "2471": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:24+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: The Last Guardian; Playstation 4 Pro 1TB Star Wars Battlefront II Console; Playstation 4 500GB Star Wars Battlefront Bundle; Marvel's Guardians of the Galaxy; Guardians of the Galaxy: The Telltale Series; The Last Guardian [Collector's Edition]",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2473": {
    "research": [
     {
@@ -25853,6 +28959,65 @@
     }
    ]
   },
+  "2500": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:26+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/02c4475164e02d82e8e0b790780d66b9e19cdfe951605815470866216443ce75/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "2503": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:29+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/46ff5b57084f37802cf8568ae8410c459bc729ee8cfd4aaa6a1db11981f41239/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:30+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/4aea8b4d3a98c71c29f72639652f19601b21e73510910ec9085f74ffccb25201/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/46ff5b57084f37802cf8568ae8410c459bc729ee8cfd4aaa6a1db11981f41239/1600.jpg (1daf4e8c1a3a): \"Art not final\" sticker on the front",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "b56e0e8b4e6495eeb7b358c10b45c037c3eace160b322d3665e2531550b3484e",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/4aea8b4d3a98c71c29f72639652f19601b21e73510910ec9085f74ffccb25201/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "2504": {
    "research": [],
    "offered": [
@@ -25912,6 +29077,28 @@
      "note": null
     }
    ]
+  },
+  "2511": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:33+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/lftw2gi2axldktua/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/lftw2gi2axldktua/1600.jpg (282c2dbdb86c): Rating Pending (pre-release) art, not the shipped front",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2513": {
    "research": [],
@@ -26080,6 +29267,20 @@
    "offered": [],
    "decisions": []
   },
+  "2519": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:37+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/of2wt2r33t2zqbyp/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2521": {
    "research": [
     {
@@ -26140,6 +29341,20 @@
      "note": null
     }
    ]
+  },
+  "2522": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:40+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/4addefd0ed6eb440eaee66edcddce085937be3f05c1f1bd50298de8e5de59fe4/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2530": {
    "research": [],
@@ -26242,6 +29457,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "9fec265e70115126ca15e24464ddbdde2271a640c2d432652ef3e19062a330d6",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2533-6e3edd0c82.jpg",
+     "derivedFromSha256": "6e3edd0c824e9a97e88b0d0829797c69079019351b76bb1c16595d966f0fa27c",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-002",
      "sha256": "6e3edd0c824e9a97e88b0d0829797c69079019351b76bb1c16595d966f0fa27c",
      "source": "pricecharting",
@@ -26250,7 +29473,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2535": {
    "research": [],
@@ -26271,6 +29500,20 @@
      "note": null
     }
    ]
+  },
+  "2541": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:44+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/87cfb570d97a2efb2bd488021a89f5fcc4c8c44a3c4eaddd36000f3e334ba1ea/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2550": {
    "research": [
@@ -26495,10 +29738,33 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/9ea9b5d8e287083cebf2bbc737e15e38df604f6a2d487a4a66f572cee92e0b2c/1600.jpg (81ea4d2f0f34): left edge of the front cut (PlayStation logo clipped)",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:47+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/9ea9b5d8e287083cebf2bbc737e15e38df604f6a2d487a4a66f572cee92e0b2c/1600.jpg",
+     "final": true
     }
    ],
-   "offered": [],
-   "decisions": []
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "bb31157b55deb924bd6c098f6de888e9369b554e81ee49a1fa0656e20c6691b9",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2586-81ea4d2f0f.jpg",
+     "derivedFromSha256": "81ea4d2f0f345f2af2b6d3c06ea24a85aecaa584a7947c9dc3abaa24a0c9d0ae",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2587": {
    "research": [],
@@ -26520,6 +29786,20 @@
     }
    ]
   },
+  "2588": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:51+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/bc3586080cc2c51fed6a1240e97ca3468c1a61ed8766ec3a5637f08d11846bf8/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2591": {
    "research": [],
    "offered": [
@@ -26535,6 +29815,88 @@
    "decisions": [
     {
      "batch": "rectify-012-013",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2595": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:55+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/wnvizvwyprogosgt/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:55+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/fglsevnne6rhgkiv/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "838cffa3e5194cfb33668e94e95d0dae281899e148cebde6d9c6d811516975a7",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/fglsevnne6rhgkiv/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2597": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:59+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/98956313617a3e3b8e63b1ce3014dc7d4a41bd6b3f851649440b25a4630db6ef/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:46:59+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/bl5k5qdsbbaj4omv/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "9f527a3a47e98105cdc006dbe9b5d5e6e9d95c9a75864a82ff476fc112ce8d98",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/98956313617a3e3b8e63b1ce3014dc7d4a41bd6b3f851649440b25a4630db6ef/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "e672a65224e1b6bba0a321e21dbb1c416893f5c30afd1cf118ec404871b10824",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/bl5k5qdsbbaj4omv/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
      "decision": "ACCEPT",
      "note": null
     }
@@ -26881,6 +30243,28 @@
     }
    ]
   },
+  "2648": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:03+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/77209f232417bf8555e252a85c26c7a6f965e9a27a69cec584c77cf99ac9b50c/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/77209f232417bf8555e252a85c26c7a6f965e9a27a69cec584c77cf99ac9b50c/1600.jpg (0eab090180a1): Rating Pending (pre-release) art, not the shipped front",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2649": {
    "research": [],
    "offered": [
@@ -26900,6 +30284,20 @@
      "note": null
     }
    ]
+  },
+  "2650": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:06+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Legend of Mana Remastered [Collector's Edition]",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2651": {
    "research": [],
@@ -26960,6 +30358,28 @@
      "note": null
     }
    ]
+  },
+  "2656": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:09+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/586e709fef13385c611335867bb00cd43a8b1b6bd2de7169236f7e3bae626794/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:09+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/5d181d1092ac81cf67edda96563e5c3f2406c5726294d2941c61633fe3865483/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2657": {
    "research": [
@@ -27243,6 +30663,20 @@
     }
    ]
   },
+  "2677": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:13+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/84831707358e65df9b5e87b0a441510d2ca4bf1c37d83e02be665bcd4c0e9ffb/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2679": {
    "research": [],
    "offered": [
@@ -27292,10 +30726,54 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae79098c-474f-4250-9465-5ea15ce84ac8.webp (6d1359f928e7): left edge of the front cut (PlayStation logo clipped)",
      "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:17+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/5774693c948432b1ac92254526faffe38e938288614a907fd9bb0f44ef3e85d6/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:17+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/1854eade366b603f2b4a66e2a3b47820ed01967a11faf579fe4086faf1c6b502/1600.jpg",
+     "final": true
     }
    ],
-   "offered": [],
-   "decisions": []
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "5ceda76b1a5242c7c583ce3db675e0ce6bb03046fee13cf7630888c243331516",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2691-6d1359f928.jpg",
+     "derivedFromSha256": "6d1359f928e75f2e07ae269af9d3ab65012f272a2e64de11e7b5b25448ccf7d6",
+     "verdict": "defer"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "abe332322cb8ba6aba758a9dfe308a6abe3007930261c627bbd83cf13a3b8bf6",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/1854eade366b603f2b4a66e2a3b47820ed01967a11faf579fe4086faf1c6b502/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "DEFER",
+     "note": null
+    },
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2692": {
    "research": [],
@@ -27416,8 +30894,23 @@
      "final": true
     }
    ],
-   "offered": [],
-   "decisions": []
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "39749d7f52aebd781b5f6731bbe2f5f7a351c68925b99263956606199f200815",
+     "source": "cover_art_v080",
+     "imageUrl": "https://images.launchbox-app.com/74c337ed-3f9c-4b95-81ba-e10ec181755e.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2696": {
    "research": [
@@ -27814,6 +31307,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "cf72823ce58e42c13e69f2168d850139222e2ae3eca24868844871f274f06d91",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/2718-c484498ac0.jpg",
+     "derivedFromSha256": "c484498ac02b7013bea8ce5f784513228c56127571769e41e628b08bb3be7e11",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-001",
      "sha256": "c484498ac02b7013bea8ce5f784513228c56127571769e41e628b08bb3be7e11",
      "source": "limitedrun",
@@ -27822,7 +31323,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2719": {
    "research": [],
@@ -27884,6 +31391,44 @@
     }
    ]
   },
+  "2724": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:20+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ubtbbu7lp6dpli7w/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:21+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/5dzsdxk2itk3ygea/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/5dzsdxk2itk3ygea/1600.jpg (da3a46830769): PEGI \"Provisional\" (pre-release) art, not the shipped front",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ubtbbu7lp6dpli7w/1600.jpg (e8a799442cb8): Rating Pending (pre-release) art, not the shipped front",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2725": {
    "research": [],
    "offered": [
@@ -27903,6 +31448,20 @@
      "note": null
     }
    ]
+  },
+  "2729": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:25+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/3a7594979be994d7543e4a8daf3231467487adccf9e2c983597bab2728d52cef/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2730": {
    "research": [],
@@ -28180,6 +31739,43 @@
     }
    ]
   },
+  "2753": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:28+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ef9fbc4cc0c96cf666effc53ca759710d75296c4a6c26eaf35222621740e09cc/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:28+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/8e767e4d45257af7bf52be8750153f79ae3476ce7b84fcdec6593d4c44f1c20b/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "5752ac26fccfb75a4693c960ae7344aec7ab62f536ead4bd38d2f30b214d2a32",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/8e767e4d45257af7bf52be8750153f79ae3476ce7b84fcdec6593d4c44f1c20b/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
+     "note": null
+    }
+   ]
+  },
   "2754": {
    "research": [],
    "offered": [
@@ -28432,6 +32028,51 @@
    ],
    "decisions": []
   },
+  "2780": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:32+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/59282e2305b8a8e5cdf224bf786640779a4988c5ed576525ca4401e343293c97/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:32+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f193486c91b8ebf9171c3e5a6235f6daa5245b2d541231b17a21c6cd05768b3f/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "7e756a64d7cf488a99aaaf11a6c638a14d220a34d510cb008cad2aa3d774cd7e",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/59282e2305b8a8e5cdf224bf786640779a4988c5ed576525ca4401e343293c97/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "e9360d2b33e871ea5df50c499b14e3b394ede68279b8858862a21cd211187ad2",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/f193486c91b8ebf9171c3e5a6235f6daa5245b2d541231b17a21c6cd05768b3f/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
+     "note": null
+    }
+   ]
+  },
   "2782": {
    "research": [
     {
@@ -28440,6 +32081,22 @@
      "at": "2026-12-13T03:40:59+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/038785ae-26ba-40e9-96b3-74a05ebcee1f.webp (b70607328b0a): sliver of the red spine label remains at the top left",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:35+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/qf3ykdcrju4fidl6/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/038785ae-26ba-40e9-96b3-74a05ebcee1f.webp (b70607328b0a): spine_strip_left_of_front_after_correction",
      "final": true
     }
    ],
@@ -29355,6 +33012,28 @@
     }
    ]
   },
+  "2837": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:39+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/176e292d09b27f3132924243515640d5d0a0cc224b16b1a2ec462098fab726d0/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:39+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/0fafeb51115a735c543a810e88f46984e5dd1323951ec00104ed700ca4e45acd/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "2840": {
    "research": [
     {
@@ -29485,6 +33164,80 @@
     }
    ]
   },
+  "2847": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:43+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/ede05c9c60f3bc78e4a9710f376e9bbd8edb7b005f2d7c92423de138887b2903/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:43+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/b497e18a9319ce4eab6fb0e6308b7d9a0a46d5e3c5b640386d8452fbbf9a46e2/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "c546777a6e14482339fa2f9c595c68f6e100a0a39eff25e0989ee4965ff3bb58",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/b497e18a9319ce4eab6fb0e6308b7d9a0a46d5e3c5b640386d8452fbbf9a46e2/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "fefc310c329b8c929b8ced34ecb8f999089dc93bb7edeeeb762d07eab15a31be",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/ede05c9c60f3bc78e4a9710f376e9bbd8edb7b005f2d7c92423de138887b2903/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2848": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:47+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/3853cb988ca9108342cd5968b50ef59e8b5361d36825cd619cc5cd2cc45231c4/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "724d53e72b49e12cff96d5b49eed90077e8877c5a92040df3d1a58eac44965f2",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2848-8290dfe31e.jpg",
+     "derivedFromSha256": "8290dfe31e1f8c9b5c7fd3424b29a8054e8a3c68c09351e579c7bde033671347",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "2850": {
    "research": [
     {
@@ -29553,6 +33306,36 @@
      "note": null
     }
    ]
+  },
+  "2859": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:50+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95D-Nu3AfzKwrUOjkN6WZW2AcXsGjrUji9qdonzO_z5gapBXZGga7i5-H6o7cF4HZJ19rFy-1bR7vwZhPUcrpaqHJTVs0sdraEFRBfmhE8g7LwJekr_QXhEbF0fg6U_UY-0K4iScuXpRz6180nQnY8tMhM_yg/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:51+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f25156c675ba4ce5692e6d9174a1e3547a28eeb3622c33f723934dbc764cf96d/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95D-Nu3AfzKwrUOjkN6WZW2AcXsGjrUji9qdonzO_z5gapBXZGga7i5-H6o7cF4HZJ19rFy-1bR7vwZhPUcrpaqHJTVs0sdraEFRBfmhE8g7LwJekr_QXhEbF0fg6U_UY-0K4iScuXpRz6180nQnY8tMhM_yg/1600.jpg (def751895efe): Rating Pending (pre-release) art, not the shipped front",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "2860": {
    "research": [
@@ -30226,6 +34009,43 @@
     }
    ]
   },
+  "2920": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:54+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/bb714ee0e5bbb007dbc0ac2987ed5cd11b3980b02546d28e3dfbf59f0e3a6aa1/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:54+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/742b3a4dbe5de579f88dae3b5ebca88cef64601a3025e1976659d82cb3228ef6/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "158be533e8148415793bc328f193a4fc4e2a65d7c8302c2cacb585fd18a22401",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2920-70bfce4004.jpg",
+     "derivedFromSha256": "70bfce400427c6509cccaec7e0739e25f38ca58db4d62da7aa2adb9b7c87a7f9",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "2922": {
    "research": [],
    "offered": [
@@ -30396,6 +34216,51 @@
     }
    ]
   },
+  "2934": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:59+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/05d763e79d9286ddc2161755e8347ee456a67b604a1ce65831284294dacc2fc3/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:47:59+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/60a184d98b257c0f6b3b4fb5d9adffee19bcdd58437f28256ef943af2a25d70c/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "b17c64fa593f4b4aa9153483c7765bf0a456cef0cfad8d80bcabddcf127b75a1",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/05d763e79d9286ddc2161755e8347ee456a67b604a1ce65831284294dacc2fc3/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "not chosen (another accepted)"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "46106ea6be039c575cbe296ec07ee78b796e05abf667baa320d5916741c58e7f",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/60a184d98b257c0f6b3b4fb5d9adffee19bcdd58437f28256ef943af2a25d70c/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "2937": {
    "research": [],
    "offered": [
@@ -30500,6 +34365,43 @@
    "decisions": [
     {
      "batch": "rectify-002",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2942": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:02+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv969ncztw1Khyi-GBXKoHPRz32M1YPfolWU-pRrT8c4zRnBpRUkxqcI_S4xGqZDycRJrX2dPybPGtRlhcJkgIGDuyMNnCl3DNVTk_Y9ggdkQOcZRNUkE-LXfU6gjUnIMvlakgodo8h3PBKZxKW1jt_xupPGtKg/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:02+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/77ead050b62dd5732df7ed183ac56fa76d03bf15637bf0adf61262fb0f60892c/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "132f2adb25b5ea8176a1dee03e04b2034f68531b90a609525d2a3d1aefc7a14e",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/77ead050b62dd5732df7ed183ac56fa76d03bf15637bf0adf61262fb0f60892c/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
      "decision": "ACCEPT",
      "note": null
     }
@@ -30887,6 +34789,43 @@
     }
    ]
   },
+  "2959": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:06+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/a0f30a38157ddd18cd56c88239be5f29991154ad7b097990106bb80739f53aa7/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:06+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/a348816b0faf45419810d1890274f587854ae44608f51101a03797292cccc27c/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "d7cccbec8da2cb70669bb4b76bf4fc675c1421b66cf11946c01a24ec580d59e4",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2959-5bed81a38d.jpg",
+     "derivedFromSha256": "5bed81a38d8fb782d2a9b4aa35e06673b9a06c4485858b431970227d88d208fb",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
   "2960": {
    "research": [
     {
@@ -31228,6 +35167,43 @@
     {
      "batch": "replace-001",
      "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "2977": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:10+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96JTv4SdMPgwyPF6atL6i5TPSbYma1LLXQX71JyCpjd9HcfTVZHC7S0DO8IqCseXgcJmXFoablXECUmpcLdiZtrD2E9f-Hb5twZ_eVP4jqIgEP9Bbcg_yVCEn_EGZRobeLk0VKG293w6XlXkigtxnSHAFp9Iw/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:10+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/56a840c5314204cb89ca7cc13adb7d8a4f5ef93f5b78b233661041aec83ce20d/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "03d94b1fb30902c916bfb75eec75d9d966b148b8c3892d248dcf199205bd019d",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/56a840c5314204cb89ca7cc13adb7d8a4f5ef93f5b78b233661041aec83ce20d/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "defer"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "DEFER",
      "note": null
     }
    ]
@@ -33137,6 +37113,22 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "7a0af02ab7818fd6677f6839d8e9fdceac5f1e78adf0d096ddbeeb3160d2e53c",
+     "source": "corrected_limitedrun",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/3068-cdbbcb0bed.jpg",
+     "derivedFromSha256": "cdbbcb0bed937ef803e0c11d4d24d5bd83343971752f3ad1c299df2a9975541f",
+     "verdict": "accepted"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "40d4c249550d18f5db2968a0f692b629127900b66616fdde87fd8e795cc44c5f",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/3068-501bb720cc.jpg",
+     "derivedFromSha256": "501bb720cc4ac4144fdda1de2f8570cc83d17ff6f2d8174c3634bf8a84207865",
+     "verdict": "not chosen (another accepted)"
+    },
+    {
      "batch": "replace-001",
      "sha256": "cdbbcb0bed937ef803e0c11d4d24d5bd83343971752f3ad1c299df2a9975541f",
      "source": "limitedrun",
@@ -33153,7 +37145,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3071": {
    "research": [
@@ -33308,6 +37306,43 @@
    "decisions": [
     {
      "batch": "replace-001",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3078": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:13+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94W_0GM7KFu_lebiwo6IX2DD5ESg-GK4aDQk4ftNvVpxC30X_Cb_t3qTCWNOA1Al1gHc-9iy2m9iCbbqLHtCyjkW-WfAEBcihX2qp6afVthyiLqNzRH8jStjX-lm6a6oLLyK_tfMuqawcDq8t1kClVQolp8OA/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:13+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/7a188810488fa71fdd8cb8ee374a34aa1986c02d43753e04afd843d4226fc627/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "6fa705df6bd894ac6baab5cd9a2ff93f986b2065fe586952669a4287b36415df",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/7a188810488fa71fdd8cb8ee374a34aa1986c02d43753e04afd843d4226fc627/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
      "decision": "ACCEPT",
      "note": null
     }
@@ -33496,6 +37531,20 @@
     }
    ]
   },
+  "3087": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:18+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/5bf00807eb53f233d29aed71e87b35e65eb43410495f2ab53a5202313823dc40/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "3088": {
    "research": [
     {
@@ -33634,6 +37683,20 @@
     }
    ]
   },
+  "3091": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:22+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/28bfe72f0fd562925c9943ffdd65900e83cae71d9a2f7d2a21d687c799f28802/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
   "3092": {
    "research": [],
    "offered": [
@@ -33733,6 +37796,42 @@
      "note": null
     }
    ]
+  },
+  "3097": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:26+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Worms Rumble [Fully Loaded Edition]; Worms Rumble: Fully Loaded Edition",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "3098": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:29+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95VmnBLF0x-sozmlN4H8SkaDqsf8CLeSnBHOZbgytFTXiepmdUSHhUpRf3sz8EaxzXaDKNHNjgvfF7II89QeWoGhRPOT94KtdvpgGfwUKe66Y2VbcGWzkvgGmCQTZr34jRMW839iNYB4gkq-LJzPqqmnaEMXw/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:29+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f4777a2aaa69ad562f43e1ea6d32c654ad719daae28dfb6544f769ef860982f6/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
   },
   "3099": {
    "research": [
@@ -34192,6 +38291,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "3d279e90b647be30dca876eee073cd11aa21fdf90b9ccddcd3e5faa92fc49758",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-019/3112-a38e33ba2f.jpg",
+     "derivedFromSha256": "a38e33ba2fff1079836acb6b4871e06122b02e8a1830217d0002c689cd975c1a",
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-002",
      "sha256": "a38e33ba2fff1079836acb6b4871e06122b02e8a1830217d0002c689cd975c1a",
      "source": "pricecharting",
@@ -34200,7 +38307,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3117": {
    "research": [],
@@ -35790,9 +39903,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3179-2abcf32dcd.jpg",
      "derivedFromSha256": "2abcf32dcd701860c88c0d95f13ffbc7d62f4b4303cd5bcc10ed626acbc02658",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "8182a17423b0bed4e0545d56905486ab5ada71a41d8df0f198cd8d27183abfbe",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3179-2abcf32dcd.jpg",
+     "derivedFromSha256": "2abcf32dcd701860c88c0d95f13ffbc7d62f4b4303cd5bcc10ed626acbc02658",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3180": {
    "research": [
@@ -36019,6 +40146,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "e6f842d5356214a2c50ef555b22d59c38ab9b7c2c32a3de534dd9745d9e68c86",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/ca38e644efb73b12e1a82cf45b37a6928927fac5609ce6f69c4efa74370250eb/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-002",
      "sha256": "82cc641cd7c92d1e04d4211bbd8acd85f2210bc37326972fd6c09343e6bc2b8f",
      "source": "pricecharting",
@@ -36035,7 +40170,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3185": {
    "research": [
@@ -36128,9 +40269,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3185-de085206c1.jpg",
      "derivedFromSha256": "de085206c147d47b54a3715e32484207e8d0ab1eb5a0f166fc56887ec0ea1986",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "6b2e4c8a1e2aa615bb842eb943f796b253de9adb40c517a5455fec91a2e8f96b",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3185-de085206c1.jpg",
+     "derivedFromSha256": "de085206c147d47b54a3715e32484207e8d0ab1eb5a0f166fc56887ec0ea1986",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3187": {
    "research": [
@@ -36259,6 +40414,14 @@
    ],
    "offered": [
     {
+     "batch": "rectify-019",
+     "sha256": "8eb18a14214617bcd2117f37d6fa396459d1be4d5f5c9678291acc602b455d99",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/204c20adeb081232790a4bd2157e8b5b61e255ffdb691ac74e138085587aad28/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    },
+    {
      "batch": "replace-002",
      "sha256": "8eb18a14214617bcd2117f37d6fa396459d1be4d5f5c9678291acc602b455d99",
      "source": "pricecharting",
@@ -36275,7 +40438,13 @@
      "verdict": "awaiting review"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3195": {
    "research": [
@@ -36426,9 +40595,23 @@
      "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3196-bee7ec5d36.jpg",
      "derivedFromSha256": "bee7ec5d36503e675e821fa97590d99978da15542de539579aedf335bac7fd9c",
      "verdict": "awaiting review"
+    },
+    {
+     "batch": "rectify-019",
+     "sha256": "9f800e286195cc87bc5c66eda4573bf73117d2beec4a99147fe8e12f782fc169",
+     "source": "corrected_pricecharting",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3196-bee7ec5d36.jpg",
+     "derivedFromSha256": "bee7ec5d36503e675e821fa97590d99978da15542de539579aedf335bac7fd9c",
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-019",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3199": {
    "research": [],
@@ -36817,6 +41000,509 @@
    ],
    "offered": [],
    "decisions": []
+  },
+  "3211": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:32+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Metal Gear Solid V: The Phantom Pain; Metal Gear Solid V: The Phantom Pain [Day One]; Metal Gear Solid V: Ground Zeroes; Metal Gear Solid V The Definitive Experience; Metal Gear Solid V: The Phantom Pain [Collector's Edition]; Metal Gear Solid V The Definitive Ex",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3211-4516ef2ca4.jpg",
+     "derivedFromSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3212": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:36+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Metal Gear Solid V: The Phantom Pain; Metal Gear Solid V: The Phantom Pain [Day One]; Metal Gear Solid V: Ground Zeroes; Metal Gear Solid V The Definitive Experience; Metal Gear Solid V: The Phantom Pain [Collector's Edition]; Metal Gear Solid V The Definitive Ex",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3212-4516ef2ca4.jpg",
+     "derivedFromSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3213": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:39+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Metal Gear Solid V: The Phantom Pain; Metal Gear Solid V: The Phantom Pain [Day One]; Metal Gear Solid V: Ground Zeroes; Metal Gear Solid V The Definitive Experience; Metal Gear Solid V: The Phantom Pain [Collector's Edition]; Metal Gear Solid V The Definitive Ex",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3213-4516ef2ca4.jpg",
+     "derivedFromSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3214": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:42+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Metal Gear Solid V: The Phantom Pain; Metal Gear Solid V: The Phantom Pain [Day One]; Metal Gear Solid V: Ground Zeroes; Metal Gear Solid V The Definitive Experience; Metal Gear Solid V: The Phantom Pain [Collector's Edition]; Metal Gear Solid V The Definitive Ex",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3214-4516ef2ca4.jpg",
+     "derivedFromSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3215": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:45+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Metal Gear Solid V: The Phantom Pain; Metal Gear Solid V: The Phantom Pain [Day One]; Metal Gear Solid V: Ground Zeroes; Metal Gear Solid V The Definitive Experience; Metal Gear Solid V: The Phantom Pain [Collector's Edition]; Metal Gear Solid V The Definitive Ex",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3215-4516ef2ca4.jpg",
+     "derivedFromSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3220": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:47+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/73697a30128a3f4d1fd4f18b1ae9bb927840252c368b87265596a4d55393337c/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:48+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/91e73d800da5276c8de1a4319f2f36a02a33453d1aa0f0d7c462a4099caf2934/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/73697a30128a3f4d1fd4f18b1ae9bb927840252c368b87265596a4d55393337c/1600.jpg (802f5ca3dfbb): spine_strip_left_of_front_after_correction",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "replace-020",
+     "sha256": "cc77ee39268378f7e317855eb817ff4045b1a863d0432dae24b02a8f9b0cf3c3",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/91e73d800da5276c8de1a4319f2f36a02a33453d1aa0f0d7c462a4099caf2934/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3223": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:51+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/fb7c93c87a5c28b37fcf67636d5e5ef8886d7d16b4e730389301017b5fb4cb8e/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:51+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/b8ac31c15cced889516c3999f5146add7fa335d214f2710b87fb6201c35fcc96/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/fb7c93c87a5c28b37fcf67636d5e5ef8886d7d16b4e730389301017b5fb4cb8e/1600.jpg (486d270dc093): spine_strip_left_of_front_after_correction",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "3233": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:55+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/c403f981f3b0b014e01933f6146547cb477f61a58fcc105adcaf5886c44b1595/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:55+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/159b80fdf57315e7b4dd190044fb70a816c27bc277f737d1473819edc62e09f5/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "98bfad2383f5ed9aed9d7e427ab15529b43a6c6341d9c05d2d35b3fea06c8339",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3233-3a069ef6ad.jpg",
+     "derivedFromSha256": "3a069ef6ad60ffd4d53cfb02faaeaeeecdb53328951c41d690bf75e023a362da",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3234": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:58+00:00",
+     "result": "candidate_pass",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/bbdhk46pu62hqctb/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:48:59+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "36bfb4b4fe0b03e6d1d645eb0e05af400a439519d63ef913c5de2b3d8edd1003",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3234-5a16ab16be.jpg",
+     "derivedFromSha256": "5a16ab16be2d3091a785d622aa5060287de299ff285a8aea1dbe51f771280e9e",
+     "verdict": "accepted"
+    },
+    {
+     "batch": "replace-020",
+     "sha256": "051d7a814c24106e13e91f8af0fffa9f7cce41c0592febe063414a2d03db0630",
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/bbdhk46pu62hqctb/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    },
+    {
+     "batch": "replace-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3235": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:49:02+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Legend of Heroes: Trails Into Reverie; Legend of Heroes: Trails Into Reverie; Legend Of Heroes: Trails Into Reverie [Limited Edition]; Legend of Heroes: Trails Into Reverie [Limited Edition]; Legend of Heroes: Trails of Cold Steel I-IV & Trails into Reverie [Comp",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/e74048bed7d4086bc9d789dd7f596a5f221593571bdcd96a30d7d64f7a09439b/1600.jpg (2063e281fe68): rating_pending_prerelease_art",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "3236": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:49:05+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Legend Of Heroes: Trails Through Daybreak [Deluxe Edition]; Legend Of Heroes: Trails Through Daybreak [Deluxe Edition]; Legend Of Heroes: Trails Through Daybreak II [Deluxe Edition]; Legend Of Heroes: Trails Through Daybreak II [Deluxe Edition]; Legend Of Heroes:",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/7flc5qfvpaw6vawa/1600.jpg (f903db114740): spine_strip_left_of_front_after_correction",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "3243": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:49:08+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/6decae40f14cfb44ad85da55fef732a5139a86ffc6ac768362026ef8c649f16b/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "914975a23d615df229109e511b1993a5cf9fb79a77631e56cde33acf867dc754",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3243-95dddd7c64.jpg",
+     "derivedFromSha256": "95dddd7c6406f69a0c23a4ddff27f8b109c743ee9d50d6f6cbf552afdbdda4b9",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3260": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:49:12+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/12be531eb5ba3baece7be0978ce443b4797c977c3dcc53e8a5f3fa5a04462df5/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "corrected_current",
+     "campaign": "020",
+     "at": "2026-12-14T18:42:05+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://storage.googleapis.com/images.pricecharting.com/12be531eb5ba3baece7be0978ce443b4797c977c3dcc53e8a5f3fa5a04462df5/1600.jpg (854cc566a28a): spine_strip_left_of_front_after_correction",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "3286": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:49:16+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: The Falconeer [Warrior Edition]; The Falconeer [Warrior Edition]; The Falconeer [Warrior Edition]",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "acbc2978f31567621d2d08a829a4327293c3f19320374ef32a5f7dad35c4da68",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3286-4cac3f1ae2.jpg",
+     "derivedFromSha256": "4cac3f1ae2617c4b90d5e0b39751b5aaa0225c0c83b5e92a78f6504356f570f9",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3300": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:49:19+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/8511493f092ed841c75a88c6e07223a0117ae86a4b5853445c25780a447be6e8/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [],
+   "decisions": []
+  },
+  "3308": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:49:23+00:00",
+     "result": "already_offered_or_shown",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/f165821dee606e4dc7e952fad08c0dae67d0c1befb8537c2c50b2267cf0b0ce8/1600.jpg",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "1804aee2a049a2312c43cffb1c82b80c4e71fbba8be591eb6d1b9844919f976d",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3308-fc7330ceef.jpg",
+     "derivedFromSha256": "fc7330ceefdaeec8a71bfc19e96e0e666ccdb3c7b41c38f150586f58456fe23a",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
+  },
+  "3309": {
+   "research": [
+    {
+     "source": "pricecharting",
+     "campaign": "020",
+     "at": "2026-12-14T17:49:26+00:00",
+     "result": "no_match",
+     "detail": "no exact PS4 product; search showed: Darq Complete Edition; DARQ: Ultimate Edition",
+     "final": true
+    }
+   ],
+   "offered": [
+    {
+     "batch": "rectify-020",
+     "sha256": "dbde231de78cfbec21361e60758ab38a4c5952a25f0714ab670d8406d3019cac",
+     "source": "corrected_current",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3309-3320949858.jpg",
+     "derivedFromSha256": "3320949858802fc55fd823e3cb5be0f555e26610348c69be4cb2c9dc207a0725",
+     "verdict": "accepted"
+    }
+   ],
+   "decisions": [
+    {
+     "batch": "rectify-020",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   }
  }
 }
