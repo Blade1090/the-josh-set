@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Operation Perfect Shelf campaign 003 (issue #147): candidate screening with the image detectors.
 
-python tools/perfect-shelf-quality-candidates.py <n>
+python tools/perfect-shelf-quality-candidates.py <n> [--also-ids <ids.json>]
+
+--also-ids (overnight 2026-12-14 campaign branch): also target these detector-verified identities, whose displayed
+cover failed the owner standard on visual inspection; they form group 5 and enter the backlog.
 
 Targets: every INCLUDED identity without owner-approved art whose cover is not verified, from the census audit
 (audit-out/perfect-shelf/quality-003/census-audit.json), in owner priority order:
@@ -154,13 +157,20 @@ def main():
                 if u['id'] not in decided_ids and not b.startswith('tweak') and (re.match(r'https?://', c.get('imageUrl') or '') or os.path.exists(c.get('imageUrl') or '')):
                     carry.setdefault((u['id'], c['sha256']), (b, c))
     # ---- targets in owner priority order
+    # --also-ids <file> (overnight 2026-12-14 campaign branch): detector-verified identities whose displayed cover failed
+    # the owner standard on visual inspection (overnight-2026-12-14/phase2-inspection-verified.json: provisional art,
+    # case borders, shrink-wrap photos, low quality). They join the targets as group 5 and therefore the backlog.
+    # Owner-approved, layer and owner-deferred identities are never added.
+    also = set(load(sys.argv[sys.argv.index('--also-ids') + 1])) if '--also-ids' in sys.argv else set()
     def group(r):
         if r['ledger'] in REJECT_TYPES: return 1
         if r['state'] == 'MISSING': return 2
         if r['state'] in ('UNRESOLVED_SYNTHETIC', 'UNRESOLVED_UNFETCHABLE', 'UNRESOLVED_UNREADABLE'): return 3
+        if r['state'] == 'AUTO_VERIFIED' and r['id'] in also: return 5
         return 4
-    GROUPS = {1: 'REPLACE backlog (owner rejected the image shown)', 2: 'missing artwork', 3: 'synthetic recreation / hidden key art', 4: 'newly flagged by the detectors'}
-    targets = {i: r for i, r in rows.items() if r['state'] not in ('OWNER_APPROVED', 'AUTO_VERIFIED') and i not in meta}
+    GROUPS = {1: 'REPLACE backlog (owner rejected the image shown)', 2: 'missing artwork', 3: 'synthetic recreation / hidden key art', 4: 'newly flagged by the detectors',
+              5: 'detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)'}
+    targets = {i: r for i, r in rows.items() if (r['state'] not in ('OWNER_APPROVED', 'AUTO_VERIFIED') or (r['state'] == 'AUTO_VERIFIED' and i in also)) and i not in meta}
     skipped_deferred = sorted(i for i in targets if i in deferred and i not in recon)
     for i in skipped_deferred: targets.pop(i)
     # ---- candidate pool

@@ -2,7 +2,7 @@
  "about": "Operation Perfect Shelf overnight campaign 2026-12-14 (issue #147). Persistent progress ledger: rebuilt from the campaign files at each checkpoint. Candidates here are discoveries, not owner approvals.",
  "branch": "claude/perfect-shelf-overnight-2026-12-14",
  "base": "main 9da078d (production v242)",
- "updatedAt": "2026-12-14T23:12:47+00:00",
+ "updatedAt": "2026-12-14T23:26:18+00:00",
  "protected": {
   "ownerApproved": 782,
   "rule": "never targeted; exact images, hashes, mappings and visibility unchanged (checked by perfect-shelf-approved-display-test)"
@@ -94,17 +94,18 @@
   "identitiesInspected": 1756,
   "flagged": 153,
   "byCode": {
-   "PROVISIONAL_ART": 80,
+   "PROVISIONAL_ART": 79,
    "CASE_BORDER": 61,
    "SUSPECT_NOT_PACKAGING": 1,
    "BLURRY": 2,
    "PHOTO_GLARE": 5,
-   "LOW_QUALITY": 4
+   "LOW_QUALITY": 4,
+   "WRONG_GAME": 1
   },
-  "curatorNotes": 27,
+  "curatorNotes": 28,
   "method": "Each sheet rendered and examined by eye (tiles 244x306); suspicious tiles cropped at full size. OCR (Windows.Media.Ocr) pass over every image for small provisional or watermark text.",
   "record": "audit-out/perfect-shelf/overnight-2026-12-14/phase2-inspection-verified.json"
  },
  "galleries": [],
- "resumePoint": "Phase 2 complete (1,756/1,756). Phase 1 round 021 running (resume: rerun the same command; settled pairs are skipped). Rectify 021 (crops of bordered current covers, ids in phase2-rectify-ids.txt) running. Next: round 022 over phase2-flagged-ids.json, QC of replace-021/rectify-021, galleries."
+ "resumePoint": "Phase 2 complete. Round 022 (launchbox) done and visually QC'd (81 of 123 kept, pending detector screening). Round 021 running (resume: rerun same command). Round 023 (non-PriceCharting sources over phase-2 flags) running. Next: PriceCharting round for phase-2 flags, then quality-candidates screening with --also-ids, consolidation into galleries."
 }

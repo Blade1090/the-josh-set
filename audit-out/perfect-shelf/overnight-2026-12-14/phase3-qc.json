@@ -1,0 +1,2307 @@
+{
+ "about": "Overnight 2026-12-14 Phase 3 QC records. Every candidate was rendered side by side with the current art and inspected by eye before any gallery.",
+ "attempts": [
+  {
+   "batch": "rectify-021",
+   "tool": "tools/perfect-shelf-tweak.py 021 --rectify auto --from current --only phase2-rectify-ids.txt",
+   "at": "2026-12-14T23:16:04+00:00",
+   "targets": 76,
+   "candidates": 65,
+   "refused": 11,
+   "offered": 0,
+   "conclusion": "Bordered covers are case renders with a plastic rim (often translucent over the art) or shrink-wrap photos. The flat-front crop keeps the rim because it is not uniform background; the perspective pass had no case outline to find. No candidate was a meaningful improvement, so no rectify-021 gallery is built and the candidates file was not kept. A measured rim inset was prototyped and abandoned (rim width differs per side and is translucent on some renders; automatic measurement was unreliable). These identities go to replacement research instead.",
+   "rejected": [
+    {
+     "id": 20,
+     "title": "A Hat in Time",
+     "candidateSha256": "95f375900970a740d5d435eb4b22c704414888e6ac7e0c1492ae0aa646e13df0",
+     "method": "crop",
+     "sourceSha256": "1f7f7dd1a92f3478b69f1cd89a2a603ba8a2c426891e7216b8e6b00439a92d27",
+     "currentSize": [
+      1086,
+      1391
+     ],
+     "candidateSize": [
+      1086,
+      1391
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3252,
+     "title": "Alpine - The Simulation Game",
+     "candidateSha256": "bca89fe3fe970a5feb0e41d79d475228249799441a254aa8225c4dd267629be4",
+     "method": "perspective",
+     "sourceSha256": "bf5d22b5c6e51e58c3564caea445f0962d01147f1fa4470154fb7a3a71121709",
+     "currentSize": [
+      1267,
+      1600
+     ],
+     "candidateSize": [
+      1270,
+      1599
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2491,
+     "title": "Art of Rally",
+     "candidateSha256": "926875336fe116173fe42e94dd74b09813ef3e0a1882fee0c01f2c0a2abdfc25",
+     "method": "crop",
+     "sourceSha256": "3120912c540f1abbdbb7098ac96f6fde85d1c25c9d7c82b7e8960e61345f3327",
+     "currentSize": [
+      815,
+      1045
+     ],
+     "candidateSize": [
+      815,
+      1045
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 141,
+     "title": "Battle Worlds: Kronos",
+     "candidateSha256": "904fdce439c3e596e929565e8cda1971c901d5e7799a0a0c42d8f3c5f0b30dce",
+     "method": "crop",
+     "sourceSha256": "bf54d09697aa2d328934bcc4109724af2393c0e74944c1b3601cc620d2dcdfc9",
+     "currentSize": [
+      1600,
+      2029
+     ],
+     "candidateSize": [
+      1597,
+      2014
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2515,
+     "title": "Behind the Frame",
+     "candidateSha256": "5ce1a1352c7c5ed3aea3ff8c8f447490b17b7c3ca55526007119b800740e91d9",
+     "method": "crop",
+     "sourceSha256": "49dd6c15b48abaad0ddda5879d0e1ce9013d0054836788acfed9233c96c8c2d2",
+     "currentSize": [
+      925,
+      1200
+     ],
+     "candidateSize": [
+      925,
+      1197
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2550,
+     "title": "Chef Life: A Restaurant Simulator",
+     "candidateSha256": "f4bf0caf70cc57cf76d78e1677023c83e5af38d2e496698d5fc816c1a0f8d6e5",
+     "method": "perspective",
+     "sourceSha256": "99cd8c2ac99df0ed2e1fee534da86507b1b9c4778c9eb9277e0a3ed5677c9f93",
+     "currentSize": [
+      776,
+      1000
+     ],
+     "candidateSize": [
+      792,
+      998
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3222,
+     "title": "Classic Racers Elite",
+     "candidateSha256": "032f3b6b2d671faa15f5bc58727243719951626b4a5c06c951b74f2f7488fe60",
+     "method": "perspective",
+     "sourceSha256": "b04002ce13704f51ebb443932241458694716a48d8d32d47a94e13c7e189b510",
+     "currentSize": [
+      1188,
+      1500
+     ],
+     "candidateSize": [
+      1190,
+      1499
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3306,
+     "title": "Clea",
+     "candidateSha256": "10eb820cafc25f1ad1ea6798baeca65368c509b6a30c3929d2e291d284dddd1e",
+     "method": "crop",
+     "sourceSha256": "caf36420cf5579edd8fa83a944924bfd8158234761c3e09235e12f662917bcdd",
+     "currentSize": [
+      1166,
+      1500
+     ],
+     "candidateSize": [
+      1163,
+      1496
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3307,
+     "title": "Clea 2",
+     "candidateSha256": "10eb820cafc25f1ad1ea6798baeca65368c509b6a30c3929d2e291d284dddd1e",
+     "method": "crop",
+     "sourceSha256": "caf36420cf5579edd8fa83a944924bfd8158234761c3e09235e12f662917bcdd",
+     "currentSize": [
+      1166,
+      1500
+     ],
+     "candidateSize": [
+      1163,
+      1496
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3055,
+     "title": "Days of Doom",
+     "candidateSha256": "e980cc650562e5811bf57a57bd438ca74aa530f235a86b57c445d8d5b5d35619",
+     "method": "crop",
+     "sourceSha256": "b6aded9928401d5e3644256aa3d4ab0fafc5a940c5747fdc4f8dac06b3bdca3a",
+     "currentSize": [
+      501,
+      640
+     ],
+     "candidateSize": [
+      501,
+      640
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2557,
+     "title": "DC League of Super-Pets: The Adventures of Krypto and Ace",
+     "candidateSha256": "b4f2ef34c49bf1d595fdf448ee7124ceec180559a3dd72d6323567fcc3fec161",
+     "method": "crop",
+     "sourceSha256": "090679c05e60ccd56b9b44a2c2ec9a396262e252f80809b44b80fc85ff0c10c9",
+     "currentSize": [
+      781,
+      1000
+     ],
+     "candidateSize": [
+      781,
+      998
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1920,
+     "title": "Die With Glory",
+     "candidateSha256": "6e5c6c6930910816c5fa2563c645bd9b8ad07de82fe5c41462573de0235f027a",
+     "method": "crop",
+     "sourceSha256": "05635b6ef730ee22e683d04eabd966968baf34fc40a6e0a97e69771556da7b71",
+     "currentSize": [
+      599,
+      753
+     ],
+     "candidateSize": [
+      592,
+      746
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3224,
+     "title": "Earth Defense Force 6",
+     "candidateSha256": "44fa5bc12475d117904f0d38cba214cff1513b0ac33a4a4672743d5cc685df3e",
+     "method": "perspective",
+     "sourceSha256": "3b1feed3ac27fdfe811d144f601106578b4b61e316f4602cb81ff53809444142",
+     "currentSize": [
+      800,
+      977
+     ],
+     "candidateSize": [
+      773,
+      973
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2308,
+     "title": "Fahrenheit",
+     "candidateSha256": "eb7133a7fba01387696c95031c33dd597bcf6a8aad14296a5dc753362224e0e9",
+     "method": "perspective",
+     "sourceSha256": "9a6f1e5999ab84cfa2c38cc407166e87d912cb5c01eccc076c7277e8a7629c53",
+     "currentSize": [
+      1187,
+      1500
+     ],
+     "candidateSize": [
+      1185,
+      1493
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 492,
+     "title": "Firefighters: Airport Fire Department",
+     "candidateSha256": "e856637a6561e999d344febfefb0d74fd9e982257a92afe8424e1dea1d79ce42",
+     "method": "crop",
+     "sourceSha256": "782ed384491fa4439675d9589403a7a470ee9cd69512f88d5e8f10a5e2322bc8",
+     "currentSize": [
+      982,
+      1236
+     ],
+     "candidateSize": [
+      982,
+      1236
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1504,
+     "title": "Frogun",
+     "candidateSha256": "83fd56dc8382fe032624d04460e48ccb1f06213f6421495aae44b82905b2c750",
+     "method": "crop",
+     "sourceSha256": "3a45e30ef68d3be319fb202f9b63a596e1db10d220278a95a4aefedddd1ae07f",
+     "currentSize": [
+      1963,
+      2546
+     ],
+     "candidateSize": [
+      1963,
+      2539
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1625,
+     "title": "Galak-Z: The Void",
+     "candidateSha256": "db515c8d7736c702b5f3d40fb500842490662067ee198e646cf87f461584fc30",
+     "method": "perspective",
+     "sourceSha256": "6b823e8816668a23fb4e9fe98fbf2c715ddca8c5806ca999821db0ed413007aa",
+     "currentSize": [
+      750,
+      959
+     ],
+     "candidateSize": [
+      761,
+      958
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 549,
+     "title": "Gravity Rush 2",
+     "candidateSha256": "4ce46de157f7b4bca3e75a6b8ae25c3b99cd1e8e0e15644a69e884e148958e07",
+     "method": "crop",
+     "sourceSha256": "7d029b2bf833306f0496e132db7aa15d3c217a088f2c149bca8a0bb11615dc61",
+     "currentSize": [
+      917,
+      1176
+     ],
+     "candidateSize": [
+      917,
+      1176
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3270,
+     "title": "GRIME",
+     "candidateSha256": "d960e10b59da0e00844d94add9ad68e9a1be4ce2eec63a33466c9eeeec376e6f",
+     "method": "perspective",
+     "sourceSha256": "c48826e7192cb805f1ca85bf56517d3f9584ba993adbb22df0c68f5a8f32b4b9",
+     "currentSize": [
+      798,
+      1002
+     ],
+     "candidateSize": [
+      784,
+      987
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1896,
+     "title": "Gunborg: Dark Matters",
+     "candidateSha256": "00aa17bf012bf69a6958123f4035f736203552ea33e67bfc9652226bd01602bb",
+     "method": "crop",
+     "sourceSha256": "568ac56e17ec89ab3d2d3bdc700e3c421f8b045fd9e62ee878be6edc756c1f07",
+     "currentSize": [
+      1158,
+      1460
+     ],
+     "candidateSize": [
+      1158,
+      1460
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3230,
+     "title": "Hyperdimension Neptunia Re;Birth1",
+     "candidateSha256": "c8a9e22b56ac68849d1908fa41127a1a38563f89e0957546d899b6cb397c33e3",
+     "method": "perspective",
+     "sourceSha256": "c47b252aa1a46508e6e42d0412d5ee3bb14bbf2eed78ef6c7bdd06b845e2b4a9",
+     "currentSize": [
+      961,
+      1228
+     ],
+     "candidateSize": [
+      974,
+      1227
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3231,
+     "title": "Hyperdimension Neptunia Re;Birth2: Sisters Generation",
+     "candidateSha256": "0b12f3a27e2aa7a7b79a40443fc94ee12693de60683c78a980614edf523efc30",
+     "method": "perspective",
+     "sourceSha256": "367f73c6f7a9f2382a3b3a0643961bcfb793b24f80183f1bf49538775c4c7f30",
+     "currentSize": [
+      961,
+      1229
+     ],
+     "candidateSize": [
+      975,
+      1228
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3232,
+     "title": "Hyperdimension Neptunia Re;Birth3: V Generation",
+     "candidateSha256": "5794943672a34733c11772369c1815d644a1d68a24a38236bde98dc2f8838d59",
+     "method": "perspective",
+     "sourceSha256": "b86a6def4e2829cbf7c4277a6830330d999a23db56bcacd40bc5991a119d0865",
+     "currentSize": [
+      962,
+      1228
+     ],
+     "candidateSize": [
+      974,
+      1227
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2229,
+     "title": "Icewind Dale: Enhanced Edition",
+     "candidateSha256": "a111352148d0bb208e925e22d85710bf943bcff64421d0503d8c41a7f090112e",
+     "method": "crop",
+     "sourceSha256": "cd7cfeabc83cd1ae4524fddba410d77303b49e4e837ae1a75875d75ab72d3641",
+     "currentSize": [
+      406,
+      512
+     ],
+     "candidateSize": [
+      406,
+      510
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1644,
+     "title": "Infinite: Beyond the Mind",
+     "candidateSha256": "c99fe20b538f341507a89ffc6eb1bc01ee65b1878565e9103064e1a88e028c6c",
+     "method": "perspective",
+     "sourceSha256": "bcf8e8e1339de542f6cdf0f2eb5cea4934dce75ac2211baecefea5c33655c238",
+     "currentSize": [
+      1160,
+      1482
+     ],
+     "candidateSize": [
+      1204,
+      1517
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1852,
+     "title": "Jets'N'Guns 2",
+     "candidateSha256": "0ddd52c803609f0fdaaed36646bebaf27b07bc24bc1a937bc6d4b804ea2f5acb",
+     "method": "perspective",
+     "sourceSha256": "fe554fccaee8dd9a44d765b7444379d4ab44d293221201a39ded34e84143b7ee",
+     "currentSize": [
+      1188,
+      1500
+     ],
+     "candidateSize": [
+      1190,
+      1499
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3271,
+     "title": "Kamen Rider: Climax Fighters",
+     "candidateSha256": "7abff02fbe6121f28391cb1c90e197e7128f09d24217c21cfffa363a493258e5",
+     "method": "perspective",
+     "sourceSha256": "085b5320f745587200f4faa11cb32f1f6fb41b10141107b6e2b7b713b271878c",
+     "currentSize": [
+      1267,
+      1600
+     ],
+     "candidateSize": [
+      1270,
+      1599
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1869,
+     "title": "Light Fairytale Episode 2",
+     "candidateSha256": "c28a97196469eb20b2deb707c10837fb1a6c1782e22e1e512557f85185b34534",
+     "method": "crop",
+     "sourceSha256": "3b2af65134f749053687d3600903f127a076d2eb33a338eb03d7b36ae603bbcd",
+     "currentSize": [
+      517,
+      663
+     ],
+     "candidateSize": [
+      517,
+      663
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3100,
+     "title": "Mars Odyssey",
+     "candidateSha256": "eda95ff09dd441cb3c483d7f7eedfe5b2ef3dd0b02d6eaebb9f350618702d099",
+     "method": "crop",
+     "sourceSha256": "b786cfe9331e95838a4c5de76c1ef12c3a37bb883f9cfea77f42273178a36e39",
+     "currentSize": [
+      1125,
+      1410
+     ],
+     "candidateSize": [
+      1125,
+      1410
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1891,
+     "title": "Metaloid: Origin",
+     "candidateSha256": "3b8e204fde435a3a052fb58e0f305317ea9d2ba371ebcf478c0a15f5ef857d58",
+     "method": "crop",
+     "sourceSha256": "f04effde6bc66d3aaf1d1fc5681d72ecb0e94a6950e3a8069806931dabf6e76e",
+     "currentSize": [
+      1249,
+      1600
+     ],
+     "candidateSize": [
+      1209,
+      1596
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2989,
+     "title": "Mickey Storm and the Cursed Mask",
+     "candidateSha256": "60e561ce5aad101593bc2cd73db793d0f220550123126673386a0ceceeec9266",
+     "method": "perspective",
+     "sourceSha256": "eab613f22c604777e322e0682ca8ae42bd3ee9310f1e5d515dc44eb06ef876e3",
+     "currentSize": [
+      1157,
+      1496
+     ],
+     "candidateSize": [
+      1175,
+      1480
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 852,
+     "title": "No Straight Roads",
+     "candidateSha256": "f1a5408cbbcc57c12354ae8c4e9e9db0f20a4623dee5ccc8c3e85037e2a3cf8a",
+     "method": "crop",
+     "sourceSha256": "05dc8ebd1fd200202f1cbc807be30122f76c34cb86981352277fad2e252f2c2b",
+     "currentSize": [
+      1263,
+      1600
+     ],
+     "candidateSize": [
+      1263,
+      1600
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3051,
+     "title": "NOOB: The Factionless",
+     "candidateSha256": "06da0abe9e48a49aa4266d365a12ee4e8feaff7fbc9b91cabadb84dd26dc316c",
+     "method": "perspective",
+     "sourceSha256": "862c8812630e94a4711b88b0b0b9a50049f405467e08c5167b796955d4a34025",
+     "currentSize": [
+      1191,
+      1500
+     ],
+     "candidateSize": [
+      1190,
+      1499
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 856,
+     "title": "Northgard",
+     "candidateSha256": "9dbf08af0f6283b98383afc83e6ab752378333fdd54b282a7adbcbb9d967bd8a",
+     "method": "crop",
+     "sourceSha256": "9763b0ee50773677039cae1105277fa7054d7d208b395b274ec12418d1468d01",
+     "currentSize": [
+      397,
+      500
+     ],
+     "candidateSize": [
+      397,
+      499
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2060,
+     "title": "Okinawa Rush",
+     "candidateSha256": "46420f895650f9b5ddab35ada3162c421d9869d4e7543a8ae7cdc718d1b5239a",
+     "method": "crop",
+     "sourceSha256": "9770e0ec5e6421b02e9af62e7fbc3b86cfad75fdd55cd0dd74c6b16d75d1b649",
+     "currentSize": [
+      1271,
+      1600
+     ],
+     "candidateSize": [
+      1271,
+      1597
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1862,
+     "title": "OmegaBot",
+     "candidateSha256": "bc1ac56c923f30cced342796b9689f56218a2ea7e8c10948c9809a12d63bd601",
+     "method": "crop",
+     "sourceSha256": "e27988cdbeffbca66b5f74fede993e904aa7c3e1d66deecdaaa9ddf57346134c",
+     "currentSize": [
+      301,
+      383
+     ],
+     "candidateSize": [
+      301,
+      382
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2684,
+     "title": "Paleo Pines: The Dino Valley",
+     "candidateSha256": "11544d5dcd88a525fc926c0dc8f9eb4837d8a2885ff7230ff85490527f5e79ff",
+     "method": "crop",
+     "sourceSha256": "ae0c50d2c5e12886991fee0fed7f427b7f2cb41a8976d36a613fa5d467d5d42c",
+     "currentSize": [
+      775,
+      1000
+     ],
+     "candidateSize": [
+      775,
+      1000
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 908,
+     "title": "Pillars of Eternity: Complete Edition",
+     "candidateSha256": "23fe37d19cf66422ded6e64ad7773e86833ccedc543639d7fb880769dfc089c7",
+     "method": "crop",
+     "sourceSha256": "1ac4ca6e4e8b099dee67f6e14373fb216f78cd5e9c795fdd346de223915fc981",
+     "currentSize": [
+      1201,
+      1500
+     ],
+     "candidateSize": [
+      1201,
+      1500
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2681,
+     "title": "PJ Masks Power Heroes: Mighty Alliance",
+     "candidateSha256": "f57995068bf644352b84adb4f9ae7d3fcf303ca0988cdfa0c8e776d8c9e5fd26",
+     "method": "crop",
+     "sourceSha256": "8a1e61fb9b72e9e70a8720cf9cd756277be524d3c54f3d0d93b27df9a066def4",
+     "currentSize": [
+      1174,
+      1500
+     ],
+     "candidateSize": [
+      1171,
+      1496
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2228,
+     "title": "Planescape: Torment: Enhanced Edition",
+     "candidateSha256": "a111352148d0bb208e925e22d85710bf943bcff64421d0503d8c41a7f090112e",
+     "method": "crop",
+     "sourceSha256": "cd7cfeabc83cd1ae4524fddba410d77303b49e4e837ae1a75875d75ab72d3641",
+     "currentSize": [
+      406,
+      512
+     ],
+     "candidateSize": [
+      406,
+      510
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2335,
+     "title": "Pocket Bravery",
+     "candidateSha256": "91b08a4ae1620332faeb597540e4c4c1e3596f0f84b8d85190ef9efb29d0c57b",
+     "method": "crop",
+     "sourceSha256": "b9dd631c032285e864bd0fb5e57a6852d066bb92b0bc86549acedbdc0bc04c9c",
+     "currentSize": [
+      778,
+      1000
+     ],
+     "candidateSize": [
+      778,
+      1000
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 930,
+     "title": "Prison Architect",
+     "candidateSha256": "8cb31675fbd3ce058038d4da70d564334bcef4308eb1d7660b3224d1de138bf6",
+     "method": "crop",
+     "sourceSha256": "d28959f074b7c6b38999c53fd973ec4ab3ea333a42f117a9e95105455c9243ce",
+     "currentSize": [
+      559,
+      707
+     ],
+     "candidateSize": [
+      559,
+      707
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2338,
+     "title": "Ravenswatch",
+     "candidateSha256": "f3250df4dbf3ca3801ee188745d72c2cc04f5438249e6257b5fb2efd1a56d83f",
+     "method": "crop",
+     "sourceSha256": "21128480163423f6f6e70b480cf62385477016291af13b77e8a519e26a948992",
+     "currentSize": [
+      756,
+      970
+     ],
+     "candidateSize": [
+      756,
+      970
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 971,
+     "title": "RemiLore: Lost Girl in the Lands of Lore",
+     "candidateSha256": "62a23cd53037ac21b86e474bed1586debfb464055bf012b0ce250de09a366ccb",
+     "method": "crop",
+     "sourceSha256": "05ae0cb7e5023d9d82c93578800897faacd59fa11e3e4b528cabe353fd28417e",
+     "currentSize": [
+      404,
+      512
+     ],
+     "candidateSize": [
+      402,
+      512
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3250,
+     "title": "Richman 11",
+     "candidateSha256": "ada7572682179e9be1fdf02e3d35cdfb38ccf98f9236c2ac20f38edec4f046a5",
+     "method": "perspective",
+     "sourceSha256": "44cfdc55bb08fef87e0a9398b9009fc40e2610f4994eff6a7cf7556109bba911",
+     "currentSize": [
+      1188,
+      1500
+     ],
+     "candidateSize": [
+      1190,
+      1499
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3104,
+     "title": "RiffTrax: The Game",
+     "candidateSha256": "30271036df68270a2e4150f36e5663b8525d109299b222279fd9ce161b38bbf9",
+     "method": "crop",
+     "sourceSha256": "c8c693a757cec5aa5cb9fa0dd3d676b9b766ea90d484b1991c8409beeab07209",
+     "currentSize": [
+      775,
+      1000
+     ],
+     "candidateSize": [
+      775,
+      1000
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3227,
+     "title": "River City Saga: Three Kingdoms",
+     "candidateSha256": "3114111df1812535a0985ed2b2841e3136e270a131e7d2145c13030cc1ece178",
+     "method": "perspective",
+     "sourceSha256": "3b25ca7351ebe84c4db2586918a06d96ed2a19e8b982556bf3ba09a3d6e50ecd",
+     "currentSize": [
+      800,
+      1010
+     ],
+     "candidateSize": [
+      801,
+      1009
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2054,
+     "title": "Samurai Maiden",
+     "candidateSha256": "6b7bff9b90714605665bd75e3762982b46bc50dd356a549367253d5fe95a3b5f",
+     "method": "perspective",
+     "sourceSha256": "d5efdaec8bfed78a14fa045edc9149d2550869bb12a60a71e133c580a4f73ebf",
+     "currentSize": [
+      463,
+      593
+     ],
+     "candidateSize": [
+      470,
+      592
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1081,
+     "title": "Skully",
+     "candidateSha256": "220e4173a7cd15115c39b4d3ae45a042ca1ad2c065cf1a4ffa416679191ff4f4",
+     "method": "crop",
+     "sourceSha256": "59298f365d19e1925b3bb4e9d530bab63abb0d872c89d68219dabdd8b99a5b3b",
+     "currentSize": [
+      3155,
+      3969
+     ],
+     "candidateSize": [
+      3155,
+      3959
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3283,
+     "title": "Survivor: Castaway Island",
+     "candidateSha256": "f344f9746de909d0e0f34eaa23650b968ac4b8db934b2ceb73f1af653cffbb3b",
+     "method": "perspective",
+     "sourceSha256": "02e77f7a9bb9b56576de631dbe18350d61b8099bb4124ab37fcd80a085666f46",
+     "currentSize": [
+      1189,
+      1500
+     ],
+     "candidateSize": [
+      1188,
+      1496
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1919,
+     "title": "Swordbreaker The Game",
+     "candidateSha256": "719a36a30dacebbbffb5e5fdfa9ef91519f9dbbf435a04fa07765234853472da",
+     "method": "crop",
+     "sourceSha256": "8cc59313606fbc6c915f5e8add7392c23bc9e0e588e6f7d77c3d4bff7850eeef",
+     "currentSize": [
+      1200,
+      1516
+     ],
+     "candidateSize": [
+      1200,
+      1512
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3265,
+     "title": "The Karate Kid: Street Rumble",
+     "candidateSha256": "1a55b97f2eb13e3e3fb0278ed95edfc5ccb89a27d2b43dabecdbb276d2a6dbf2",
+     "method": "perspective",
+     "sourceSha256": "f694fad65b321d56584cf5ba1d9c2165314263236d77737aaa02ef9ff23416a4",
+     "currentSize": [
+      1166,
+      1500
+     ],
+     "candidateSize": [
+      1190,
+      1499
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2925,
+     "title": "The Last Stand: Aftermath",
+     "candidateSha256": "68684c80933e74f459b0acf509c39b827c1488dfd62d8386cf32e31bfa5ed7d0",
+     "method": "crop",
+     "sourceSha256": "a2e8d655d88c298ed42f2e9bde45147d606f2ccffcffeb3bb042e70d9463b0e6",
+     "currentSize": [
+      1121,
+      1437
+     ],
+     "candidateSize": [
+      1120,
+      1437
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3268,
+     "title": "The World of Nubla",
+     "candidateSha256": "506441c53b074ffc9b495c0a3ef196fb6491bd05b5a1acb26fe9e4f18281c96f",
+     "method": "perspective",
+     "sourceSha256": "84f147eb0bac1d5efd2b8e644f2567802915dce456a19c235bcba1b483305c77",
+     "currentSize": [
+      906,
+      1138
+     ],
+     "candidateSize": [
+      889,
+      1120
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3238,
+     "title": "Touhou Luna Nights",
+     "candidateSha256": "32e0d011795bfb68f4b458af7e52e57a19ff8b185f24f8e36a6af493447b16ef",
+     "method": "crop",
+     "sourceSha256": "7147f03dfafcf28e8145807c669c0e4f158f64c0379c4bd92c834f12af8f2aa3",
+     "currentSize": [
+      800,
+      1023
+     ],
+     "candidateSize": [
+      800,
+      1023
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3239,
+     "title": "Touhou Spell Carnival",
+     "candidateSha256": "bac1b3af4faa7d46d9df77495fe6094373632478ce4235d200f2c6d59be9c06f",
+     "method": "perspective",
+     "sourceSha256": "86793cf34854af593d35f57985dd37c718cd4bd836a363055dc773b512abbdce",
+     "currentSize": [
+      726,
+      928
+     ],
+     "candidateSize": [
+      736,
+      927
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3266,
+     "title": "Train Life: A Railway Simulator",
+     "candidateSha256": "95b6e07e143bfe182c0de3773ec7a43b92c399a657ce92a96a06bbf2a9abf884",
+     "method": "perspective",
+     "sourceSha256": "0f7b3f5ede69e5c9ae8857ee82c833b368ff22cf0065158f1b44f15d8327ddd1",
+     "currentSize": [
+      1169,
+      1500
+     ],
+     "candidateSize": [
+      1189,
+      1497
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2915,
+     "title": "Transformers Galactic Trials",
+     "candidateSha256": "34ceee69beb9a23d3bc80f22bcb92e0d915f3de5aeb2decd13ce05b15f6fb57f",
+     "method": "crop",
+     "sourceSha256": "a115906c21894f3522c9451bb0fc7152bd890044e59cc09190e31570ad87b779",
+     "currentSize": [
+      1174,
+      1500
+     ],
+     "candidateSize": [
+      1171,
+      1497
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2742,
+     "title": "Ultra Age",
+     "candidateSha256": "fac4f2743fe6323e84ccc9c20b4f0b4173d4fb69a23d3bfa7d8a85758cc060ec",
+     "method": "crop",
+     "sourceSha256": "10e34ef28dd833f72de344b327e727cf61d25d6fbe16f37e257a2628e659d7fc",
+     "currentSize": [
+      569,
+      732
+     ],
+     "candidateSize": [
+      568,
+      730
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1986,
+     "title": "Urban Trial Tricky Deluxe Edition",
+     "candidateSha256": "f64f0e633695338abc5c0cbf60314e67ba53d457345dcc0f0ef2c172c14117c7",
+     "method": "crop",
+     "sourceSha256": "36cd55c75b9d3daf5f989917474575582b675d9aa5554ea74a1275411174cb9b",
+     "currentSize": [
+      475,
+      600
+     ],
+     "candidateSize": [
+      475,
+      598
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3251,
+     "title": "Vampire: The Masquerade - Shadows of New York",
+     "candidateSha256": "b9e60b54cb0a91064b3a80c7a8a02973b2a3740526fa281848a15f340fb5a5f4",
+     "method": "perspective",
+     "sourceSha256": "e382818272f2875a89fa273e4b6bacae10a5e6bbac14b6f76e6b7ea90ff77cfe",
+     "currentSize": [
+      624,
+      800
+     ],
+     "candidateSize": [
+      634,
+      799
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2365,
+     "title": "Vengeful Guardian: Moonrider",
+     "candidateSha256": "d924ed81790922bac7bfbcf18bdc12414efcc3b66f423d8ebee32b3b72e65b4a",
+     "method": "crop",
+     "sourceSha256": "7c5fb387cf8a344859dc58c9dc15ccb382f5fa74fcf5078c9f16c879d06529f3",
+     "currentSize": [
+      595,
+      750
+     ],
+     "candidateSize": [
+      594,
+      734
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 1435,
+     "title": "Wildermyth",
+     "candidateSha256": "b1aa28e62003557cfd676999fcbea1098f1b07352e0114c2e16112a562184daa",
+     "method": "crop",
+     "sourceSha256": "99ba56543d0624dbe02ebeaa03301e8627a3bef3b27580b9bda317c40ddfdf24",
+     "currentSize": [
+      1037,
+      1336
+     ],
+     "candidateSize": [
+      1037,
+      1336
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 3219,
+     "title": "Yakuza Kiwami 3",
+     "candidateSha256": "5ef294538ea17e558223944ba961844bb00ece91238c85feb1cb5cc7575eaa7f",
+     "method": "perspective",
+     "sourceSha256": "3477e8f255439a818b37ee55b3bdc293527f719e5cede779144f12b5fc96f579",
+     "currentSize": [
+      696,
+      900
+     ],
+     "candidateSize": [
+      709,
+      893
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    },
+    {
+     "id": 2776,
+     "title": "Yuppie Psycho: Executive Edition",
+     "candidateSha256": "2bb1671f3a1a6274ad5d4a69dead306cc6104ecbde136306a26a7baa1f893aa2",
+     "method": "crop",
+     "sourceSha256": "a43a990bb332261288d272d4fd6a439146c61f47218d3ba2edf624d911fe3d7e",
+     "currentSize": [
+      1259,
+      1600
+     ],
+     "candidateSize": [
+      1259,
+      1600
+     ],
+     "qc": "REJECTED",
+     "reason": "not a meaningful improvement: the plastic case rim (and on #1891/#2776 the shrink-wrap) is still visible; crop removed 0-16 px"
+    }
+   ],
+   "noCandidate": [
+    {
+     "id": 2416,
+     "title": "Distrust",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: no plain background: photo or full-bleed image; crop: content is not a flat rectangle (fill 0.946, edge tilt 0.030): render, angled or photographed case"
+    },
+    {
+     "id": 2570,
+     "title": "Eiyuden Chronicle: Hundred Heroes",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: no plain background: photo or full-bleed image; crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop; crop: cropped aspect 0.506 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+    },
+    {
+     "id": 1925,
+     "title": "Journey of the Broken Circle",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: banner does not run edge to edge (0.57): spine left in or banner cut; crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop; crop: cropped aspect 0.455 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+    },
+    {
+     "id": 2389,
+     "title": "Liberated",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: no plain background: photo or full-bleed image; crop: content is not a flat rectangle (fill 0.964, edge tilt 0.040): render, angled or photographed case"
+    },
+    {
+     "id": 1856,
+     "title": "Oaken",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: banner does not run edge to edge (0.54): spine left in or banner cut; crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop; crop: cropped aspect 0.430 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+    },
+    {
+     "id": 1089,
+     "title": "Sleeping Dogs: Definitive Edition",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: no plain background: photo or full-bleed image; crop: content is not a flat rectangle (fill 0.964, edge tilt 0.043): render, angled or photographed case"
+    },
+    {
+     "id": 1875,
+     "title": "Taimumari",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: outline is not a clean case edge (only 55% of an edge is straight): collector box, watermark or overlapping object; crop: crop would cut part of the PS4 banner"
+    },
+    {
+     "id": 1224,
+     "title": "The Book of Unwritten Tales 2",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: no plain background: photo or full-bleed image; crop: content is not a flat rectangle (fill 0.955, edge tilt 0.040): render, angled or photographed case; crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop; crop: cropped aspect 0.450 is outside a"
+    },
+    {
+     "id": 1288,
+     "title": "The Sexy Brutale",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: no plain background: photo or full-bleed image; crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop; crop: cropped aspect 0.516 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+    },
+    {
+     "id": 2359,
+     "title": "Trash Sailors",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: no plain background: photo or full-bleed image; crop: content is not a flat rectangle (fill 0.921, edge tilt 0.000): render, angled or photographed case"
+    },
+    {
+     "id": 2366,
+     "title": "Wobbledogs",
+     "qc": "NO_CANDIDATE",
+     "reason": "perspective: banner does not run edge to edge (0.39): spine left in or banner cut; crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop; crop: cropped aspect 0.324 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+    }
+   ]
+  },
+  {
+   "batch": "replace-022",
+   "at": "2026-12-14T23:25:58+00:00",
+   "stage": "visual QC before detector screening",
+   "candidates": 123,
+   "rejected": 42,
+   "passed": 81,
+   "records": [
+    {
+     "n": 1,
+     "id": 3221,
+     "title": "Axiom Verge 2",
+     "imageUrl": "https://images.launchbox-app.com/6c84a8ce-30e7-4404-a491-a9ae0d353183.jpg",
+     "sha256": "6abaf079e07b9dba08ea93af2245742b4775ca930fa4d7f270a7fef05828fac1",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 2,
+     "id": 3305,
+     "title": "CATAN: Console Edition",
+     "imageUrl": "https://images.launchbox-app.com/7a2257dc-77ef-4b18-afbe-2b9dfa237079.jpg",
+     "sha256": "fae8e3ef3f73981426e7060642ca099efd4aec86b91de87daa88b3f68ba01b6d",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 3,
+     "id": 3303,
+     "title": "Curse of the Dead Gods",
+     "imageUrl": "https://images.launchbox-app.com/fb75e9ed-0627-4676-8990-82e27dbffed3.jpg",
+     "sha256": "864291e7fa087f53edd1d7e7dd6d35091666197668a703b39b9e9d918a2d0f32",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 4,
+     "id": 3289,
+     "title": "Dead Synchronicity: Tomorrow Comes Today",
+     "imageUrl": "https://images.launchbox-app.com/f53990ff-fc9c-470e-bea4-91da4678da85.jpg",
+     "sha256": "5f724a5ebd4316d258c37db782eeecb8e817603c60c6696e3683ac00f7a7b51c",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 5,
+     "id": 3298,
+     "title": "Elden Ring Nightreign",
+     "imageUrl": "https://images.launchbox-app.com/3759ba67-a0e0-4ef1-be39-0d0ec40bbf05.jpg",
+     "sha256": "6cceb3e57a450d5c1ee88d645dcfed7379b3cb15fa47ca0c9ce5d6cab71102bb",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 6,
+     "id": 3301,
+     "title": "Flynn: Son of Crimson",
+     "imageUrl": "https://images.launchbox-app.com/ffa14886-7750-44c4-9904-b77a7e3cb052.png",
+     "sha256": "09d3c6979921cdad1637b11aff00cc3cd67aff1183ec52660be801df0f2844c4",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 7,
+     "id": 3225,
+     "title": "Full Metal Panic! Fight! Who Dares Wins",
+     "imageUrl": "https://images.launchbox-app.com/551bffcb-17bc-46bc-b7a6-73f343441559.jpg",
+     "sha256": "f78393a8b4cb5939700928421f24d86a9b4995a740bead64ad12b8b7890d7cea",
+     "qc": "PASSED_VISUAL",
+     "region": "Asia"
+    },
+    {
+     "n": 8,
+     "id": 3226,
+     "title": "Kamen Rider: Memory of Heroez",
+     "imageUrl": "https://images.launchbox-app.com/e6cc818e-dc89-4182-b2da-8e64591a3a01.jpg",
+     "sha256": "1e3764d61a6d732e57a94494a4ea8b2b3fd80041d36577a440ade28c831d7b68",
+     "qc": "PASSED_VISUAL",
+     "region": "Japan"
+    },
+    {
+     "n": 9,
+     "id": 3263,
+     "title": "Ken Follett's The Pillars of the Earth",
+     "imageUrl": "https://images.launchbox-app.com/9d51cbac-3b8e-4cd6-8027-2a36c99c0b5b.jpg",
+     "sha256": "15e007e11851bf94b936a2a86f724be837ba0b3fc57b039460d4a0921fa77c81",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 10,
+     "id": 3263,
+     "title": "Ken Follett's The Pillars of the Earth",
+     "imageUrl": "https://images.launchbox-app.com/c00a4cab-6365-41d6-8302-1595d087a4d7.jpg",
+     "sha256": "9a7f6e88f9846129263cdfef240facaa01c3847720c151318a8e228446cdc59f",
+     "qc": "REJECTED",
+     "reason": "photo of the shrink-wrapped German case (glare)"
+    },
+    {
+     "n": 11,
+     "id": 3267,
+     "title": "Motor Strike: Immortal Legends",
+     "imageUrl": "https://images.launchbox-app.com/af29311b-81f9-4264-83de-47cbe416b487.png",
+     "sha256": "d8342f35439ed1fc2771a7c4396373879d5a77a1436d0655e87d7227c6f7a778",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 12,
+     "id": 3257,
+     "title": "Motorcycle Club",
+     "imageUrl": "https://images.launchbox-app.com/cb63b3ec-6c90-46a2-bbde-e7a14391122d.jpg",
+     "sha256": "5f3f8fb454cca09698a96d449ccbfa3b91bb4956c957d4b9fdbf157843523315",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 13,
+     "id": 7,
+     "title": "2064: Read Only Memories",
+     "imageUrl": "https://images.launchbox-app.com/4005d5d1-6c97-42f5-a47b-b40435d2da4c.jpg",
+     "sha256": "8e24ed868e80510a267c15c7f1a8fe6b6675a482c58c4e21be7be408fdcd3337",
+     "qc": "REJECTED",
+     "reason": "no rating box and wide key-art composition: storefront art, not the package"
+    },
+    {
+     "n": 14,
+     "id": 1558,
+     "title": "7th Sector",
+     "imageUrl": "https://images.launchbox-app.com/1f170757-0ff2-4744-84f6-165e4f2d41f0.png",
+     "sha256": "9098797be6946e71876edc377e8bce8e2dce93e3da3c16c061393c6a3cf27181",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 15,
+     "id": 20,
+     "title": "A Hat in Time",
+     "imageUrl": "https://images.launchbox-app.com/fd0e008c-808d-4fac-bd46-ac0670cf6889.png",
+     "sha256": "904c5caa6c0d77832d441fa016b64cd55280dda391aad4bb8dede81778419b06",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 16,
+     "id": 20,
+     "title": "A Hat in Time",
+     "imageUrl": "https://images.launchbox-app.com/d7c08828-23c0-4fd1-b489-6be76366acf9.jpg",
+     "sha256": "7c2755aa8f86fb2aeb9e40d0f247c168769e05ea10f1d268de1998dc346676c5",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 17,
+     "id": 20,
+     "title": "A Hat in Time",
+     "imageUrl": "https://images.launchbox-app.com/b5ad9d31-42ac-4abf-ba63-e9f9ff215b27.jpg",
+     "sha256": "a04f5334147104f8ab1fd3a28e58455a6c228f51a253cc11ef6128111f09e6fb",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 18,
+     "id": 1811,
+     "title": "Alphadia Genesis",
+     "imageUrl": "https://images.launchbox-app.com/83a01f6b-df2d-4d8d-bfc2-120a00c528d5.jpg",
+     "sha256": "1396c0afc07d8eda2ef5dd5766b1feb607e1278d10402bf75aad2cb457e5cda7",
+     "qc": "REJECTED",
+     "reason": "still shows the RP rating-pending box"
+    },
+    {
+     "n": 19,
+     "id": 3252,
+     "title": "Alpine - The Simulation Game",
+     "imageUrl": "https://images.launchbox-app.com/53d6fd35-1908-44ce-97fa-6589f456d24e.jpg",
+     "sha256": "7e9283b545dd6a250025151e18a0bf2217a77e8fc1c6c996124e6fffbd187917",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 20,
+     "id": 1570,
+     "title": "Asdivine Dios",
+     "imageUrl": "https://images.launchbox-app.com/9e7801ca-ca00-427e-ad7d-f460c470212b.jpg",
+     "sha256": "0bff7dd33c0fbae17cfacf56373e6c646518ace58d661ae3b42d56ac1da871c2",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 21,
+     "id": 2502,
+     "title": "Atelier Ryza 3: Alchemist of the End & the Secret Key",
+     "imageUrl": "https://images.launchbox-app.com/80f5f738-c412-45a5-b0df-e0ecc3fc3f0b.jpg",
+     "sha256": "8a1d2b89f8c4b8bf3860dae51ba8538ba7cd21345d863f17dfde70afe533a2cd",
+     "qc": "REJECTED",
+     "reason": "ART NOT FINAL text (provisional art)"
+    },
+    {
+     "n": 22,
+     "id": 2511,
+     "title": "Barbie Project Friendship",
+     "imageUrl": "https://images.launchbox-app.com/r2_9f13a1e4-90f2-4a3e-b127-f1b8e57527f5.jpg",
+     "sha256": "c769003470fe17662823086d4c45b698b13ce05ddd613589cee1828b23943731",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 23,
+     "id": 141,
+     "title": "Battle Worlds: Kronos",
+     "imageUrl": "https://images.launchbox-app.com/r2_89ce4371-1988-4c2c-8641-3f3776fe22e7.jpg",
+     "sha256": "34440b67c108f432da2e1c18c7d1971bafdb1a96911709205094d5aca87d83b5",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 24,
+     "id": 141,
+     "title": "Battle Worlds: Kronos",
+     "imageUrl": "https://images.launchbox-app.com/r2_333c88b1-56a1-4a8b-b612-38078203d714.jpg",
+     "sha256": "19f7481d79f79044a772c73499a1f9cb65837195a5e97157e6a82f004095fc55",
+     "qc": "REJECTED",
+     "reason": "PEGI/USK Provisional label (provisional art)"
+    },
+    {
+     "n": 25,
+     "id": 141,
+     "title": "Battle Worlds: Kronos",
+     "imageUrl": "https://images.launchbox-app.com/r2_115a7399-ac38-4cc6-b9e3-f66857c671a3.jpg",
+     "sha256": "85ede6c02115cbaddcb81523889d7fbbe9c5a31804c2cc270692c1bd6b73f4e2",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 26,
+     "id": 1550,
+     "title": "Blue Fire",
+     "imageUrl": "https://images.launchbox-app.com/05e5987f-2600-4d7a-9b5a-e7870c954661.jpg",
+     "sha256": "cb9b132033b7a09946199f235468f6ab73f13c52e8a4d567e3ac1be707fec4ab",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 27,
+     "id": 2239,
+     "title": "Breakers Collection",
+     "imageUrl": "https://images.launchbox-app.com/e2e5c91a-43e7-4e31-9998-9569f18f8888.jpg",
+     "sha256": "a9d96b36bca23f307e3a68870507f5b93ab4ed263f120d6dadb23c318ed66b99",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 28,
+     "id": 2539,
+     "title": "Bunny Must Die! Chelsea and the 7 Devils",
+     "imageUrl": "https://images.launchbox-app.com/dacb634d-2268-4426-89d5-a3d661b4d910.jpg",
+     "sha256": "e4d82a1017dd261a1705beec52d63054b113bfd4f2a28947b969d7a9deebb06c",
+     "qc": "PASSED_VISUAL",
+     "region": "Japan"
+    },
+    {
+     "n": 29,
+     "id": 229,
+     "title": "Carmageddon: Max Damage",
+     "imageUrl": "https://images.launchbox-app.com/b91f22e3-7414-4a65-8183-c53e1bfeea6f.png",
+     "sha256": "db21f853bbab49f8a77af087a7ce0f4fa39c4ef16d3a5b3448e33d452088e10b",
+     "qc": "REJECTED",
+     "reason": "still shows the RP rating-pending box"
+    },
+    {
+     "n": 30,
+     "id": 264,
+     "title": "Constructor",
+     "imageUrl": "https://images.launchbox-app.com/r2_84e646e3-04f7-4bac-9afb-60b15996da1b.jpg",
+     "sha256": "0b58b13914e0b401639c6f6b790f171451e639e440acbbabd7d7e8d5bcec9b7c",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 31,
+     "id": 264,
+     "title": "Constructor",
+     "imageUrl": "https://images.launchbox-app.com/r2_7972d3cb-44b0-4082-b435-794721d9e171.jpg",
+     "sha256": "aaff3f8d53737a840d47d554835d79e4217bac50d3dbf689ec1f85031d622129",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 32,
+     "id": 295,
+     "title": "Danganronpa V3: Killing Harmony",
+     "imageUrl": "https://images.launchbox-app.com/1e9f6a04-e12d-42dc-bb79-da6c37e442ad.jpg",
+     "sha256": "0157b35cc0037a1f52be915ec79d6a37e82878c86f0084227e4874b807b25f1b",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 33,
+     "id": 295,
+     "title": "Danganronpa V3: Killing Harmony",
+     "imageUrl": "https://images.launchbox-app.com/ef2ba84d-d548-4484-90a3-208baab7e7bc.jpg",
+     "sha256": "7bbf96db541280842ab7bae4d456d261987c02c741f93c1b359291fa98f6c1ae",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 34,
+     "id": 295,
+     "title": "Danganronpa V3: Killing Harmony",
+     "imageUrl": "https://images.launchbox-app.com/3d4e0fd2-acc3-49d3-84a1-84ebd7f599d4.jpg",
+     "sha256": "29bf568e73ede8ee7eb15869d27e08d48d9ad445cf7efb6f97c4a759d9a9a7df",
+     "qc": "PASSED_VISUAL",
+     "region": "Japan"
+    },
+    {
+     "n": 35,
+     "id": 2557,
+     "title": "DC League of Super-Pets: The Adventures of Krypto and Ace",
+     "imageUrl": "https://images.launchbox-app.com/r2_f17eb847-fdc9-4eab-8fda-ce03537bfcff.jpg",
+     "sha256": "a87826b25223e1b785a8e5f80432f8d0a6d449348b539f0a65bdb407d6b91eea",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 36,
+     "id": 2557,
+     "title": "DC League of Super-Pets: The Adventures of Krypto and Ace",
+     "imageUrl": "https://images.launchbox-app.com/de23be80-4d19-4083-b448-22f79910a226.jpg",
+     "sha256": "228020be76a5670d0744d0dffdc2950098723155ce79ff36ab66467826e70e13",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 37,
+     "id": 2557,
+     "title": "DC League of Super-Pets: The Adventures of Krypto and Ace",
+     "imageUrl": "https://images.launchbox-app.com/r2_edbf3359-ab8f-4c03-b1fc-0b23410d4e76.jpg",
+     "sha256": "59d0deb41530fa98e03cf8e9741275e470f4422d2185b112375e1e0f547d13bf",
+     "qc": "PASSED_VISUAL",
+     "region": "Australia"
+    },
+    {
+     "n": 38,
+     "id": 2859,
+     "title": "Deer Hunter Reloaded",
+     "imageUrl": "https://images.launchbox-app.com/f15df069-6926-4439-af89-61d1ade157f2.jpg",
+     "sha256": "aa4fb15768f212607b404f7cdaac4ec3b2d024a4aa07cd45a3b2c134bc1ed2af",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 39,
+     "id": 2859,
+     "title": "Deer Hunter Reloaded",
+     "imageUrl": "https://images.launchbox-app.com/r2_f479e1a4-124f-4abc-bcd8-112186aad6b5.jpg",
+     "sha256": "81b4b1ea45b494002f6d59d4e622b552ef83705a792b5b7d1358aac406f49ec5",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 40,
+     "id": 2859,
+     "title": "Deer Hunter Reloaded",
+     "imageUrl": "https://images.launchbox-app.com/r2_f764c99b-b888-4b61-a8f6-8c1cdd52d737.jpg",
+     "sha256": "4308ec2e0cbbf5c5b89da5d46c855381885648ba47732dda06607affa50b7888",
+     "qc": "PASSED_VISUAL",
+     "region": "Australia"
+    },
+    {
+     "n": 41,
+     "id": 359,
+     "title": "Deus Ex: Mankind Divided",
+     "imageUrl": "https://images.launchbox-app.com/39e4b506-aa22-4c68-a653-10361f65f490.jpg",
+     "sha256": "c0bfc0c5b1efa46eab527fc30e43491a2d54190e28cec36bc62748866dabc4e6",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 42,
+     "id": 359,
+     "title": "Deus Ex: Mankind Divided",
+     "imageUrl": "https://images.launchbox-app.com/b97a2c90-5399-4193-9ad6-6b5e5d8cbb1f.jpg",
+     "sha256": "4c953a0748398e9cb78914cd4e4530b7daf4da5af6535f39eadbee81678248ce",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 43,
+     "id": 370,
+     "title": "Disaster Report 4: Summer Memories",
+     "imageUrl": "https://images.launchbox-app.com/r2_2adad16d-c2d6-4d96-89e9-17d87823e91c.jpg",
+     "sha256": "4fc9cad0f825d5e39c1f5b014f99b7f5cf03f8ee93ae36b0f3676deb19c1670a",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 44,
+     "id": 370,
+     "title": "Disaster Report 4: Summer Memories",
+     "imageUrl": "https://images.launchbox-app.com/39780249-db37-4242-ae81-5c8f225882f3.jpg",
+     "sha256": "1af103c968f65d21e1890ada5f69a60496519df5f073f06ec7b5e9d27caead41",
+     "qc": "REJECTED",
+     "reason": "still shows the RP rating-pending box"
+    },
+    {
+     "n": 45,
+     "id": 370,
+     "title": "Disaster Report 4: Summer Memories",
+     "imageUrl": "https://images.launchbox-app.com/4d7393e7-d0b2-444a-b801-b0a9079890be.jpg",
+     "sha256": "a9cf794b6a68b79d0ed882c13467308fdad098addd7075f86388566bb55f3d13",
+     "qc": "PASSED_VISUAL",
+     "region": "Japan"
+    },
+    {
+     "n": 46,
+     "id": 370,
+     "title": "Disaster Report 4: Summer Memories",
+     "imageUrl": "https://images.launchbox-app.com/r2_052ec5b9-d2c9-458a-b16b-c0ce9608ecef.jpg",
+     "sha256": "1e1c536092bd740bd4396970e73e8adc9a0160b559eb35e548dca74970d4a324",
+     "qc": "REJECTED",
+     "reason": "PEGI/USK Provisional label (provisional art)"
+    },
+    {
+     "n": 47,
+     "id": 370,
+     "title": "Disaster Report 4: Summer Memories",
+     "imageUrl": "https://images.launchbox-app.com/007df432-c4eb-4f31-8008-2c6f239bab76.jpg",
+     "sha256": "91ff067def9ef979a88fb534f2fc12fbc2832aede9af0a469f2db49522f32c09",
+     "qc": "REJECTED",
+     "reason": "PEGI/USK Provisional label (provisional art)"
+    },
+    {
+     "n": 48,
+     "id": 400,
+     "title": "Dragon Ball: Xenoverse",
+     "imageUrl": "https://images.launchbox-app.com/d85639d4-5288-404b-99e8-dd80eb4504ff.jpg",
+     "sha256": "f77a67472f30cfdbbcb3e7d21c61f855f2efe4ee86bb5a149eebe67fe897cc68",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 49,
+     "id": 3160,
+     "title": "Dungeons II",
+     "imageUrl": "https://images.launchbox-app.com/6e778a9d-c8d8-428f-9328-096d8c89b93f.jpg",
+     "sha256": "518357274d9f327987ef1370768a807a1abc7899119fe5a953da31d999d94b22",
+     "qc": "REJECTED",
+     "reason": "PEGI/USK Provisional label (provisional art)"
+    },
+    {
+     "n": 50,
+     "id": 420,
+     "title": "Dying Light",
+     "imageUrl": "https://images.launchbox-app.com/16f6317a-bf34-41e4-98a2-458610b34d0c.jpg",
+     "sha256": "d48e3d6adfe7165a0392e125c76977762f3b81c038082d6d997642dfae8c905c",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 51,
+     "id": 420,
+     "title": "Dying Light",
+     "imageUrl": "https://images.launchbox-app.com/r2_bcb4209c-83a9-47b4-b971-4bc85f5aabaa.jpg",
+     "sha256": "06e31f786f8e64457fce7a57da23843c42e1d6c6b1c26321e1070353f8f8b613",
+     "qc": "PASSED_VISUAL",
+     "region": "Brazil"
+    },
+    {
+     "n": 52,
+     "id": 420,
+     "title": "Dying Light",
+     "imageUrl": "https://images.launchbox-app.com/r2_013006f2-da2d-466f-bfae-79592fa35e0a.jpg",
+     "sha256": "32750753908d2e5307e7f8e9c06df89e4ccfc51f86dd38eb51bfbe790fbabd34",
+     "qc": "PASSED_VISUAL",
+     "region": "Japan"
+    },
+    {
+     "n": 53,
+     "id": 420,
+     "title": "Dying Light",
+     "imageUrl": "https://images.launchbox-app.com/r2_086c9357-3056-4fa3-86d4-1667d27ccdc2.jpg",
+     "sha256": "da55f25317b7ee16720d52399529292522837cea7c0eeb881e30d0d34d9de396",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 54,
+     "id": 2308,
+     "title": "Fahrenheit",
+     "imageUrl": "https://images.launchbox-app.com/r2_c5c68833-7d8e-4b1b-a52d-198a4d56dd46.png",
+     "sha256": "ce4c6f01a9a88b73b4681cbfc6fa8c5880597ac730162b33c4b65ad37e7412e7",
+     "qc": "REJECTED",
+     "reason": "photographed case with blue rim and rounded corners"
+    },
+    {
+     "n": 55,
+     "id": 492,
+     "title": "Firefighters: Airport Fire Department",
+     "imageUrl": "https://images.launchbox-app.com/f9b0e94c-ab72-4045-ac0a-b2633409a6ab.png",
+     "sha256": "34768e8ad037c02e9bd9b33d48a99d32027862f13577e93da134810edfb5eeb5",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 56,
+     "id": 2588,
+     "title": "Gargoyles Remastered",
+     "imageUrl": "https://images.launchbox-app.com/712d83ca-e510-4800-b916-ff2fc880ef9d.jpg",
+     "sha256": "dc1172d1b521b47c074cfa9b138af35ca80f1b5a1e7ef307982c8744cd42e11a",
+     "qc": "REJECTED",
+     "reason": "square key art without a rating box: storefront art, not the package"
+    },
+    {
+     "n": 57,
+     "id": 549,
+     "title": "Gravity Rush 2",
+     "imageUrl": "https://images.launchbox-app.com/8fed13ff-158e-42d8-a924-7e42a9879399.jpg",
+     "sha256": "b89080ae8d9711dc7e82f7e5e06819b88843389472dc12a2c9c821ee2333e0f5",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 58,
+     "id": 3270,
+     "title": "GRIME",
+     "imageUrl": "https://images.launchbox-app.com/0c256572-1a20-4e99-b37d-ecb7bc8e5e9b.jpg",
+     "sha256": "8488018cd72408129f26aaac7bedc0cf873ff8ae9641ac235d89a38ccd1f93df",
+     "qc": "PASSED_VISUAL",
+     "region": "Asia"
+    },
+    {
+     "n": 59,
+     "id": 2608,
+     "title": "Hogwarts Legacy",
+     "imageUrl": "https://images.launchbox-app.com/r2_c6a411c0-f05d-4b3c-841e-38feca8a2622.jpg",
+     "sha256": "8267d1d9c2baa8b91dd4de01fee8ae94b697fd8116b910d42b34cf7a0ced1a89",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 60,
+     "id": 2608,
+     "title": "Hogwarts Legacy",
+     "imageUrl": "https://images.launchbox-app.com/r2_4cbaa236-7e08-45e2-b769-cee19646fb8d.jpg",
+     "sha256": "84d59b4d2a47f8379cc344c12ddad3868dd217acd7a7405b159a72dd7f933d53",
+     "qc": "PASSED_VISUAL",
+     "region": "Japan"
+    },
+    {
+     "n": 61,
+     "id": 2608,
+     "title": "Hogwarts Legacy",
+     "imageUrl": "https://images.launchbox-app.com/r2_6198c328-cbdb-4001-ab74-e1bf50fd0796.jpg",
+     "sha256": "0817642295fe16f7b100aa76ffcd6b078b9b2819873e09a70745509cc56493c5",
+     "qc": "REJECTED",
+     "reason": "same RP rating-pending front as shown now"
+    },
+    {
+     "n": 62,
+     "id": 596,
+     "title": "Homefront: The Revolution",
+     "imageUrl": "https://images.launchbox-app.com/r2_dad90f30-12cc-441f-9415-f017af5adf1f.jpg",
+     "sha256": "cb9feb7ea5c4c8a6557617f97020f50db9ec1e1dc4a5659084ea8fe63865646e",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 63,
+     "id": 596,
+     "title": "Homefront: The Revolution",
+     "imageUrl": "https://images.launchbox-app.com/r2_dbf2c4ea-9ab0-4a14-ada9-018bd0f30178.jpg",
+     "sha256": "0cce5b5abd7f1b9a1ccd50411d8ca41d176ecd569bf0c6c106b274ca4ea4b678",
+     "qc": "REJECTED",
+     "reason": "very dark, low-quality copy"
+    },
+    {
+     "n": 64,
+     "id": 596,
+     "title": "Homefront: The Revolution",
+     "imageUrl": "https://images.launchbox-app.com/2859fe97-7562-4fe2-b11d-c8a04fd16b7a.jpg",
+     "sha256": "e688a00d2b4582f246a64ed3a97c11db2c726ecfadf398a6931ade1ff15d86a9",
+     "qc": "REJECTED",
+     "reason": "visually identical to the image shown now"
+    },
+    {
+     "n": 65,
+     "id": 599,
+     "title": "Horizon Zero Dawn",
+     "imageUrl": "https://images.launchbox-app.com/01ebaf1c-f0bd-43bb-afe9-81e6127508e1.jpg",
+     "sha256": "d686979c0e57dc74317bc473b86582723c3193ab1e37f5e3878357ef44d3ca61",
+     "qc": "REJECTED",
+     "reason": "still shows the RP rating-pending box"
+    },
+    {
+     "n": 66,
+     "id": 599,
+     "title": "Horizon Zero Dawn",
+     "imageUrl": "https://images.launchbox-app.com/b7dca0fe-95cb-4686-9bdb-a54f8af07d8d.jpg",
+     "sha256": "6fb047cf95b2e9deb9b08ce191357f26efac6a5b4a6e70248b27a27c17ecda0b",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 67,
+     "id": 599,
+     "title": "Horizon Zero Dawn",
+     "imageUrl": "https://images.launchbox-app.com/b8cb5ff4-628f-4185-9933-fda4f59cbccc.jpg",
+     "sha256": "46609317d63243f385769779070431d35a6a68fbe7d00f98e5a9e9d64e74f4e6",
+     "qc": "REJECTED",
+     "reason": "redundant regional variant (identity already has three better candidates)"
+    },
+    {
+     "n": 68,
+     "id": 599,
+     "title": "Horizon Zero Dawn",
+     "imageUrl": "https://images.launchbox-app.com/r2_d9f9b699-6ee5-4e62-9a9c-58052b86ce9a.jpg",
+     "sha256": "dd397a385d78880978ebd15134c4755f30dc78f039e25280b57b92716f22bbdd",
+     "qc": "REJECTED",
+     "reason": "redundant regional variant (identity already has three better candidates)"
+    },
+    {
+     "n": 69,
+     "id": 599,
+     "title": "Horizon Zero Dawn",
+     "imageUrl": "https://images.launchbox-app.com/r2_79905dea-a621-4732-a9ef-ff561fc702f7.jpg",
+     "sha256": "de4d62f2cf111fef589f3a53bf63903f44b28d34bda1ff98b581db2f85cd9a8b",
+     "qc": "PASSED_VISUAL",
+     "region": "Canada"
+    },
+    {
+     "n": 70,
+     "id": 599,
+     "title": "Horizon Zero Dawn",
+     "imageUrl": "https://images.launchbox-app.com/r2_6cf8dd42-56fa-419e-9c6a-99eb558a2b80.jpg",
+     "sha256": "e013d3bbc9957c90c1158eb00c73172951cb5cad1266014925a88c434163480c",
+     "qc": "REJECTED",
+     "reason": "redundant regional variant with retailer sticker"
+    },
+    {
+     "n": 71,
+     "id": 599,
+     "title": "Horizon Zero Dawn",
+     "imageUrl": "https://images.launchbox-app.com/r2_7da7a915-6dd5-43f8-8d18-14d0fa26d5a9.jpg",
+     "sha256": "bb988e034593ae00bb75be31ecb80db8300dbfc5039ac57435adaf9b7849eb7d",
+     "qc": "PASSED_VISUAL",
+     "region": "Italy"
+    },
+    {
+     "n": 72,
+     "id": 599,
+     "title": "Horizon Zero Dawn",
+     "imageUrl": "https://images.launchbox-app.com/7899b27c-f600-46e3-9b48-050e2c189932.png",
+     "sha256": "f3b964af16484064c385bbd06406fc1af07f17a0c9a9b1b6a4f770f3dfbaf114",
+     "qc": "REJECTED",
+     "reason": "PEGI/USK Provisional label (provisional art)"
+    },
+    {
+     "n": 73,
+     "id": 3271,
+     "title": "Kamen Rider: Climax Fighters",
+     "imageUrl": "https://images.launchbox-app.com/b38abeba-2665-426d-bb7a-27c11d66a071.jpg",
+     "sha256": "15dafcf874cc6da7e6d57523d22fbc8bdcecf4521a712a1bd719e3a13358e727",
+     "qc": "PASSED_VISUAL",
+     "region": "Asia"
+    },
+    {
+     "n": 74,
+     "id": 3271,
+     "title": "Kamen Rider: Climax Fighters",
+     "imageUrl": "https://images.launchbox-app.com/8acf8904-0b44-46f1-a69d-a1343e7ab4ea.jpg",
+     "sha256": "da5a67d86ec84c9caf1242c3bcf561e7733e168d32126499ec63966873815f38",
+     "qc": "REJECTED",
+     "reason": "no PS4 banner: key art, not the package"
+    },
+    {
+     "n": 75,
+     "id": 3271,
+     "title": "Kamen Rider: Climax Fighters",
+     "imageUrl": "https://images.launchbox-app.com/63057f37-4b18-4ce1-aa5d-32a2a6a702fe.jpg",
+     "sha256": "15bceac06b3c36eab5fb89cded22d8d5635a590d0eefbd24d97e3ef1b6dbab8c",
+     "qc": "REJECTED",
+     "reason": "no PS4 banner: key art, not the package"
+    },
+    {
+     "n": 76,
+     "id": 655,
+     "title": "Kandagawa Jet Girls",
+     "imageUrl": "https://images.launchbox-app.com/79ffcbb8-f84b-4687-acfc-aae8d251e7f5.jpg",
+     "sha256": "253fc711e3b1428d7ccfe0d96c826c5fa9002f454e63b9c28b32385bfee981a3",
+     "qc": "PASSED_VISUAL",
+     "region": "Japan"
+    },
+    {
+     "n": 77,
+     "id": 655,
+     "title": "Kandagawa Jet Girls",
+     "imageUrl": "https://images.launchbox-app.com/88465dcf-ca9e-4062-b4b9-cd0f1f535da3.jpg",
+     "sha256": "ca305f759c6a7b508a61abd160021a4686a71bda9c2a2c11b0c49595948541d4",
+     "qc": "REJECTED",
+     "reason": "no PS4 banner: key art, not the package"
+    },
+    {
+     "n": 78,
+     "id": 665,
+     "title": "Kingdom Come: Deliverance",
+     "imageUrl": "https://images.launchbox-app.com/668dc2e3-46ed-458c-8657-0c0f4fc70fae.png",
+     "sha256": "7dd10963cd988e8705c259c5f42d60a38c14409fc873c980cdf3c5ed9670bff1",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 79,
+     "id": 665,
+     "title": "Kingdom Come: Deliverance",
+     "imageUrl": "https://images.launchbox-app.com/5018ee56-e237-46a7-96cb-09ec6d122ab0.jpg",
+     "sha256": "b88b48df0947fb51c5d71cc90c71cdaef6f5261114c160233f1b2a427c900e77",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 80,
+     "id": 682,
+     "title": "Kung Fu Panda: Showdown of Legendary Legends",
+     "imageUrl": "https://images.launchbox-app.com/r2_58ebcfe8-0fdc-41cc-bc9c-5268f6ff623d.jpg",
+     "sha256": "01e17807da8b32860347ca03ac630fe1081b93a5ef98c997f1fc1326ca0e57c1",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 81,
+     "id": 682,
+     "title": "Kung Fu Panda: Showdown of Legendary Legends",
+     "imageUrl": "https://images.launchbox-app.com/5ff73909-4bd7-498c-9249-2f036a58c12b.jpg",
+     "sha256": "e612ac29c14916e984e9b2e15c6a0d596231df883da57db33e3d9b4dced2c734",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 82,
+     "id": 732,
+     "title": "Lovers in a Dangerous Spacetime",
+     "imageUrl": "https://images.launchbox-app.com/c8b989fb-e0ba-44a2-9ddd-da2d8613c315.jpg",
+     "sha256": "0e143e858408b6e7553c3a0118b0e07c70a26c37db0002a551234a5b72fa3f09",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 83,
+     "id": 733,
+     "title": "Lumines Remastered",
+     "imageUrl": "https://images.launchbox-app.com/b64e922d-f9a6-4b2e-a582-3b588b736beb.png",
+     "sha256": "914bbe7e2a4e5ff5a9a35d3ccfac98867f0f82305db11930a44cadae178019bc",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 84,
+     "id": 739,
+     "title": "Mafia: Definitive Edition",
+     "imageUrl": "https://images.launchbox-app.com/r2_df70ba78-52ff-4fec-90b0-cbdd8b379005.jpg",
+     "sha256": "6bbf006ae891d82af90b3a8bc544bcfe7047d6f43438b21ef9c30b4c7691e2c4",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 85,
+     "id": 2326,
+     "title": "Moonscars",
+     "imageUrl": "https://images.launchbox-app.com/r2_65f4e423-cc14-4485-8bd0-4227081cf10f.jpg",
+     "sha256": "159ac5426c4080d3c662efc8d8d7c09b7cd1442900fcf7319d766481d2f7efe4",
+     "qc": "REJECTED",
+     "reason": "PEGI/USK Provisional label (provisional art)"
+    },
+    {
+     "n": 86,
+     "id": 2326,
+     "title": "Moonscars",
+     "imageUrl": "https://images.launchbox-app.com/r2_c0b7672f-a97b-4adb-b3d5-96170cd5b27c.jpg",
+     "sha256": "3392d88f2e1156601f9a131dfa3e44249e3e12ea1fde6287c732a0ecf4ea6161",
+     "qc": "REJECTED",
+     "reason": "PEGI/USK Provisional label (provisional art)"
+    },
+    {
+     "n": 87,
+     "id": 2656,
+     "title": "Naruto x Boruto: Ultimate Ninja Storm Connections",
+     "imageUrl": "https://images.launchbox-app.com/e2707a32-4e72-4676-8a40-3e30a6f4f877.jpg",
+     "sha256": "5aa1b5d053496c935028fb83fe5f9dbad56771159710f139dafc4bc803182757",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 88,
+     "id": 2656,
+     "title": "Naruto x Boruto: Ultimate Ninja Storm Connections",
+     "imageUrl": "https://images.launchbox-app.com/r2_9d231bb8-cde1-4a08-a399-fd2513a1483f.jpg",
+     "sha256": "d15022bd9b1d5f20b3ebdb985482656c8702776f8f38c15a0929ab56c6f210c7",
+     "qc": "REJECTED",
+     "reason": "PEGI/USK Provisional label (provisional art)"
+    },
+    {
+     "n": 89,
+     "id": 829,
+     "title": "Nelke & the Legendary Alchemists: Ateliers of the New World",
+     "imageUrl": "https://images.launchbox-app.com/7da1aa9a-269b-462c-b909-95def48d8683.jpg",
+     "sha256": "9641f0fbb5875f98e01dfc9048ab1cdd100cd60f3feeace46c3e1dfd410dcb1c",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 90,
+     "id": 829,
+     "title": "Nelke & the Legendary Alchemists: Ateliers of the New World",
+     "imageUrl": "https://images.launchbox-app.com/b559de3f-b57f-443f-b2a7-2e5e0a81b158.jpg",
+     "sha256": "9541cb0a6ca37a70174a4649ab6659bf2a2b6adabc9e813b624018ad608f1ccc",
+     "qc": "REJECTED",
+     "reason": "CERO rating-pending box (provisional art)"
+    },
+    {
+     "n": 91,
+     "id": 858,
+     "title": "Observer",
+     "imageUrl": "https://images.launchbox-app.com/r2_f7782899-8e26-4338-8bb4-f755dece09e8.png",
+     "sha256": "7849bb07f18e9611b0c5dbb095d36043db7c526e3afd96c6a0ad473ea8cf5831",
+     "qc": "REJECTED",
+     "reason": "Observer: System Redux, a different edition (not the PS4 release of this identity)"
+    },
+    {
+     "n": 92,
+     "id": 2786,
+     "title": "OlliOlli2: Welcome to Olliwood",
+     "imageUrl": "https://images.launchbox-app.com/6fbe261b-0480-41bf-ab0e-8a13374bf488.png",
+     "sha256": "622fd520e87a6a878bec627f62dfeef8eed92be565b40cac2daf45a38d9de7d0",
+     "qc": "REJECTED",
+     "reason": "plain logo art without a rating box: storefront art"
+    },
+    {
+     "n": 93,
+     "id": 884,
+     "title": "Outward",
+     "imageUrl": "https://images.launchbox-app.com/24aaffa0-11ac-4880-bc83-f7d17ffc4ae1.png",
+     "sha256": "50aba064af106e2632a58164845840a3a07ed7100a77e36c07a8b0578ba6c5ff",
+     "qc": "REJECTED",
+     "reason": "same RP rating-pending front as shown now"
+    },
+    {
+     "n": 94,
+     "id": 2333,
+     "title": "Persona 3 Portable",
+     "imageUrl": "https://images.launchbox-app.com/4a0e7a9f-4de9-4f1b-9387-23fc44936e48.jpg",
+     "sha256": "8ff4a5372f5376edc6390e1a5b0003b49a60648b744922c78276fdf0fd812ead",
+     "qc": "REJECTED",
+     "reason": "no rating box: storefront art, not the package"
+    },
+    {
+     "n": 95,
+     "id": 902,
+     "title": "Persona 5",
+     "imageUrl": "https://images.launchbox-app.com/6724a809-6fa8-4d06-b41e-400116460678.jpg",
+     "sha256": "70af819c6301366dd1d592bfd10c1818dcc0cdaaa216c2f495042bc2d295bb52",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 96,
+     "id": 907,
+     "title": "Pillars of Eternity II: Deadfire",
+     "imageUrl": "https://images.launchbox-app.com/ed94c381-7eac-42a6-856b-17098be37668.jpg",
+     "sha256": "b0c8e5d24f25c1627f100579660b450677e8fbd7c0f2aa53227ecb675f769c6e",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 97,
+     "id": 926,
+     "title": "Portal Knights",
+     "imageUrl": "https://images.launchbox-app.com/r2_3a54713a-0595-45ee-9c1b-35cede5b532f.jpg",
+     "sha256": "1ebb6b343bf1864f3aa6c7632ad591b9b9ede026f0c25c3dc2d713c6f327bd73",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 98,
+     "id": 974,
+     "title": "Remothered: Tormented Fathers",
+     "imageUrl": "https://images.launchbox-app.com/aaf417d0-9db5-4aad-bf2b-db4b372d9078.jpg",
+     "sha256": "7c9abb7bf99cc39c5d8bf3db736a0f6394a3a9295300fbdb61a75201a1a01e50",
+     "qc": "REJECTED",
+     "reason": "still shows the RP rating-pending box"
+    },
+    {
+     "n": 99,
+     "id": 2121,
+     "title": "Resident Evil HD Remaster",
+     "imageUrl": "https://images.launchbox-app.com/6e5c7047-6711-4a0a-9bca-4fbbff77d61f.jpg",
+     "sha256": "df9e9346957f156f970cb745363a0c0bd48e505635d90166c9fce3abf2dd65ca",
+     "qc": "PASSED_VISUAL",
+     "region": "World"
+    },
+    {
+     "n": 100,
+     "id": 2121,
+     "title": "Resident Evil HD Remaster",
+     "imageUrl": "https://images.launchbox-app.com/17bb82c0-e7db-4d07-a554-ab494962aa04.jpg",
+     "sha256": "c2ac72980433ef98dc7862275ddb7665c600ac0d624f966a6714e0a895bf60ac",
+     "qc": "REJECTED",
+     "reason": "Japanese release with a download code in the box, not a disc"
+    },
+    {
+     "n": 101,
+     "id": 2004,
+     "title": "Scott Pilgrim vs. The World: The Game - Complete Edition",
+     "imageUrl": "https://images.launchbox-app.com/b27b536f-fee7-4472-ab94-1a81391b1294.jpg",
+     "sha256": "583e1712e08133b38241bc290c76871f198eb4a16b4fdcd74415750eeaf1cb97",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 102,
+     "id": 1083,
+     "title": "Skylanders Imaginators",
+     "imageUrl": "https://images.launchbox-app.com/r2_ffd40a69-e600-4059-b973-915aaab775b3.jpg",
+     "sha256": "c89cd5128a5017d70674d209526a33ffd363ab2a875b79bc7aa1e81eafcfb2f5",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 103,
+     "id": 1083,
+     "title": "Skylanders Imaginators",
+     "imageUrl": "https://images.launchbox-app.com/2cf97597-91a2-4fb9-9d11-f4dfa66ab060.jpg",
+     "sha256": "f97437d1f158e001c1c42e2e8851a44a7a57e2ec9e58c9d741f5e0059e87df30",
+     "qc": "REJECTED",
+     "reason": "visually identical to the image shown now"
+    },
+    {
+     "n": 104,
+     "id": 1083,
+     "title": "Skylanders Imaginators",
+     "imageUrl": "https://images.launchbox-app.com/afde2264-7115-4231-aaac-5d3e09766f37.png",
+     "sha256": "94581df352cf25833cd861dd6ddbda49785d5a9583f06b82b16b2218118c7e1c",
+     "qc": "PASSED_VISUAL",
+     "region": "Australia"
+    },
+    {
+     "n": 105,
+     "id": 1530,
+     "title": "Slain: Back from Hell",
+     "imageUrl": "https://images.launchbox-app.com/4a9b8f3e-dcfe-4969-95b9-b44c118204ee.jpg",
+     "sha256": "2eb41fc0e051bf5b874a78faabef1993ba038c40550988b592fb0b81ac858047",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 106,
+     "id": 1089,
+     "title": "Sleeping Dogs: Definitive Edition",
+     "imageUrl": "https://images.launchbox-app.com/f5546c32-d07a-4db5-8871-76c8f6451209.jpg",
+     "sha256": "4ec7bcd5d32c9fd733a047b119551455776b390498f5fbbb239e2fcf849aad93",
+     "qc": "REJECTED",
+     "reason": "same framed image as shown now"
+    },
+    {
+     "n": 107,
+     "id": 1140,
+     "title": "Stardew Valley",
+     "imageUrl": "https://images.launchbox-app.com/1168baca-3bf4-479f-a2a7-8bdc02c542aa.jpg",
+     "sha256": "3eb12bed80065a5136d161db7df5592409e13202d8957f2791d35120cffa7a12",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 108,
+     "id": 1140,
+     "title": "Stardew Valley",
+     "imageUrl": "https://images.launchbox-app.com/r2_1134d2c6-8191-4a6f-8281-c6b21663356c.jpg",
+     "sha256": "f5ac24e6d5cb75bcedaa291c8207dbc9d176b92fb318ef289e449c1f24af05f8",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 109,
+     "id": 1140,
+     "title": "Stardew Valley",
+     "imageUrl": "https://images.launchbox-app.com/f6f4219b-2d10-4857-8ad1-7b2500596b65.jpg",
+     "sha256": "e7a9e02dc25922a7da53309854fd8cdf4d79dc1283a97d69f44961479e6f6d91",
+     "qc": "PASSED_VISUAL",
+     "region": "Europe"
+    },
+    {
+     "n": 110,
+     "id": 1194,
+     "title": "Sword Art Online: Lost Song",
+     "imageUrl": "https://images.launchbox-app.com/r2_01b78be5-23a6-49d6-bb68-6c7aedf2eedc.jpg",
+     "sha256": "4c1b8246ab012b721ac27954d7880aea015f8e77e2d66261a4953ba7900f42e6",
+     "qc": "REJECTED",
+     "reason": "Artwork Design Not Final text (provisional art)"
+    },
+    {
+     "n": 111,
+     "id": 1194,
+     "title": "Sword Art Online: Lost Song",
+     "imageUrl": "https://images.launchbox-app.com/r2_8cfe0d35-35c4-4c39-a075-49fa1a908793.jpg",
+     "sha256": "998d000597dd83d015eabcbdca87f37ac3c8094b23acfb0296dde3066db88af3",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 112,
+     "id": 1194,
+     "title": "Sword Art Online: Lost Song",
+     "imageUrl": "https://images.launchbox-app.com/r2_656597c3-1de3-4ee8-b49c-44202019f730.jpg",
+     "sha256": "7810236aaa41482a52c77ba7c572093357f48eb6784164ce90475519ba85957c",
+     "qc": "REJECTED",
+     "reason": "PEGI/USK Provisional label (provisional art)"
+    },
+    {
+     "n": 113,
+     "id": 3235,
+     "title": "The Legend of Heroes: Trails into Reverie",
+     "imageUrl": "https://images.launchbox-app.com/r2_9cf879c4-1e0f-4e05-b5d1-2a5e4aec94e4.jpg",
+     "sha256": "eb81414ea65cf3b8532805b093389538b6e8abd5d6856f391290ecdd5a06cd86",
+     "qc": "REJECTED",
+     "reason": "PlayStation VR banner on a game without VR support: suspected mockup"
+    },
+    {
+     "n": 114,
+     "id": 3235,
+     "title": "The Legend of Heroes: Trails into Reverie",
+     "imageUrl": "https://images.launchbox-app.com/36357454-0a9a-4807-a005-4306ea4d46e3.jpg",
+     "sha256": "37fc0426d8de8332d50488a85bc76a7e4bb5cd24e6981b60b4cb34f3e2ca16a7",
+     "qc": "REJECTED",
+     "reason": "PlayStation VR banner on a game without VR support: suspected mockup"
+    },
+    {
+     "n": 115,
+     "id": 3235,
+     "title": "The Legend of Heroes: Trails into Reverie",
+     "imageUrl": "https://images.launchbox-app.com/093a395f-8b67-47e6-aaad-fb0b710ac928.jpg",
+     "sha256": "98eadcde80bab49f20caeb34c678347892ed1145003c82f1ab37882adf1caa18",
+     "qc": "REJECTED",
+     "reason": "PlayStation VR banner on a game without VR support: suspected mockup"
+    },
+    {
+     "n": 116,
+     "id": 3235,
+     "title": "The Legend of Heroes: Trails into Reverie",
+     "imageUrl": "https://images.launchbox-app.com/r2_6819e1bc-97b6-45d8-b144-b0890f395f42.jpg",
+     "sha256": "e54675f1f2c225e90a45bb01bd5414f2edad59ab2eccea09621ad8c9fab8eba7",
+     "qc": "REJECTED",
+     "reason": "PlayStation VR banner on a game without VR support: suspected mockup"
+    },
+    {
+     "n": 117,
+     "id": 1268,
+     "title": "The Legend of Heroes: Trails of Cold Steel IV",
+     "imageUrl": "https://images.launchbox-app.com/r2_b5f05d9c-c0f2-4bf3-bc2a-6acdf0767565.jpg",
+     "sha256": "a1189ef46d41d338feda71a7d1e9661de65d08009180050b349daaed433939c8",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 118,
+     "id": 3268,
+     "title": "The World of Nubla",
+     "imageUrl": "https://images.launchbox-app.com/0526957e-b351-4b72-9164-3a3e0db34df9.jpg",
+     "sha256": "5552ea1d7c32d2c321966c84c3290b46e0e4bf66af26159353e2e773c051fc88",
+     "qc": "PASSED_VISUAL",
+     "region": "North America"
+    },
+    {
+     "n": 119,
+     "id": 1316,
+     "title": "theHunter: Call of the Wild",
+     "imageUrl": "https://images.launchbox-app.com/r2_104bd38f-1c16-40ba-8180-43b4c9d2f6c1.jpg",
+     "sha256": "1fc06806eb77c06cd777ec45eaf5f68198668d397159acbf9f4a9231305f9b7e",
+     "qc": "PASSED_VISUAL",
+     "region": "Canada"
+    },
+    {
+     "n": 120,
+     "id": 1766,
+     "title": "Tom Clancy's Ghost Recon: Wildlands",
+     "imageUrl": "https://images.launchbox-app.com/r2_3adc5184-47d5-4b3c-9fd4-a15fcdb636c1.jpg",
+     "sha256": "e81ce9bdfb4e6ecace59acb6abc5d53251bb87342f12bcba851be2159595f20c",
+     "qc": "PASSED_VISUAL",
+     "region": "Russia"
+    },
+    {
+     "n": 121,
+     "id": 1427,
+     "title": "Watch Dogs 2",
+     "imageUrl": "https://images.launchbox-app.com/r2_45b059da-a563-40f0-8d8b-2b91fa851a9c.jpg",
+     "sha256": "3761de6eb8ef1ffb26336ba36fdc52cd3429bf5165dbc864ffb7063bc05e4f74",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    },
+    {
+     "n": 122,
+     "id": 1427,
+     "title": "Watch Dogs 2",
+     "imageUrl": "https://images.launchbox-app.com/d3a738b0-dc92-46bc-8f97-e583c07bc823.jpg",
+     "sha256": "c0fc477c2519542da0332a1078328b0ad37594523c7ebde468059ecccc53ecbf",
+     "qc": "REJECTED",
+     "reason": "PEGI Provvisoria label (provisional art)"
+    },
+    {
+     "n": 123,
+     "id": 1789,
+     "title": "Worlds of Magic: Planar Conquest",
+     "imageUrl": "https://images.launchbox-app.com/r2_80bf8831-5e46-4634-98a4-9cb31a46d30e.jpg",
+     "sha256": "e27c302165b8155612922cfaf3e0131a4e4e8903df1d7b8e2f78833b5f973993",
+     "qc": "PASSED_VISUAL",
+     "region": "Germany"
+    }
+   ]
+  }
+ ]
+}
