@@ -38,6 +38,12 @@ def main():
     bad_syn = [i for i, r in b.items() if r.get('displayTier') == 'SYNTHETIC' and r['qualityState'] in ('GOOD', 'FALLBACK')]
     if 'displayTiers' in sb: print('display tiers', sb['displayTiers'], 'synthetic', sb.get('synthetic'))
     for i in bad_syn: print('  SYNTHETIC OVER REAL COVER:', i, b[i]['title'])
+    # GOOD is a display state; measured quality (campaign 003 detectors + owner approvals) is reported alongside.
+    if 'verifiedCoverage' in sb:
+        vc = sb['verifiedCoverage']
+        print('verified coverage (measured, not inferred from GOOD):', {k: vc[k] for k in ('displayedReal', 'ownerApproved', 'detectorFlatFront', 'displayedUnverified')})
+        lost_v = [i for i in b if i in a and a[i].get('verified') and not b[i].get('verified') and a[i]['url'] == b[i]['url']]
+        for i in lost_v: print('  verification lost with URL unchanged:', i, b[i]['title'], b[i].get('detectorFlags'))
     ok = not real and not bad_syn
     print('SUBSET_OK' if ok else 'REGRESSION')
     sys.exit(0 if ok else 1)

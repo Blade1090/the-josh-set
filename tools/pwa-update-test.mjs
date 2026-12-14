@@ -15,7 +15,11 @@
 //      precached, so offline use matches online use.
 //   6. Updates never touch personal data: sw.js and app-update-v001.js contain no localStorage,
 //      IndexedDB or storage-clearing calls (personal data lives in localStorage).
-//   7. Registration bypasses the HTTP cache for sw.js; the page re-checks on launch and on return to the
+//   7. Three versions, never two: the update checker compares the published release, this page's code and the
+//      worker controlling the page. A current page controlled by an outdated worker is never "up to date": it
+//      registers this release's worker URL (sw.js?build=<BUILD>), reports the outdated offline copy, and never
+//      clears browser data. Runs the real app-update-v001.js against a simulated service-worker container.
+//   8. Registration bypasses the HTTP cache for sw.js; the page re-checks on launch and on return to the
 //      foreground; the maintenance menu offers CHECK FOR UPDATES; REFRESH APP FILES clears nothing unless
 //      the server is reachable; a restored backup explains its rejections.
 //
@@ -139,7 +143,8 @@ for (const f of CENSUS) {
   });
 }
 await test('install: any other failing file (dossiers, HLTB, approved covers) also blocks the update', async () => {
-  for (const f of ['shelfcheck-dossiers.txt', 'hltb-data.txt', 'cover-perfect-shelf.js?v=3', 'audit-out/cover-manual-qa.json?v=5']) {
+  const layer = fs.readFileSync('sw.js', 'utf8').match(/"(cover-perfect-shelf\.js\?v=\d+)"/)[1];   // the approved-cover layer at its current version
+  for (const f of ['shelfcheck-dossiers.txt', 'hltb-data.txt', layer, 'audit-out/cover-manual-qa.json?v=5']) {
     if (!ALL.includes(f)) throw new Error(`${f} not precached`);
     const s = scope({ stores: previousRelease(), failing: new Map([[f, Infinity]]) });
     await assert.rejects(s.dispatch('install'), /not installed/, f);
@@ -265,8 +270,99 @@ await test('refresh app files: the page never deletes a cache or unregisters the
   assert.match(code, /postMessage\(\{type:'refresh'\}/);
   assert.match(code, /nothing was changed/);
 });
+// ---- simulated page: the real app-update-v001.js against a mocked service-worker container ------------------
+// worker: the release the controlling worker answers ({type:'build'}); null = no controller.
+// onRegister: what the browser does when the page registers a worker URL: 'install' (new worker installs and takes
+// over), 'nothing' (browser does not install, e.g. offline), 'pending' (installing, not finished yet).
+const BUILD = UPD.match(/const BUILD='([^']+)'/)[1];
+async function page({ published = BUILD, worker = BUILD, onRegister = 'install', answers = true } = {}) {
+  const log = { registered: [], reloads: 0, updates: 0, storage: 0 };
+  const listeners = {}, winListeners = {};
+  let controllerBuild = worker;
+  const controller = () => (controllerBuild === null ? null : { postMessage: (m, [port]) => { if (m.type === 'build' && answers) port._peer.onmessage?.({ data: { build: controllerBuild } }); } });
+  const reg = { installing: null, waiting: null, update: async () => { log.updates++; } };
+  const container = {
+    get controller() { return controller(); },
+    getRegistration: async () => reg,
+    register: async (url) => {
+      log.registered.push(url);
+      if (onRegister === 'pending') reg.installing = { state: 'installing' };
+      if (onRegister === 'install') setTimeout(() => { controllerBuild = new URL(url, ORIGIN).searchParams.get('build'); (listeners.controllerchange || []).forEach((f) => f()); }, 5);
+      return reg;
+    },
+    addEventListener: (t, f) => { (listeners[t] ||= []).push(f); },
+  };
+  class MessageChannel { constructor() { this.port1 = {}; this.port2 = { _peer: this.port1 }; } }
+  const forbidden = new Proxy({}, { get() { log.storage++; throw new Error('localStorage touched'); } });
+  const session = new Map();
+  const el = () => ({ setAttribute() {}, appendChild() {}, querySelector: () => null, addEventListener() {}, style: {} });
+  const document = { visibilityState: 'visible', activeElement: null, querySelector: () => null, getElementById: () => null, createElement: el, head: el(), body: el(), addEventListener() {} };
+  const win = { addEventListener: (t, f) => { (winListeners[t] ||= []).push(f); } };
+  const ctx = {
+    window: win, document, navigator: { serviceWorker: container }, MessageChannel, MutationObserver: class { observe() {} },
+    sessionStorage: { getItem: (k) => session.get(k) ?? null, setItem: (k, v) => session.set(k, String(v)), removeItem: (k) => session.delete(k) },
+    localStorage: forbidden, indexedDB: forbidden,
+    location: { reload: () => { log.reloads++; } },
+    fetch: async (u) => ({ ok: true, json: async () => ({ build: published }) }),
+    setTimeout: (f, ms) => setTimeout(f, Math.min(ms, 30)), clearTimeout, Date, Promise, String, Number, URL, Error, console,
+  };
+  vm.runInNewContext(UPD, ctx);
+  return { api: win.SHELFCHECK_UPDATE, log, reg, worker: () => controllerBuild };
+}
+const older = 'shelfcheck-v100';
+await test('update check: page, worker and published release all current -> up to date, nothing registered', async () => {
+  const p = await page();
+  const r = await p.api.check({ manual: true });
+  assert.equal(r.state, 'current'); assert.equal(r.worker, BUILD); assert.equal(r.published, BUILD);
+  assert.deepEqual(p.log.registered, []); assert.equal(p.log.reloads, 0);
+});
+await test('update check: current page controlled by an outdated worker is NOT up to date; it installs this release\'s worker without clearing data', async () => {
+  const p = await page({ worker: older, onRegister: 'install' });
+  const r = await p.api.check({ manual: true });
+  assert.deepEqual(p.log.registered, [`sw.js?build=${BUILD}`], 'registers this release\'s worker URL');
+  assert.equal(p.worker(), BUILD, 'the new worker took over');
+  assert.equal(r.state, 'current', 'up to date only once the worker serves this release');
+  assert.equal(r.worker, BUILD);
+  assert.equal(p.log.reloads, 0, 'the page already runs this release: no reload'); assert.equal(p.log.storage, 0);
+});
+await test('update check: outdated worker that cannot be replaced yet is reported with all three versions, never as up to date', async () => {
+  for (const onRegister of ['nothing', 'pending']) {
+    const p = await page({ worker: older, onRegister });
+    const r = await p.api.check({ manual: true });
+    assert.equal(r.state, 'worker-behind', onRegister);
+    assert.equal(r.published, BUILD); assert.equal(r.page, BUILD); assert.equal(r.worker, older);
+    assert.equal(r.installing, onRegister === 'pending');
+    assert.equal(p.worker(), older, 'old worker and its offline copy stay in use');
+    assert.equal(p.log.reloads, 0); assert.equal(p.log.storage, 0, 'personal data untouched');
+  }
+});
+await test('update check: a worker that does not answer is treated as outdated, not as current', async () => {
+  const p = await page({ worker: older, answers: false, onRegister: 'nothing' });
+  const r = await p.api.check({ manual: true });
+  assert.equal(r.state, 'worker-behind'); assert.equal(r.worker, 'unknown');
+});
+await test('update check: first visit (no worker yet) with the published page is up to date', async () => {
+  const p = await page({ worker: null });
+  assert.equal((await p.api.check({ manual: true })).state, 'current');
+});
+await test('update check: a page older than the published release still reloads once (unchanged behaviour)', async () => {
+  const p = await page({ published: 'shelfcheck-v99999', worker: older, onRegister: 'nothing' });
+  const r = await p.api.check({ manual: true });
+  assert.equal(r.state, 'updating'); assert.equal(p.log.reloads, 1); assert.deepEqual(p.log.registered, []);
+});
+await test('update check: the menu shows all three versions and never says "Up to date" for an outdated worker', () => {
+  assert.match(UPD, /Published \$\{label\(x\.published\)\|\|'unknown'\} · this page \$\{label\(BUILD\)\} · offline copy/);
+  const upToDate = UPD.match(/if\(r\.state==='current'\)status\.textContent=`Up to date/g) || [];
+  assert.equal(upToDate.length, 1, '"Up to date" only for state current');
+  assert.doesNotMatch(UPD.replace(/^\s*\/\/.*$/gm, ''), /unregister\(|caches\.delete|localStorage/);
+});
+await test('registration: each release registers its own worker URL (sw.js?build=<BUILD>), from app.js on load', () => {
+  assert.match(APP, /navigator\.serviceWorker\.register\(window\.SHELFCHECK_UPDATE\?\.workerUrl\|\|"sw\.js",\{updateViaCache:"none"\}\)/);
+  assert.match(UPD, /const WORKER_URL='sw\.js\?build='\+BUILD;/);
+  assert.ok(HTML.indexOf('app-update-v001.js') > HTML.indexOf('app.js'), 'app-update loads before the load event that registers');
+  assert.match(SW, /NEVER_CACHE=\/\\\/\(version\\\.json\|sw\\\.js\)\$\//, 'sw.js with a query is still never cached (pathname test)');
+});
 await test('registration and update checks', () => {
-  assert.match(APP, /navigator\.serviceWorker\.register\("sw\.js",\{updateViaCache:"none"\}\)/);
   assert.match(UPD, /visibilitychange/, 're-checks when the app returns to the foreground');
   assert.match(UPD, /reg\?\.update\(\)/);
   assert.match(UPD, /dialog\[open\]/, 'never reloads under an open dialog');

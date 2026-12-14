@@ -1,6 +1,9 @@
 import colorsys, hashlib, io, json, os, re, unicodedata, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from PIL import Image, ImageChops
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lib'))
+import cover_detectors  # campaign 003 image detectors: qualityState stays the display gate, 'verified' is measured
 
 # COVER_AUDIT_SRC / COVER_AUDIT_OUTDIR let a read-only baseline (tools/perfect-shelf-baseline.mjs)
 # rerun this exact audit into a scratch folder. Defaults write the production audit files.
@@ -64,6 +67,11 @@ def fetch(url):
             raw=r.read(8_000_000)
     im=Image.open(io.BytesIO(raw)).convert('RGB')
     FINGERPRINTS[url]={'sha256':hashlib.sha256(raw).hexdigest(),'dhash':dhash(im),'width':im.size[0],'height':im.size[1],'bytes':len(raw),**framing(im)}
+    try:
+        v=cover_detectors.classify(cover_detectors.features(raw))
+        FINGERPRINTS[url].update(detector=v['verdict'],detectorFlags=[x['code'] for x in v['flags']])
+    except Exception as e:
+        FINGERPRINTS[url].update(detector='UNMEASURED',detectorFlags=[f'detector_error: {str(e)[:80]}'])
     return im
 
 def ps4_banner_score(im):
@@ -136,15 +144,12 @@ def audit_row(r):
         else:
             quality='REVIEW' if got else 'WATCH'; reason='owner_approval_stale' if got else 'image_fetch_failed'; physical='VERIFY'
     elif source=='LAUNCHBOX_BOX_FRONT':
-        # The recovery layer is constrained upstream to Sony PlayStation 4 records whose
-        # LaunchBox media type is exactly "Box - Front". That semantic classification is
-        # stronger evidence of a physical shelf front than our blue-banner pixel heuristic,
-        # and LaunchBox's host may reject automated image fetches even when browsers load it.
+        # Display gate only: LaunchBox's host may reject automated fetches even when browsers load the image, so a
+        # "Box - Front" record stays displayable (GOOD). It is NOT evidence of quality: the image is always fetched and
+        # measured, and only the detectors (row 'verified') say whether it is a flat front (campaign 003).
         quality='GOOD'; reason='launchbox_box_front'; physical='CONFIRMED'
-        # Baselines also fingerprint LaunchBox art (COVER_AUDIT_FINGERPRINT_ALL=1). The verdict is unchanged.
-        if os.environ.get('COVER_AUDIT_FINGERPRINT_ALL')=='1':
-            try: fetch(url)
-            except Exception as e: err=str(e)[:200]
+        try: fetch(url)
+        except Exception as e: err=str(e)[:200]
     else:
         quality,reason,physical,span,ratio,err=audit_image(url,source)
 
@@ -158,7 +163,10 @@ def audit_row(r):
 
     verdict={'GOOD':'PASS','FALLBACK':'FALLBACK','WATCH':'WATCH'}.get(quality,'REVIEW')
     fp=FINGERPRINTS.get(url) or {}
-    return {**r,'verdict':verdict,'qualityState':quality,'sha256':fp.get('sha256'),'dhash':fp.get('dhash'),'width':fp.get('width'),'height':fp.get('height'),'bytes':fp.get('bytes'),'padFrac':fp.get('padFrac'),'contentAspect':fp.get('contentAspect'),'reason':reason,'reasonCode':reason,'physicalSanity':physical,'manualStatus':manual_status,'manualReason':manual_reason,'bannerColumnSpan':span,'bannerPixelRatio':ratio,'error':err}
+    # verified: measured, never inferred from being found, loading, the source or the banner heuristic. Owner approval
+    # (sha-bound) or a FLAT_FRONT detector verdict; see audit-out/perfect-shelf/quality-003/calibration.json for its precision.
+    verified='OWNER_APPROVED' if reason=='owner_approved_front' else 'FLAT_FRONT' if fp.get('detector')=='FLAT_FRONT' else None
+    return {**r,'verified':verified,'detector':fp.get('detector'),'detectorFlags':fp.get('detectorFlags'),'verdict':verdict,'qualityState':quality,'sha256':fp.get('sha256'),'dhash':fp.get('dhash'),'width':fp.get('width'),'height':fp.get('height'),'bytes':fp.get('bytes'),'padFrac':fp.get('padFrac'),'contentAspect':fp.get('contentAspect'),'reason':reason,'reasonCode':reason,'physicalSanity':physical,'manualStatus':manual_status,'manualReason':manual_reason,'bannerColumnSpan':span,'bannerPixelRatio':ratio,'error':err}
 
 source_rows=data['rows']
 rows=[None]*len(source_rows)
@@ -201,6 +209,14 @@ for r in rows:
         r['syntheticCover']=s['url'] if s else None
         r['displayTier']='SYNTHETIC' if s else 'BLANK'
 summary['synthetic']=sum(r['displayTier']=='SYNTHETIC' for r in rows)
+# GOOD/FALLBACK are display states. Quality is measured: displayed real art that is owner-approved or FLAT_FRONT.
+shown=[r for r in rows if r['displayTier'] in ('GOOD','FALLBACK')]
+summary['verifiedCoverage']={'displayedReal':len(shown),'ownerApproved':sum(r.get('verified')=='OWNER_APPROVED' for r in shown),
+    'detectorFlatFront':sum(r.get('verified')=='FLAT_FRONT' for r in shown),'displayedUnverified':sum(not r.get('verified') for r in shown),
+    'unverifiedByFlag':{}}
+for r in shown:
+    if not r.get('verified'):
+        for fl in (r.get('detectorFlags') or ['not_measured']): summary['verifiedCoverage']['unverifiedByFlag'][fl]=summary['verifiedCoverage']['unverifiedByFlag'].get(fl,0)+1
 summary['displayTiers']={t:sum(r['displayTier']==t for r in rows) for t in ('GOOD','FALLBACK','SYNTHETIC','BLANK')}
 summary['syntheticByRealState']={q:sum(r['displayTier']=='SYNTHETIC' and r['qualityState']==q for r in rows) for q in ('REVIEW','WATCH')}
 summary['syntheticIgnoredRealCover']=syn_ignored

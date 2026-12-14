@@ -1,0 +1,580 @@
+{
+ "summary": {
+  "campaign": "rectify-005",
+  "generatedAt": "2026-12-13T01:16:26+00:00",
+  "sourceBatch": "replace-004",
+  "selection": "explicit",
+  "perspectiveOnly": true,
+  "targets": 4,
+  "pilotIds": [
+   1964,
+   1970,
+   2241,
+   2465
+  ],
+  "byPriority": {
+   "missing artwork": 0,
+   "key-art replacement": 2,
+   "no PS4 banner": 2,
+   "other": 0
+  },
+  "refinementsOfApproved": 0,
+  "manualBoundaries": 0,
+  "candidates": 4,
+  "status": {
+   "candidate_ready": 4,
+   "flagged_only": 0,
+   "no_candidate": 0
+  },
+  "attempted": 8,
+  "perspective": 4,
+  "crop": 0,
+  "refused": 4,
+  "visualReview": "checked by eye; all four corrected fronts clean"
+ },
+ "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+ "standard": "Experimental corrected versions of existing candidate images (pilot). Perspective correction resamples real pixels onto PS4 case proportions; nothing is generated or reconstructed. Each version names its source image and the owner's verdict on it. Screening is not approval.",
+ "units": [
+  {
+   "id": 1964,
+   "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2zba.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "key-art replacement",
+   "priorDecisions": [],
+   "unit": "rectify:1964",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_stores",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1964-52c59c43d2.jpg",
+     "sha256": "5b22b3854326ae4720a3d7155176e26c92fc7f4d7475db4d4506a1a09dad1279",
+     "width": 1591,
+     "height": 2004,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6291,
+     "sourcePage": "https://strictlylimitedgames.com/products/blast-brigade-vs-the-evil-legion-of-dr-cread-playstation-4",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Strictly Limited Games store, standard PS4 edition."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sha256": "52c59c43d2a37a31e0117c8ab1dd31a1db914d7bcd86613c2fb30d17beb0e381",
+      "source": "stores",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0172,
+      "edgeResidualPx": {
+       "top": 0.7,
+       "bottom": 0.0,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6291,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sourceSha256": "52c59c43d2a37a31e0117c8ab1dd31a1db914d7bcd86613c2fb30d17beb0e381",
+      "method": "perspective",
+      "quad": [
+       [
+        393,
+        110.41
+       ],
+       [
+        1931.71,
+        109.61
+       ],
+       [
+        1926.8,
+        2114.0
+       ],
+       [
+        393,
+        2114.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sourceHost": "cdn.shopify.com",
+      "sourcePage": "https://strictlylimitedgames.com/products/blast-brigade-vs-the-evil-legion-of-dr-cread-playstation-4",
+      "sourceSha256": "52c59c43d2a37a31e0117c8ab1dd31a1db914d7bcd86613c2fb30d17beb0e381",
+      "embedded": "ShelfCheck perspective correction of https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (sha256 52c59c43d2a37a31e0117c8ab1dd31a1db914d7bcd86613c2fb30d17beb0e381); front-face corners [(393, 110.41), (1931.71, 109.61), (1926.8, 2114.0), (393, 2114.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1970,
+   "title": "Vesper: Zero Light Edition",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vtu.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "key-art replacement",
+   "priorDecisions": [],
+   "unit": "rectify:1970",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_stores",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/1970-f8c695b03c.jpg",
+     "sha256": "3d5aba574cf685754e34c6d1e8b197c0405ee38a34587d51b9f01a2faed7bdbf",
+     "width": 1591,
+     "height": 2004,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.629,
+     "sourcePage": "https://strictlylimitedgames.com/products/vesper-zero-light-edition-ps4",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Strictly Limited Games store, standard PS4 edition."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-Vesper-Zero-Light-Edition-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sha256": "f8c695b03cf90632582005f6df7ae8a986bc3668435d991882882040c4145879",
+      "source": "stores",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0172,
+      "edgeResidualPx": {
+       "top": 0.7,
+       "bottom": 0.0,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.629,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-Vesper-Zero-Light-Edition-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sourceSha256": "f8c695b03cf90632582005f6df7ae8a986bc3668435d991882882040c4145879",
+      "method": "perspective",
+      "quad": [
+       [
+        393,
+        110.41
+       ],
+       [
+        1931.71,
+        109.61
+       ],
+       [
+        1926.8,
+        2114.0
+       ],
+       [
+        393,
+        2114.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-Vesper-Zero-Light-Edition-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sourceHost": "cdn.shopify.com",
+      "sourcePage": "https://strictlylimitedgames.com/products/vesper-zero-light-edition-ps4",
+      "sourceSha256": "f8c695b03cf90632582005f6df7ae8a986bc3668435d991882882040c4145879",
+      "embedded": "ShelfCheck perspective correction of https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-Vesper-Zero-Light-Edition-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (sha256 f8c695b03cf90632582005f6df7ae8a986bc3668435d991882882040c4145879); front-face corners [(393, 110.41), (1931.71, 109.61), (1926.8, 2114.0), (393, 2114.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2465,
+   "title": "Rolling Gunner",
+   "priority": 3,
+   "reason": "missing_ps4_banner",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://www.strictlylimitedgames.com/cdn/shop/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D_1200x.png?v=1743662952",
+    "sha256": "cbecdeec6967db88fa8471fc82a75bf1d202ccd56360985093208481173991c3",
+    "source": "CURATED_TITLE",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "missing_ps4_banner",
+    "width": 1200,
+    "height": 1200
+   },
+   "correctionPriority": "no PS4 banner",
+   "priorDecisions": [],
+   "unit": "rectify:2465",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_stores",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/2465-15b2405d58.jpg",
+     "sha256": "1bb9a78bc19f59dc9bf1d459a8725c5ed6ef303e219a47ba3fef236ff6c0c80c",
+     "width": 1591,
+     "height": 2004,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6785,
+     "sourcePage": "https://strictlylimitedgames.com/products/rolling-gunner-ps4-preorder",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Strictly Limited Games store, standard PS4 edition.",
+      "The PS4 release cover reads \"Rolling Gunner + Over Power\"."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sha256": "15b2405d580d2c1d4c85a0244cf2de7144af346c6c575bb201a79197801cbea3",
+      "source": "stores",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0172,
+      "edgeResidualPx": {
+       "top": 0.7,
+       "bottom": 0.0,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6785,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sourceSha256": "15b2405d580d2c1d4c85a0244cf2de7144af346c6c575bb201a79197801cbea3",
+      "method": "perspective",
+      "quad": [
+       [
+        393,
+        110.41
+       ],
+       [
+        1931.71,
+        109.61
+       ],
+       [
+        1926.8,
+        2114.0
+       ],
+       [
+        393,
+        2114.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sourceHost": "cdn.shopify.com",
+      "sourcePage": "https://strictlylimitedgames.com/products/rolling-gunner-ps4-preorder",
+      "sourceSha256": "15b2405d580d2c1d4c85a0244cf2de7144af346c6c575bb201a79197801cbea3",
+      "embedded": "ShelfCheck perspective correction of https://cdn.shopify.com/s/files/1/2494/7430/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (sha256 15b2405d580d2c1d4c85a0244cf2de7144af346c6c575bb201a79197801cbea3); front-face corners [(393, 110.41), (1931.71, 109.61), (1926.8, 2114.0), (393, 2114.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2241,
+   "title": "Steel Empire Chronicles",
+   "priority": 3,
+   "reason": "missing_ps4_banner",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://www.strictlylimitedgames.com/cdn/shop/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D_1024x1024.png?v=1743662291",
+    "sha256": "748b6a87a001f2696cf5219853c96082cf601a58fcf29ed49011b9a400afde8f",
+    "source": "CURATED_ID",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "missing_ps4_banner",
+    "width": 1024,
+    "height": 1024
+   },
+   "correctionPriority": "no PS4 banner",
+   "priorDecisions": [],
+   "unit": "rectify:2241",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_stores",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-005/2241-08c5202801.jpg",
+     "sha256": "d494df430352900e0fa7e02e92e682892e773ad55ec9a003e36bb9b68d3d4f10",
+     "width": 1591,
+     "height": 2004,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6289,
+     "sourcePage": "https://strictlylimitedgames.com/products/steel-empire-chronicles-ps4",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Strictly Limited Games store, standard PS4 edition."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sha256": "08c5202801a76a9f54cd65074bedca48a0ab6a558a752c64f0652015de89821f",
+      "source": "stores",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0172,
+      "edgeResidualPx": {
+       "top": 0.7,
+       "bottom": 0.0,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6289,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sourceSha256": "08c5202801a76a9f54cd65074bedca48a0ab6a558a752c64f0652015de89821f",
+      "method": "perspective",
+      "quad": [
+       [
+        393,
+        110.41
+       ],
+       [
+        1931.71,
+        109.61
+       ],
+       [
+        1926.8,
+        2114.0
+       ],
+       [
+        393,
+        2114.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+      "sourceHost": "cdn.shopify.com",
+      "sourcePage": "https://strictlylimitedgames.com/products/steel-empire-chronicles-ps4",
+      "sourceSha256": "08c5202801a76a9f54cd65074bedca48a0ab6a558a752c64f0652015de89821f",
+      "embedded": "ShelfCheck perspective correction of https://cdn.shopify.com/s/files/1/2494/7430/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png (sha256 08c5202801a76a9f54cd65074bedca48a0ab6a558a752c64f0652015de89821f); front-face corners [(393, 110.41), (1931.71, 109.61), (1926.8, 2114.0), (393, 2114.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "id": 1964,
+   "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-vs.-The-Evil-Legion-of-Dr.-Cread-Playstation-4-PS4-XCE-Special-Limited-Edition-Physical-Copy-Box.png",
+   "sourceSource": "stores",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 59% of an edge is straight): collector box, watermark or overlapping object"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.1625,
+   "edgeResidualPx": {
+    "top": 8.4,
+    "bottom": 6.3,
+    "right": 2.3
+   },
+   "edgeInliers": {
+    "top": 0.591,
+    "bottom": 0.816,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1964,
+   "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/BLB-Blast-Brigade-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+   "sourceSource": "stores",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-005/1964-52c59c43d2.jpg"
+  },
+  {
+   "id": 1970,
+   "title": "Vesper: Zero Light Edition",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-Vesper-Zero-Light-Edition-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+   "sourceSource": "stores",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-005/1970-f8c695b03c.jpg"
+  },
+  {
+   "id": 1970,
+   "title": "Vesper: Zero Light Edition",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/VZL-vesper-zero-light-Playstation-4-PS4-XCE-Special-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+   "sourceSource": "stores",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 60% of an edge is straight): collector box, watermark or overlapping object"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.1652,
+   "edgeResidualPx": {
+    "top": 8.4,
+    "bottom": 9.2,
+    "right": 2.3
+   },
+   "edgeInliers": {
+    "top": 0.596,
+    "bottom": 0.829,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 2465,
+   "title": "Rolling Gunner",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+   "sourceSource": "stores",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-005/2465-15b2405d58.jpg"
+  },
+  {
+   "id": 2465,
+   "title": "Rolling Gunner",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/products/ROG_MockUp_CE-Box_PS4.png",
+   "sourceSource": "stores",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 51% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: bottom-left corner falls outside the image"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0266,
+   "edgeResidualPx": {
+    "top": 0.7,
+    "bottom": 4.3,
+    "right": 3.3
+   },
+   "edgeInliers": {
+    "top": 0.762,
+    "bottom": 0.511,
+    "right": 0.727
+   },
+   "creaseRefinePx": 36
+  },
+  {
+   "id": 2241,
+   "title": "Steel Empire Chronicles",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/products/STE_MockUp_MDCaseholder_PS4.png",
+   "sourceSource": "stores",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 30% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 17.7px > 17.7px): collector box, watermark or overlapping object"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.167,
+   "edgeResidualPx": {
+    "top": 17.7,
+    "bottom": 12.1,
+    "right": 16.2
+   },
+   "edgeInliers": {
+    "top": 0.3,
+    "bottom": 0.624,
+    "right": 0.817
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 2241,
+   "title": "Steel Empire Chronicles",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/2494/7430/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D.png",
+   "sourceSource": "stores",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-005/2241-08c5202801.jpg"
+  }
+ ]
+}

@@ -1,0 +1,3389 @@
+{
+ "summary": {
+  "campaign": "rectify-006",
+  "generatedAt": "2026-12-13T01:37:04+00:00",
+  "sourceBatch": "replace-005",
+  "selection": "explicit",
+  "perspectiveOnly": false,
+  "targets": 7,
+  "pilotIds": [
+   201,
+   1122,
+   1849,
+   1850,
+   1854,
+   1866,
+   1881,
+   1908,
+   1923,
+   1938,
+   1942
+  ],
+  "byPriority": {
+   "missing artwork": 0,
+   "key-art replacement": 8,
+   "no PS4 banner": 2,
+   "other": 1
+  },
+  "refinementsOfApproved": 0,
+  "manualBoundaries": 0,
+  "candidates": 7,
+  "status": {
+   "candidate_ready": 10,
+   "flagged_only": 0,
+   "no_candidate": 1
+  },
+  "attempted": 130,
+  "perspective": 12,
+  "crop": 7,
+  "refused": 111,
+  "visualReview": "checked by eye: 7 fronts kept; back covers, related-product images and a screenshot excluded"
+ },
+ "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+ "standard": "Experimental corrected versions of existing candidate images (pilot). Perspective correction resamples real pixels onto PS4 case proportions; nothing is generated or reconstructed. Each version names its source image and the owner's verdict on it. Screening is not approval.",
+ "units": [
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1tn6.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "key-art replacement",
+   "priorDecisions": [],
+   "unit": "rectify:1938",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_redart",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1938-0e0e3da3fb.jpg",
+     "sha256": "77c1347d87a4263bc1401765795b75001267d20bc46f04ce1296a49e1394df54",
+     "width": 428,
+     "height": 539,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6102,
+     "sourcePage": "https://www.redartgames.com/playstation-4/49-gekido-kintaro-s-revenge-3770011615391.html",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Red Art Games product gallery (PAL edition); modest resolution."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.redartgames.com/3461-large_default/gekido-kintaro-s-revenge.jpg",
+      "sha256": "0e0e3da3fbb52bbe7d360c184990d1f460de20314f415d80e81c817cd3b85d44",
+      "source": "redart",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0257,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6102,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://www.redartgames.com/3461-large_default/gekido-kintaro-s-revenge.jpg",
+      "sourceSha256": "0e0e3da3fbb52bbe7d360c184990d1f460de20314f415d80e81c817cd3b85d44",
+      "method": "perspective",
+      "quad": [
+       [
+        277,
+        0.0
+       ],
+       [
+        693.0,
+        0.0
+       ],
+       [
+        693.0,
+        539.0
+       ],
+       [
+        277,
+        539.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.redartgames.com/3461-large_default/gekido-kintaro-s-revenge.jpg",
+      "sourceHost": "www.redartgames.com",
+      "sourcePage": "https://www.redartgames.com/playstation-4/49-gekido-kintaro-s-revenge-3770011615391.html",
+      "sourceSha256": "0e0e3da3fbb52bbe7d360c184990d1f460de20314f415d80e81c817cd3b85d44",
+      "embedded": "ShelfCheck perspective correction of https://www.redartgames.com/3461-large_default/gekido-kintaro-s-revenge.jpg (sha256 0e0e3da3fbb52bbe7d360c184990d1f460de20314f415d80e81c817cd3b85d44); front-face corners [(277, 0.0), (693.0, 0.0), (693.0, 539.0), (277, 539.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4j9b.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "key-art replacement",
+   "priorDecisions": [],
+   "unit": "rectify:1866",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_redart",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1866-87104662b1.jpg",
+     "sha256": "24f27da857a2e7e57c7c44db84a8cae256790d534a755a5032190c7d197c9e1a",
+     "width": 428,
+     "height": 539,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6746,
+     "sourcePage": "https://www.redartgames.com/playstation-4/307-godstrike-ps4-pre-order.html",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Red Art Games product gallery (PAL edition); modest resolution."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.redartgames.com/2393-large_default/godstrike-ps4-pre-order.jpg",
+      "sha256": "87104662b1bcf815df992fccc11f89054ca7106139062ac3d699fe5bb96255c9",
+      "source": "redart",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0164,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6746,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://www.redartgames.com/2393-large_default/godstrike-ps4-pre-order.jpg",
+      "sourceSha256": "87104662b1bcf815df992fccc11f89054ca7106139062ac3d699fe5bb96255c9",
+      "method": "perspective",
+      "quad": [
+       [
+        273,
+        0.0
+       ],
+       [
+        693.0,
+        0.0
+       ],
+       [
+        693.0,
+        539.0
+       ],
+       [
+        273,
+        539.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.redartgames.com/2393-large_default/godstrike-ps4-pre-order.jpg",
+      "sourceHost": "www.redartgames.com",
+      "sourcePage": "https://www.redartgames.com/playstation-4/307-godstrike-ps4-pre-order.html",
+      "sourceSha256": "87104662b1bcf815df992fccc11f89054ca7106139062ac3d699fe5bb96255c9",
+      "embedded": "ShelfCheck perspective correction of https://www.redartgames.com/2393-large_default/godstrike-ps4-pre-order.jpg (sha256 87104662b1bcf815df992fccc11f89054ca7106139062ac3d699fe5bb96255c9); front-face corners [(273, 0.0), (693.0, 0.0), (693.0, 539.0), (273, 539.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24eu.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "key-art replacement",
+   "priorDecisions": [],
+   "unit": "rectify:1908",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_redart",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1908-26d82bf42d.jpg",
+     "sha256": "7ab41b6a4ae3fb7195f1d38819a9e796de2b2bf7fcd04d72e90d6d841525af99",
+     "width": 428,
+     "height": 539,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6753,
+     "sourcePage": "https://www.redartgames.com/playstation-4/302-project-starship-ps4-pre-order.html",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Red Art Games product gallery (PAL edition); modest resolution."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.redartgames.com/1802-large_default/project-starship-ps4-pre-order.jpg",
+      "sha256": "26d82bf42d8676236726c0d9e11faaaadf56b60fa4584d53d8557873a4ef127c",
+      "source": "redart",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0187,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6753,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://www.redartgames.com/1802-large_default/project-starship-ps4-pre-order.jpg",
+      "sourceSha256": "26d82bf42d8676236726c0d9e11faaaadf56b60fa4584d53d8557873a4ef127c",
+      "method": "perspective",
+      "quad": [
+       [
+        275,
+        0.0
+       ],
+       [
+        693.0,
+        0.0
+       ],
+       [
+        693.0,
+        539.0
+       ],
+       [
+        273,
+        539.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.redartgames.com/1802-large_default/project-starship-ps4-pre-order.jpg",
+      "sourceHost": "www.redartgames.com",
+      "sourcePage": "https://www.redartgames.com/playstation-4/302-project-starship-ps4-pre-order.html",
+      "sourceSha256": "26d82bf42d8676236726c0d9e11faaaadf56b60fa4584d53d8557873a4ef127c",
+      "embedded": "ShelfCheck perspective correction of https://www.redartgames.com/1802-large_default/project-starship-ps4-pre-order.jpg (sha256 26d82bf42d8676236726c0d9e11faaaadf56b60fa4584d53d8557873a4ef127c); front-face corners [(275, 0.0), (693.0, 0.0), (693.0, 539.0), (273, 539.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1z3z.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "key-art replacement",
+   "priorDecisions": [],
+   "unit": "rectify:1122",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_redart",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1122-2f3894fcba.jpg",
+     "sha256": "b9ca64d16f676d6b34cfdeaec57cc622bad638797c5156083efe5024df4ec831",
+     "width": 427,
+     "height": 538,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6269,
+     "sourcePage": "https://www.redartgames.com/playstation-4/54-splasher-playstation-4-3770011615322.html",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Red Art Games product gallery (PAL edition); modest resolution."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.redartgames.com/1348-large_default/splasher-playstation-4.jpg",
+      "sha256": "2f3894fcba45a106237d5c8423334e449e18fd619f9d0af94050c21eaf52ae6d",
+      "source": "redart",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0724,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 0.5,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6269,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://www.redartgames.com/1348-large_default/splasher-playstation-4.jpg",
+      "sourceSha256": "2f3894fcba45a106237d5c8423334e449e18fd619f9d0af94050c21eaf52ae6d",
+      "method": "perspective",
+      "quad": [
+       [
+        323,
+        -0.85
+       ],
+       [
+        656.0,
+        19.82
+       ],
+       [
+        656.0,
+        490.25
+       ],
+       [
+        338,
+        536.77
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.redartgames.com/1348-large_default/splasher-playstation-4.jpg",
+      "sourceHost": "www.redartgames.com",
+      "sourcePage": "https://www.redartgames.com/playstation-4/54-splasher-playstation-4-3770011615322.html",
+      "sourceSha256": "2f3894fcba45a106237d5c8423334e449e18fd619f9d0af94050c21eaf52ae6d",
+      "embedded": "ShelfCheck perspective correction of https://www.redartgames.com/1348-large_default/splasher-playstation-4.jpg (sha256 2f3894fcba45a106237d5c8423334e449e18fd619f9d0af94050c21eaf52ae6d); front-face corners [(323, -0.85), (656.0, 19.82), (656.0, 490.25), (338, 536.77)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co61cu.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "key-art replacement",
+   "priorDecisions": [],
+   "unit": "rectify:1854",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_redart",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1854-4e7a409a02.jpg",
+     "sha256": "0a41800f6ae943db767e84c28b2e93cd3eed9fc5a8d95d3f47af42009520dc92",
+     "width": 390,
+     "height": 491,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6457,
+     "sourcePage": "https://www.redartgames.com/playstation-4/587-super-zangyura-ps4.html",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Red Art Games product gallery (PAL edition); modest resolution."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.redartgames.com/4378-large_default/super-zangyura-ps4.jpg",
+      "sha256": "4e7a409a02857c01d181166c5d2015f8280fec7d482873e0dbf3eef9eca64eef",
+      "source": "redart",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0226,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 7,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6457,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://www.redartgames.com/4378-large_default/super-zangyura-ps4.jpg",
+      "sourceSha256": "4e7a409a02857c01d181166c5d2015f8280fec7d482873e0dbf3eef9eca64eef",
+      "method": "perspective",
+      "quad": [
+       [
+        300,
+        24.0
+       ],
+       [
+        681.0,
+        24.0
+       ],
+       [
+        681.0,
+        515.0
+       ],
+       [
+        300,
+        515.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 7,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.redartgames.com/4378-large_default/super-zangyura-ps4.jpg",
+      "sourceHost": "www.redartgames.com",
+      "sourcePage": "https://www.redartgames.com/playstation-4/587-super-zangyura-ps4.html",
+      "sourceSha256": "4e7a409a02857c01d181166c5d2015f8280fec7d482873e0dbf3eef9eca64eef",
+      "embedded": "ShelfCheck perspective correction of https://www.redartgames.com/4378-large_default/super-zangyura-ps4.jpg (sha256 4e7a409a02857c01d181166c5d2015f8280fec7d482873e0dbf3eef9eca64eef); front-face corners [(300, 24.0), (681.0, 24.0), (681.0, 515.0), (300, 515.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "priority": 3,
+   "reason": "missing_ps4_banner",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/23c29a14-07e9-4287-83f1-633760375583.webp",
+    "sha256": "7e494c92a6ba5eb2b2311df0f9c4d12728d39eb2485eb5cfbf43c80eb10456b9",
+    "source": "GAMEYE",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "missing_ps4_banner",
+    "width": 200,
+    "height": 300
+   },
+   "correctionPriority": "no PS4 banner",
+   "priorDecisions": [],
+   "unit": "rectify:1942",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_redart",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1942-e514fe3d7a.jpg",
+     "sha256": "1f5a51a79e6bcd5e77c3be1d4b0d6cf93c7826c05492f400f30d22f065bf42b8",
+     "width": 428,
+     "height": 539,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.8809,
+     "sourcePage": "https://www.redartgames.com/playstation-4/38-fullblast-playstation-4-3770011615193.html",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Red Art Games product gallery (PAL edition); modest resolution."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.redartgames.com/139-large_default/fullblast-playstation-4.jpg",
+      "sha256": "e514fe3d7abfbec323fab71d1c147ef524bc104854978bab2029366be3357da0",
+      "source": "redart",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0164,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.8809,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://www.redartgames.com/139-large_default/fullblast-playstation-4.jpg",
+      "sourceSha256": "e514fe3d7abfbec323fab71d1c147ef524bc104854978bab2029366be3357da0",
+      "method": "perspective",
+      "quad": [
+       [
+        273,
+        0.0
+       ],
+       [
+        693.0,
+        0.0
+       ],
+       [
+        693.0,
+        539.0
+       ],
+       [
+        273,
+        539.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.redartgames.com/139-large_default/fullblast-playstation-4.jpg",
+      "sourceHost": "www.redartgames.com",
+      "sourcePage": "https://www.redartgames.com/playstation-4/38-fullblast-playstation-4-3770011615193.html",
+      "sourceSha256": "e514fe3d7abfbec323fab71d1c147ef524bc104854978bab2029366be3357da0",
+      "embedded": "ShelfCheck perspective correction of https://www.redartgames.com/139-large_default/fullblast-playstation-4.jpg (sha256 e514fe3d7abfbec323fab71d1c147ef524bc104854978bab2029366be3357da0); front-face corners [(273, 0.0), (693.0, 0.0), (693.0, 539.0), (273, 539.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "priority": 3,
+   "reason": "missing_ps4_banner",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b1d7a4b3-8051-4e58-bfac-8d3579ce6371.webp",
+    "sha256": "bbba70d22a3043dc8cb7bcc732ba0633e0e7282c06d545b0df05bdf1b9676941",
+    "source": "GAMEYE",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "missing_ps4_banner",
+    "width": 1200,
+    "height": 1600
+   },
+   "correctionPriority": "no PS4 banner",
+   "priorDecisions": [],
+   "unit": "rectify:1850",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_redart",
+     "match": "exact",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-006/1850-b06d7237a5.jpg",
+     "sha256": "1476e46ce22955f6f2bb34d1701284550930bdf2a21adadc8e76d53f37badfa2",
+     "width": 390,
+     "height": 491,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.648,
+     "sourcePage": "https://www.redartgames.com/playstation-4/640-lost-ruins-ps4.html",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source: Red Art Games product gallery (PAL edition); modest resolution."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.redartgames.com/4898-large_default/lost-ruins-ps4.jpg",
+      "sha256": "b06d7237a5027ab7c7413e88537f6d19afa63a01bf4ba048c6dbb3aa928e3388",
+      "source": "redart",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0205,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.648,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://www.redartgames.com/4898-large_default/lost-ruins-ps4.jpg",
+      "sourceSha256": "b06d7237a5027ab7c7413e88537f6d19afa63a01bf4ba048c6dbb3aa928e3388",
+      "method": "perspective",
+      "quad": [
+       [
+        301,
+        24.0
+       ],
+       [
+        681.0,
+        24.0
+       ],
+       [
+        681.0,
+        515.0
+       ],
+       [
+        299,
+        515.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.redartgames.com/4898-large_default/lost-ruins-ps4.jpg",
+      "sourceHost": "www.redartgames.com",
+      "sourcePage": "https://www.redartgames.com/playstation-4/640-lost-ruins-ps4.html",
+      "sourceSha256": "b06d7237a5027ab7c7413e88537f6d19afa63a01bf4ba048c6dbb3aa928e3388",
+      "embedded": "ShelfCheck perspective correction of https://www.redartgames.com/4898-large_default/lost-ruins-ps4.jpg (sha256 b06d7237a5027ab7c7413e88537f6d19afa63a01bf4ba048c6dbb3aa928e3388); front-face corners [(301, 24.0), (681.0, 24.0), (681.0, 515.0), (299, 515.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4947-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.56/0.28)",
+    "perspective: banner does not run edge to edge (0.50): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.942, edge tilt 0.102): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.298 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.1026,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 15,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.5583,
+   "bannerPixelRatio": 0.2778,
+   "bannerFullWidth": 0.5
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/1723-large_default/double-kick-heroes-steelbook-edition-switch-.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.00/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.951, edge tilt 0.092): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0709,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0,
+   "bannerPixelRatio": 0.0,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4820-large_default/legend-of-keepers-careers-of-a-dungeon-master-nintendo-switch-master-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.03/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "perspective: corrected front is below 300 px",
+    "crop: content is not a flat rectangle (fill 0.946, edge tilt 0.102): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.1094,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0258,
+   "bannerPixelRatio": 0.0011,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4948-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.885, edge tilt 0.150): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: cropped aspect 1.825 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4949-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 14% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 4.6px > 3.0px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.869, edge tilt 0.212): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.069 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.1565,
+   "edgeResidualPx": {
+    "top": 4.6,
+    "bottom": 3.2,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 0.242,
+    "bottom": 0.136,
+    "right": 0.709
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4950-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 24% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 4.0px > 3.0px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.928, edge tilt 0.000): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: cropped aspect 1.814 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(2, 2, 2)",
+   "spineFraction": 0.0349,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 1.0,
+    "right": 4.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 0.242
+   },
+   "creaseRefinePx": 7
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4951-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.940, edge tilt 0.018): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4952-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.964, edge tilt 0.033): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.169 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4953-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.918, edge tilt 0.022): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.007 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4954-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.931, edge tilt 0.233): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.635 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4955-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 8% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.1px > 3.0px): collector box, watermark or overlapping object",
+    "perspective: bottom-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.803, edge tilt 0.568): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop"
+   ],
+   "background": "plain rgb(1, 1, 1)",
+   "spineFraction": 0.1579,
+   "edgeResidualPx": {
+    "top": 1.9,
+    "bottom": 3.1,
+    "right": 2.9
+   },
+   "edgeInliers": {
+    "top": 0.797,
+    "bottom": 0.146,
+    "right": 0.076
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4956-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.870 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4957-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/4958-large_default/brok-the-investigator-ps4-exclusive-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.443 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/5616-large_default/oni-road-to-be-the-mightiest-oni-ps5-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.02): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.896, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0573,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 12,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.1011,
+   "bannerFullWidth": 0.0167
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "sourceUrl": "https://www.redartgames.com/5945-large_default/dead-end-city-ps5-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.00/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.883, edge tilt 0.098): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0855,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 9,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0,
+   "bannerPixelRatio": 0.0,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/3460-large_default/gekido-kintaro-s-revenge.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.60): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.902, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0625,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.5
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 9,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4015,
+   "bannerFullWidth": 0.6
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/236-large_default/gekido-kintaro-s-revenge.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/237-large_default/gekido-kintaro-s-revenge.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.061 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/238-large_default/gekido-kintaro-s-revenge.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 25% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.5px > 3.0px): collector box, watermark or overlapping object",
+    "perspective: top-right corner falls outside the image",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.1568,
+   "edgeResidualPx": {
+    "top": 3.3,
+    "bottom": 0.0,
+    "right": 3.5
+   },
+   "edgeInliers": {
+    "top": 0.626,
+    "bottom": 1.0,
+    "right": 0.248
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/239-large_default/gekido-kintaro-s-revenge.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 29% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.3px > 3.0px): collector box, watermark or overlapping object",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.1568,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 3.3
+   },
+   "edgeInliers": {
+    "top": 0.661,
+    "bottom": 1.0,
+    "right": 0.291
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/3461-large_default/gekido-kintaro-s-revenge.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1938-0e0e3da3fb.jpg"
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/3462-large_default/gekido-kintaro-s-revenge.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 62% of an edge is straight): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.869, edge tilt 0.228): render, angled or photographed case",
+    "crop: cropped aspect 0.979 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0162,
+   "edgeResidualPx": {
+    "top": 2.9,
+    "bottom": 2.0,
+    "right": 2.9
+   },
+   "edgeInliers": {
+    "top": 0.732,
+    "bottom": 0.623,
+    "right": 0.955
+   },
+   "creaseRefinePx": 17
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/412-large_default/gekido-kintaro-s-revenge.jpg",
+   "sourceSource": "redart",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1938-e47a164de7.jpg"
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/4500-large_default/spellcaster-university-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.54): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.952, edge tilt 0.048): render, angled or photographed case",
+    "crop: cropped aspect 0.648 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0844,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 1.1,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 10,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3409,
+   "bannerFullWidth": 0.5433
+  },
+  {
+   "id": 1938,
+   "title": "Gekido Kintaro's Revenge",
+   "sourceUrl": "https://www.redartgames.com/8225-large_default/bloody-rally-show-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.655 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0739,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 17,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.5602,
+   "bannerFullWidth": 0.58
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/8229-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.60): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.936, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0573,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 14,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4074,
+   "bannerFullWidth": 0.6033
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/2393-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1866-87104662b1.jpg"
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/2394-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1866-63339fee1d.jpg"
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/2396-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/2397-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/2398-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.923, edge tilt 0.150): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.561 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/2399-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.908, edge tilt 0.372): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.376 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/2400-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/2401-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 8% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.9px > 3.2px): collector box, watermark or overlapping object",
+    "perspective: bottom-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.861, edge tilt 0.407): render, angled or photographed case",
+    "crop: cropped aspect 1.778 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(10, 30, 55)",
+   "spineFraction": 0.1653,
+   "edgeResidualPx": {
+    "top": 2.0,
+    "bottom": 3.7,
+    "right": 3.9
+   },
+   "edgeInliers": {
+    "top": 0.629,
+    "bottom": 0.773,
+    "right": 0.084
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1866,
+   "title": "Godstrike",
+   "sourceUrl": "https://www.redartgames.com/3405-large_default/godstrike-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 63% of an edge is straight): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.864, edge tilt 0.300): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.636 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0183,
+   "edgeResidualPx": {
+    "top": 2.9,
+    "bottom": 2.2,
+    "right": 2.9
+   },
+   "edgeInliers": {
+    "top": 0.736,
+    "bottom": 0.635,
+    "right": 0.912
+   },
+   "creaseRefinePx": 19
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/972-large_default/monster-prom-xxl-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0724,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 18,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3604,
+   "bannerFullWidth": 0.5833
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/1319-large_default/monster-prom-xxl-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/1320-large_default/monster-prom-xxl-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.776, edge tilt 0.000): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/1321-large_default/monster-prom-xxl-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.428 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/1322-large_default/monster-prom-xxl-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.852, edge tilt 0.048): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/1323-large_default/monster-prom-xxl-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/2636-large_default/they-always-run-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1923-21a9e5b1b6.jpg"
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/2671-large_default/smelter-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.47): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.934, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.652 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0616,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.6,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 13,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3368,
+   "bannerFullWidth": 0.4733
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/5235-large_default/shinorubi-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.53): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.934, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0761,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.6,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 8,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4116,
+   "bannerFullWidth": 0.53
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/6131-large_default/skautfold-into-the-fray-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.60): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.937, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0573,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 15,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4047,
+   "bannerFullWidth": 0.6033
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/922-large_default/monster-prom-xxl-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.58/0.35)",
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.445 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0163,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 8,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.5806,
+   "bannerPixelRatio": 0.351,
+   "bannerFullWidth": 0.58
+  },
+  {
+   "id": 1923,
+   "title": "Monster Prom XXL",
+   "sourceUrl": "https://www.redartgames.com/973-large_default/monster-prom-xxl-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.59): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.830, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0625,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.6,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3956,
+   "bannerFullWidth": 0.5867
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1803-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.931, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.656 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0726,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.6,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 8,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4003,
+   "bannerFullWidth": 0.5833
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1801-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1908-7d4d20dc30.jpg"
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1802-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1908-26d82bf42d.jpg"
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1804-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1805-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.902, edge tilt 0.005): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.015 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1806-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.918, edge tilt 0.510): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1807-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 3% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.5px > 3.2px): collector box, watermark or overlapping object",
+    "perspective: bottom-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.705, edge tilt 0.268): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0177,
+   "edgeResidualPx": {
+    "top": 3.5,
+    "bottom": 3.2,
+    "right": 1.4
+   },
+   "edgeInliers": {
+    "top": 0.073,
+    "bottom": 0.21,
+    "right": 0.032
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1808-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1809-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 3% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.5px > 3.2px): collector box, watermark or overlapping object",
+    "perspective: bottom-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.774, edge tilt 0.070): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.703 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0427,
+   "edgeResidualPx": {
+    "top": 3.5,
+    "bottom": 0.0,
+    "right": 3.4
+   },
+   "edgeInliers": {
+    "top": 0.099,
+    "bottom": 0.7,
+    "right": 0.035
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1810-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.930 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/1811-large_default/project-starship-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.947, edge tilt 0.128): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1908,
+   "title": "Project Starship",
+   "sourceUrl": "https://www.redartgames.com/5651-large_default/promenade-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.57): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.911, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0741,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 12,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3498,
+   "bannerFullWidth": 0.57
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/2404-large_default/spacewing-war.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.55): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.943, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0741,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3363,
+   "bannerFullWidth": 0.55
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/2388-large_default/spacewing-war.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.00/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.02,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0,
+   "bannerPixelRatio": 0.0,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/2389-large_default/spacewing-war.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1881-e606211f93.jpg"
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/2390-large_default/spacewing-war.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.00/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.02,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 0.983
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0,
+   "bannerPixelRatio": 0.0,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/2391-large_default/spacewing-war.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 3.7px > 3.2px): collector box, watermark or overlapping object",
+    "perspective: no clear spine/front crease (spine fraction 0.237)",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.2367,
+   "edgeResidualPx": {
+    "top": 2.0,
+    "bottom": 0.0,
+    "right": 3.7
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 0.958
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/2392-large_default/spacewing-war.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.00/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.02,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0,
+   "bannerPixelRatio": 0.0,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/2402-large_default/spacewing-war.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.60): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.930, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.656 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0726,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.6,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 18,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.5755,
+   "bannerFullWidth": 0.6033
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/2403-large_default/spacewing-war.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 12% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.3px > 3.2px): collector box, watermark or overlapping object",
+    "perspective: top-left corner falls outside the image",
+    "perspective: top-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.759, edge tilt 0.655): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.949 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.1165,
+   "edgeResidualPx": {
+    "top": 3.3,
+    "bottom": 3.1,
+    "right": 2.0
+   },
+   "edgeInliers": {
+    "top": 0.28,
+    "bottom": 0.12,
+    "right": 0.751
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/5638-large_default/promenade-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.54): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.875, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0761,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.6,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3827,
+   "bannerFullWidth": 0.54
+  },
+  {
+   "id": 1881,
+   "title": "Spacewing War",
+   "sourceUrl": "https://www.redartgames.com/8413-large_default/romancing-saga-minstrel-song-remastered-international-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.55): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.831, edge tilt 0.128): render, angled or photographed case",
+    "crop: cropped aspect 0.656 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0739,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3482,
+   "bannerFullWidth": 0.5533
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "sourceUrl": "https://www.redartgames.com/1348-large_default/splasher-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1122-2f3894fcba.jpg"
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "sourceUrl": "https://www.redartgames.com/1061-large_default/splasher-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.59): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.935, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0625,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.5
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3914,
+   "bannerFullWidth": 0.5867
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "sourceUrl": "https://www.redartgames.com/251-large_default/splasher-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "sourceUrl": "https://www.redartgames.com/252-large_default/splasher-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 52% of an edge is straight): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.968, edge tilt 0.028): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(32, 39, 45)",
+   "spineFraction": 0.1552,
+   "edgeResidualPx": {
+    "top": 2.0,
+    "bottom": 3.2,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 0.87,
+    "bottom": 0.516,
+    "right": 0.651
+   },
+   "creaseRefinePx": 26
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "sourceUrl": "https://www.redartgames.com/253-large_default/splasher-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.922, edge tilt 0.065): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.067 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "sourceUrl": "https://www.redartgames.com/254-large_default/splasher-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "sourceUrl": "https://www.redartgames.com/255-large_default/splasher-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "sourceUrl": "https://www.redartgames.com/256-large_default/splasher-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 10% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.3px > 3.2px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.909, edge tilt 0.013): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(12, 51, 17)",
+   "spineFraction": 0.0195,
+   "edgeResidualPx": {
+    "top": 2.2,
+    "bottom": 3.3,
+    "right": 2.9
+   },
+   "edgeInliers": {
+    "top": 0.1,
+    "bottom": 0.819,
+    "right": 0.692
+   },
+   "creaseRefinePx": 24
+  },
+  {
+   "id": 1122,
+   "title": "Splasher",
+   "sourceUrl": "https://www.redartgames.com/405-large_default/splasher-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1122-6ae2721f79.jpg"
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4376-large_default/super-zangyura-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.61): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.936, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0573,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 14,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4122,
+   "bannerFullWidth": 0.61
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4064-large_default/oaken-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.50): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.934, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0761,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.6,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 8,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.5398,
+   "bannerFullWidth": 0.4967
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4368-large_default/super-zangyura-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.00/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0182,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0,
+   "bannerPixelRatio": 0.0,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4371-large_default/super-zangyura-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.10/0.00)",
+    "perspective: banner does not run edge to edge (0.01): spine left in or banner cut",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.056 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0177,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 57,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.1028,
+   "bannerPixelRatio": 0.0039,
+   "bannerFullWidth": 0.0067
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4372-large_default/super-zangyura-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.00/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0177,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0,
+   "bannerPixelRatio": 0.0,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4374-large_default/super-zangyura-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.04/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0177,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 37,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0417,
+   "bannerPixelRatio": 0.0012,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4377-large_default/super-zangyura-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1854-35345dd0a3.jpg"
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4378-large_default/super-zangyura-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1854-4e7a409a02.jpg"
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/5816-large_default/rogue-aces-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.57/0.31)",
+    "perspective: banner does not run edge to edge (0.57): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.942, edge tilt 0.107): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.328 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0855,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 6,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.5722,
+   "bannerPixelRatio": 0.3101,
+   "bannerFullWidth": 0.57
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4383-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.57): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0753,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 13,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3556,
+   "bannerFullWidth": 0.5733
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/4389-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1854-2e4d1ea3e9.jpg"
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/5155-large_default/super-zangyura-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline has gaps: not one solid case shape",
+    "crop: content is not a flat rectangle (fill 0.772, edge tilt 0.168): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent"
+  },
+  {
+   "id": 1854,
+   "title": "Super Zangyura",
+   "sourceUrl": "https://www.redartgames.com/8227-large_default/bloody-rally-show-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.52): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.936, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.652 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0645,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.6,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 9,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3998,
+   "bannerFullWidth": 0.5233
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "sourceUrl": "https://www.redartgames.com/3433-large_default/fullblast-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.60): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.891, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0625,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.5
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 11,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.6793,
+   "bannerFullWidth": 0.6033
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "sourceUrl": "https://www.redartgames.com/139-large_default/fullblast-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1942-e514fe3d7a.jpg"
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "sourceUrl": "https://www.redartgames.com/141-large_default/fullblast-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.894, edge tilt 0.033): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.441 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "sourceUrl": "https://www.redartgames.com/142-large_default/fullblast-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.887, edge tilt 0.185): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.044 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "sourceUrl": "https://www.redartgames.com/143-large_default/fullblast-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.887, edge tilt 0.185): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.319 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "sourceUrl": "https://www.redartgames.com/3435-large_default/fullblast-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 62% of an edge is straight): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.853, edge tilt 0.260): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.665 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0166,
+   "edgeResidualPx": {
+    "top": 2.9,
+    "bottom": 2.3,
+    "right": 2.9
+   },
+   "edgeInliers": {
+    "top": 0.739,
+    "bottom": 0.616,
+    "right": 0.946
+   },
+   "creaseRefinePx": 16
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "sourceUrl": "https://www.redartgames.com/408-large_default/fullblast-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1942-638d53b182.jpg"
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "sourceUrl": "https://www.redartgames.com/5321-large_default/itorah-playstation-4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.59): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.854, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0573,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3998,
+   "bannerFullWidth": 0.5867
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4890-large_default/lost-ruins-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.61): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.937, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0573,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 14,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4113,
+   "bannerFullWidth": 0.61
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/1342-large_default/galaxy-of-pen-and-paper-1-edition-ps4-pre-order.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1850-8e5fafd423.jpg"
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4892-large_default/lost-ruins-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 5% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.3px > 3.0px): collector box, watermark or overlapping object",
+    "perspective: top-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.803, edge tilt 0.242): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.539 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0677,
+   "edgeResidualPx": {
+    "top": 3.3,
+    "bottom": 1.9,
+    "right": 2.9
+   },
+   "edgeInliers": {
+    "top": 0.047,
+    "bottom": 0.969,
+    "right": 0.681
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4893-large_default/lost-ruins-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 9% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.4px > 3.0px): collector box, watermark or overlapping object",
+    "perspective: top-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.775, edge tilt 0.080): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0193,
+   "edgeResidualPx": {
+    "top": 3.1,
+    "bottom": 3.1,
+    "right": 3.4
+   },
+   "edgeInliers": {
+    "top": 0.088,
+    "bottom": 0.229,
+    "right": 0.129
+   },
+   "creaseRefinePx": 27
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4894-large_default/lost-ruins-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.748, edge tilt 0.015): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4895-large_default/lost-ruins-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4896-large_default/lost-ruins-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 6% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.3px > 3.0px): collector box, watermark or overlapping object",
+    "perspective: top-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.908, edge tilt 0.468): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0193,
+   "edgeResidualPx": {
+    "top": 3.0,
+    "bottom": 3.3,
+    "right": 1.9
+   },
+   "edgeInliers": {
+    "top": 0.061,
+    "bottom": 0.648,
+    "right": 0.684
+   },
+   "creaseRefinePx": 34
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4897-large_default/lost-ruins-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.882, edge tilt 0.142): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.267 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4898-large_default/lost-ruins-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/1850-b06d7237a5.jpg"
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/7395-large_default/macross-shooting-insight-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.656 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0737,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 13,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4498,
+   "bannerFullWidth": 0.58
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/8204-large_default/romancing-saga-minstrel-song-remastered-international-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.105): render, angled or photographed case",
+    "crop: cropped aspect 0.655 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0739,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 18,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.35,
+   "bannerFullWidth": 0.5767
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4912-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.105): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0753,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 13,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4138,
+   "bannerFullWidth": 0.5767
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/4911-large_default/lost-ruins-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: outline has gaps: not one solid case shape",
+    "crop: content is not a flat rectangle (fill 0.850, edge tilt 0.095): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.051 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent"
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/5884-large_default/guild-of-darksteel-nintendo-switch-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.00/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.095): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0554,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0,
+   "bannerPixelRatio": 0.0,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/6862-large_default/berserk-boy-ps5-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (1.00/0.05)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.870, edge tilt 0.107): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0741,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 15,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.0462,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://www.redartgames.com/8583-large_default/super-bomberman-collection-ps5-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front fails the PS4 banner check (0.00/0.00)",
+    "perspective: banner does not run edge to edge (0.00): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.883, edge tilt 0.100): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0938,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 6,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.0,
+   "bannerPixelRatio": 0.0,
+   "bannerFullWidth": 0.0
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/3496-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.55): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.656 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0722,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4882,
+   "bannerFullWidth": 0.5533
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/1509-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/201-27cbcfbd1b.jpg"
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/3495-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.60): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.942, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0611,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 12,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.5765,
+   "bannerFullWidth": 0.6033
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/4244-large_default/oaken-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.47): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.943, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0741,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 16,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3863,
+   "bannerFullWidth": 0.4667
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/4294-large_default/revita-ps4-deluxe-edition.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0753,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 13,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3607,
+   "bannerFullWidth": 0.5767
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/835-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-006/201-6441b2cbec.jpg"
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/840-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.106 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/841-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/842-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/843-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/844-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.626 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/845-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped aspect 1.715 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/846-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.637 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://www.redartgames.com/847-large_default/braveland-trilogy-pre-order-ps4.jpg",
+   "sourceSource": "redart",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "summary": {
+  "campaign": "rectify-003",
+  "generatedAt": "2026-12-11T23:21:21+00:00",
+  "sourceBatch": "replace-002",
+  "selection": "explicit",
+  "perspectiveOnly": false,
+  "targets": 5,
+  "pilotIds": [
+   238,
+   1375,
+   2011,
+   2344,
+   3179,
+   3185,
+   3196
+  ],
+  "byPriority": {
+   "missing artwork": 3,
+   "key-art replacement": 4,
+   "no PS4 banner": 0,
+   "other": 0
+  },
+  "refinementsOfApproved": 0,
+  "manualBoundaries": 0,
+  "candidates": 5,
+  "status": {
+   "candidate_ready": 5,
+   "flagged_only": 0,
+   "no_candidate": 2
+  },
+  "attempted": 9,
+  "perspective": 3,
+  "crop": 3,
+  "refused": 3,
+  "visualReview": "checked by eye; duplicate Super Robot Wars X crop dropped; Caveman Warriors and Silt refused by the engine"
+ },
+ "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+ "standard": "Experimental corrected versions of existing candidate images (pilot). Perspective correction resamples real pixels onto PS4 case proportions; nothing is generated or reconstructed. Each version names its source image and the owner's verdict on it. Screening is not approval.",
+ "units": [
+  {
+   "id": 3196,
+   "title": "Manifold Garden",
+   "priority": 1,
+   "reason": "missing_cover",
+   "bucket": "missing cover",
+   "packages": [],
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "missing artwork",
+   "priorDecisions": [],
+   "unit": "rectify:3196",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_pricecharting",
+     "match": "JP product page",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3196-bee7ec5d36.jpg",
+     "sha256": "9f800e286195cc87bc5c66eda4573bf73117d2beec4a99147fe8e12f782fc169",
+     "width": 1200,
+     "height": 1500,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 0.9972,
+     "bannerPixelRatio": 0.5199,
+     "sourcePage": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden?q=manifold+garden+playstation+4",
+     "note": "Cropped: padding and case edges removed, same pixels. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source is the JP edition."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/ef81d657eaf60a7c64d97cf0150d1dc1bb1026e9eab2879dbf3aec927532ced2/1600.jpg",
+      "sha256": "bee7ec5d36503e675e821fa97590d99978da15542de539579aedf335bac7fd9c",
+      "source": "pricecharting",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "steps": [
+       "trim uniform border/padding"
+      ]
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ef81d657eaf60a7c64d97cf0150d1dc1bb1026e9eab2879dbf3aec927532ced2/1600.jpg",
+      "sourceSha256": "bee7ec5d36503e675e821fa97590d99978da15542de539579aedf335bac7fd9c",
+      "method": "crop",
+      "box": [
+       152,
+       0,
+       1352,
+       1500
+      ],
+      "steps": [
+       "trim uniform border/padding"
+      ],
+      "flatten": "alpha over white",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ef81d657eaf60a7c64d97cf0150d1dc1bb1026e9eab2879dbf3aec927532ced2/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden?q=manifold+garden+playstation+4",
+      "sourceSha256": "bee7ec5d36503e675e821fa97590d99978da15542de539579aedf335bac7fd9c",
+      "embedded": "ShelfCheck tweak of https://storage.googleapis.com/images.pricecharting.com/ef81d657eaf60a7c64d97cf0150d1dc1bb1026e9eab2879dbf3aec927532ced2/1600.jpg (sha256 bee7ec5d36503e675e821fa97590d99978da15542de539579aedf335bac7fd9c); crop box [152, 0, 1352, 1500]; pixels unchanged, not resized"
+     }
+    }
+   ]
+  },
+  {
+   "id": 3179,
+   "title": "Sonic Racing: CrossWorlds",
+   "priority": 1,
+   "reason": "missing_cover",
+   "bucket": "missing cover",
+   "packages": [],
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "missing artwork",
+   "priorDecisions": [],
+   "unit": "rectify:3179",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_pricecharting",
+     "match": "PAL product page",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3179-2abcf32dcd.jpg",
+     "sha256": "8182a17423b0bed4e0545d56905486ab5ada71a41d8df0f198cd8d27183abfbe",
+     "width": 1181,
+     "height": 1488,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6091,
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/sonic-racing-crossworlds",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/azoxx4xzzcuu2p72/1600.jpg",
+      "sha256": "2abcf32dcd701860c88c0d95f13ffbc7d62f4b4303cd5bcc10ed626acbc02658",
+      "source": "pricecharting",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(252, 252, 252)",
+      "spineFraction": 0.0212,
+      "edgeResidualPx": {
+       "top": 0.8,
+       "bottom": 1.0,
+       "right": 0.6
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 18,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6091,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/azoxx4xzzcuu2p72/1600.jpg",
+      "sourceSha256": "2abcf32dcd701860c88c0d95f13ffbc7d62f4b4303cd5bcc10ed626acbc02658",
+      "method": "perspective",
+      "quad": [
+       [
+        45,
+        3.05
+       ],
+       [
+        1167.07,
+        1.64
+       ],
+       [
+        1163.57,
+        1489.98
+       ],
+       [
+        60,
+        1490.08
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 18,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/azoxx4xzzcuu2p72/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/sonic-racing-crossworlds",
+      "sourceSha256": "2abcf32dcd701860c88c0d95f13ffbc7d62f4b4303cd5bcc10ed626acbc02658",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/azoxx4xzzcuu2p72/1600.jpg (sha256 2abcf32dcd701860c88c0d95f13ffbc7d62f4b4303cd5bcc10ed626acbc02658); front-face corners [(45, 3.05), (1167.07, 1.64), (1163.57, 1489.98), (60, 1490.08)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 3185,
+   "title": "Super Robot Wars X",
+   "priority": 1,
+   "reason": "missing_cover",
+   "bucket": "missing cover",
+   "packages": [],
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "missing artwork",
+   "priorDecisions": [],
+   "unit": "rectify:3185",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_pricecharting",
+     "match": "Asian English product page",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/3185-de085206c1.jpg",
+     "sha256": "6b2e4c8a1e2aa615bb842eb943f796b253de9adb40c517a5455fec91a2e8f96b",
+     "width": 1226,
+     "height": 1500,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6613,
+     "sourcePage": "https://www.pricecharting.com/game/asian-english-playstation-4/super-robot-wars-x",
+     "note": "Cropped: padding and case edges removed, same pixels. Derived from an image not yet reviewed.",
+     "upgradeNotes": [
+      "Source is the Asian English edition."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/0169d5b7ca17ab472e36bd7c4d7ccacdc15893ac54df1805ca6d0bb9e5fb15a7/1600.jpg",
+      "sha256": "de085206c147d47b54a3715e32484207e8d0ab1eb5a0f166fc56887ec0ea1986",
+      "source": "pricecharting",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "steps": []
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/0169d5b7ca17ab472e36bd7c4d7ccacdc15893ac54df1805ca6d0bb9e5fb15a7/1600.jpg",
+      "sourceSha256": "de085206c147d47b54a3715e32484207e8d0ab1eb5a0f166fc56887ec0ea1986",
+      "method": "crop",
+      "box": [
+       3,
+       0,
+       1229,
+       1500
+      ],
+      "steps": [],
+      "flatten": "alpha over white",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/0169d5b7ca17ab472e36bd7c4d7ccacdc15893ac54df1805ca6d0bb9e5fb15a7/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": "https://www.pricecharting.com/game/asian-english-playstation-4/super-robot-wars-x",
+      "sourceSha256": "de085206c147d47b54a3715e32484207e8d0ab1eb5a0f166fc56887ec0ea1986",
+      "embedded": "ShelfCheck tweak of https://storage.googleapis.com/images.pricecharting.com/0169d5b7ca17ab472e36bd7c4d7ccacdc15893ac54df1805ca6d0bb9e5fb15a7/1600.jpg (sha256 de085206c147d47b54a3715e32484207e8d0ab1eb5a0f166fc56887ec0ea1986); crop box [3, 0, 1229, 1500]; pixels unchanged, not resized"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2011,
+   "title": "Night Book",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3gin.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "key-art replacement",
+   "priorDecisions": [],
+   "unit": "rectify:2011",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_pricecharting",
+     "match": "US/NTSC product page",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/2011-7588caeb67.jpg",
+     "sha256": "39bb575c7a195026c7249ce40f05da2434f68e0b2b92ce300ed68b1dffd2e9fd",
+     "width": 421,
+     "height": 530,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6199,
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/night-book?q=night+book+playstation+4",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/57d98bc7a8052d5ee269c41bd8bd659d13525feb8ef033bc41c2f63cf185daa4/1600.jpg",
+      "sha256": "7588caeb67e278370fb6e361279f94973cc7eb0454ffd795d4c8e90a47e40c27",
+      "source": "pricecharting",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(0, 0, 0)",
+      "spineFraction": 0.0654,
+      "edgeResidualPx": {
+       "top": 0.5,
+       "bottom": 1.3,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 10,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6199,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/57d98bc7a8052d5ee269c41bd8bd659d13525feb8ef033bc41c2f63cf185daa4/1600.jpg",
+      "sourceSha256": "7588caeb67e278370fb6e361279f94973cc7eb0454ffd795d4c8e90a47e40c27",
+      "method": "perspective",
+      "quad": [
+       [
+        163,
+        60.21
+       ],
+       [
+        470.0,
+        79.41
+       ],
+       [
+        470.0,
+        542.43
+       ],
+       [
+        156,
+        589.69
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 10,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/57d98bc7a8052d5ee269c41bd8bd659d13525feb8ef033bc41c2f63cf185daa4/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": "https://www.pricecharting.com/game/playstation-4/night-book?q=night+book+playstation+4",
+      "sourceSha256": "7588caeb67e278370fb6e361279f94973cc7eb0454ffd795d4c8e90a47e40c27",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/57d98bc7a8052d5ee269c41bd8bd659d13525feb8ef033bc41c2f63cf185daa4/1600.jpg (sha256 7588caeb67e278370fb6e361279f94973cc7eb0454ffd795d4c8e90a47e40c27); front-face corners [(163, 60.21), (470.0, 79.41), (470.0, 542.43), (156, 589.69)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1375,
+   "title": "Twin Breaker: A Sacred Symbols Adventure",
+   "priority": 3,
+   "reason": "key_art_only",
+   "bucket": "synthetic / key art",
+   "packages": [],
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gmr.jpg",
+    "sha256": null,
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "width": null,
+    "height": null
+   },
+   "correctionPriority": "key-art replacement",
+   "priorDecisions": [],
+   "unit": "rectify:1375",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_pricecharting",
+     "match": "US/NTSC product page",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-003/1375-8de765635f.jpg",
+     "sha256": "1bdb01b4911262949e3c02ca036a762e9ae9bec35db55ca4a6de868a099d64bd",
+     "width": 397,
+     "height": 500,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5548,
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/twin-breaker-a-sacred-symbols-adventure?q=twin+breaker%3A+a+sacred+symbols+adventure+playstation+4",
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/08bbca97f6e67a8acc33c82d725c01dfbd7a8e1373f7b222fd8b124023a26f70/1600.jpg",
+      "sha256": "8de765635f2ef49617649dcabd21ca7b4962257a65d67171fb37970686011de5",
+      "source": "pricecharting",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.1114,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 0.6,
+       "right": 1.7
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5548,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/08bbca97f6e67a8acc33c82d725c01dfbd7a8e1373f7b222fd8b124023a26f70/1600.jpg",
+      "sourceSha256": "8de765635f2ef49617649dcabd21ca7b4962257a65d67171fb37970686011de5",
+      "method": "perspective",
+      "quad": [
+       [
+        119,
+        -0.62
+       ],
+       [
+        416.2,
+        30.78
+       ],
+       [
+        412.57,
+        455.01
+       ],
+       [
+        125,
+        499.06
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/08bbca97f6e67a8acc33c82d725c01dfbd7a8e1373f7b222fd8b124023a26f70/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": "https://www.pricecharting.com/game/playstation-4/twin-breaker-a-sacred-symbols-adventure?q=twin+breaker%3A+a+sacred+symbols+adventure+playstation+4",
+      "sourceSha256": "8de765635f2ef49617649dcabd21ca7b4962257a65d67171fb37970686011de5",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/08bbca97f6e67a8acc33c82d725c01dfbd7a8e1373f7b222fd8b124023a26f70/1600.jpg (sha256 8de765635f2ef49617649dcabd21ca7b4962257a65d67171fb37970686011de5); front-face corners [(119, -0.62), (416.2, 30.78), (412.57, 455.01), (125, 499.06)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "id": 3196,
+   "title": "Manifold Garden",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ef81d657eaf60a7c64d97cf0150d1dc1bb1026e9eab2879dbf3aec927532ced2/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-003/3196-bee7ec5d36.jpg"
+  },
+  {
+   "id": 3179,
+   "title": "Sonic Racing: CrossWorlds",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/azoxx4xzzcuu2p72/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-003/3179-2abcf32dcd.jpg"
+  },
+  {
+   "id": 3179,
+   "title": "Sonic Racing: CrossWorlds",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ct4qo66j74ad2fco/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.57): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.929, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.652 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0393,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 2.4,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 48,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4132,
+   "bannerFullWidth": 0.5733
+  },
+  {
+   "id": 3185,
+   "title": "Super Robot Wars X",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/0169d5b7ca17ab472e36bd7c4d7ccacdc15893ac54df1805ca6d0bb9e5fb15a7/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-003/3185-de085206c1.jpg"
+  },
+  {
+   "id": 3185,
+   "title": "Super Robot Wars X",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/3cb4d53b70b34cdade40c7dde306b5e2d088822844705384569ac90393b7b7f8/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-003/3185-16926903fb.jpg"
+  },
+  {
+   "id": 238,
+   "title": "Caveman Warriors",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv978yPpWutJEG2M-qxH36Xi3WerwKeWUjA6JDILnKsQLDgwpWpyko3rZk_MgS6UN-b9O7aT1HKoB6UyLASjcecbCfAKefpFRzWLghLY418kvPhaYS-awB7OwLtkUDhbQXRgkb0byQ_5V7b6I0QMeyYpX6inJhQ/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 4.7px > 3.0px): collector box, watermark or overlapping object",
+    "perspective: top-left corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.850, edge tilt 0.242): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.433 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.0597,
+   "edgeResidualPx": {
+    "top": 2.2,
+    "bottom": 4.7,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 0.994,
+    "bottom": 0.912,
+    "right": 0.944
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 2011,
+   "title": "Night Book",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/57d98bc7a8052d5ee269c41bd8bd659d13525feb8ef033bc41c2f63cf185daa4/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-003/2011-7588caeb67.jpg"
+  },
+  {
+   "id": 2344,
+   "title": "Silt",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/4qfzay7y5nowuq5j/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front is below 300 px",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0467,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.5
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.58,
+   "bannerFullWidth": 1.0
+  },
+  {
+   "id": 1375,
+   "title": "Twin Breaker: A Sacred Symbols Adventure",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/08bbca97f6e67a8acc33c82d725c01dfbd7a8e1373f7b222fd8b124023a26f70/1600.jpg",
+   "sourceSource": "pricecharting",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-003/1375-8de765635f.jpg"
+  }
+ ]
+}
