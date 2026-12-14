@@ -112,7 +112,7 @@
     if(typeof render==='function')render();
   })();
 
-  window.SHELFCHECK_REJECT={version:1,isRejected,rejectGame,restoreGame,rejectedIds:()=>[...rejectedIds()],reconcileOverlay};
+  window.SHELFCHECK_REJECT={version:1,isRejected,rejectGame,restoreGame,rejectedIds:()=>[...rejectedIds()],appliedIds:()=>[...appliedIds],reconcileOverlay};
 })();
 
 // Browser/runtime pricing reconcile (2026-09-23).
