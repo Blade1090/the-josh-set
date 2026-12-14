@@ -281,6 +281,8 @@ The owner asked for every displayed cover to be screened for an angled or slante
   The source files moved to `recovery/superseded/`, so the ledger counts each unit once. Open a gallery with
   `tools\open-cover-review.cmd rectify 009-011`. Export works the same way, and an export imports against the combined batch name
   (dry-run verified).
+- **rectify-009-011:** the owner accepted all 99. The export is archived as `decisions/2026-12-14-candidates-rectify-009-011.json` and
+  imported with 99 applied and 0 rejected. These are staged and not promoted.
 - **Test invariant made staging-aware.** "The layer holds exactly the owner ACCEPTs" now applies to promoted batches; a batch whose
   ACCEPTs are only staged (rectify-008) must have none of its images in the layer (tests 54/54). `perfect-shelf-promote.mjs` and the
   test accept combined names (`009-011`). Dry run `node tools/perfect-shelf-promote.mjs 008 --dry-run`: 0 problems. Promotion awaits

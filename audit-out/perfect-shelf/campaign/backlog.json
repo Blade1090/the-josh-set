@@ -1,6 +1,6 @@
 {
  "about": "Identities still without owner-approved art, with the next step for each. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-14T13:49:05+00:00",
+ "generatedAt": "2026-12-14T13:55:21+00:00",
  "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
  "total": 175,
  "byPriority": {
@@ -10,9 +10,9 @@
   "other": 8
  },
  "byNextStep": {
-  "AWAITING_REVIEW": 94,
+  "AWAITING_REVIEW": 93,
   "NEW_SOURCE_NEEDED": 68,
-  "OWNER_DEFERRED": 13
+  "OWNER_DEFERRED": 14
  },
  "identities": [
   {
@@ -725,7 +725,7 @@
    "auto": "REVIEW",
    "autoReason": "missing_ps4_banner",
    "priority": "synthetic / key art",
-   "nextStep": "AWAITING_REVIEW",
+   "nextStep": "OWNER_DEFERRED",
    "retrySources": [],
    "settledSources": [
     "estarland",
@@ -738,9 +738,7 @@
     "stores",
     "wikipedia"
    ],
-   "awaitingIn": [
-    "rectify-009-011"
-   ]
+   "awaitingIn": []
   },
   {
    "id": 1849,
@@ -2417,8 +2415,7 @@
     "wikipedia"
    ],
    "awaitingIn": [
-    "rectify-005",
-    "rectify-009-011"
+    "rectify-005"
    ]
   },
   {
