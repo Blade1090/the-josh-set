@@ -1,42 +1,62 @@
 {
-  "generatedAt": "2026-12-14T16:06:32.474Z",
+  "generatedAt": "2026-12-14T19:15:46.013Z",
   "summary": {
-    "generatedAt": "2026-12-14T16:06:32.474Z",
+    "generatedAt": "2026-12-14T19:15:46.013Z",
     "included": 2857,
-    "good": 2682,
+    "good": 2690,
     "fallback": 4,
-    "review": 159,
-    "watch": 12,
-    "physicalVerify": 165,
-    "physicalLikely": 1183,
-    "physicalConfirmed": 1509,
+    "review": 153,
+    "watch": 10,
+    "physicalVerify": 157,
+    "physicalLikely": 1147,
+    "physicalConfirmed": 1553,
     "manualConfirmedBad": 0,
     "manualFallback": 4,
     "manualEligibility": 0,
     "manualFixedTracked": 95,
     "reviewByReason": {
       "missing_cover": 54,
-      "key_art_only": 88,
+      "key_art_only": 82,
       "missing_ps4_banner": 17
     },
     "watchByReason": {
-      "image_fetch_failed": 12
+      "image_fetch_failed": 10
     },
-    "synthetic": 107,
+    "synthetic": 99,
+    "verifiedCoverage": {
+      "displayedReal": 2694,
+      "ownerApproved": 670,
+      "detectorFlatFront": 1868,
+      "displayedUnverified": 156,
+      "unverifiedByFlag": {
+        "angled_case": 14,
+        "angled_banner": 89,
+        "banner_not_at_top": 64,
+        "aspect_off": 123,
+        "padded": 44,
+        "no_ps4_banner": 24,
+        "square_or_promo": 12,
+        "low_resolution": 3,
+        "spine_visible": 9,
+        "case_border": 4,
+        "wrong_platform": 1
+      }
+    },
     "displayTiers": {
-      "GOOD": 2682,
+      "GOOD": 2690,
       "FALLBACK": 4,
-      "SYNTHETIC": 107,
+      "SYNTHETIC": 99,
       "BLANK": 64
     },
     "syntheticByRealState": {
-      "REVIEW": 96,
-      "WATCH": 11
+      "REVIEW": 90,
+      "WATCH": 9
     },
     "syntheticIgnoredRealCover": [
       2077,
       1839,
       82,
+      1579,
       1964,
       2533,
       2827,
@@ -45,12 +65,14 @@
       2298,
       300,
       2042,
+      322,
       3053,
       3110,
       2790,
       3062,
       3041,
       1608,
+      2266,
       2913,
       2306,
       451,
@@ -83,6 +105,7 @@
       2960,
       1850,
       3018,
+      2392,
       2988,
       750,
       3010,
@@ -95,6 +118,7 @@
       2996,
       3112,
       2994,
+      1923,
       3004,
       807,
       808,
@@ -116,6 +140,7 @@
       2860,
       1908,
       2451,
+      2695,
       970,
       2465,
       2038,
@@ -163,6 +188,7 @@
       1227,
       1234,
       3037,
+      1753,
       2354,
       2804,
       2019,
@@ -185,6 +211,7 @@
       2043,
       2752,
       1970,
+      1402,
       1782,
       2761,
       3085,
@@ -475,11 +502,6 @@
       "reason": "key_art_only"
     },
     {
-      "id": 1579,
-      "title": "Back to the Future: The Game",
-      "reason": "key_art_only"
-    },
-    {
       "id": 2518,
       "title": "Beyond Enemy Lines 2: Enhanced Edition",
       "reason": "key_art_only"
@@ -550,11 +572,6 @@
       "reason": "key_art_only"
     },
     {
-      "id": 322,
-      "title": "Dead Alliance",
-      "reason": "key_art_only"
-    },
-    {
       "id": 1600,
       "title": "Deer Simulator",
       "reason": "key_art_only"
@@ -572,11 +589,6 @@
     {
       "id": 2039,
       "title": "Dragon Lapis",
-      "reason": "key_art_only"
-    },
-    {
-      "id": 2266,
-      "title": "DUSK",
       "reason": "key_art_only"
     },
     {
@@ -635,11 +647,6 @@
       "reason": "key_art_only"
     },
     {
-      "id": 2392,
-      "title": "Marchen Forest",
-      "reason": "key_art_only"
-    },
-    {
       "id": 2463,
       "title": "Memorrha",
       "reason": "key_art_only"
@@ -647,11 +654,6 @@
     {
       "id": 783,
       "title": "Minecraft: Story Mode - A Telltale Games Series",
-      "reason": "key_art_only"
-    },
-    {
-      "id": 1923,
-      "title": "Monster Prom XXL",
       "reason": "key_art_only"
     },
     {
@@ -885,11 +887,6 @@
       "reason": "key_art_only"
     },
     {
-      "id": 1402,
-      "title": "VESTA",
-      "reason": "key_art_only"
-    },
-    {
       "id": 1544,
       "title": "Weird West",
       "reason": "key_art_only"
@@ -1059,18 +1056,8 @@
       "reason": "image_fetch_failed"
     },
     {
-      "id": 2695,
-      "title": "Q.U.B.E.",
-      "reason": "image_fetch_failed"
-    },
-    {
       "id": 2696,
       "title": "Quintessential Quintuplets Fives Memories With You",
-      "reason": "image_fetch_failed"
-    },
-    {
-      "id": 1753,
-      "title": "The First Tree: Console Edition",
       "reason": "image_fetch_failed"
     },
     {
@@ -1091,13 +1078,6 @@
       "id": 2037,
       "title": "9th Dawn III",
       "url": "covers/ps4-synthetic/2037.jpg",
-      "realState": "REVIEW",
-      "realReason": "key_art_only"
-    },
-    {
-      "id": 1579,
-      "title": "Back to the Future: The Game",
-      "url": "covers/ps4-synthetic/1579.jpg",
       "realState": "REVIEW",
       "realReason": "key_art_only"
     },
@@ -1214,13 +1194,6 @@
       "realReason": "key_art_only"
     },
     {
-      "id": 322,
-      "title": "Dead Alliance",
-      "url": "covers/ps4-synthetic/322.jpg",
-      "realState": "REVIEW",
-      "realReason": "key_art_only"
-    },
-    {
       "id": 1600,
       "title": "Deer Simulator",
       "url": "covers/ps4-synthetic/1600.jpg",
@@ -1245,13 +1218,6 @@
       "id": 2039,
       "title": "Dragon Lapis",
       "url": "covers/ps4-synthetic/2039.jpg",
-      "realState": "REVIEW",
-      "realReason": "key_art_only"
-    },
-    {
-      "id": 2266,
-      "title": "DUSK",
-      "url": "covers/ps4-synthetic/2266.jpg",
       "realState": "REVIEW",
       "realReason": "key_art_only"
     },
@@ -1375,13 +1341,6 @@
       "realReason": "image_fetch_failed"
     },
     {
-      "id": 2392,
-      "title": "Marchen Forest",
-      "url": "covers/ps4-synthetic/2392.jpg",
-      "realState": "REVIEW",
-      "realReason": "key_art_only"
-    },
-    {
       "id": 2463,
       "title": "Memorrha",
       "url": "covers/ps4-synthetic/2463.jpg",
@@ -1399,13 +1358,6 @@
       "id": 783,
       "title": "Minecraft: Story Mode - A Telltale Games Series",
       "url": "covers/ps4-synthetic/783.jpg",
-      "realState": "REVIEW",
-      "realReason": "key_art_only"
-    },
-    {
-      "id": 1923,
-      "title": "Monster Prom XXL",
-      "url": "covers/ps4-synthetic/1923.jpg",
       "realState": "REVIEW",
       "realReason": "key_art_only"
     },
@@ -1527,13 +1479,6 @@
       "url": "covers/ps4-synthetic/1697.jpg",
       "realState": "REVIEW",
       "realReason": "key_art_only"
-    },
-    {
-      "id": 2695,
-      "title": "Q.U.B.E.",
-      "url": "covers/ps4-synthetic/2695.jpg",
-      "realState": "WATCH",
-      "realReason": "image_fetch_failed"
     },
     {
       "id": 2696,
@@ -1725,13 +1670,6 @@
       "realReason": "key_art_only"
     },
     {
-      "id": 1753,
-      "title": "The First Tree: Console Edition",
-      "url": "covers/ps4-synthetic/1753.jpg",
-      "realState": "WATCH",
-      "realReason": "image_fetch_failed"
-    },
-    {
       "id": 1754,
       "title": "The Journey Down: Chapter One",
       "url": "covers/ps4-synthetic/1754.jpg",
@@ -1791,13 +1729,6 @@
       "id": 1781,
       "title": "Verdun",
       "url": "covers/ps4-synthetic/1781.jpg",
-      "realState": "REVIEW",
-      "realReason": "key_art_only"
-    },
-    {
-      "id": 1402,
-      "title": "VESTA",
-      "url": "covers/ps4-synthetic/1402.jpg",
       "realState": "REVIEW",
       "realReason": "key_art_only"
     },

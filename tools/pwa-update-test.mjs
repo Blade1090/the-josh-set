@@ -139,7 +139,8 @@ for (const f of CENSUS) {
   });
 }
 await test('install: any other failing file (dossiers, HLTB, approved covers) also blocks the update', async () => {
-  for (const f of ['shelfcheck-dossiers.txt', 'hltb-data.txt', 'cover-perfect-shelf.js?v=3', 'audit-out/cover-manual-qa.json?v=5']) {
+  const layer = fs.readFileSync('sw.js', 'utf8').match(/"(cover-perfect-shelf\.js\?v=\d+)"/)[1];   // the approved-cover layer at its current version
+  for (const f of ['shelfcheck-dossiers.txt', 'hltb-data.txt', layer, 'audit-out/cover-manual-qa.json?v=5']) {
     if (!ALL.includes(f)) throw new Error(`${f} not precached`);
     const s = scope({ stores: previousRelease(), failing: new Map([[f, Infinity]]) });
     await assert.rejects(s.dispatch('install'), /not installed/, f);

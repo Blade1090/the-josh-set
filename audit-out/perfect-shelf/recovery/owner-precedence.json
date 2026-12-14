@@ -1,0 +1,41 @@
+{
+ "about": "Owner rulings on identities decided in more than one gallery of the same campaign. The named batch decision is promoted; the other decision stays in the decision history and is not promoted. Read by tools/perfect-shelf-promote.mjs.",
+ "entries": [
+  {
+   "id": 3234,
+   "title": "Library of Ruina",
+   "campaign": "020",
+   "promote": {
+    "batch": "replace-020",
+    "decision": "ACCEPT",
+    "sha256": "051d7a814c24106e13e91f8af0fffa9f7cce41c0592febe063414a2d03db0630"
+   },
+   "notPromoted": {
+    "batch": "rectify-020",
+    "decision": "ACCEPT",
+    "sha256": "36bfb4b4fe0b03e6d1d645eb0e05af400a439519d63ef913c5de2b3d8edd1003"
+   },
+   "ruling": "prioritize the accepted replacement over the accepted perspective correction",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-14"
+  },
+  {
+   "id": 2691,
+   "title": "Paw Patrol Grand Prix",
+   "campaign": "020",
+   "promote": {
+    "batch": "replace-020",
+    "decision": "ACCEPT",
+    "sha256": "abe332322cb8ba6aba758a9dfe308a6abe3007930261c627bbd83cf13a3b8bf6"
+   },
+   "notPromoted": {
+    "batch": "rectify-020",
+    "decision": "DEFER",
+    "sha256": null
+   },
+   "ruling": "prioritize the accepted replacement over the deferred correction",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-14"
+  }
+ ]
+}

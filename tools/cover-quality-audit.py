@@ -14,6 +14,9 @@ scratch folder, see the handbook), audit-out/cover-approval-ledger.json, cover-p
                                                   audit-out/perfect-shelf/quality-003/calibration.json
   python tools/cover-quality-audit.py audit       census-wide classification and honest coverage ->
                                                   audit-out/perfect-shelf/quality-003/census-audit.json
+  python tools/cover-quality-audit.py backlog     after owner decisions are imported (and promoted): refresh
+                                                  quality-003/unresolved-recovery-backlog.json from the census audit
+                                                  and every gallery's owner decisions, without rebuilding galleries
 
 Nothing here changes production artwork, the runtime gate or the ledger.
 """
@@ -253,5 +256,45 @@ def cmd_audit():
     print(json.dumps(summary, indent=1))
 
 
+def cmd_backlog():
+    """Refresh the unresolved recovery backlog after owner decisions. An identity leaves it only when the census
+    audit shows owner-approved or detector-verified art; every other identity stays, complete=false, whatever the
+    gallery outcome (an owner DEFER or NONE_SUITABLE never completes it)."""
+    import glob
+    path = f'{OUT}/unresolved-recovery-backlog.json'
+    prev = load(path)
+    rows = {r['id']: r for r in load(f'{OUT}/census-audit.json')['rows']}
+    latest = {}   # id -> latest owner gallery decision (batch order: number, replace before rectify)
+    order = lambda b: (int(re.search(r'-(\d+)', b).group(1)), b.startswith('rectify'))
+    for f in sorted(glob.glob(f'{PS}/recovery/*-owner-decisions.json'), key=lambda f: order(os.path.basename(f))):
+        b = os.path.basename(f)[:-len('-owner-decisions.json')]
+        e = load(f)['entries']
+        for d in (e if isinstance(e, list) else e.values()):
+            latest.setdefault(d['id'], []).append({'batch': b, 'decision': d['decision'], 'decidedAt': d.get('decidedAt'), **({'rejectedSha256': d['rejectedSha256']} if d.get('rejectedSha256') else {})})
+    kept, resolved = [], []
+    for b in prev['identities']:
+        r = rows[b['id']]
+        if r['state'] in ('OWNER_APPROVED', 'AUTO_VERIFIED'):
+            resolved.append({'id': b['id'], 'title': b['title'], 'state': r['state'], 'previousStatus': b['status'],
+                             'via': next((d['batch'] for d in reversed(latest.get(b['id'], [])) if d['decision'] == 'ACCEPT'), None)})
+            continue
+        decs = latest.get(b['id'], [])
+        last = decs[-1] if decs else None
+        status = b['status']
+        if last and status.startswith('IN_REVIEW'):
+            status = {'DEFER': 'OWNER_DEFERRED', 'NONE_SUITABLE': 'MANUAL_INTERVENTION', 'SUGGEST': 'OWNER_SUGGESTED_SOURCE'}.get(last['decision'], status)
+        kept.append({**b, 'state': r['state'], 'displayedNow': r['displayTier'], 'ownerLedger': r['ledger'], 'currentSource': r['source'],
+                     'currentFlags': r.get('flags') or [], 'status': status, 'galleryDecisions': decs, 'complete': False})
+    assert all(not k['complete'] for k in kept)
+    import collections
+    out = {**{k: v for k, v in prev.items() if k not in ('identities', 'resolved')}, 'generatedAt': NOW, 'total': len(kept),
+           'byStatus': dict(collections.Counter(k['status'].split(':')[0] for k in kept)),
+           'byGroup': dict(collections.Counter(k['group'] for k in kept)),
+           'byDisplayedNow': dict(collections.Counter(k['displayedNow'] for k in kept)),
+           'resolved': (prev.get('resolved') or []) + resolved, 'identities': kept}
+    save(path, out)
+    print(json.dumps({'total': len(kept), 'resolvedNow': len(resolved), 'byStatus': out['byStatus'], 'byGroup': out['byGroup']}, indent=1))
+
+
 if __name__ == '__main__':
-    {'features': cmd_features, 'calibrate': cmd_calibrate, 'audit': cmd_audit}[sys.argv[1]]()
+    {'features': cmd_features, 'calibrate': cmd_calibrate, 'audit': cmd_audit, 'backlog': cmd_backlog}[sys.argv[1]]()

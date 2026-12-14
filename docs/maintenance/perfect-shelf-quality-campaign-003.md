@@ -186,7 +186,63 @@ Free, policy-compliant sources are exhausted for most of them. **MobyGames:** no
   - PR #155 (`fix/velocity-2x-ownership`, v241) sits on current main and shares no files with this branch. It adds `ownership-velocity-2x-v001.js`, which maps the excluded Critical Mass Edition wrapper (1401) to the Velocity 2X identity (1780) and migrates saved ownership. It changes no cover, title or INCLUDED identity, so the cover layer, baseline and approved-display pins are unaffected.
   - Whichever merges second needs only the version files resolved. #155 bumps `index.html`, `sw.js`, `app-update-v001.js` and `version.json` to v241; this branch changes none of them. Re-run the approved-display test and the regression gate after both are merged.
 
-## Owner decisions needed
-1. Review replace-020 and rectify-020, including the four carried-forward earlier candidates.
-2. Supply a MobyGames key, or images, for the 288 manual-intervention identities.
-3. Export decisions before anything is promoted.
+## Batch 020 import and promotion (2026-12-14)
+**Exports.** The owner's exports are stored byte-identical as `decisions/2026-12-14-candidates-{replace,rectify}-020.json`; each batch was imported once.
+
+| | replace-020 | rectify-020 | Total |
+|---|---|---|---|
+| ACCEPT | 36 | 19 | 55 (54 identities) |
+| NONE_SUITABLE | 5 | 0 | 5 |
+| DEFER | 10 | 1 | 11 |
+
+**Overlaps.** Two identities were decided in both galleries. The owner's rulings are recorded in `recovery/owner-precedence.json`:
+- **Library of Ruina #3234:** the replace-020 ACCEPT is promoted; the rectify-020 ACCEPT stays in the decision history unpromoted.
+- **Paw Patrol Grand Prix #2691:** the replace-020 ACCEPT is promoted over the deferred rectify-020 correction.
+
+`perfect-shelf-promote.mjs` skips only the overruled decision. The recovery test checks that the rulings match the recorded decisions and that the ruled image is the one promoted.
+
+**Accept tool change.** The accept tool required an earlier REPLACE-type ledger decision, so it refused the 38 cards in the "newly flagged by the detectors" bucket: those identities had never been decided. It now also accepts a card from that bucket whose current art carries detector flags and that has no ledger decision. An APPROVE or DEFER in the ledger is still never overridden. Every image check still applies, including a fresh download matching the reviewed sha256; all 55 ACCEPTs matched.
+
+**Promotion.**
+- 54 covers promoted; the layer now holds 670 (616 carried forward unchanged).
+- 18 corrected images are stored in `covers/ps4/` and 36 stay remote.
+- Shared artwork stays within one physical package.
+- The layer is bumped to `cover-perfect-shelf.js?v=4` in `maint-menu-v001.js` and the service worker's INJECTED list. The release build name is left to release preparation (see below).
+
+**Audits and ledger.**
+- The source and visual audits and the baseline were re-run. As at the last promotion, the committed `cover-runtime-qa.json` is refreshed, so the 8 newly approved covers that were behind REVIEW/WATCH title labels now display. The display-gate rules are unchanged.
+- The ledger now holds 782 APPROVE (+54), 147 REPLACE and 4 DEFER.
+- The 8 REPLACE decisions these approvals resolve moved to history, unchanged apart from a `supersededAt` stamp; no ledger record was lost.
+- The NONE_SUITABLE rejected fingerprints are kept in `replace-020-owner-decisions.json`, and screening never offers them again.
+
+**Checks.**
+- `APPROVED_DISPLAY_OK 670/670 originals 112/112`, with all 104 remote images re-downloaded and matched.
+- Recovery test 56 passed; integrity test 31 passed; PWA precache and update tests pass.
+- Regression gate against the pre-promotion audit: SUBSET_OK, GOOD gained 8, lost 0.
+
+**Verified in the real app** (local server, clean service worker and caches):
+- For all 782 owner-approved identities, the app's cover policy returns the approved image.
+- All 54 new images load.
+- The policy matches the census audit for all 2,857 identities.
+- Search cards and detail views show the approved image for Library of Ruina, Paw Patrol Grand Prix, Dead Alliance, Q.U.B.E., Monster Hunter: World, Back to the Future, The First Tree and DUSK.
+- 24 Shelf Roulette cards over 8 deals all show exactly the policy's cover.
+
+### Revised coverage (2,857 INCLUDED)
+| State | Before 020 | Now |
+|---|---|---|
+| Owner-approved | 728 | **782** (670 layer + 112 originals) |
+| Auto-verified (detector FLAT_FRONT, precision 99.85 %) | 1,756 | **1,756** |
+| Unresolved | 309 | **255**: 118 flagged, 99 synthetic, 36 still showing a rejected image, 2 ledger-deferred |
+| Missing | 64 | **64** |
+
+**Unresolved recovery backlog.** `quality-003/unresolved-recovery-backlog.json` now holds 319 identities, all `complete: false`:
+- 293 manual intervention (the 288 plus the 5 NONE_SUITABLE);
+- 26 owner-deferred (16 earlier plus 10 from 020).
+
+The 54 resolved identities are listed under `resolved`. Refresh the backlog after any later import with `python tools/cover-quality-audit.py audit` then `backlog`.
+
+**Release preparation.** PR #155 (Velocity 2X, v241) bumps `index.html`, `sw.js` (main list) and `version.json`; this branch bumps only the layer version, in the INJECTED line of `sw.js` and in `maint-menu-v001.js`. When both are combined, the release needs a new build name, and `maint-menu-v001.js?v=10` should become `?v=11` in `index.html` and `sw.js` so installed apps fetch the new layer. Then re-run the PWA tests, the approved-display test and the regression gate.
+
+## Still open
+1. 293 manual-intervention identities: a MobyGames key, or owner-supplied images.
+2. 26 owner-deferred identities, re-offered only with a reconsideration.
