@@ -170,6 +170,9 @@ def main():
             for origin, u in l: pool[i].append({'origin': origin, 'url': u})
     for (i, sha), (b, c) in carry.items():
         if i in targets: pool[i].append({'origin': f'carried:{b}', 'url': c['imageUrl'], 'cand': {**c, 'sourceGallery': b}, 'carriedSha': sha})
+    # Carried-forward entries go first: the same image also arrives from a retained source file, and whichever copy is
+    # screened first claims the sha, so the retained copy must not refuse it as "offered in an earlier gallery".
+    for i in pool: pool[i].sort(key=lambda c: not c.get('carriedSha'))
     batch_in = {}
     for kind in ('replace', 'rectify'):
         p = f'{REC}/{kind}-{N}-candidates.json'
@@ -216,8 +219,13 @@ def main():
             out('offered')
             keep[i].append({**c, 'sha256': sha, 'features': f})
     # ---- write the two gallery batches
+    syn = {v['id']: v.get('syntheticCover') for v in load(Q.VIS)['rows']}
     def current(r):
-        return {'url': r.get('url'), 'sha256': r.get('sha256'), 'source': r['source'], 'display': r['displayTier'], 'auto': r['oldAudit'].split(':')[0],
+        # url/sha256: the real image behind the identity (what the accept tool checks for staleness).
+        # displayedUrl: what the app actually shows today (the synthetic recreation when the gate hides the real
+        # image, nothing for COVER NEEDED); the gallery's "Shown today" uses it.
+        shown = r.get('url') if r['displayTier'] in ('GOOD', 'FALLBACK') else syn.get(r['id']) if r['displayTier'] == 'SYNTHETIC' else None
+        return {'url': r.get('url'), 'sha256': r.get('sha256'), 'displayedUrl': shown, 'source': r['source'], 'display': r['displayTier'], 'auto': r['oldAudit'].split(':')[0],
                 'autoReason': r['oldAudit'].split(':', 1)[1], 'detector': r.get('detector'), 'detectorFlags': r.get('flags', []), 'state': r['state']}
     def unit_base(i, r, kind, k):
         return {'unit': f'{kind}:{i}', 'identities': [{'id': i, 'title': r['title']}], 'id': i, 'title': r['title'], 'seq': k,
@@ -226,7 +234,7 @@ def main():
     queue = load(f'{PS}/review-queue.json')
     std = {'replace': 'Authentic, flat, front-facing PS4 retail front with the genuine blue PS4 banner. Every image measured FLAT_FRONT by tools/lib/cover_detectors.py (campaign 003) and is not an image the owner rejected. Screening is not approval.',
            'rectify': 'Corrected versions of the image shown now (perspective or crop of real pixels; nothing generated). Every correction measured FLAT_FRONT by tools/lib/cover_detectors.py (campaign 003). Screening is not approval.'}
-    summary_all = {}
+    summary_all, gallery_ids = {}, {}
     for kind in ('replace', 'rectify'):
         units = []
         for i in sorted(keep, key=lambda i: (group(targets[i]), targets[i]['title'].lower())):
@@ -256,6 +264,7 @@ def main():
         save(f'{REC}/{kind}-{N}-candidates.json', {'summary': {**(prev.get('summary') or {}), **summ}, 'coverInputsHash': queue['coverInputsHash'],
                                                    'standard': std[kind], 'units': units, **({'attempts': prev['attempts']} if 'attempts' in prev else {})})
         summary_all[kind] = summ
+        gallery_ids[f'{kind}-{N}'] = [u['id'] for u in units]
     # ---- manual intervention list and the open earlier galleries
     offered_ids = set(keep)
     open_earlier = []
@@ -288,6 +297,26 @@ def main():
                                                  'byDetector': dict(collections.Counter(o['detector'] for o in open_earlier)), 'candidates': open_earlier})
     save(f'{OUT}/manual-intervention-{N}.json', {'generatedAt': NOW, 'about': 'Identities without owner-approved or verified art for which no acceptable candidate exists after campaign 003 screening (owner-deferred identities are listed separately).',
                                                  'total': len(manual), 'byGroup': dict(collections.Counter(m['group'] for m in manual)), 'ownerDeferredSkipped': skipped_deferred, 'identities': manual})
+    # ---- the unresolved recovery backlog: every identity without owner-approved or detector-verified art. Owner rule
+    # (2026-12-14): flagged and synthetic art stays displayed (the display gate is unchanged) but stays in this backlog,
+    # and an identity leaves it only through an owner approval or a FLAT_FRONT verification of the art it shows, never
+    # because automated sources are exhausted.
+    in_gallery = {u_id: g for g, ids in gallery_ids.items() for u_id in ids}
+    open_ids = {o['id'] for o in open_earlier}
+    manual_ids = {m['id'] for m in manual}
+    backlog = []
+    for i in sorted(list(targets) + skipped_deferred, key=lambda i: (group(rows[i]), rows[i]['title'].lower())):
+        r = rows[i]
+        status = ('OWNER_DEFERRED' if i in skipped_deferred else f'IN_REVIEW:{in_gallery[i]}' if i in in_gallery
+                  else 'EARLIER_GALLERY_OPEN' if i in pending_earlier else 'MANUAL_INTERVENTION')
+        backlog.append({'id': i, 'title': r['title'], 'group': GROUPS[group(r)], 'state': r['state'], 'displayedNow': r['displayTier'],
+                        'ownerLedger': r['ledger'], 'currentSource': r['source'], 'currentFlags': r.get('flags') or [], 'status': status,
+                        'alsoOpenInEarlierGallery': i in open_ids, 'complete': False})
+    save(f'{OUT}/unresolved-recovery-backlog.json', {'generatedAt': NOW,
+        'about': 'Every INCLUDED identity without owner-approved or detector-verified art (issue #147). Detector-flagged and synthetic art stays displayed (owner, 2026-12-14: display gate unchanged) but remains here. An identity leaves this backlog only through an owner approval recorded in the ledger, or a FLAT_FRONT verification of the art it displays; exhausting automated sources never completes it.',
+        'total': len(backlog), 'byStatus': dict(collections.Counter(b['status'].split(':')[0] for b in backlog)),
+        'byGroup': dict(collections.Counter(b['group'] for b in backlog)), 'byDisplayedNow': dict(collections.Counter(b['displayedNow'] for b in backlog)),
+        'identities': backlog})
     print(json.dumps({'targets': len(targets), 'byGroup': dict(collections.Counter(GROUPS[group(r)] for r in targets.values())), 'ownerDeferredSkipped': skipped_deferred,
                       'outcomes': dict(collections.Counter(e['result'] for e in log)), 'galleries': summary_all,
                       'earlierOpen': dict(collections.Counter(o['detector'] for o in open_earlier)), 'manualIntervention': len(manual)}, indent=1))

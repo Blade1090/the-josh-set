@@ -1,14 +1,14 @@
 {
  "summary": {
   "campaign": "replace-020",
-  "generatedAt": "2026-12-14T18:42:14+00:00",
+  "generatedAt": "2026-12-14T19:00:17+00:00",
   "round": "RETRY_RETAINED via pricecharting",
-  "targets": 48,
-  "units": 48,
-  "candidates": 59,
+  "targets": 51,
+  "units": 51,
+  "candidates": 63,
   "pass": 76,
   "byPriority": {
-   "REPLACE backlog (owner rejected the image shown)": 10,
+   "REPLACE backlog (owner rejected the image shown)": 13,
    "newly flagged by the detectors": 38
   },
   "stopped": null,
@@ -17,10 +17,15 @@
    "at": "2026-12-14T18:42:05+00:00",
    "excludedCandidates": 10,
    "kept": 48,
-   "note": "Many candidates are PAL (PEGI/USK) or Asian fronts; the rating box shows the region. Whether another region is acceptable is the owner's call."
-  }
+   "note": "PAL and Asian fronts are acceptable when they are authentic PS4 physical covers of the correct game and edition (owner, 2026-12-14). The rating box shows the region."
+  },
+  "carriedForward": [
+   322,
+   2392,
+   1753
+  ]
  },
- "coverInputsHash": "a5381f6bdfd3ac3fdc60a61b34576de1ca8715c7e46eafb28ad88efb3eee9df8",
+ "coverInputsHash": "2cc62f9f7f4534b96a6f40351c8d8ac3cfa73a0982aa2b719acb51bc49092167",
  "standard": "Authentic, flat, front-facing PS4 retail front with the genuine blue PS4 banner. Every image measured FLAT_FRONT by tools/lib/cover_detectors.py (campaign 003) and is not an image the owner rejected. Screening is not approval.",
  "units": [
   {
@@ -41,6 +46,7 @@
    "current": {
     "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5z46.jpg",
     "sha256": "8055ad2d84c8b97d1e63fddead75485760928ce91dc17604dab0616391696cbb",
+    "displayedUrl": "covers/ps4-synthetic/1579.jpg",
     "source": "LEGACY_IGDB",
     "display": "SYNTHETIC",
     "auto": "REVIEW",
@@ -82,6 +88,68 @@
    ]
   },
   {
+   "unit": "replace:322",
+   "identities": [
+    {
+     "id": 322,
+     "title": "Dead Alliance"
+    }
+   ],
+   "id": 322,
+   "title": "Dead Alliance",
+   "seq": 2,
+   "priority": 1,
+   "bucket": "REPLACE backlog (owner rejected the image shown)",
+   "reason": "no_ps4_banner",
+   "ownerLedger": "REPLACE",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24nr.jpg",
+    "sha256": "d60d6544922c30d8962cc15c74aabf34438ec87d2aec93a32ace3edc23a669d4",
+    "displayedUrl": "covers/ps4-synthetic/322.jpg",
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "no_ps4_banner",
+     "aspect_off"
+    ],
+    "state": "UNRESOLVED_SYNTHETIC"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96h2dWcIvUdPwd04w-_Ngwul6zBSxUGEGV4lHQOO37lknmrPW3NJPW1kbq3wnfSed2ckqFaWTe7WijN71bxTrF76Bu1NN5D2H7qMWwv2LRwPpqt9J1d4T_a_J9C8xbhaswTyQHld-ecIskLvd13gXDYIS24IA/1600.jpg",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/dead-alliance",
+     "match": "retained_exact",
+     "note": "retained; previously rejected by the strict gate (US/NTSC)",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96h2dWcIvUdPwd04w-_Ngwul6zBSxUGEGV4lHQOO37lknmrPW3NJPW1kbq3wnfSed2ckqFaWTe7WijN71bxTrF76Bu1NN5D2H7qMWwv2LRwPpqt9J1d4T_a_J9C8xbhaswTyQHld-ecIskLvd13gXDYIS24IA/1600.jpg",
+     "sha256": "4056be3bfb3f1141c37ebd33cc953e1640ea40474d7289d88c2d7dba6d20654c",
+     "dhash": "934dc8efefa2a4a4",
+     "width": 296,
+     "height": 360,
+     "bytes": 31347,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4033,
+     "padFrac": 0.0,
+     "contentAspect": 0.8222,
+     "screen": "PASS",
+     "screenFlags": [],
+     "upgradeNotes": [],
+     "sourceGallery": "replace-001",
+     "origin": "carried:replace-001",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
    "unit": "replace:2266",
    "identities": [
     {
@@ -91,7 +159,7 @@
    ],
    "id": 2266,
    "title": "DUSK",
-   "seq": 2,
+   "seq": 3,
    "priority": 1,
    "bucket": "REPLACE backlog (owner rejected the image shown)",
    "reason": "wrong_platform",
@@ -99,6 +167,7 @@
    "current": {
     "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4b39.jpg",
     "sha256": "1b8c7faee218ba3ca4a83ba40c86f988685ad130a193a59dbd62ad3def24f3f1",
+    "displayedUrl": "covers/ps4-synthetic/2266.jpg",
     "source": "LEGACY_IGDB",
     "display": "SYNTHETIC",
     "auto": "REVIEW",
@@ -136,6 +205,94 @@
       "verdict": "FLAT_FRONT",
       "bannerTilt": 0.0
      }
+    },
+    {
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/lxpk5ebplbvhv43k/1600.jpg",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/dusk",
+     "match": "retained_exact",
+     "note": "retained; previously rejected by the strict gate (US/NTSC)",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/lxpk5ebplbvhv43k/1600.jpg",
+     "sha256": "264ba5ac7c438a541db22ce43b8eb683a2c12e9696c72783fe669bb82a7346c1",
+     "dhash": "d00731796767d3d9",
+     "width": 1104,
+     "height": 1402,
+     "bytes": 212553,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.3012,
+     "padFrac": 0.0,
+     "contentAspect": 0.7881,
+     "screen": "PASS",
+     "screenFlags": [],
+     "upgradeNotes": [],
+     "sourceGallery": "replace-001",
+     "origin": "carried:replace-001",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:2392",
+   "identities": [
+    {
+     "id": 2392,
+     "title": "Marchen Forest"
+    }
+   ],
+   "id": 2392,
+   "title": "Marchen Forest",
+   "seq": 4,
+   "priority": 1,
+   "bucket": "REPLACE backlog (owner rejected the image shown)",
+   "reason": "no_ps4_banner",
+   "ownerLedger": "REPLACE",
+   "current": {
+    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5j4k.jpg",
+    "sha256": "a307b2b1b7b3ba35f56867d835a9b33192ccebe02084ba208940ae0671809238",
+    "displayedUrl": "covers/ps4-synthetic/2392.jpg",
+    "source": "LEGACY_IGDB",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "key_art_only",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "no_ps4_banner",
+     "aspect_off"
+    ],
+    "state": "UNRESOLVED_SYNTHETIC"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/4edcfcb83c3be87c26c7adf8b44a040529d95d868db2337ea16caf5f79a4a23a/1600.jpg",
+     "sourcePage": "https://www.pricecharting.com/game/jp-playstation-4/marchen-forest",
+     "match": "retained_exact",
+     "note": "retained; previously rejected by the strict gate (JP)",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/4edcfcb83c3be87c26c7adf8b44a040529d95d868db2337ea16caf5f79a4a23a/1600.jpg",
+     "sha256": "8fbce0f39d918e5189823f81e65cd73f6a6307adc460613d6a57fbfa0458e32f",
+     "dhash": "f0d91d393112c6c7",
+     "width": 255,
+     "height": 315,
+     "bytes": 17413,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4898,
+     "padFrac": 0.0,
+     "contentAspect": 0.8095,
+     "screen": "PASS",
+     "screenFlags": [],
+     "upgradeNotes": [],
+     "sourceGallery": "replace-001",
+     "origin": "carried:replace-001",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
     }
    ]
   },
@@ -149,7 +306,7 @@
    ],
    "id": 1923,
    "title": "Monster Prom XXL",
-   "seq": 3,
+   "seq": 5,
    "priority": 1,
    "bucket": "REPLACE backlog (owner rejected the image shown)",
    "reason": "no_ps4_banner",
@@ -157,6 +314,7 @@
    "current": {
     "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2t2g.jpg",
     "sha256": "60de50f5450304c6a6ce0537b4c455a1b48b761e940bd9d652422b707713ce1e",
+    "displayedUrl": "covers/ps4-synthetic/1923.jpg",
     "source": "LEGACY_IGDB",
     "display": "SYNTHETIC",
     "auto": "REVIEW",
@@ -212,7 +370,7 @@
    ],
    "id": 2695,
    "title": "Q.U.B.E.",
-   "seq": 4,
+   "seq": 6,
    "priority": 1,
    "bucket": "REPLACE backlog (owner rejected the image shown)",
    "reason": "unresolved_synthetic",
@@ -220,6 +378,7 @@
    "current": {
     "url": "https://gamefaqs.gamespot.com/a/box/8/4/3/892843_front.jpg",
     "sha256": null,
+    "displayedUrl": "covers/ps4-synthetic/2695.jpg",
     "source": "CURATED_TITLE",
     "display": "SYNTHETIC",
     "auto": "WATCH",
@@ -267,7 +426,7 @@
    ],
    "id": 2096,
    "title": "Rival Megagun",
-   "seq": 5,
+   "seq": 7,
    "priority": 1,
    "bucket": "REPLACE backlog (owner rejected the image shown)",
    "reason": "angled_banner",
@@ -275,6 +434,7 @@
    "current": {
     "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yec.jpg",
     "sha256": "a4622e8e69e248f79fb34a5f03341e200d30a124166230b34bbbbe0bb6afb0ae",
+    "displayedUrl": "covers/ps4-synthetic/2096.jpg",
     "source": "LEGACY_IGDB",
     "display": "SYNTHETIC",
     "auto": "REVIEW",
@@ -326,7 +486,7 @@
    ],
    "id": 1060,
    "title": "Shadow Warrior 2",
-   "seq": 6,
+   "seq": 8,
    "priority": 1,
    "bucket": "REPLACE backlog (owner rejected the image shown)",
    "reason": "angled_case",
@@ -334,6 +494,7 @@
    "current": {
     "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavqn.jpg",
     "sha256": "bc6047d922ebed0d357540e5fa05f47c51cc5bbe3df1a8f6cb3deb40ebfe3e7d",
+    "displayedUrl": "covers/ps4-synthetic/1060.jpg",
     "source": "LEGACY_IGDB",
     "display": "SYNTHETIC",
     "auto": "REVIEW",
@@ -386,7 +547,7 @@
    ],
    "id": 1726,
    "title": "Shikhondo: Soul Eater",
-   "seq": 7,
+   "seq": 9,
    "priority": 1,
    "bucket": "REPLACE backlog (owner rejected the image shown)",
    "reason": "no_ps4_banner",
@@ -394,6 +555,7 @@
    "current": {
     "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/p0rulxsgd2zqk8sj5wtc.jpg",
     "sha256": "ba811bdded9a37a5649d100bd218f8d7f5ad766eb4cb2a20753050d4fde249e7",
+    "displayedUrl": "covers/ps4-synthetic/1726.jpg",
     "source": "LEGACY_IGDB",
     "display": "SYNTHETIC",
     "auto": "REVIEW",
@@ -444,7 +606,7 @@
    ],
    "id": 2061,
    "title": "Shing!",
-   "seq": 8,
+   "seq": 10,
    "priority": 1,
    "bucket": "REPLACE backlog (owner rejected the image shown)",
    "reason": "angled_banner",
@@ -452,6 +614,7 @@
    "current": {
     "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y9d.jpg",
     "sha256": "b5008f05be37b608854c702b4e4e975e692b446130e7bbe2554ab6f779c3b016",
+    "displayedUrl": "covers/ps4-synthetic/2061.jpg",
     "source": "LEGACY_IGDB",
     "display": "SYNTHETIC",
     "auto": "REVIEW",
@@ -494,6 +657,68 @@
    ]
   },
   {
+   "unit": "replace:1753",
+   "identities": [
+    {
+     "id": 1753,
+     "title": "The First Tree: Console Edition"
+    }
+   ],
+   "id": 1753,
+   "title": "The First Tree: Console Edition",
+   "seq": 11,
+   "priority": 1,
+   "bucket": "REPLACE backlog (owner rejected the image shown)",
+   "reason": "unresolved_synthetic",
+   "ownerLedger": "REPLACE",
+   "current": {
+    "url": "https://gamefaqs.gamespot.com/a/box/7/7/9/851779_front.jpg",
+    "sha256": null,
+    "displayedUrl": "covers/ps4-synthetic/1753.jpg",
+    "source": "CURATED_TITLE",
+    "display": "SYNTHETIC",
+    "auto": "WATCH",
+    "autoReason": "image_fetch_failed",
+    "detector": null,
+    "detectorFlags": [],
+    "state": "UNRESOLVED_SYNTHETIC"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "reviewed alias 'The First Tree' -> The First Tree",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/the-first-tree?q=the+first+tree+playstation+4",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96jidSUwtKwUM6mZLbIaNp5pvjeRbkDfVaLpjDyIt3LtyDhMxJtkMYw6nNS1lb_TTuATBEHl-kkBOodOdhNEZpyqycp2q5zCJSVWoD1gCZ7wNBeoY0vAdPWgN6ufvuh56Hg_EN_NcZgE_gpu6s6yOQMv7-AKQ/1600.jpg",
+     "sha256": "ea0899bc9eef3d53478004a397beffad62039582df89e5b1be78380da02c386d",
+     "dhash": "ce0f0f3f0f3763c1",
+     "width": 410,
+     "height": 512,
+     "bytes": 26205,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.3001,
+     "padFrac": 0.0,
+     "contentAspect": 0.8,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96jidSUwtKwUM6mZLbIaNp5pvjeRbkDfVaLpjDyIt3LtyDhMxJtkMYw6nNS1lb_TTuATBEHl-kkBOodOdhNEZpyqycp2q5zCJSVWoD1gCZ7wNBeoY0vAdPWgN6ufvuh56Hg_EN_NcZgE_gpu6s6yOQMv7-AKQ/1600.jpg",
+     "note": "retained; previously rejected by the old strict gate",
+     "upgradeNotes": [
+      "Straight front, modest resolution (410 x 512)."
+     ],
+     "sourceGallery": "replace-006",
+     "origin": "carried:replace-006",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
    "unit": "replace:1402",
    "identities": [
     {
@@ -503,7 +728,7 @@
    ],
    "id": 1402,
    "title": "VESTA",
-   "seq": 9,
+   "seq": 12,
    "priority": 1,
    "bucket": "REPLACE backlog (owner rejected the image shown)",
    "reason": "no_ps4_banner",
@@ -511,6 +736,7 @@
    "current": {
     "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5rmv.jpg",
     "sha256": "f9190faaa5fc19d9d68cef9e7b6976464fb55da108fc4b982a7ff7b4fe1e692f",
+    "displayedUrl": "covers/ps4-synthetic/1402.jpg",
     "source": "LEGACY_IGDB",
     "display": "SYNTHETIC",
     "auto": "REVIEW",
@@ -587,7 +813,7 @@
    ],
    "id": 1544,
    "title": "Weird West",
-   "seq": 10,
+   "seq": 13,
    "priority": 1,
    "bucket": "REPLACE backlog (owner rejected the image shown)",
    "reason": "no_ps4_banner",
@@ -595,6 +821,7 @@
    "current": {
     "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4no1.jpg",
     "sha256": "44973ebd85c2e249c1f6cc3f29c9fa2636e6f194a88b6ec2dc56f96dcaf4416c",
+    "displayedUrl": "covers/ps4-synthetic/1544.jpg",
     "source": "LEGACY_IGDB",
     "display": "SYNTHETIC",
     "auto": "REVIEW",
@@ -645,7 +872,7 @@
    ],
    "id": 3220,
    "title": "A Space for the Unbound",
-   "seq": 11,
+   "seq": 14,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "angled_banner",
@@ -653,6 +880,7 @@
    "current": {
     "url": "https://storage.googleapis.com/images.pricecharting.com/73697a30128a3f4d1fd4f18b1ae9bb927840252c368b87265596a4d55393337c/1600.jpg",
     "sha256": "802f5ca3dfbb2e52738a1de8d2914fec87efd944c5b9191fbb6238104653ce63",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/73697a30128a3f4d1fd4f18b1ae9bb927840252c368b87265596a4d55393337c/1600.jpg",
     "source": "PRICECHARTING_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -708,7 +936,7 @@
    ],
    "id": 43,
    "title": "AeternoBlade II",
-   "seq": 12,
+   "seq": 15,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -716,6 +944,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e372887e-bcc4-4644-a9bb-0a03016e70a8.webp",
     "sha256": "1866258e6055cda7b07d4fab7b9f249f37edbad68044983445d1f2293120d4e8",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e372887e-bcc4-4644-a9bb-0a03016e70a8.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -769,7 +998,7 @@
    ],
    "id": 2503,
    "title": "Atelier Sophie 2: The Alchemist of the Mysterious Dream",
-   "seq": 13,
+   "seq": 16,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "spine_visible",
@@ -777,6 +1006,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/99ec6e4f-59a3-4323-aab0-4afde63ddadf.webp",
     "sha256": "dc8d0d88026451894af3824c19aa837081c61984e4e5fdb159669686a8d54652",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/99ec6e4f-59a3-4323-aab0-4afde63ddadf.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -830,7 +1060,7 @@
    ],
    "id": 2412,
    "title": "ATV Renegades",
-   "seq": 14,
+   "seq": 17,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -838,6 +1068,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6d9d8734-1237-4fc1-81ff-eb47a297c55a.webp",
     "sha256": "8204ad75e303a3cd917c705cb7eb9a201e8337699a27b40b1df4fd19b9c376ee",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6d9d8734-1237-4fc1-81ff-eb47a297c55a.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -891,7 +1122,7 @@
    ],
    "id": 136,
    "title": "Batman: The Telltale Series",
-   "seq": 15,
+   "seq": 18,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "no_ps4_banner",
@@ -899,6 +1130,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/1d8b1cc4-de1c-485f-80a3-71e17a83b0b7.webp",
     "sha256": "9e78e056b5a31e2a0722acc50eac976a1ce548a952c7dd4d9544b81d012f8ad8",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/1d8b1cc4-de1c-485f-80a3-71e17a83b0b7.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -977,7 +1209,7 @@
    ],
    "id": 2081,
    "title": "Brigandine: The Legend of Runersia",
-   "seq": 16,
+   "seq": 19,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -985,6 +1217,7 @@
    "current": {
     "url": "https://storage.googleapis.com/images.pricecharting.com/3978dcda582ab67eb2414671fd79c79a973656d8801fa1ffff9252effaf06349/1600.jpg",
     "sha256": "6a11eada88355e32bf963cc21f94a9d1078362859f5f76604ca17f313dee10b5",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/3978dcda582ab67eb2414671fd79c79a973656d8801fa1ffff9252effaf06349/1600.jpg",
     "source": "PRICECHARTING_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1038,7 +1271,7 @@
    ],
    "id": 234,
    "title": "Cat Quest",
-   "seq": 17,
+   "seq": 20,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -1046,6 +1279,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c8d1eb35-d26f-448b-b2f1-fa446d7f56e5.webp",
     "sha256": "66396cab7cd1a182f84b8f3051f5b8376e2778cd71e922a82e1c098e0a1fe4c4",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c8d1eb35-d26f-448b-b2f1-fa446d7f56e5.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1099,7 +1333,7 @@
    ],
    "id": 2300,
    "title": "Core Keeper",
-   "seq": 18,
+   "seq": 21,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "padded",
@@ -1107,6 +1341,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3e19c383-ae0d-4c87-9c76-5a932eaff831.webp",
     "sha256": "2702f3e94aa3906f356496e0a029abf38ca6c12cd783025e95511918603ab622",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3e19c383-ae0d-4c87-9c76-5a932eaff831.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1185,7 +1420,7 @@
    ],
    "id": 2250,
    "title": "Cotton Fantasy",
-   "seq": 19,
+   "seq": 22,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "angled_banner",
@@ -1193,6 +1428,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2aa0c0e7-81bf-4fac-8746-eb2ba5886a28.webp",
     "sha256": "66f53a6cc11dba509aaac27f5405d1622dd7dc132821ac2aeb0aaf246818e99f",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2aa0c0e7-81bf-4fac-8746-eb2ba5886a28.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1246,7 +1482,7 @@
    ],
    "id": 434,
    "title": "Effie",
-   "seq": 20,
+   "seq": 23,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "angled_banner",
@@ -1254,6 +1490,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/eb788a2a-ecd7-46af-b9a8-1892a9b81b94.webp",
     "sha256": "616c76c768a86c608b85aeecf00688cc79b6d3de73c5fd3a5e696b80534f8639",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/eb788a2a-ecd7-46af-b9a8-1892a9b81b94.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1306,7 +1543,7 @@
    ],
    "id": 2307,
    "title": "Exophobia",
-   "seq": 21,
+   "seq": 24,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "padded",
@@ -1314,6 +1551,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6fea99bb-e488-4e72-b19e-b2ff9eac78b1.webp",
     "sha256": "6920dfd145cf2d3a82deb9e28e6769e6be320a6aed043738df020c94372a9b7a",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6fea99bb-e488-4e72-b19e-b2ff9eac78b1.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1365,7 +1603,7 @@
    ],
    "id": 2595,
    "title": "Gigantosaurus: Dino Sports",
-   "seq": 22,
+   "seq": 25,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "no_ps4_banner",
@@ -1373,6 +1611,7 @@
    "current": {
     "url": "https://storage.googleapis.com/images.pricecharting.com/wnvizvwyprogosgt/1600.jpg",
     "sha256": "5325ec74023a4d806981222cfa45f3a86f2154ce3a33f372e0aff0fc39e5988c",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/wnvizvwyprogosgt/1600.jpg",
     "source": "PRICECHARTING_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1427,7 +1666,7 @@
    ],
    "id": 2597,
    "title": "Girls und Panzer: Dream Tank Match",
-   "seq": 23,
+   "seq": 26,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "banner_not_at_top",
@@ -1435,6 +1674,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/71adc395-920b-45f2-b656-abb8b55d6512.webp",
     "sha256": "b18b83f5046faa67793c7848e0481359da33f7db2eed77941609f08abe1e3ec6",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/71adc395-920b-45f2-b656-abb8b55d6512.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1514,7 +1754,7 @@
    ],
    "id": 1883,
    "title": "Golf Club Wasteland",
-   "seq": 24,
+   "seq": 27,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -1522,6 +1762,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c91e2f52-3b34-4af6-a4b7-3ceb4c5eb72d.webp",
     "sha256": "c3096c54bb4d2315d99c832dd53d980ef6c48cc90032fa08f5d9659d1dfe6708",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c91e2f52-3b34-4af6-a4b7-3ceb4c5eb72d.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1602,7 +1843,7 @@
    ],
    "id": 615,
    "title": "Illusion of L'Phalcia",
-   "seq": 25,
+   "seq": 28,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -1610,6 +1851,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/88ac4c25-e42f-47e9-9430-061511c01661.webp",
     "sha256": "442c8cd287146327112a1ac6a9b043bd9bcc47f590acf705b38d984ae0011d42",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/88ac4c25-e42f-47e9-9430-061511c01661.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1661,7 +1903,7 @@
    ],
    "id": 3234,
    "title": "Library of Ruina",
-   "seq": 26,
+   "seq": 29,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "padded",
@@ -1669,6 +1911,7 @@
    "current": {
     "url": "https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg",
     "sha256": "5a16ab16be2d3091a785d622aa5060287de299ff285a8aea1dbe51f771280e9e",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg",
     "source": "PRICECHARTING_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1722,7 +1965,7 @@
    ],
    "id": 1844,
    "title": "MACROSS -Shooting Insight-",
-   "seq": 27,
+   "seq": 30,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "angled_banner",
@@ -1730,6 +1973,7 @@
    "current": {
     "url": "https://storage.googleapis.com/images.pricecharting.com/rigmzw2qbu5xllxu/1600.jpg",
     "sha256": "850d77292a739783e050fc91267b4f2570c51671f2f193ba647b239fd79a3ed6",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/rigmzw2qbu5xllxu/1600.jpg",
     "source": "PRICECHARTING_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1785,7 +2029,7 @@
    ],
    "id": 791,
    "title": "Monster Hunter: World",
-   "seq": 28,
+   "seq": 31,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "spine_visible",
@@ -1793,6 +2037,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/b93bd761-acb8-4c74-9cef-959771ba1f0a.jpg",
     "sha256": "026c11ea3845279c6f1c4a59cafc0bf170a2c6508bd958deaa190b4c6e547eac",
+    "displayedUrl": "https://images.launchbox-app.com/b93bd761-acb8-4c74-9cef-959771ba1f0a.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1846,7 +2091,7 @@
    ],
    "id": 2847,
    "title": "Need for Speed: Hot Pursuit Remastered",
-   "seq": 29,
+   "seq": 32,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "banner_not_at_top",
@@ -1854,6 +2099,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/r2_afed234d-4ec0-4699-82ff-3321817a83bd.jpg",
     "sha256": "3bf0ec242f508681a19491872d754d9155f6da9e5a2ccce47ebacfa5b9324a21",
+    "displayedUrl": "https://images.launchbox-app.com/r2_afed234d-4ec0-4699-82ff-3321817a83bd.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -1932,7 +2178,7 @@
    ],
    "id": 2934,
    "title": "Nickelodeon All-Star Brawl",
-   "seq": 30,
+   "seq": 33,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "no_ps4_banner",
@@ -1940,6 +2186,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/fd6d3c8d-81f2-4c99-bc94-91130a77dd89.jpg",
     "sha256": "b6f54182d23c98bfd21e7c59837b4d57b4d3d5aa824e1608840d39c128bac178",
+    "displayedUrl": "https://images.launchbox-app.com/fd6d3c8d-81f2-4c99-bc94-91130a77dd89.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2018,7 +2265,7 @@
    ],
    "id": 882,
    "title": "Outer Wilds",
-   "seq": 31,
+   "seq": 34,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2026,6 +2273,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/041ea783-aa2b-41c9-ae6b-7d8a8020934d.jpg",
     "sha256": "b1bb41aef1bf636cacfdd42bad94b055dcdd25d39741473d191775db99e61da1",
+    "displayedUrl": "https://images.launchbox-app.com/041ea783-aa2b-41c9-ae6b-7d8a8020934d.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2077,7 +2325,7 @@
    ],
    "id": 2691,
    "title": "Paw Patrol Grand Prix",
-   "seq": 32,
+   "seq": 35,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2085,6 +2333,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae79098c-474f-4250-9465-5ea15ce84ac8.webp",
     "sha256": "6d1359f928e75f2e07ae269af9d3ab65012f272a2e64de11e7b5b25448ccf7d6",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae79098c-474f-4250-9465-5ea15ce84ac8.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2138,7 +2387,7 @@
    ],
    "id": 2942,
    "title": "Pro Fishing Simulator",
-   "seq": 33,
+   "seq": 36,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2146,6 +2395,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/ee97eee8-3465-4641-b80b-7cecb89bf4e4.png",
     "sha256": "75873e222a266267ef38eb9f73a21d108897fa7310067f2eed0cc236e031c777",
+    "displayedUrl": "https://images.launchbox-app.com/ee97eee8-3465-4641-b80b-7cecb89bf4e4.png",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2199,7 +2449,7 @@
    ],
    "id": 3078,
    "title": "Pure Pool",
-   "seq": 34,
+   "seq": 37,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "angled_banner",
@@ -2207,6 +2457,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/326690b3-eb67-4bd5-b24a-20f5606a183e.jpg",
     "sha256": "a258f782b8045125a4e8479eb84f9416c81e6edb0626a154c4a5e614db4407de",
+    "displayedUrl": "https://images.launchbox-app.com/326690b3-eb67-4bd5-b24a-20f5606a183e.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2262,7 +2513,7 @@
    ],
    "id": 1000,
    "title": "Risk of Rain 2",
-   "seq": 35,
+   "seq": 38,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2270,6 +2521,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a0f0a296-a750-4235-8fff-09d997ab202f.webp",
     "sha256": "bf98dc867a171a899fddecaa316742d4d57897298157510294b6a3640c724ea8",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a0f0a296-a750-4235-8fff-09d997ab202f.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2323,7 +2575,7 @@
    ],
    "id": 1050,
    "title": "Senran Kagura: Estival Versus",
-   "seq": 36,
+   "seq": 39,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2331,6 +2583,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/5df971c1-cec3-450c-826c-d02604393912.jpg",
     "sha256": "f630149a2c39a254ccf59f934dfc35c267e6af59f66f8d4e09774f95f4b8b460",
+    "displayedUrl": "https://images.launchbox-app.com/5df971c1-cec3-450c-826c-d02604393912.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2409,7 +2662,7 @@
    ],
    "id": 1104,
    "title": "Song of Memories",
-   "seq": 37,
+   "seq": 40,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2417,6 +2670,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4ce73908-4c12-489b-9305-89d454f490a1.webp",
     "sha256": "4e713122b38235a674d024a8198ca54d518a9a31873314096e94eb737d6aacc0",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4ce73908-4c12-489b-9305-89d454f490a1.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2470,7 +2724,7 @@
    ],
    "id": 1167,
    "title": "Subnautica",
-   "seq": 38,
+   "seq": 41,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2478,6 +2732,7 @@
    "current": {
     "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dd5635d3-7ca4-469b-8283-c246b1c37dab.webp",
     "sha256": "63d2ecb425e3418e71bca7b2bd76da38d63cc2414371c197ff3f9e0d0048418a",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dd5635d3-7ca4-469b-8283-c246b1c37dab.webp",
     "source": "GAMEYE",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2529,7 +2784,7 @@
    ],
    "id": 1300,
    "title": "The Talos Principle: Deluxe Edition",
-   "seq": 39,
+   "seq": 42,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2537,6 +2792,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/e8a8d55d-35c2-4884-8bab-053fdeb94ab0.jpg",
     "sha256": "e0f9cfa08b43196dfb6b2032f2ba09376dc953dae9a96664d39a07f6ffd7c61d",
+    "displayedUrl": "https://images.launchbox-app.com/e8a8d55d-35c2-4884-8bab-053fdeb94ab0.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2615,7 +2871,7 @@
    ],
    "id": 1334,
    "title": "Tokyo Ghoul: re Call to Exist",
-   "seq": 40,
+   "seq": 43,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2623,6 +2879,7 @@
    "current": {
     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95R30bTy9cqTRsDV2HpR5IcNtQAUlEiv5IT0AgqSwfx159Po73aIt7FMvwJDAy6EplC9dsRKire1_hMt2U75bDu4TWhOoSeXw3qhTRKWA9CNDsdw05JLy3OZqp9ruV8S5H96TDwbcd_jvhJI7MfK-Yk3Sy_nA/1600.jpg",
     "sha256": "6daa153cb5b5ea9d7eab6d890b5aa2ff78b58afbd5394f0b6a3fad6580af906c",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95R30bTy9cqTRsDV2HpR5IcNtQAUlEiv5IT0AgqSwfx159Po73aIt7FMvwJDAy6EplC9dsRKire1_hMt2U75bDu4TWhOoSeXw3qhTRKWA9CNDsdw05JLy3OZqp9ruV8S5H96TDwbcd_jvhJI7MfK-Yk3Sy_nA/1600.jpg",
     "source": "PRICECHARTING_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2676,7 +2933,7 @@
    ],
    "id": 1371,
    "title": "Trover Saves the Universe",
-   "seq": 41,
+   "seq": 44,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2684,6 +2941,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/1154aaa3-0b1f-44cf-9fc3-f26ce0095546.jpg",
     "sha256": "268a464cea6a0e68317a2e093e9c7363e5a8031bd5160315eee4a16110dcc762",
+    "displayedUrl": "https://images.launchbox-app.com/1154aaa3-0b1f-44cf-9fc3-f26ce0095546.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2737,7 +2995,7 @@
    ],
    "id": 1378,
    "title": "Unbox: Newbie's Adventure",
-   "seq": 42,
+   "seq": 45,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2745,6 +3003,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/d6b0a778-3d5b-4189-857e-27fcbe758612.jpg",
     "sha256": "7db7a92bdfeea03eef39220e246b2a1ab4ea1325edad65e35a185e24afc74d41",
+    "displayedUrl": "https://images.launchbox-app.com/d6b0a778-3d5b-4189-857e-27fcbe758612.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2798,7 +3057,7 @@
    ],
    "id": 2977,
    "title": "V-Rally 4",
-   "seq": 43,
+   "seq": 46,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2806,6 +3065,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/235763ac-26c9-4cb5-b719-948e3b95fb25.png",
     "sha256": "242e715ae7ae2fd809ae94403bdff0b00f337a1236459bae06141de2b7583d16",
+    "displayedUrl": "https://images.launchbox-app.com/235763ac-26c9-4cb5-b719-948e3b95fb25.png",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2859,7 +3119,7 @@
    ],
    "id": 2753,
    "title": "Vampire: The Masquerade Swansong",
-   "seq": 44,
+   "seq": 47,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2867,6 +3127,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/47eb5f13-6fa9-44b5-8d30-c37970a9bf79.jpg",
     "sha256": "77891e10a3fdfcdf8656ef3da5221bd0782cc933082ce6b13609334acc2bb815",
+    "displayedUrl": "https://images.launchbox-app.com/47eb5f13-6fa9-44b5-8d30-c37970a9bf79.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2920,7 +3181,7 @@
    ],
    "id": 1790,
    "title": "Worms Battlegrounds",
-   "seq": 45,
+   "seq": 48,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -2928,6 +3189,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/27422062-5b5e-477c-9843-fffd2c53e4d7.jpg",
     "sha256": "dd482adae4f1bcf28a71bc8ebd600edb296bcade79fe2664a3c6fb4a1833c585",
+    "displayedUrl": "https://images.launchbox-app.com/27422062-5b5e-477c-9843-fffd2c53e4d7.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -2981,7 +3243,7 @@
    ],
    "id": 1472,
    "title": "Yakuza Kiwami",
-   "seq": 46,
+   "seq": 49,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "no_ps4_banner",
@@ -2989,6 +3251,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/669e8560-b4f9-4f42-8b23-65a2d6475686.jpg",
     "sha256": "fec95ce8909c6c4753fa7bf4b6e107b1460e6f17e5c85e2e172f7157a92a8dc5",
+    "displayedUrl": "https://images.launchbox-app.com/669e8560-b4f9-4f42-8b23-65a2d6475686.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -3067,7 +3330,7 @@
    ],
    "id": 1485,
    "title": "Zanki Zero: Last Beginning",
-   "seq": 47,
+   "seq": 50,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "no_ps4_banner",
@@ -3075,6 +3338,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/r2_480e2408-7fcc-4267-a233-10369c82c7d9.jpg",
     "sha256": "4d81383f491753eda6af01ad644249581506c33b7bfce9b41c422f9341b1e996",
+    "displayedUrl": "https://images.launchbox-app.com/r2_480e2408-7fcc-4267-a233-10369c82c7d9.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",
@@ -3128,7 +3392,7 @@
    ],
    "id": 2780,
    "title": "Zorro the Chronicles",
-   "seq": 48,
+   "seq": 51,
    "priority": 4,
    "bucket": "newly flagged by the detectors",
    "reason": "aspect_off",
@@ -3136,6 +3400,7 @@
    "current": {
     "url": "https://images.launchbox-app.com/9cfc6dd3-15f4-4a0a-b834-3e52b002f760.jpg",
     "sha256": "fd31ed26c8389172ff84f7d13f36c6d38c416e01aa83422eaf070e5ee05be669",
+    "displayedUrl": "https://images.launchbox-app.com/9cfc6dd3-15f4-4a0a-b834-3e52b002f760.jpg",
     "source": "LAUNCHBOX_BOX_FRONT",
     "display": "GOOD",
     "auto": "GOOD",

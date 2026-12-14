@@ -145,12 +145,12 @@ All exclusions are logged in `campaign/research-log-020.json`, so those images a
 
 | Gallery | Open with | Contents |
 |---|---|---|
-| **replace-020** | `tools\open-cover-review.cmd replace 020` | 48 identities, 59 images: 10 REPLACE backlog first, then 38 newly flagged. Numbered cards. |
+| **replace-020** | `tools\open-cover-review.cmd replace 020` | 51 identities, 63 images: 13 REPLACE backlog first (4 of them carried forward from replace-001/006), then 38 newly flagged. Numbered cards. |
 | **rectify-020** | `tools\open-cover-review.cmd rectify 020` | 20 corrections of flagged covers shown today. The previews are in gitignored `work/rectify-020/`. Regenerate with `python tools/perfect-shelf-tweak.py 020 --rectify auto --from current --only <ids>`, then rerun the review exclusions. |
 
-**Region.** Many replace-020 images are PAL (PEGI/USK) or Asian fronts, and the rating box shows the region. Whether another region is acceptable is the owner's call.
+**Region.** PAL and Asian fronts are acceptable when they are authentic PS4 physical covers of the correct game and edition (owner, 2026-12-14). Many replace-020 images are PAL (PEGI/USK) or Asian; the rating box shows the region.
 
-**Still open in earlier galleries.** 45 candidates the owner never decided are open in replace-001, replace-002 and replace-006. Only 3 measure FLAT_FRONT: Dead Alliance #322, Marchen Forest #2392 and The First Tree #1753. See `quality-003/earlier-open-candidates.json`.
+**Earlier candidates.** Four undecided earlier candidates measure FLAT_FRONT and were checked by eye: Dead Alliance #322, Märchen Forest #2392 (Japanese front), DUSK #2266 (replace-001) and The First Tree #1753 (replace-006). They are carried forward into replace-020 with their `sourceGallery`. 42 other undecided earlier candidates are detector-flagged and stay in their own galleries; see `quality-003/earlier-open-candidates.json`.
 
 **Manual intervention** (`quality-003/manual-intervention-020.json`): 288 identities with no acceptable candidate:
 - 130 REPLACE backlog;
@@ -166,7 +166,27 @@ Free, policy-compliant sources are exhausted for most of them. **MobyGames:** no
 4. Run `node tools/cover-approval-ledger.mjs apply <ledger approvals>`.
 5. Run the approved-display test and the cover regression gate.
 
+## Owner review of campaign 003 (2026-12-14)
+- **Display gate:** kept as it is. Detector-flagged and synthetic art stays displayed, and stays in the unresolved recovery backlog.
+- **Unresolved recovery backlog** (`quality-003/unresolved-recovery-backlog.json`): all 373 identities without owner-approved or detector-verified art, each with `complete: false`:
+  - 69 in review in the 020 galleries;
+  - 288 manual intervention;
+  - 16 owner-deferred.
+
+  An identity leaves the backlog only through an owner approval in the ledger, or a FLAT_FRONT verification of the art it displays. Exhausting automated sources never completes it. The script regenerates the backlog every run.
+- **Preservation:** `perfect-shelf-approved-display-test.mjs` now also pins the 112 owner-approved originals. It checks that each is still INCLUDED, the ledger still holds that APPROVE, the app still returns that URL, no label hides it, and with `--fetch` that the bytes are unchanged. Redout and N++ keep a visible FALLBACK label, which is allowed. The test now loads the GameEye retail layer, as the app does. Result: `APPROVED_DISPLAY_OK 616/616 originals 112/112` with all remote bytes re-verified.
+- **Gallery images:** a "Shown today" image that its host refused to embed (GameFAQs, HTTP 403) showed as a broken image. Now:
+  - "Shown today" shows what the app actually displays: the synthetic recreation (labelled as such) when the gate hides the real image, with a link to the hidden original;
+  - any image a host refuses gets a labelled placeholder.
+
+  Both 020 galleries load with no broken images.
+- **Carry-forward fix:** an undecided earlier candidate was screened under its retained-source copy first and refused as "offered in an earlier gallery". Carried copies now go first.
+- **Reconciliation:** main (v240 PWA hotfix, c07c369) is merged into this branch.
+  - No file overlaps; the cover source audit is identical for all 2,857 identities before and after; the review baseline was regenerated (`coverInputsHash` 2cc62f9f…).
+  - PR #155 (`fix/velocity-2x-ownership`, v241) sits on current main and shares no files with this branch. It adds `ownership-velocity-2x-v001.js`, which maps the excluded Critical Mass Edition wrapper (1401) to the Velocity 2X identity (1780) and migrates saved ownership. It changes no cover, title or INCLUDED identity, so the cover layer, baseline and approved-display pins are unaffected.
+  - Whichever merges second needs only the version files resolved. #155 bumps `index.html`, `sw.js`, `app-update-v001.js` and `version.json` to v241; this branch changes none of them. Re-run the approved-display test and the regression gate after both are merged.
+
 ## Owner decisions needed
-1. Review replace-020 and rectify-020, plus the 3 FLAT_FRONT candidates still open in replace-001 and replace-006.
-2. Decide whether detector-flagged covers should leave the display gate. Today they stay visible, as GOOD only for display.
-3. Supply a MobyGames key, or images, for the 288 manual-intervention identities.
+1. Review replace-020 and rectify-020, including the four carried-forward earlier candidates.
+2. Supply a MobyGames key, or images, for the 288 manual-intervention identities.
+3. Export decisions before anything is promoted.
