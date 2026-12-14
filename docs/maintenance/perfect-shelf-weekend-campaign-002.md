@@ -255,6 +255,33 @@ The owner asked for every displayed cover to be screened for an angled or slante
 - Watermarks are not removed, and no missing artwork is reconstructed.
 - Most corrections are mild (a few degrees of slant). The owner judges each one as better or not.
 
+## Checkpoint 9 (2026-12-14): rectify-008 accepted; galleries consolidated
+- **rectify-008:** the owner accepted all 47 Limited Run-linked corrections. Export archived as
+  `audit-out/perfect-shelf/decisions/2026-12-14-candidates-rectify-008.json`. Imported with `perfect-shelf-recovery-accept.mjs`
+  (47 applied, 0 rejected) into `recovery/rectify-008-owner-decisions.json`. They are staged for promotion on a separate release branch;
+  nothing is live.
+- **Accept-tool rule added** (with a test; recovery tests 52 → 53). The tool required a REPLACE-type ledger decision, but the
+  census-wide audit corrects covers that have no owner decision yet. A `corrected_current` candidate whose `derivedFrom` sha256
+  equals the identity's displayed image may now be accepted:
+  - when the identity has no owner decision; or
+  - when its approved sha256 is that same image. This was RayForce's case: a refinement of the approved art.
+
+  Any other owner verdict, or a correction of a different image, is still rejected. The browser-load, offered-sha and fresh-download
+  checks are unchanged.
+- **Consolidated galleries (owner request).** Units are copied unchanged: candidate IDs, sha256, source, derivedFrom and before/after
+  images. Each carries a `sourceGallery` field. No image was regenerated, and none was already accepted or approved.
+
+  | Gallery | Units | From |
+  |---|---|---|
+  | rectify-009-011 | 99 | 009 + 010 + 011 |
+  | rectify-012-013 | 111 | 012 + 013 |
+  | rectify-014-015 | 108 | 014 + 015 |
+  | rectify-016-017 | 32 | 016 + 017 |
+
+  The source files moved to `recovery/superseded/`, so the ledger counts each unit once. Open a gallery with
+  `tools\open-cover-review.cmd rectify 009-011`. Export works the same way, and an export imports against the combined batch name
+  (dry-run verified).
+
 ## Resume here
 1. `git checkout campaign/perfect-shelf-weekend-002` in `C:\Users\josh\Documents\tjs-recovery-001`, then rebuild the ledger with `python tools/perfect-shelf-campaign.py ledger`.
 2. ~~Round 1: RETRY_RETAINED~~ (done, checkpoint 2).

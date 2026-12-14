@@ -1,6 +1,6 @@
 {
  "about": "Cumulative Perfect Shelf research ledger. A (identity, source) pair with a final outcome is not searched again; an offered sha256 is not offered again. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-13T03:52:53+00:00",
+ "generatedAt": "2026-12-14T13:49:05+00:00",
  "logs": [
   "audit-out/perfect-shelf/recovery/research-log.json",
   "audit-out/perfect-shelf/campaign\\research-log-002.json",
@@ -260,7 +260,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "7a53e8307ff5cb483ef2c947ab7d01d6446f17264ff9ca0c4c4a0557dfb5aca4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/63-89031f1f58.jpg",
@@ -294,7 +294,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "6c9e519da3996c5ad0541de31b3d0b11892c37303a7dd9501a052d663ded0826",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/68-2358aa3c6a.jpg",
@@ -308,7 +308,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "d324649043140150ca6e6add089aac18714dfe69e754b0dc6e0b4431ed9a4a44",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/70-464ddcaedb.jpg",
@@ -415,7 +415,7 @@
    ],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "bfaf8231bba40440bfbecc56455c73f5069e609a3449a93edd780a28c567c3d3",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/82-9a4815c2dd.jpg",
@@ -434,10 +434,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/86-75bf067cae.jpg",
      "derivedFromSha256": "75bf067cae6acc33f50710e5d2c9edf89fe56fa78dd78054859c1c900e9b9a69",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "92": {
    "research": [],
@@ -463,7 +469,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "8c20f4425db67ed6bd0cb08efe0052e1f4429225cd406a85ee744ac877645d50",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/148-3ef9cd6bf5.jpg",
@@ -477,7 +483,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "6a01bec656c7e77e0d509e1b0af9e9f93523caf03918dde4e2869a511dc72d0b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/154-7143529588.jpg",
@@ -593,7 +599,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "cf123ea24386ad74c5d7be3cd7525b7f14b63ce61790f9e4006ac1c81f5be94a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/177-acd33dbac2.jpg",
@@ -678,7 +684,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "8bf196486432448fb048b1409d5a6e1058a4561e25f63b060f408844d7ba50e3",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/185-7df4f36ea9.jpg",
@@ -692,7 +698,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "7b2f90a55fb160a59e85e1746523921ab27882a849b1d3ad1d08350da12ef6e7",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/188-1a3bdd45e6.jpg",
@@ -1009,7 +1015,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "bc5d579a596eef9ca54c93d97128486eee012a723215800c020785db1026af23",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/205-9ee2a3d7a1.jpg",
@@ -1043,7 +1049,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "f21952a0895cc4bff26f01d76270a29aeb84b256e31e0f2ca19837cb461489e6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/224-3b6c9183fa.jpg",
@@ -1266,7 +1272,7 @@
    ],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "ec0ee2a2b28de4da090c0712247b885ac4584afba712e674feada677690cb613",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/256-c61e9d1698.jpg",
@@ -1435,7 +1441,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "92ea54b7510d5bd81c46d47211f776d990f9716514ae1839c74543870f0a24f3",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/277-66479361d1.jpg",
@@ -1752,7 +1758,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "cb1d423c3d919139fec96fc45b389c48b9d5a9bc2e64d7602f7b1ff10eafa12e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/321-1285246039.jpg",
@@ -1829,7 +1835,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "ead667a49ad81740f33d6d3a9983c2884c48ae07e239c83dd2ce01be4a89dd98",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/350-44d3b3d7d9.jpg",
@@ -1843,7 +1849,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "c771913ad2c0da80978020dd82ac026a967cd3c272956fa474ca8dc60976eb68",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/362-a150cc7495.jpg",
@@ -1966,7 +1972,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "e897e7c0efdb8fd919ed401bdb1a8c8dbe37232ad14d5662b4f3c5aefd1006fd",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/426-172efe0236.jpg",
@@ -1980,7 +1986,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "a1dbdd96e9dc42f0282dbf9e4328c919b55a387856e1a227d8e3a6b19158879e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/428-0e48b07044.jpg",
@@ -2094,7 +2100,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "2df2383684eabe192b9d0887417908c7f2ff75c3030feed730bbb7f956cc4796",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/432-2782777831.jpg",
@@ -2113,16 +2119,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/438-c7326452d3.jpg",
      "derivedFromSha256": "c7326452d3f5ffa6f50340ed7e9503063668135b5dc0f4d1c64d139547acc21c",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "444": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "8d6aed933b40e69539153de3fd53dbf9037fcac6393b2a2107b01a0a1434c4da",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/444-370a882810.jpg",
@@ -2588,10 +2600,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/505-147ff2ef8d.jpg",
      "derivedFromSha256": "147ff2ef8d4a98940ff96397350e590173a6a80b9fc0f183a77cdd6945f219e7",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "511": {
    "research": [],
@@ -2602,10 +2620,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/511-87f99c94b3.jpg",
      "derivedFromSha256": "87f99c94b38ccc5c3845107087897010eaa58305fbaabbc1324dba7b4bdd54bb",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "559": {
    "research": [
@@ -2658,7 +2682,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "1e0a6c89a76fd37ac0cbe57850e59d7d8ad83637c68b326777ce1a287b30aaec",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/565-f795806823.jpg",
@@ -2692,7 +2716,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "e371265ce47bf238f23a15011806da58089924fac6b9b34644cb8da3b8c2c8f8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/584-5c86edce11.jpg",
@@ -2706,7 +2730,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "7fc1d4e407d2be959be466a32a8c2c5333f1a14a59c09fc3d67d39c091067267",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/585-ae59e3e6b9.jpg",
@@ -2789,7 +2813,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "34b6af35cc564db9c64107afdb476bc80cb08fdc8d321cd8557764a20b21ff13",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/598-a9c5c3e6a6.jpg",
@@ -2803,7 +2827,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "81791b9e3f5fb930caeedd50f9b61cbc9cb080ba8240b1069af0cc5c05dc0ba2",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/632-4acabf2ae2.jpg",
@@ -2817,7 +2841,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "a6d8f917b9a4aae212c875ea18e9ecacf0072c3f21e0509605cd83b23cbbce85",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/634-0a7f1c03f9.jpg",
@@ -2836,10 +2860,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/640-12ed2d0668.jpg",
      "derivedFromSha256": "12ed2d0668843def6f97b7680539fa068fa37764e10c6b4924e2939229698370",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "655": {
    "research": [
@@ -2883,7 +2913,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "8996af2eefd7d7c3ead0d1683546bbefd8a642584165240c47db7ea1a14b8515",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/673-3dc1569c65.jpg",
@@ -2911,7 +2941,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "ec7c3d9cb5fca3258aef5af713f849a975754de93d4b687807a0bf7d34f87f75",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/690-779c391146.jpg",
@@ -3243,7 +3273,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "843ef8e7e2fa7a936c99aacaee15dc67383e83696cae6bc5416dc6877dbec96c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/787-e3b11f9ff8.jpg",
@@ -3257,7 +3287,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "08c70373edf8e5bfe99f430fd2bfb2205f039bf8e508b468a579706494ece389",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/803-45da3f72be.jpg",
@@ -3405,7 +3435,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "5f6a396829afbd539e03f25e45da0a321fa04695ecbf9f3ca09f0759e67ea830",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/814-bf0f262859.jpg",
@@ -3683,7 +3713,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "cfa62a77d49ffca89bcc1b2d5c8f8763ed99ec7bce7c008c339347febf165eee",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/826-dc2ec03757.jpg",
@@ -3702,10 +3732,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/830-2e875d0307.jpg",
      "derivedFromSha256": "2e875d030754dc3622dca09c1aea72b61e25750fa51725652926adeae081dd9b",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "832": {
    "research": [
@@ -3725,7 +3761,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "cf0929a959a251ea4074c646b08c11d52bffefbf472ba43bcd109c2cb8c161db",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/843-df95e83aff.jpg",
@@ -3936,7 +3972,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "a29a097f52830a2a513ffefb8960486959dc67e737e696b28507c8f1f37063cb",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/886-d42eb2b1c8.jpg",
@@ -3950,7 +3986,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "315502e51bb9d6c51398ea8e00ef1471b8fc649fe72f994c078ce3357665975a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/894-7b669280a9.jpg",
@@ -3964,7 +4000,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "2ec42564533ceb28a09577c2387a30d4a6b49580ae8c3718b598d1cfb02aa3b6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/896-dfa6d1d933.jpg",
@@ -3978,7 +4014,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "5bec035c27800cde2ff4a097d172f988609bae6e94b21bf4bc5a404a0dd62d2d",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/897-4f03a537fc.jpg",
@@ -4063,7 +4099,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "7e0fe45a532ffa8e5de8609f6c49af8a531bdb63cb69a196a5ff7a3ae93c6255",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/925-2ed1de9dc4.jpg",
@@ -4082,16 +4118,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/936-7393186e62.jpg",
      "derivedFromSha256": "7393186e62ae411586b9497fca08e0ddbced4f9b54c45ac6695de40126fb1f68",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "963": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "365896941cf450efdc1593fd7e863e549ef6611fb25222ccb8d56328acb192d5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/963-c532232f9e.jpg",
@@ -4416,7 +4458,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "d29c5b8d8fba7f39ce29da374d4cb738caa9112044a8f1f50a7a83a29bd26b86",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1011-f03f066a4a.jpg",
@@ -4477,7 +4519,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "6df11af8e69b2bce29cebb2ba3b63fef48a0826a450f01bb90790ed858b05d37",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1022-676503a826.jpg",
@@ -4491,7 +4533,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "b7b661a64680909e058da3b0a53fb1a7a14739cd66d4e01ffa9755ea72cac6b8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1025-708c54a8fb.jpg",
@@ -4505,7 +4547,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "2e090fa92d3d390c0f71bc7ca1986131745e65f3613765a62f942800ca5dc9c4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1026-2f26da8198.jpg",
@@ -4848,10 +4890,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/1079-4cd338bae4.jpg",
      "derivedFromSha256": "4cd338bae4a1166701375cc882f563c4d6951d78a5c0982c0d38debc9d0a31bf",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1086": {
    "research": [
@@ -5025,7 +5073,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "445f7e99528ab5c1551a82c02449eef9d8b609f557d4fd916c29f389ace58835",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1103-9f4f7b6456.jpg",
@@ -5039,7 +5087,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "f21a7a6fa2a41d0437be1c6e10c466e2ccba6b725c037c19be6f22f63064b104",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1119-47da091729.jpg",
@@ -5492,7 +5540,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "ef52bae8c7100c83043bf6b3933163613bf37603db8293ef867295184a19649c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1176-26b1b927de.jpg",
@@ -5577,7 +5625,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "c9913792797d90149a52156614755e2c2bb63a59ae0421766f73cdaeca47096f",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1186-a511686c68.jpg",
@@ -5624,7 +5672,7 @@
    ],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "7b745bd9575ea49b703cdc7d669372c24c1528e7863d5a4c5dd16d6c3e1ac265",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1196-f3d9c99636.jpg",
@@ -6088,7 +6136,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "6d80560e20e9c0d8acdca5550a9c97ce976e9d9dfe0a525c0bdf5a77506d82bb",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1259-80a32ba79f.jpg",
@@ -6102,7 +6150,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "e6fa51de1d6f4730f6686bcf6e51cf52a6677291a69df30a163064cca1120c56",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1294-cfa6f4931e.jpg",
@@ -6264,7 +6312,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "be3d70437cf4dbbbc2fd055f0c9adee05e4911b1f19ab4400e71ef99498351af",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1347-2efbb2089c.jpg",
@@ -6410,7 +6458,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "1f51c88513d0fe68bb75b36dcb4a51aeb4b642e1a1b6690b0b30073d17bd7919",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1362-2c5be5d6f9.jpg",
@@ -6574,7 +6622,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "13c150c3c9e6253d456a7e24bc74ab8ca01cf4017f9fcf0c84845947866239b1",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1406-545a426b5d.jpg",
@@ -6588,7 +6636,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "076794bf597d111d9c7907aee6afde0f95629177ac7b312fc30b4972aeb6706e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1450-977a737f57.jpg",
@@ -6673,7 +6721,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "47ca750335e24b3fd8b27ade7970bd40b255491cf4406c714b1d186d22034774",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1468-1a0c52e120.jpg",
@@ -6687,7 +6735,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "a97bb127b2790b57467ea1b03fa003e5156a0a4043a61a3ee00e1e0e5c16ae57",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1469-6f9d922f40.jpg",
@@ -6701,7 +6749,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "e06584217d3de5bb7f8168ef7d215dc5b900f564c49c5797ce44f9735c619aea",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1470-2082976378.jpg",
@@ -6786,7 +6834,7 @@
    ],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "2c7b1c6ff416e7b75f20ad15f412d0494be1e0f53a782759ddadc0c0113cc642",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1495-6f304cf162.jpg",
@@ -6910,7 +6958,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "fb95e241bebb485882aa32ee2091e50580b8606febfe5ad77908e7fa5585dbaa",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/1500-11bd087233.jpg",
@@ -6924,7 +6972,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "547a8d03ac84d729d14bdee46451513862eeb7da85002f2310e11ecedde35ebc",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/1502-6ac82a3ea4.jpg",
@@ -6938,7 +6986,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "d24761270e5dc6113353585a87a7a9009f75b7b5364cf5d23e80cd4521d64bb4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1508-82e2cb9c1f.jpg",
@@ -6952,7 +7000,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "58f31cb5514373d328b8cb1bdc4fe4294ef598573cb3208cafca0f9d9cf01865",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1512-ed21b01620.jpg",
@@ -7029,7 +7077,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "b470e747dd954544851950e92ba27a8dd0cec0e2bdb1eda02db7f3619b6c33fc",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1522-d251c94ca3.jpg",
@@ -7043,7 +7091,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "3ae162f3f78361996cd0c9bf6c1805265fe4fb1c136e40b2b14e0abd4ab4ff83",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1523-57fefb4689.jpg",
@@ -7077,7 +7125,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "0680e10ba148104b8ac58fa220912b4b526e2681e84b010209596cc584a22c08",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1526-2c184a0337.jpg",
@@ -7091,7 +7139,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "9f0d26d29598aa65ff7e396237223c65a6bd7ab242dfe001bd5067b6170904c5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1531-6e97edbeab.jpg",
@@ -7105,7 +7153,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "1def2f4eed2149978629bed15317ade45a859d65c9bf0b193db88eb1ebfeb3ea",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1533-c4b77d5b8a.jpg",
@@ -7119,7 +7167,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "5aad601a1373c79b9443f24e3a9523989952245628fc458b346b4730258853b4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1534-4f2b76e575.jpg",
@@ -7336,7 +7384,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "46c4667a5ffba3a8ce5b4a1385cf8260040a5a17bf9dacc7ee21553bcebef733",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1546-4610ca938e.jpg",
@@ -7364,7 +7412,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "ef27affd4146e2449d426fd6b3b477cf93c5b073fc94c6e7d340b00580d5df39",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1560-5b4364b9bb.jpg",
@@ -7378,7 +7426,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "47bf0d14e3d664f26234de95c48aed997d66d8e439b94fd889bf15c9a16b99f7",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1564-e43c6f4966.jpg",
@@ -7426,7 +7474,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "41cfef43fe5b9444dabfd0c3255b0dd615c607015e9cee0e53579c7fad44ac7a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1572-5dace6cff6.jpg",
@@ -7542,7 +7590,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "dd0018a59c75f9329a2211df9242b0c67a69132a5aff7b43190bbac0558578ef",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1581-e5d7feb799.jpg",
@@ -7625,7 +7673,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "822467e97419d699567ab82c6da5f5da44824bff39e2125429c8b38e7cc996fe",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/1586-281e83d6f8.jpg",
@@ -7794,7 +7842,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "17f2dddf0259eed852bf2992303adde594fbe5d599de99f5cab46bb0d7f583c8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/1609-6f06462650.jpg",
@@ -7808,7 +7856,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "7c4c2e05ffbdfe268ac44de67cbdbc343dbca83c85a79c31475084fcbcf22b8a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1613-f43bfee1af.jpg",
@@ -8057,7 +8105,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "3040265eacb7236e3268166771f1984d33c7df7f161c76c84dbf6602146052ad",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1626-cbb3b664ba.jpg",
@@ -8134,7 +8182,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "012d19704a10bf7d2b8b4e02dcc0f093c366d18e7d8a3efd330210f067d9f7c8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1632-97976816ca.jpg",
@@ -8310,7 +8358,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "11191d0e3def58935756f82e93f6be5c7545d371dc10a168fb41bdc40589c70e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1642-17a633713b.jpg",
@@ -8338,7 +8386,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "b213e24b8a255c7fba7032d8107ea72896404ccab20736f7429ad99df0690021",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1645-d359b14107.jpg",
@@ -8366,7 +8414,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "2b19da11f57329778f40d71cd986e2e183ba1b4aa2a42743af21953019ef8904",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1650-6e387fffc8.jpg",
@@ -8690,7 +8738,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "78ae2d982bc8f7df04cc35a002b0e020738796377ae43ec5dc570d4e83824177",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1672-7bd8dcbedf.jpg",
@@ -8774,7 +8822,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "26b3427e53ab8431c0322cb60dc25684f3fdfc4aec06a344cf446c3ca7757e33",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1677-5c3a4ec755.jpg",
@@ -8859,7 +8907,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "6f08099d0ee1f17bacde7a2480f8f270953655d799c08e57884f3978718e893c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1681-3fe7d680f1.jpg",
@@ -9069,7 +9117,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "f9c8cfe263d621d3354ef87aa281c6679823945830efbddbc8a15a5a0d3452c4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1690-4627f61c62.jpg",
@@ -9240,7 +9288,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "853cc77ba6cfaef92bda936307de7f29c46080431f99449d67396687ccb03987",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1700-81da5fbc65.jpg",
@@ -9254,7 +9302,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "019c7cf075801765c95259ce8bfffcaf4da03c07892cd28b11f56a0770e14733",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1701-f1291c6405.jpg",
@@ -9273,10 +9321,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/1709-f876b36a16.jpg",
      "derivedFromSha256": "f876b36a16c2bb8b38753f2be45db57d68cbf1c865689f2578d13921c8bdc2d5",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1711": {
    "research": [
@@ -9320,7 +9374,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "ab2d547ffcbf94f5f1025225ae01726322ea5d3ae155f57c0dd26e1317db81be",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1712-6cd40680c5.jpg",
@@ -9836,7 +9890,7 @@
    ],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "8eea5a77e294ac2bb810466e57cca28651e524a1cf49d270a1a39b9da3bcb7c8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1728-e62b6595d5.jpg",
@@ -9921,7 +9975,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "db515c8d7736c702b5f3d40fb500842490662067ee198e646cf87f461584fc30",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1731-6b823e8816.jpg",
@@ -10034,10 +10088,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/1735-617595e92f.jpg",
      "derivedFromSha256": "617595e92f5787042b79ac60c694d6d3e189ea4ad982575fa14adaeadf4991ff",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1736": {
    "research": [
@@ -10262,7 +10322,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "3b3589c81d7783abfc1190785fd738095ff8e1640c6ffd8ebcf73bc8801dbea8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1739-4d2cc3df17.jpg",
@@ -10276,7 +10336,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "74648434eafb02f06e2719a6b0fa3dd641f02f32af8c76e4acafbd26d601ffa8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1742-0ebcbe14ba.jpg",
@@ -10290,7 +10350,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "068d5c87d27c5e1ed70d69f002fbca310c1892794950727edbbf011cd2816a58",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1744-48c01f847b.jpg",
@@ -10851,7 +10911,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "c5974fbcb8141cf9c78de756108a64ac9778e21d300b90204661bd9ad567a421",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1768-80e9b9ca69.jpg",
@@ -10928,7 +10988,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "2709b966f726efac249d37d2e7035b052171c8f431ee0c1dd7c38232afd6b640",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1773-8ac4f482ec.jpg",
@@ -11105,7 +11165,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "bcff81901952c511f68097acfd2679366f8d2f008a8ebc689295020a616af381",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1784-609db1f050.jpg",
@@ -11119,7 +11179,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "2669737cabb01f6bb372ac129b2d403e65228b916119595038913c987b72c671",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1791-6f113f09cf.jpg",
@@ -11133,7 +11193,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "f2c6e14e367bdf20b0999f360bbb10dc9940c0f8c40727a2c468821418bcf470",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1792-0b85fca263.jpg",
@@ -11241,7 +11301,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "5ff7f2b4c0f31f463c86c27c863e89722ab119da4291724ba7fc2de38da079d6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/1797-82d06237eb.jpg",
@@ -11318,7 +11378,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "c44231b99fee9a9bcbc0cc062961dd783883683bae9cfb3eaa5eafe1698712f6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/1808-5586682499.jpg",
@@ -11426,7 +11486,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "f8120d8015e31fdb2297b22a249d382aa1c503282a3d5714bde067d6187258b5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1814-91501c46e1.jpg",
@@ -11440,7 +11500,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "a879b92567e52d37d05a1a0b93086c128929029a9a5c4a2b9c7df37259e6dcdd",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1815-7bed8922f7.jpg",
@@ -11454,7 +11514,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "8550237503616efdac0c65373f71202c40a48d96229504c28e637bcdd1d0544a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1816-9a4a27e7c0.jpg",
@@ -11718,7 +11778,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "8f58104ed29fe6111405f0c54632931b810dd85d9079eaf61c7e163f0f30ce71",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1823-bcd29536db.jpg",
@@ -11732,7 +11792,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "3b4b4dfd3cd1ca7baff641674e2fdd381a5988dcdb7bfe145d3c589fb064cd13",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1825-69d7e3f764.jpg",
@@ -11946,7 +12006,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "765729b318b609dd6d79f119a410df482cf2a0477d7d7d544155107e676e24b6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1830-c96c2829cb.jpg",
@@ -11960,7 +12020,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "b9cff05a33992b2788cdabc78f58c8d4e1badbd46a4e9930d57490b5bebd62a6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/1831-b8715ae367.jpg",
@@ -11974,7 +12034,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "5edac318ac18ef45308afd18271087ff2e2f99c07486be5233ac39d20f262bfc",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1832-72446dfe04.jpg",
@@ -11988,7 +12048,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "8532ca0ff7650927af9c6e701e79dc134b3e7a0488f2af5cccedf6c539385dd8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1833-3f5d3de11b.jpg",
@@ -12153,7 +12213,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "d186f7168592215857f2812eeefc74b4891c03e3b37584a2ae5aaef77d05a060",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1840-2e2e515974.jpg",
@@ -12167,7 +12227,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "25bd59c6835daaa937f544bf4c76a4640f3503a24f84b5aaea31b005aff01fb3",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1841-a5df172021.jpg",
@@ -12181,7 +12241,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "0b87d35432677b18bc947c9347f7ccaeac27ce794f9c4b494e1ea265b7e1bd93",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1842-895c6ad457.jpg",
@@ -12195,7 +12255,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "8104539d10e3fcf97b12931065c72271fa3ea537d0b7f1e78d1a037ff6b8c607",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1846-95b5e80ff1.jpg",
@@ -12209,7 +12269,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "958f98fc9a519245d92a76ccb064a6c003ac2865b77fe52d16f4fd741244e7c0",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1847-77e1bd7d8e.jpg",
@@ -12964,7 +13024,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "348d86fbb86fea6d0c81a601c195a1e1a02457bf75fc4ee469c24dc63f8561b9",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1851-aef44d9757.jpg",
@@ -12992,7 +13052,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "5dd0639d46ceb66fea71cf3d2eb5e49b926b08882154127430517c29e0c337cf",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1853-b1a5989b62.jpg",
@@ -13341,7 +13401,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "c9416864eefe7fdfad235ead649500c0d191e109ae44cde750c4169ee77efc1f",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1855-fcae7449bc.jpg",
@@ -13355,7 +13415,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "542f60db75ec9fb1091432c248ee3e2be895d587def11e7bd5b423da18e08d0e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1857-b55be929c7.jpg",
@@ -13369,7 +13429,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "f56bcc35c22d10aafd98d0be7ba6ef2de0407b2055106bb16e7d5462ebb13145",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1861-b2a24dbcac.jpg",
@@ -13383,7 +13443,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "97b9b81af3f6e18ea402c3ddd7980d54346dec49c1ed910e1f06d3f894d391ea",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1863-f02bcc4481.jpg",
@@ -13397,7 +13457,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "1299b2fd5124c20de0aae2c0da51318ffd2a688cf5f94546b038456204d05b45",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1865-d32406e787.jpg",
@@ -13666,7 +13726,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "a0b54f7c7a9be7a7393c0ec88f0be237cd7f060e0745d5f77a449dbfffc2eeb4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1868-a36d0ed41a.jpg",
@@ -13680,7 +13740,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "94921806c7e3052baf5c3b8a59c391ac11be3bbf53f726cd6e3a01ef90697847",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1870-c8513e0795.jpg",
@@ -13851,7 +13911,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "4f6909d7a25fcf5b32e75f5b93ecaddf27d612ce33200f9b8c124f731f51ab0d",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1876-9a82766cbd.jpg",
@@ -13865,7 +13925,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "d7d82050129ce364766fe1a8073a8107fe55e8c2d4cfbd6c71f06c6f85a88c3e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1877-cda9ab694c.jpg",
@@ -14293,7 +14353,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "5ccf14e6cc5c2323bf5364038ca38a7ec96b2ede6457f0925eac4f4b5835c0c5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1890-a5d2eb84fd.jpg",
@@ -14307,7 +14367,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "ab4ef77b67e330834066cec52c6322978d1d701b13b628c7951e05422903c26a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1892-2313dc9a32.jpg",
@@ -14321,7 +14381,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "cf82fcd2bd63934a16215595b61dba1faccd0b0fc9b533e5fdbdc416cd6e9a21",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1893-f2ab7055c8.jpg",
@@ -14449,7 +14509,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "a27274171f84643726e178049d3524a32b9d70b1d1d3a986b33997dfc1fc14f3",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1899-9d7c8bb854.jpg",
@@ -14463,7 +14523,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "abd42488a19336aafe5b16451fe53bf4541e9354e222667b82b6230ac44e167c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1901-10501e0074.jpg",
@@ -14510,7 +14570,7 @@
    ],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "f7be14588df9ffab61911499c56cacdaf24adee33ccf82ca012df70a2bb8563a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1902-f516842348.jpg",
@@ -14524,7 +14584,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "e3d39a420cc8d47db1fbb56892d1391434703ba5223781a881eeeb7a7ba27837",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1903-c138a89420.jpg",
@@ -14885,7 +14945,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "8510dc5d332ac7cb610b66d788f40ba51f2b6a47c617f7d7b3e53ab8132bcaa4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1909-f8ce5af1c8.jpg",
@@ -14899,7 +14959,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "84c5b5b431b01c86b3564d9517f52666a716a14a280ca075411913453d360f3e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1916-125760eaa8.jpg",
@@ -14913,7 +14973,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "6a7f12a07e4c80388f31f759284ffa1e8e18bc9013f778cee4b5a44e20716dba",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1921-d8a206223d.jpg",
@@ -14960,7 +15020,7 @@
    ],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "429887dadf69edc8e34e8fbd68fbd2b5166ac4994ad9888f5785a9c8505bd19f",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1922-8ec5a6bb30.jpg",
@@ -15237,7 +15297,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "8f51c54c01d09b1aef0a04683f5c572bc1a1c17bf4f62853e557949bba83a2b4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1924-97e28a5402.jpg",
@@ -15251,7 +15311,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "a9da8ff515a5a1da48d844c54959f88fb4241d5c8e1aad46c979a0319f6dd7bc",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1926-4506f741f7.jpg",
@@ -15265,7 +15325,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "3959b97851f314c005b50dbb1769caede1efe1f5bb42db45ee6c1cfbaa50254b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1927-0667048cec.jpg",
@@ -15279,7 +15339,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "ca59040a616f7fef72c6b4a299293300a91a0b97e6ff8bd83a478d5a65d75eb5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1929-4e481a1e1f.jpg",
@@ -15293,7 +15353,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "c3baa5214ca087adebe5124e9d15105059709dc0a3e652545d74ee212681d023",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1930-a8be9beb00.jpg",
@@ -15340,7 +15400,7 @@
    ],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "ac656ce8a859ea7b955b43f1ba9b10e5f9be69c2aa1393c5ce081d7351bb9261",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1934-610171aeba.jpg",
@@ -15392,7 +15452,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "ace5a065bd92a0e2fb04c90392e659df77856f85c8ed5c83502787fcc7d82069",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1936-847a9df3e3.jpg",
@@ -15661,7 +15721,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "e673d73796687e6254d4fd802aafa7d8d66a649758ea388acf441b5093e49433",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1940-9b7ec8bfda.jpg",
@@ -15675,7 +15735,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "3b7f44a86ae42e06c0b3d6b9e7b1c3c5e515006b7753bd7f56041457da94a8ec",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1941-7a5db847ef.jpg",
@@ -15888,7 +15948,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "788a57276d61fabafabad07c8647afb8253940b504ddc79dfdedbf708043e7d0",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1944-60ad9cd485.jpg",
@@ -15902,7 +15962,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "340fc72c66bc9292d144b50698529fdd7762bb2e95888b8f2cebc42a9ee87741",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/1945-a17664a7d6.jpg",
@@ -15916,7 +15976,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "dee6ac35141d8478f51e51a9bd38fe2607980ebfdc91390fad43731ec16200d1",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1947-aeee119ce3.jpg",
@@ -16405,7 +16465,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "7dd6f13ff3ce3fc653fb8f78cb1db28d858033ae6508b91b3658d9ae29830380",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/1954-268b8b9dad.jpg",
@@ -16482,7 +16542,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "eda639e6c9c6d8e2300d817b037b112de44b668f64e0988187a10661fc419522",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/1959-f37698d54f.jpg",
@@ -16599,7 +16659,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "f29dbd8b7411ccbc46d866ab4e24c6930b442c44e1cb19d85f95fe140212fe74",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1966-cb5e23373f.jpg",
@@ -16613,7 +16673,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "4f980dd4968b1ca3515b6e96b9c3be36dea134354f3a5d312f7aaa1cfaa61771",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1968-f2f11fbc4b.jpg",
@@ -16976,7 +17036,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "4a37fb022015b2c7f56e3c4004983a9e21019e06ac362e16c05ed5da7ff64457",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1977-75a4c2595e.jpg",
@@ -16990,7 +17050,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "08c681306eea3fc4c18d0a74bc942088bf18ea3fc4d50c3838c303d80ebc6c55",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/1978-276dd4ab09.jpg",
@@ -17004,7 +17064,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "c7598e3faa317b29ed54b1dd111c8278477babeef26fc84284df8c6f20fc03d6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/1979-47b16fa825.jpg",
@@ -17095,7 +17155,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "acde5f9d3b9219ef99b59e8f75dafc0a86689e5fc679a325391a4fd1bbc92ac5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/1988-10ddc036fd.jpg",
@@ -17109,7 +17169,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "b285199bd7fa1924024161929e565543d4e67b90a469540ee140bdbc395dd064",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/1990-53a295a94c.jpg",
@@ -17128,10 +17188,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/1991-86acd405d4.jpg",
      "derivedFromSha256": "86acd405d4ae51f192e59f74690d6b73de8e96cfcdb1c2aef93e40cfed1c7fd6",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "1999": {
    "research": [
@@ -17316,10 +17382,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2002-8e90e66864.jpg",
      "derivedFromSha256": "8e90e668645965ea7185ad3bc30df94d8a36a45ea931235eda236269aa3285d7",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2005": {
    "research": [],
@@ -17330,10 +17402,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2005-a7fb3717d8.jpg",
      "derivedFromSha256": "a7fb3717d8bf26a987151b018fd85101c8246de73c12c12f82786a1a157bbe29",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2006": {
    "research": [],
@@ -17344,10 +17422,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2006-084b4a7b83.jpg",
      "derivedFromSha256": "084b4a7b83d3c0028163907dac830e96d505bf6061a098e4d668640ac1881f4d",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2008": {
    "research": [],
@@ -17358,10 +17442,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2008-74b1a79765.jpg",
      "derivedFromSha256": "74b1a79765695cb049de131c2166e5041eb0d682405c5d3602f17e021fbca906",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2010": {
    "research": [],
@@ -17372,10 +17462,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2010-0e5a7d7e3c.jpg",
      "derivedFromSha256": "0e5a7d7e3c3297cafe380e41bc78679afd6afb28e0e3fa504fb064b5e369b43a",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2011": {
    "research": [
@@ -17465,10 +17561,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2012-8aec16193a.jpg",
      "derivedFromSha256": "8aec16193ad206233d5e6fcd7551c23a185f65a3d02b22428ded33df1e18b935",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2016": {
    "research": [
@@ -17806,10 +17908,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2023-aaeb0cc538.jpg",
      "derivedFromSha256": "aaeb0cc5384f505338a267d9872daf66c82fdb25b05b44db5dbefb2a478deebf",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2024": {
    "research": [],
@@ -17820,10 +17928,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2024-a46be00eaa.jpg",
      "derivedFromSha256": "a46be00eaa4b928fe567474dbd245cda71d690663154d60b1a4a3dd3cc55168f",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2025": {
    "research": [],
@@ -17834,10 +17948,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2025-7a064cf41b.jpg",
      "derivedFromSha256": "7a064cf41b9338187f75fd9c65087797027a1b166d18dd878d8c5b204dda1c20",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2026": {
    "research": [
@@ -17949,10 +18069,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2027-963fa34df8.jpg",
      "derivedFromSha256": "963fa34df80f04765c8d72cd54f54d32f1b5c80a5461dd496aa792794568d1f4",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2028": {
    "research": [
@@ -18032,10 +18158,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2029-0d4372c5ef.jpg",
      "derivedFromSha256": "0d4372c5efa73ffac7b62ffe00a39551bd7ee756c4c3c5c11b3c171d752ffa03",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2030": {
    "research": [
@@ -18200,10 +18332,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2034-dd94abfd46.jpg",
      "derivedFromSha256": "dd94abfd46f27302f45d891a3663de5899df06a561103c17c04eea813552baab",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2035": {
    "research": [],
@@ -18214,10 +18352,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2035-72775c6d01.jpg",
      "derivedFromSha256": "72775c6d01939785a1d2609fa5221430d7a74abf3d03bdcbb0e7ae26bbb3f48d",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2037": {
    "research": [
@@ -18589,16 +18733,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2045-13c8265157.jpg",
      "derivedFromSha256": "13c8265157950753f7d6aacee3aec53ac045e207a193e2c95476885a3f772785",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2047": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "0c33419e2dc4b765aa74355cf4b1457342bb0b0c03b9cfa48a4750472918dd91",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2047-4fa0cee413.jpg",
@@ -18612,7 +18762,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-017",
+     "batch": "rectify-016-017",
      "sha256": "1858608a19f1608f818e23ff9dc7dae1b56928cb50ddd32cc72a63b06e2df6dc",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-017/2048-e652f802c7.jpg",
@@ -18626,7 +18776,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "0bec7b6d89f28fbc91901a7bb1f17586551a79336f5db5352526bb35a87d9067",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2050-348fb97ded.jpg",
@@ -18640,7 +18790,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "3eae92af26b9e3eaa7f8e3dd2fb7868371582740f95507ab94b2399b250214c8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2051-ff1aff6bd9.jpg",
@@ -18654,7 +18804,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "8b80bd207f9fc370dd39c7a39ba65a9444dafa57b58757d822cb4b2898313484",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2052-dbe4d59603.jpg",
@@ -18776,7 +18926,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "e7af5140092dccf9796c246f1bedc1674c8dcddf7d28e8df9dcbd074d9a69c6b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2057-dc25e55054.jpg",
@@ -18795,16 +18945,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2058-2e60337ea1.jpg",
      "derivedFromSha256": "2e60337ea1fa16ecd7af58c0bedc1c06e4081b75d10a991c6e658a2ca339e613",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2059": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "08c9deff8d43bc8ff84b0c756383699b15e6701b5a5732482c46292cabd9c221",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2059-3840f0b6bf.jpg",
@@ -18901,7 +19057,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "f71017145e180f37190ed188dce4d73e9b3a78911347354413ff340ffccc70a6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2063-f02c02586b.jpg",
@@ -18915,7 +19071,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "ecf1987929b76be3c24fed2950fda529d9b879302c132442173817c897b63085",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2064-82bfb2a0ed.jpg",
@@ -19007,7 +19163,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "6dd258b6ed91ab8d34ad6e820b6b7eb17e168e048f3f554d63623d638a3476cc",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2071-02bf3465e0.jpg",
@@ -19021,7 +19177,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "828ee3fd61c776a1e7d5fd8086dec1c8f56292663c301228214ae9ca24d04e4d",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2072-a0077e147d.jpg",
@@ -19125,7 +19281,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "cc559d616d47481d150611f885a7a93e7876d1db1c893eea99775eb4c710eb68",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2087-585ee11efa.jpg",
@@ -19675,7 +19831,7 @@
    ],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "520c85890f3c53a9525d2e9f9e23bff59ee616df2c85215e3e66b01831b86c3e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2108-e8f804ed40.jpg",
@@ -19808,7 +19964,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "dc2bdf2a62caf09d25107e64371cdc61035acbb5dac64b94cb0e10c0dee6b039",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2112-efead6bac9.jpg",
@@ -19913,7 +20069,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "d67a7d3b1278d23267e76f11dd9eb6ad8d04e44c661faeda8500b02b4fc4a5d2",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2197-9057262c92.jpg",
@@ -19927,7 +20083,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "d67a7d3b1278d23267e76f11dd9eb6ad8d04e44c661faeda8500b02b4fc4a5d2",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2198-9057262c92.jpg",
@@ -19941,7 +20097,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "d67a7d3b1278d23267e76f11dd9eb6ad8d04e44c661faeda8500b02b4fc4a5d2",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2199-9057262c92.jpg",
@@ -19955,7 +20111,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "4735367b921072df436a23f43d7074127d41d55dbcfe1892e52b8c6d3fe2ba6f",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2203-cf4978e59b.jpg",
@@ -19969,7 +20125,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "4735367b921072df436a23f43d7074127d41d55dbcfe1892e52b8c6d3fe2ba6f",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2204-cf4978e59b.jpg",
@@ -19983,7 +20139,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "fee20cd5cca59c57a5f953ce4d65f1a9db32ae87ff954596e5171e87bab2d18c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2206-737fcc12f9.jpg",
@@ -19997,7 +20153,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "fee20cd5cca59c57a5f953ce4d65f1a9db32ae87ff954596e5171e87bab2d18c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2207-737fcc12f9.jpg",
@@ -20011,7 +20167,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "1968854effde98c60a97bbf896564b68941c6fef662b0b22799d8d1a39276b52",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2215-88f1dff353.jpg",
@@ -20063,7 +20219,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "5f9c828ad9e29c4dc06088659b937c8fa761e79accdea431b38f891a45e8a048",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2222-3c6572b941.jpg",
@@ -20077,7 +20233,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "5f9c828ad9e29c4dc06088659b937c8fa761e79accdea431b38f891a45e8a048",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2223-3c6572b941.jpg",
@@ -20458,7 +20614,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "87bd5c14b53b42c11028dfb562db42cb4dfc414b9e8c9aacfad7b6f8bd85f079",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2244-f2da3c923c.jpg",
@@ -20472,7 +20628,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "a3b69d3292b9cefeefbd79309901d434806221bf594208141996a19ae4988a00",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2245-b12dda5af9.jpg",
@@ -20486,7 +20642,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "1870ee9068d05b0398ef69a7001b8eb194f49ae3016022fee3ba6dc59edc3dcd",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2248-4d182ef9d0.jpg",
@@ -20500,7 +20656,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "a5a5a6ea732a506b0a6ecdd38e3555c8bcc6e3639c7a4e3e59e47a836d9d31c6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2256-59b3cadf09.jpg",
@@ -20514,7 +20670,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "a5a5a6ea732a506b0a6ecdd38e3555c8bcc6e3639c7a4e3e59e47a836d9d31c6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2257-59b3cadf09.jpg",
@@ -20792,7 +20948,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "e93a8cbcd888c0346f9afbd1efb3c40d6ef76bf99069a034e3d7ff34454e81bc",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2273-a30837a99f.jpg",
@@ -20806,7 +20962,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "ecaa6568199000078196675b74a626b646778cbfad9fb951c46adbe2e91053d6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2277-e9fa352f07.jpg",
@@ -20820,7 +20976,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "c58edfbf7eed971ebd56122f39ac38ebbc7f8928777432d4fb882b4cc51a656f",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2280-329aa016e9.jpg",
@@ -20839,10 +20995,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2284-e1a7092bf8.jpg",
      "derivedFromSha256": "e1a7092bf8cd488c12055fe6058ab9b47a684af43712d094098f42c9d78919dd",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2291": {
    "research": [
@@ -20901,7 +21063,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "f3147c9f08b77ee973a4ab2c6de74347865f822ccd952dee4b619df2c10210d5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2292-3da845bfb4.jpg",
@@ -20915,7 +21077,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "ed534a9384b0d3c00bcd60cdff96cb86e1f8c09808271fe6a822a903cd6c9b2c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2294-928527f911.jpg",
@@ -20934,10 +21096,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2297-b97b59a5c4.jpg",
      "derivedFromSha256": "b97b59a5c4aafc18432911ddae0c69c7533f6980135f406a953253c6eaa6ff06",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2298": {
    "research": [
@@ -21102,7 +21270,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "00131da8b1f1305d6a60c2978e5f48500e3945a89f01c050b753320645169ddb",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2301-b522e2db52.jpg",
@@ -21354,7 +21522,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "d2ca4ac6e69683be9d75e88ea64d042f043e11fbd0115c301e60436adc609d6a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2312-67fe8d6bcb.jpg",
@@ -21368,7 +21536,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "a95403f5f8f197679187f8e8d367c77591b0522faa9afde6925dabc537a2b506",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2313-290dcb1eb5.jpg",
@@ -21382,7 +21550,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "f5ef4dc94980163c1c020dcdd4cd0e4646e92b3bff9072bfc02091188e499c4c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2314-003b621dd9.jpg",
@@ -21401,16 +21569,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2315-c8215d7ce0.jpg",
      "derivedFromSha256": "c8215d7ce011705506258229af2b5dd1d1f888e79c7afb11631e9e129282c5ec",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2321": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "9519c54231ad231bd16aa26ac64383f65eeae2a8f4e7ef7cb44200c0f18faa13",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2321-05ba70be8c.jpg",
@@ -21424,7 +21598,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "ff6b94ae25f2f9ae7381cac60355516052454b3285251e6365fda2461fecbedf",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2322-50413a553d.jpg",
@@ -21589,16 +21763,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2334-ef4f07c051.jpg",
      "derivedFromSha256": "ef4f07c0519a05b171468bf741c3ec93cfd93d3e52092cb24352daf5c16cd389",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2336": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "1b7498d71684b8c330491a1cb5e00fa831f91ccdf1bdbd3725161ffa342d4ccf",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2336-3c2efbe05e.jpg",
@@ -21875,10 +22055,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2343-eb2ff8c9ce.jpg",
      "derivedFromSha256": "eb2ff8c9ceddc491e6ee358ffaf8ff305a096543fe1157bcadb30e7b70a9e304",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2344": {
    "research": [
@@ -21994,7 +22180,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "b398b72d943ed6e1ea5bc9cd0b4558d312237e6210b2223dbdf2ce29a3b2b828",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2349-cbbf4ff9fb.jpg",
@@ -22362,10 +22548,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2355-ad0f8943e9.jpg",
      "derivedFromSha256": "ad0f8943e9450ebc20df2fc9edd1a9b0c054486eea2b140bbff99b9b0307fd48",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2358": {
    "research": [
@@ -22538,10 +22730,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2364-cc350540f9.jpg",
      "derivedFromSha256": "cc350540f9b83cf5dd955e091a7936da695b252a58f04ed774b5241c0e24092d",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2367": {
    "research": [
@@ -22652,7 +22850,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "2e4a5cb311759fc029f60c910a72b012d1792b1f6822f418a4d0e7ba1b0d1ca7",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2375-1e9d92ff7e.jpg",
@@ -22666,7 +22864,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "47aba1cbcbdb108006aa40bb977b1ade1639a1dd2b7e64cc3630c02b92722dfe",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2386-cba94f2c71.jpg",
@@ -22743,7 +22941,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "c9c8cdd2208f3aed6c877f9ae493c15bad4ac04d1cc662ea050ac9a796e70153",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2413-ee8fe25c90.jpg",
@@ -23024,7 +23222,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "e5890f38cf4cc2c660da684f2ee0d313508da937bae5674f53a8ebc67a7a8914",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2423-52dff478f4.jpg",
@@ -23038,7 +23236,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "56c89df592822b97e545b1777e2b1364408e37343a7df1e1fd978ddbf090a316",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2427-948b749c8e.jpg",
@@ -23052,7 +23250,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "16b59d915b32144bf0a6eae3827fef4111ee5197ee22194707e735a0c6ab6e11",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2428-5878a7513e.jpg",
@@ -23152,7 +23350,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "c7f3df2b46290a5d87472a7d6ff869076d7947ec5ca25a7075adf64071cd6aef",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2431-b5c1b36c02.jpg",
@@ -23166,7 +23364,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "f8a9b1d8f892f501acc2399901638e9c0b5c4da1ceeb39c7077b181bd4cd572a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2435-129e777389.jpg",
@@ -23194,7 +23392,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "2c1209e890d484567d6c97faf532ff8677d594c9e3f941ac065e83360b4ef3ac",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2438-2da9e2adac.jpg",
@@ -23282,7 +23480,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "576efc125641fe8afa3c71f84acb74a230961b075a67196896340462192019de",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2448-cdd036140c.jpg",
@@ -23301,16 +23499,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2449-89b0642637.jpg",
      "derivedFromSha256": "89b06426373fde4b03e3ba11f97d9aa6a7e5253afe19e7f85ae4d2fcc0c3ab69",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2450": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "1991e926655e1b21f97ff5a25b8108e0f3eebe41f32082b4462eed286a450fc3",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2450-9bf44a2ade.jpg",
@@ -23541,7 +23745,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "30e68f963fc4b91ee546199f1a1865cdd5d279bd948f5c78263d117f273f2445",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2456-d20843a786.jpg",
@@ -23555,7 +23759,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "0b1982d9a6d87890fb2daca133352bc4da220259d3cf9e61cd8392cc66a6bb57",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2457-d9636514fe.jpg",
@@ -23569,7 +23773,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "a35b336f50527e80f7b1de158e5cd2138596b2160fa42917cb91789415d8d1f7",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2458-5ada4d749b.jpg",
@@ -23804,7 +24008,7 @@
      "verdict": "awaiting review"
     },
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "105be149addc6e1ec98393edae97f7a356e8b086c47fee1c08e83ce519b464a0",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2465-cbecdeec69.jpg",
@@ -23818,7 +24022,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "d5294da21fb2707c73c38d14999880ef1cad627a8871df674de19e0febfc50a6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2467-cb775b449e.jpg",
@@ -23837,10 +24041,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2469-fd429ebae3.jpg",
      "derivedFromSha256": "fd429ebae30414e5d2756b65d85f0840455392cb2baa0efef82e6f575f862b70",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2470": {
    "research": [],
@@ -23851,10 +24061,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2470-b2c8e4d30c.jpg",
      "derivedFromSha256": "b2c8e4d30c6eb605f67f9a950a859613a5b31a25ea7a34714804a10c37083447",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2473": {
    "research": [
@@ -24110,7 +24326,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "f3638235e9b5b2e197c31c52959f618c955ad5008a65c478972b54fbda1e8d5b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2476-749b06c345.jpg",
@@ -24124,7 +24340,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "d6a2b3e50ac560fb17c39c0af76a996ea80d879093417a81a81c53740e5105e7",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2479-547ab85835.jpg",
@@ -24138,7 +24354,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "b4742ebf782bab8a4d66f830c16f5fd85817c3a09c5aff0f2883e8e9b569fbed",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2482-0960b9ee8c.jpg",
@@ -24152,7 +24368,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "c8dc721117f683905bbda2521982bd8b1967d8425e81fe522ed60839c616fd46",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2484-6c3e86b64f.jpg",
@@ -24166,7 +24382,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "d9bc0e26d85090050ca7a1ec339f00523543bf26b55e88fb23277410272834fb",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2485-1692cdfc76.jpg",
@@ -24185,10 +24401,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2493-7cc0ccba88.jpg",
      "derivedFromSha256": "7cc0ccba88c3d6a41099c17abc14659d786d729f70ccccdb637ad2d2e8b2216e",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2494": {
    "research": [
@@ -24260,16 +24482,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2495-1f250fa3d2.jpg",
      "derivedFromSha256": "1f250fa3d29b31d9ab33ab659acbdb0a97d2d556bbf5865351775209a651646b",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2497": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "7ab411069dccd3a79322d191b640dd18eb306bfe0f10acadb68f7c44ea5a354f",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2497-1563813374.jpg",
@@ -24283,7 +24511,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "8046b1b52017476dd63e8e2ae09ecb536e8f9638717ba7e6dc318eeecbb203f8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2498-07a2b8e324.jpg",
@@ -24297,7 +24525,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "0d3f8d62a8e7490571cbf1a7dcd2f0661ca7522addde7733233dd08cc6bca4a8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2504-73bc59e5dc.jpg",
@@ -24311,7 +24539,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "94ecaa33450553b1a7901fa98b1eabd4592d2ed2b4c86aeea680b5ad31318a6e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2506-ea5ee371df.jpg",
@@ -24325,7 +24553,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "4ed7165f941d1607d18531b08afad65fe000b53fe2193234338fe5991b7d3b14",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2507-1e3d7424eb.jpg",
@@ -24339,7 +24567,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-009",
+     "batch": "rectify-009-011",
      "sha256": "932ada8854ba8f7973c9e0e418fb067a26149e8ffe36215e7ca88ca9190fb9b5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2513-d2fd43be66.jpg",
@@ -24561,7 +24789,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "3b5b6b9a189b7af4c0f7fe3b1175b53cd080882ea0501ea85c00c57ace48ae34",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2530-ea05dceb3e.jpg",
@@ -24575,7 +24803,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "5b78c935cb261a780bf8929f04d1da05c35d6062e21119e73902e4d8659b6851",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2532-9f0802dd09.jpg",
@@ -24660,7 +24888,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "9f819177d4d1ed757ed401d6cf45e573c43a999f22ac5c23e9f487ea1bc67afb",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2535-96e532de27.jpg",
@@ -24688,7 +24916,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "f23cf41ddcada1bc73283f30c17562b06d9b22e3e399090dcab180b8120014e1",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2553-62c479047e.jpg",
@@ -24702,7 +24930,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "b971abca9e39f30fe494e95b8ed94ce69e5a9880e05bcf61c4c02b0c3611a256",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2554-479650ddb8.jpg",
@@ -24721,16 +24949,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2564-5c25206d64.jpg",
      "derivedFromSha256": "5c25206d6462e92400de8e18b8356b2844207f4b5322570c0b93bf57d19b8943",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2567": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "382abd91a631b2f6df0d8d2053e4506dca8d165b1582629b37005294d0df6f11",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2567-d0418595e4.jpg",
@@ -24749,16 +24983,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2568-0e50bd52f0.jpg",
      "derivedFromSha256": "0e50bd52f0b9b56d0bdc5f4c4136faa7ee91864ec0c18b217304b48712e29a7a",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2575": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "8d9d8949ec655d23427ef3e1f3fead461c83ee8386d70d80cffdb012ddcb30ab",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2575-18dbd57133.jpg",
@@ -24772,7 +25012,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "d80b93c81ba7f47f66a17b5f5095d68a6f6ec492b0e954d7e78593ed1a550817",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2577-ac5824f252.jpg",
@@ -24786,7 +25026,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "440b9dad57467cff074ca9caefb614fb6f74f692b2a5f210d22b5a17e8e46015",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2583-e210c24be8.jpg",
@@ -24800,7 +25040,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "5aace88e7b7973ffb89aa9190cbcc59c11f94769021b9cfc11779cc136e615fc",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2584-11c1248f78.jpg",
@@ -24814,7 +25054,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "9858fad5696bf61cfb19be94fe96b7f20fa6499bafcee5dd0033b0d4c0979844",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2585-91a42ffc22.jpg",
@@ -24842,7 +25082,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "0bd782b1ad074d4ec9625d11f05a16386a9baa697aae944880276ec64599f766",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2587-ae36822340.jpg",
@@ -24856,7 +25096,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "155047382a244f45b8104be6e8f39be7a852b6823899186af012c45efb398846",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2591-18f1c6a465.jpg",
@@ -24870,7 +25110,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "4933b9d26f0f75c9937ab15a8074b2c29f984fde0ba2c419a18ad9dead71e554",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2599-97c3857220.jpg",
@@ -24884,7 +25124,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "9acd8710870e5cbcd93072bc9671ba46f0583d4151fce73f4591b4fda14ee416",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2601-a926b9a554.jpg",
@@ -24903,10 +25143,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2603-fb669cf9b2.jpg",
      "derivedFromSha256": "fb669cf9b2a970ef6dbdc179f371e800a0030b0c30de54738ec73961b015a6c6",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2612": {
    "research": [],
@@ -24917,16 +25163,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2612-1e1128a00d.jpg",
      "derivedFromSha256": "1e1128a00d3798ea06321222047c4e01eb3894db8b20de527f97c4597cc6b813",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2613": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "53816597b02b24b9d4643fddb0dbf929519fabe5d16563d57e316eddef7f8835",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2613-b58f4d3f0b.jpg",
@@ -24940,7 +25192,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "eab7ce4e9bf0f4b53353e9b79e50c8a930e1efcbe0fb9b1967152c36853264a1",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2620-df18dc66c4.jpg",
@@ -24954,7 +25206,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "d43d577b7a54ef7926a34a1aba7f273b6bea103f8a0bf5957856475531e7575b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2622-1e0234a8c5.jpg",
@@ -24968,7 +25220,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "65bed38fe43e8404f0d5e2d059254dfba7fb1a8ae63d0d5f48c7a643669a6d41",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2624-3e22b37a74.jpg",
@@ -25043,7 +25295,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "ae27de1bc939c0c24bf3c113a0727cf6e36befa7d4b73957aea2542c635e43ad",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2634-0338d987e9.jpg",
@@ -25057,7 +25309,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "9f175bcf8d149d34dafb06b0443fe46012c426d7f316b114585b8b39d264e6b3",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2637-3645743e63.jpg",
@@ -25091,7 +25343,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "fd0ad95c4c0218e007f3a02ccd16bfda6a7a544b6b2f795dbf5c6f5c97f59845",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2643-ee8e9aa065.jpg",
@@ -25125,7 +25377,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "fb240dfb7d99766fd998ab973d804e6243109c8527167fa8fdfeb777d9c3482d",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2647-c3055b1350.jpg",
@@ -25139,7 +25391,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "316f8146c3aa4a3653e3aaf3c17b7b55092137a70fce98c031dab5a84f1125e0",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2649-f5c5633cda.jpg",
@@ -25153,7 +25405,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "147cf014bd0904224c539502185795116e7827dcecd6fdd640ba12368d37589c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2651-cebed3b03c.jpg",
@@ -25167,7 +25419,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "0f7ddd7f3c97b0db1f88fe69863c341371861cfd602945f28a09c6b98b4a2726",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2652-0554cb4954.jpg",
@@ -25181,7 +25433,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "d9e63f0950b99292a9a410c23ebee44a01f0b199b0a96440465204560914e138",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2654-845f9500a0.jpg",
@@ -25266,7 +25518,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "1de56dfd1639fb8f633ef32918965ef9bda2ccd3d5778076830b420c59a3774a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2659-322643607f.jpg",
@@ -25280,7 +25532,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "f38cf035e0f07af62f841eb46ca7a70586e2db581e08454316366d91123b44a1",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2660-24fa958000.jpg",
@@ -25294,7 +25546,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "666dd11d4fc5c5f216841c5cb6d0b6c0a089bc7096753b8bbf0694b677cc316b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2661-4f67b5148c.jpg",
@@ -25308,7 +25560,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "1055891f39421dc7959579bd1e229849cc158c1a4d686d78fe8ae7a9bbb3aeb9",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2664-dc238ad6ab.jpg",
@@ -25393,7 +25645,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "d3d009328292f8267d0533c7210f0539030346ee9b236a6c0f085116f7410c8a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2669-3d88ec64bc.jpg",
@@ -25407,7 +25659,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "d41a9573c06939c3f2e488b10d1bd43bd9707d1d2e5c4fb2543a1b3887457643",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2671-eb0dab9fae.jpg",
@@ -25421,7 +25673,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "38d9bc8fadaed61f5e920e9ec7f71efb541772de6ae474528adb2fddd18ef24a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2676-75e98bc2e9.jpg",
@@ -25435,7 +25687,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "a955123b8a8249536cf1e4d6616e9452cf2cc325176c0b825dfcfc7f8d1bbd02",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2679-173f01133d.jpg",
@@ -25454,10 +25706,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2685-943bdfc872.jpg",
      "derivedFromSha256": "943bdfc872dba0803d08f1f4ee3bfdef1cdf33d417516da75688230308b5dd2c",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2691": {
    "research": [
@@ -25477,7 +25735,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "ac8618b58d92b78921c639339267e82faae17a72f59a33cc1c53c6b55060c062",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2692-68e43feee6.jpg",
@@ -25656,7 +25914,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "c175748465beb224e05072fccd44071702599ecc39ba80875e00881ac1ab8326",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2698-18956591d8.jpg",
@@ -25670,7 +25928,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "ed27d1d0db6f5e099e35b123ea9c6e4178b48c68b08bc2d660ac4580cd950ffd",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2699-91fdf754bc.jpg",
@@ -25745,7 +26003,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "cce85101f15334eb20262522001ee7853b4201c7b159d0bd4ace79c4d67809e4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2704-da8b276579.jpg",
@@ -25837,7 +26095,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "440a63b2e647ef7c26e5ee4dd0cf6ec82c3deb38eafe940e491c3e40fc7e4de8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2708-cbeceaf9e2.jpg",
@@ -25851,7 +26109,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "e27b5c2cd0c0ddf091715f42c1a6b4041fdd859b4464c19c0ad6b43406ed4186",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2710-153cde1d87.jpg",
@@ -25865,7 +26123,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "566a3e8c0cf989000f8b502dbe683c2a15cb78716f2fe5753e82e17df0b2054b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2715-19dbe4657b.jpg",
@@ -25879,7 +26137,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "e4d09149d44c1e899ab5cdad96be6d6804747f63d2e8913ba6a0bbc085682138",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2716-de907427f9.jpg",
@@ -25961,16 +26219,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2719-e1ee50717e.jpg",
      "derivedFromSha256": "e1ee50717ea477c4c27c533c69fd4e425d32edb8aaca7747b2ae7607f295bbb1",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2720": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "ab6e53898eb09beba455846524fcc16f5985ab3acdbbc389f74bd94989d9e8d6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2720-dce062b396.jpg",
@@ -25984,7 +26248,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-011",
+     "batch": "rectify-009-011",
      "sha256": "f3372b3879bde768bd4ca3cd3b4b92441547484af17d7300bf581ba86e2c1a94",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-011/2723-8a2bfe3164.jpg",
@@ -26003,16 +26267,22 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2725-7600aab8e7.jpg",
      "derivedFromSha256": "7600aab8e7ea4aeefdb5b9d4d467dd0f31d5511fc91221963f00718fc6014e2c",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2730": {
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "86773e5360c20b6c078dc94ba2d01a8fa018e92896b00462d71c2385cb371130",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2730-a75c2cd8ae.jpg",
@@ -26026,7 +26296,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "f4532ca70849c9b4c85217cef50336a1a1c40df2456eff96ad861cbb93835b6b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2731-5123ac6f9a.jpg",
@@ -26109,7 +26379,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "fd614a82657f76b810f51be10a08e5c0347d085c3885d8d3083aa8d22f0b9f2e",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2736-5760a288e7.jpg",
@@ -26123,7 +26393,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "162d99d23eb9ecc81fa9f306c46da4d9923305c2ad0f76cca40badb4c6fa5a2b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2739-311db7f12c.jpg",
@@ -26137,7 +26407,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "a5816c45e7e957c2e213beab0af48e906827a0264e4a18102f3839739afddbe5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2740-2b65ac69f6.jpg",
@@ -26278,7 +26548,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "0b4c2f225029a6094eb503ebce68e7baf3934a66106a7fa7c376137cc922d0a9",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2756-8e4f031b98.jpg",
@@ -26292,7 +26562,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "896226d261931f7ff8b00ba960d5c6274d127aed3fa7924b8aa7b27b2fef9f42",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2757-46a4af198d.jpg",
@@ -26375,7 +26645,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "a2729dab023933ba9ba8a6e6729b38cb94c325b49c435474adf0b538ae9cd8fa",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2767-1d08bba238.jpg",
@@ -26389,7 +26659,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-017",
+     "batch": "rectify-016-017",
      "sha256": "665b4f3db091a57bb835443e0c7e47d146c60c067b29e68f82daadeaba634be9",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-017/2770-213ac07aa1.jpg",
@@ -26408,10 +26678,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/2772-1d55a24cc3.jpg",
      "derivedFromSha256": "1d55a24cc39b700baad08b8a628f1c748965d2cb4292305aec11536ee1d8360d",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "2775": {
    "research": [
@@ -26494,7 +26770,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "896e5bee43e7b9bd1e5b822dac1e49ec23d18f95b83dc42a0ef6fbf5a9f8c464",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2784-dcb7f6a98a.jpg",
@@ -26546,7 +26822,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-010",
+     "batch": "rectify-009-011",
      "sha256": "41867e9a7f668d4ffa1dcb5574028a34c1b65f5cde791ef29997daae203de6f3",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-010/2787-8c9ae28615.jpg",
@@ -26560,7 +26836,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "9856269df8494d4cee03feb4d3d513cf6e25eb810602c3cd806981642949b8df",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2789-6fac81a940.jpg",
@@ -26651,7 +26927,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "3d311f0786772b549fb51876d5a659992d5aa398e34a2684b84e28acf5cdadb8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2792-519d1b00e5.jpg",
@@ -26665,7 +26941,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "3d311f0786772b549fb51876d5a659992d5aa398e34a2684b84e28acf5cdadb8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2793-519d1b00e5.jpg",
@@ -26699,7 +26975,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "b4f813347dc1739d309c6b237561c7015d6bc8a90eb195df2995cf295bf9b4f8",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2801-4c93cc2c98.jpg",
@@ -26713,7 +26989,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "81098addefba33d691ca0b7bb21bcd01e78ff28a19bfce760d11af1706d5a88d",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2802-42c9352a90.jpg",
@@ -26796,7 +27072,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "2b9c5cfcbcd4b476c086a2365d1b8835844cf2b03583ca49e88a7b23c43c4338",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2806-d56f2078d2.jpg",
@@ -27205,7 +27481,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "9c77ecb46ed8f54521dcf9aeeafd74415a1ebe5fbd0f186f099aebede9520c78",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2832-262d450fd7.jpg",
@@ -27609,7 +27885,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "d1f29b6d8e9840571bee4b7336852112a8afeebae5a47f8ed5594e6f248d257d",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2865-c4bfc66d8c.jpg",
@@ -27623,7 +27899,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "57320520a504cbf77da3927b527401518c5d4153147804651e592a1e9105f6d6",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2869-6baae9b7cf.jpg",
@@ -27637,7 +27913,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "aacf4cef6c5b69ae1712046ff5787622e714973f8774f2f7e1ddef937bbdf7fc",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2876-913d82db40.jpg",
@@ -27720,7 +27996,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "847fac2909768185252f1a45a31e230bc5f76954f0dcee6cea7f421c0a8fc189",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2881-36495f46d8.jpg",
@@ -27734,7 +28010,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "671f54cd35dc2da258590faac4e3c168ce644be6eb6f035c277e3bb0c27290ec",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/2886-fc69e25701.jpg",
@@ -27748,7 +28024,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "d18c85b69b3d7b3493369e0187503274ebfb476d1d93e6a342c7e6d079f25442",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2888-448a42dc81.jpg",
@@ -28075,7 +28351,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "9eca3e7f009fdff5acf48fb364292a1cfdb4576112af193601db2e51b27e37ea",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2911-2fc4d42f1e.jpg",
@@ -28158,7 +28434,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "421931bac7e9e59f0802a79b873d2f57ca8ae25f421a13432a119bfc836b9ba0",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2917-08a989f855.jpg",
@@ -28172,7 +28448,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "9541e44c5a798aca6e97c4c74994cfd7f5f8812d558674152ba5e0adfbfb93dd",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2922-ba453e2e33.jpg",
@@ -28186,7 +28462,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "1a80711a5a175a7d66142b19712e222d994698c6aac2843b879a4f393ffd1baa",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2923-2b93352bc6.jpg",
@@ -28350,7 +28626,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "645b5d4fe3ff2a0d0c6cc2a60b24007d0c8838eeb2191a8cba693811e674ca24",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/2938-a0df65ff29.jpg",
@@ -28502,7 +28778,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "7ec6e9ab1d7722cb67fffc333cb3263f20e9e80ac611dade5fd377cb94739098",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2946-3fd4ce3bfe.jpg",
@@ -28728,7 +29004,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "8730552ff65a3fa907c5586ff1600b2fe1627969acd066ba66dfb7cd174309e2",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/2952-44e2ff06c0.jpg",
@@ -29201,7 +29477,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "d876cd7d2f1c746185993ff69b57d7c92d74a83dcea8e039d8a72768f3f3e615",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/2981-301da9cd11.jpg",
@@ -29215,7 +29491,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "19ce2b5731d2c9c9ddf2916093350e897cad6685e68bed58f689d1967aefd05c",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/2982-fe69961f6d.jpg",
@@ -29872,7 +30148,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "97b764da8ad3e5faa03eadf3c9ce830d2048d41a75f81dd52f62b67c5cd78b85",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3006-72bff364d6.jpg",
@@ -30362,7 +30638,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "db427dca25396bf17c921ca4b8e8650d6bf517c441044c60ba30e00a43501485",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/3021-494417b9ca.jpg",
@@ -30445,7 +30721,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "fa02de533981a519d6a536cef9de5ce5bbe10b0430b3d3f84a93995a969a64a4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3024-7881179d40.jpg",
@@ -30528,7 +30804,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "eb72cdaa2e1233dddfd8a6a58b02df7b7b2b76494c2233a4b3719eb020ec09e1",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3031-c5b3af7856.jpg",
@@ -30692,7 +30968,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "77cc63a73d1548f20dd627c931c4860ed759edcbc01e48a1a0efa774d6de2d97",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/3049-d2f3432879.jpg",
@@ -30706,7 +30982,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "0315e0911767325d4abca9f660f1d2ea885f9abd696051f6640e41dfbbdb3a36",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/3050-1d7bbfeebc.jpg",
@@ -30803,7 +31079,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "d9f42740ca3fb069ab8c8db6bc35c7bca9025e08c1b276c9493f85fafc281bec",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3056-cc156b8e5f.jpg",
@@ -30817,7 +31093,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "05dc934c49b4cfc1061a40d90812bd56dd95b00a1d7ba04c928f7f1e40ad39a3",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3057-2b5adc9cf9.jpg",
@@ -30831,7 +31107,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "98a888513c3a834de1cfdf65b39c35a472f49def95d2046dd7cd90e56d0fab91",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/3059-99b3a977ed.jpg",
@@ -30845,7 +31121,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "055fd300bcd4af3031ccb33d643a3637c05a71a648d46ad7bf93ba52eeceb256",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/3060-2107bc265b.jpg",
@@ -31068,7 +31344,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "6555a79df52f72703ca3900500d85439cfaf6b20160c982d617d3287146a2981",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/3072-f59de41767.jpg",
@@ -31151,7 +31427,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "4beca9549eeff8244f9494760bad3bffe1704ee2151289d6f920621fa74f5379",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3082-4a848e9c37.jpg",
@@ -31165,7 +31441,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-016",
+     "batch": "rectify-016-017",
      "sha256": "d9aff03bb1b6bbd0c5d95221bb79c4ef76c709c4db62f9cd36b1a5bfd3047d27",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-016/3084-222303581d.jpg",
@@ -31460,7 +31736,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "47e890a114f16ad950e8e4d2ee6651ad4adb09497c51bde1bd774c9d216d8c34",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3092-ef351fc811.jpg",
@@ -31474,7 +31750,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "382a56f8798e85269bcacae004a1921efcf3a3ed75e4a7d019ccfd655c43126a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3093-dcf3f2e984.jpg",
@@ -31488,7 +31764,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "c353415a55cc3ba52ce22a4a2ba1b1641b9377b5e6d2aeb4a151f55d593aa912",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/3094-82d0a7c60a.jpg",
@@ -31502,7 +31778,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "5a564315fae4be40f520c35d24c9118be2fce0e45926ff4204f84c03b32acab4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/3095-7718a9a1d4.jpg",
@@ -31516,7 +31792,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "855bdf469d42c8f1629aa9bb5cc69692f495939a5b33e4232e74a42080647f40",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3096-766290472f.jpg",
@@ -31599,7 +31875,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "e419ee72aca215c900e1fe269f64f46d719ab06ee25f48f03315cd1321f9aa39",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3101-ef5235b523.jpg",
@@ -31613,7 +31889,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "4086d0f3c6526aeb5c3d522a07823ca36451d4a858031fd3ce321f5ef91fb34f",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/3102-aeea3eaf94.jpg",
@@ -31627,7 +31903,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "cdb38d61dc83ef5295ee6f81d16bf78b44656283304950957e1a22f783e2d2cd",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3105-970c830c0d.jpg",
@@ -31641,7 +31917,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "e3cf8b768dad264a24bcfe47fbc990235031014e5956a1c8978ed8b48ee1b071",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3106-334eebdac6.jpg",
@@ -31655,7 +31931,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "1845d933235ad53780e3460aff8b6781be0e197e8d86dda33c2e1117e3d80f2a",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3107-5577388cb4.jpg",
@@ -31968,7 +32244,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "348791dd36ad2b44169bcb00cc20b6ac96b1a16194341593706c92fb68f411d5",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/3117-a7c7696b88.jpg",
@@ -31982,7 +32258,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "6689107bf39022af315f81733eca6aef29874d0829108138e5f18aca8625136b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3125-bf7d2256b7.jpg",
@@ -31996,7 +32272,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "6689107bf39022af315f81733eca6aef29874d0829108138e5f18aca8625136b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3126-bf7d2256b7.jpg",
@@ -32010,7 +32286,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "1da624e0ccfa89720b361b9db96ab4668841f8f9d271ffa966055d430d72db70",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3128-a2b61d4259.jpg",
@@ -32024,7 +32300,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "1da624e0ccfa89720b361b9db96ab4668841f8f9d271ffa966055d430d72db70",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3129-a2b61d4259.jpg",
@@ -32038,7 +32314,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "1da624e0ccfa89720b361b9db96ab4668841f8f9d271ffa966055d430d72db70",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3130-a2b61d4259.jpg",
@@ -32052,7 +32328,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "80ce1a676fa6c70a613a3b83d1b00cf2209155ff43ef4f6d41ef9f934a32b6a4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3131-79ea919d6d.jpg",
@@ -32066,7 +32342,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "80ce1a676fa6c70a613a3b83d1b00cf2209155ff43ef4f6d41ef9f934a32b6a4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3132-79ea919d6d.jpg",
@@ -32080,7 +32356,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "80ce1a676fa6c70a613a3b83d1b00cf2209155ff43ef4f6d41ef9f934a32b6a4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3133-79ea919d6d.jpg",
@@ -32094,7 +32370,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "80ce1a676fa6c70a613a3b83d1b00cf2209155ff43ef4f6d41ef9f934a32b6a4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3134-79ea919d6d.jpg",
@@ -32108,7 +32384,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "80ce1a676fa6c70a613a3b83d1b00cf2209155ff43ef4f6d41ef9f934a32b6a4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3135-79ea919d6d.jpg",
@@ -32122,7 +32398,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "80ce1a676fa6c70a613a3b83d1b00cf2209155ff43ef4f6d41ef9f934a32b6a4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3136-79ea919d6d.jpg",
@@ -32141,10 +32417,16 @@
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-008/3138-0fb0173f42.jpg",
      "derivedFromSha256": "0fb0173f42735d59d53ee447d5e1b38e28a87bbceb2c838152c856dbdaca6120",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "rectify-008",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3139": {
    "research": [
@@ -32221,7 +32503,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "5263b1367938b0fefe28751faf549b32768df4a74a45a7b7b5a49e4e6a6359c0",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/3140-3ffb9fd6a6.jpg",
@@ -32235,7 +32517,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "5263b1367938b0fefe28751faf549b32768df4a74a45a7b7b5a49e4e6a6359c0",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/3143-3ffb9fd6a6.jpg",
@@ -32589,7 +32871,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "0759cebb75c0f751f886b56dc18c3d4f74f2ef760c347488f71375425dd09697",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/3154-057499f810.jpg",
@@ -32603,7 +32885,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "ee8fb91be736499efd474d7819fdaecdb29226e59845b9b2ed2b5eb427e3b6da",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/3157-5cc34ae7ed.jpg",
@@ -32741,7 +33023,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-012",
+     "batch": "rectify-012-013",
      "sha256": "ffc8e764811cbc56577ff60579d74d39eb32e54d50dfaccf1f17327936754628",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-012/3161-21a70a8e02.jpg",
@@ -32956,7 +33238,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-013",
+     "batch": "rectify-012-013",
      "sha256": "66a56fdeea1b44800bb233e13481fe15c3af19fb1f4cf6993aa80e1f3a772d0f",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-013/3167-1f32c0f535.jpg",
@@ -33105,7 +33387,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "606b3b72a0e54e7b08c196bba296bc8a1226b98050bcdcb9e4829e5ed7829328",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3171-1ed403f3d2.jpg",
@@ -33119,7 +33401,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "7353ddbf530ff2f4e16117915e58c8ebf228e8ebeba42f7562cbcf925792356d",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3173-6ad24b5a53.jpg",
@@ -33133,7 +33415,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "5b7082c96abb566d29c74aa73adcab1771b2735844f156b2ed2f29bf6dee8845",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3174-b84867984e.jpg",
@@ -33321,7 +33603,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-015",
+     "batch": "rectify-014-015",
      "sha256": "31b567790060c5bedc99382245bd81a4e1e573fa7d67594ffb1658950aba21a4",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-015/3178-d088a84a61.jpg",
@@ -34058,7 +34340,7 @@
    "research": [],
    "offered": [
     {
-     "batch": "rectify-014",
+     "batch": "rectify-014-015",
      "sha256": "4fcf0208f9635e5ee7352f9c301b45c1e4d6a3c863840c26eb5d37c369f3b74b",
      "source": "corrected_current",
      "imageUrl": "audit-out/perfect-shelf/work/rectify-014/3199-ea18c3c99b.jpg",

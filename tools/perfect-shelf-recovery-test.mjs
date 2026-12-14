@@ -88,6 +88,18 @@ await test('accept: a refinement may replace only the exact approved image it na
   let r = await accept(set('b'.repeat(64)), [A(2)]); assert.equal(r.code, 0); assert.equal(r.applied, 1);
   r = await accept(set('c'.repeat(64)), [A(2)]); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /not the approved image this unit refines/);
 });
+await test('accept: an audit correction of the displayed image needs no prior owner decision, and may refine only the exact approved image', async () => {
+  const set = ({ ledger, derived = 'd'.repeat(64), current = 'd'.repeat(64) }) => { const dir = repo(), f = path.join(dir, 'audit-out/perfect-shelf/recovery/replace-901-candidates.json'), j = JSON.parse(fs.readFileSync(f, 'utf8'));
+    const l = path.join(dir, 'audit-out/cover-approval-ledger.json'), L = JSON.parse(fs.readFileSync(l, 'utf8'));
+    L.entries = L.entries.filter((e) => e.id !== 2); if (ledger) L.entries.push({ id: 2, title: 'Two', ...ledger }); fs.writeFileSync(l, JSON.stringify(L));
+    j.units[1].current = { url: 'https://old/2.jpg', sha256: current }; Object.assign(j.units[1].candidates[0], { source: 'corrected_current', derivedFrom: { sha256: derived } });
+    fs.writeFileSync(f, JSON.stringify(j)); return dir; };
+  let r = await accept(set({}), [A(2)]); assert.equal(r.code, 0); assert.equal(r.applied, 1);
+  r = await accept(set({ ledger: { decision: 'APPROVE', sha256: 'd'.repeat(64) } }), [A(2)]); assert.equal(r.code, 0); assert.equal(r.applied, 1);
+  r = await accept(set({ ledger: { decision: 'APPROVE', sha256: 'e'.repeat(64) } }), [A(2)]); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /APPROVE, not a REPLACE-type/);
+  r = await accept(set({ derived: 'f'.repeat(64) }), [A(2)]); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /none, not a REPLACE-type/);
+  r = await accept(set({ ledger: { decision: 'KEEP_CURRENT' } }), [A(2)]); assert.equal(r.code, 1);
+});
 await test('accept: an image that never loaded in the browser is rejected', async () => {
   const r = await accept(repo(), [A(1)], {}); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /never loaded/);
 });
