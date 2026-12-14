@@ -243,6 +243,8 @@ The 54 resolved identities are listed under `resolved`. Refresh the backlog afte
 
 **Release preparation.** PR #155 (Velocity 2X, v241) bumps `index.html`, `sw.js` (main list) and `version.json`; this branch bumps only the layer version, in the INJECTED line of `sw.js` and in `maint-menu-v001.js`. When both are combined, the release needs a new build name, and `maint-menu-v001.js?v=10` should become `?v=11` in `index.html` and `sw.js` so installed apps fetch the new layer. Then re-run the PWA tests, the approved-display test and the regression gate.
 
+**Consolidated (2026-12-14).** This branch, PR #155 and the update-check fix are combined as release candidate **v242** on `release/rc-2026-12-14-v242`. See `docs/maintenance/2026-12-14-release-candidate-v242.md`.
+
 ## Still open
 1. 293 manual-intervention identities: a MobyGames key, or owner-supplied images.
 2. 26 owner-deferred identities, re-offered only with a reconsideration.

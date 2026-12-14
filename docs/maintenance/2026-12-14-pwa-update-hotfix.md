@@ -139,6 +139,31 @@ not precached. Offline, a cover that was never viewed shows the fallback. Online
 Not covered: Android Chrome itself (the lab is desktop Chromium), and the 15-minute foreground re-check. The foreground path calls the
 same `check()` that was exercised through CHECK FOR UPDATES.
 
+## Follow-up in v242: the worker version is checked too
+Independent review of v241 found that CHECK FOR UPDATES could say "Up to date" while an older service worker still
+controlled the page. The check compared only this page's `BUILD` with `version.json`, but app code is fetched
+network-first, so the page can run the published code while the old worker and its offline copy stay in charge. The
+browser's own byte check of `sw.js` did not always install the new worker.
+
+- `check()` now compares three versions: the published release (`version.json`), this page (`BUILD`) and the
+  controlling worker (it answers `{type:'build'}`). It reports "current" only when all three agree. Otherwise it reports
+  `worker-behind`, and the menu shows `Published vX · this page vY · offline copy vZ`.
+- The worker is registered per release as `sw.js?build=<BUILD>` (`app.js` reads `SHELFCHECK_UPDATE.workerUrl`). A new
+  release therefore has a new worker URL, and a page running current code always gets the matching worker. Install is
+  still all-or-nothing: the old copy stays in use until the new one is complete. Nothing is cleared or unregistered,
+  and no browser data needs clearing. `sw.js` with a query string is still never cached (it tests the pathname).
+- `tools/pwa-update-test.mjs` runs the real `app-update-v001.js` against a simulated worker container. Cases: outdated
+  worker replaced; outdated worker that cannot be replaced yet (offline, or still installing); unresponsive worker; first
+  visit; stale page. Any localStorage or IndexedDB access fails the test. The three outdated-worker tests fail on the v241
+  logic.
+- Verified in Chromium on test origins (v240 installed, then the v242 candidate served):
+  - Healthy server: the page ran v242 under the v240 worker, the v242 worker installed in the background and took over,
+    the v240 cache was deleted only afterwards, and the check then reported "Up to date … offline copy is v242 too".
+  - Server with one precache file returning 404: the check reported `Published v242 · this page v242 · offline copy v240`.
+    The v240 copy stayed intact.
+  - With the file restored, the next check upgraded the device without clearing data.
+  - Personal data was byte-identical throughout, and the app started offline as v242 afterwards.
+
 ## Release procedure (every release)
 1. Bump the release name in **three places, to the same value**:
    - `const C="shelfcheck-vNNN"` in `sw.js`;
@@ -147,9 +172,13 @@ same `check()` that was exercised through CHECK FOR UPDATES.
 
    `tools/pwa-update-test.mjs` fails if they differ.
 2. Bump `?v=` for every changed script, in both `index.html` and `sw.js`. If `app.js` or `app-update-v001.js` changes, update its
-   entry in `CRITICAL` in `sw.js` too; the test checks this.
+   entry in `CRITICAL` in `sw.js` too; the test checks this. Files loaded by other scripts need the whole chain bumped. For
+   example, `cover-runtime-qa.json` is loaded by `cover-quality-v001.js`, which is loaded by `maint-menu-v001.js` and
+   `cover-title-overrides.js`, which is loaded by `cover-art-v080.js`.
 3. Run `node tools/pwa-update-test.mjs` and `node tools/pwa-precache-consistency-test.mjs`.
-4. **After deploying:** on a device that already has the app, open the menu and tap CHECK FOR UPDATES. It should report the new version.
+4. **After deploying:** on a device that already has the app, open the menu and tap CHECK FOR UPDATES. It should say
+   "Up to date: vNNN is the published release, and the offline copy is vNNN too". If it shows the three versions instead,
+   the new offline copy is still downloading; check again a minute later.
 
 ## Seven Shelf Roulette examples (verified against the v239 release; no artwork changed here)
 None of the seven is a stale image or an unpromoted correction. Every view shows what the release resolves.
