@@ -16,13 +16,13 @@
 //   takes over, or this page's code is older than the published release, reload once, but never while
 //   a dialog or file picker is in use (deferred until the app is next shown).
 // - Manual: Menu -> CHECK FOR UPDATES. If the device still cannot reach the published release,
-//   REFRESH APP FILES deletes only ShelfCheck's Cache Storage entries and the service worker registration.
+//   REFRESH APP FILES asks the active worker to refresh a complete copy without deleting the old one.
 //
 // Personal data lives in localStorage (joshSetState, shelfcheckPriceProfile, shelfcheck.randomCycle.v1).
 // Nothing in this file reads, writes or clears localStorage, sessionStorage keys other than its own
 // reload guard, or IndexedDB.
 (()=>{
-  const BUILD='shelfcheck-v240';
+  const BUILD='shelfcheck-v241';
   window.SHELFCHECK_BUILD=BUILD;
   const sw='serviceWorker' in navigator?navigator.serviceWorker:null;
   const WORKER_URL='sw.js?build='+BUILD;
