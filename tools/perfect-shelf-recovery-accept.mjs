@@ -9,7 +9,8 @@
 // queue must be fresh for the live inputs, and every decided identity must still display exactly the image
 // (URL and sha256) its batch unit showed; a decision on an identity whose displayed art changed is rejected.
 // Then, per decision:
-//   ACCEPT        the identity is still a REPLACE-type owner decision in the ledger (never overrides APPROVE),
+//   ACCEPT        the identity is still a REPLACE-type owner decision in the ledger (never overrides APPROVE), or
+//                 (campaign 003) a detector-flagged unit with no owner decision in the ledger yet,
 //                 the image was offered in the campaign file with that sha256, it loaded in the owner's
 //                 browser, and a fresh download still has exactly that sha256.
 //                 For a tweak, the source image must also still have the recipe's sha256.
@@ -82,7 +83,12 @@ for (const d of exp.decisions || []) {
   // deferred image, this batch and exactly this accepted image (recovery/owner-reconsiderations.json).
   const recon = RECONSIDER.find((r) => r.id === d.id && r.authorizes === 'supersede' && r.batch === exp.batch);
   const reconsidered = !!recon && !!pick && led?.decision === recon.supersedes?.decision && led.sha256 === recon.supersedes?.sha256 && pick.sha256 === recon.acceptSha256;
-  if (!auditOk && !reconsidered && (!led || !(['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'].includes(led.decision) || refines))) { bad(`ledger decision is ${led?.decision || 'none'}, not a REPLACE-type decision${t.refinesApproved ? ' (or not the approved image this unit refines)' : ''}`); continue; }
+  // Campaign 003 (measured quality): a unit offered because the image detectors flagged the art shown now
+  // (bucket "newly flagged by the detectors", detector flags recorded on unit.current). The owner's decision may
+  // be the first owner decision on that identity; an existing ledger decision (APPROVE, DEFER, ...) is never
+  // overridden here. Every image check below still applies.
+  const flaggedFirst = t.bucket === 'newly flagged by the detectors' && (t.current?.detectorFlags || []).length > 0 && !led?.decision;
+  if (!auditOk && !reconsidered && !flaggedFirst && (!led || !(['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'].includes(led.decision) || refines))) { bad(`ledger decision is ${led?.decision || 'none'}, not a REPLACE-type decision${t.refinesApproved ? ' (or not the approved image this unit refines)' : ''}`); continue; }
   const entry = { id: d.id, title: t.title, decision: d.decision, note: d.note || null, decidedAt: d.decidedAt || exp.exportedAt?.slice(0, 10), decidedBy: 'owner', export: file.split(/[\\/]/).pop(), coverInputsHash: liveHash, ...(moved ? { batchCoverInputsHash: cand.coverInputsHash } : {}) };
   if (reconsidered) entry.supersedes = { ...recon.supersedes, authorizedBy: recon.authorizedBy, authorizedAt: recon.authorizedAt, record: RECONSIDER_FILE };
   if (d.decision === 'ACCEPT') {

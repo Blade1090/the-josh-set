@@ -195,6 +195,7 @@ This renders `tools/cover-review-gallery.html` in headless Chrome (or Edge) with
 The goal is zero missing covers and a uniform, authentic straight-on PS4 physical front for every INCLUDED identity. Two things must not be confused:
 
 - **Automated quality** is the banner heuristic in `tools/cover-visual-audit.py` (GOOD/FALLBACK/REVIEW/WATCH) plus the runtime gate (`audit-out/cover-runtime-qa.json`, `cover-quality-v001.js`). GOOD only means the image fetched and has a strong blue PS4 header; key art with a blue band can pass.
+  **GOOD is a display state, not a quality verdict.** It passes angled case photos (`strong_ps4_header`) and trusts LaunchBox "Box - Front" art unseen (`launchbox_box_front`). Quality is measured by the campaign 003 detectors (`tools/lib/cover_detectors.py`, see *Image detectors* below); report coverage from them, never from GOOD.
 - **Visual approval** is an owner decision recorded in `audit-out/cover-approval-ledger.json`, bound to the exact image bytes (sha256). Only an APPROVE whose fingerprint still matches the displayed artwork exempts an identity from review. The title-level `fixed` list in `cover-manual-qa.json` is older evidence; it is not bound to an image and does not count as approval.
 
 **1. Read-only baseline.** From the repository root (Node and Python with Pillow):
@@ -319,6 +320,52 @@ A recovery campaign works only on the owner's TWEAK/REPLACE decisions in the led
    Outlines that are not a clean case are refused, as are cut banners. Each version names its source image and sha256, and the owner's verdict on that image. Review it with `tools/open-cover-review.cmd rectify`. Nothing is promoted without a separate, reviewed change. See `docs/maintenance/2026-12-11-perfect-shelf-correction-pilot-001.md`.
 
 Tests: `node tools/perfect-shelf-recovery-test.mjs` and `node tools/perfect-shelf-integrity-test.mjs`.
+
+#### Image detectors and verified coverage (campaign 003)
+Being found, loading, coming from a reputable source or showing a blue band never makes a cover verified. `tools/lib/cover_detectors.py` measures the image itself:
+- the PS4 banner's column span, where it starts (top, left and right insets) and the slope of its top edge (perspective);
+- the content aspect against a PS4 front (0.77 to 0.835);
+- uniform background padding;
+- the outline of padded content;
+- a red or green header (wrong platform);
+- resolution.
+
+It flags `angled_case`, `angled_banner`, `spine_visible`, `case_border`, `banner_not_at_top`, `padded`, `aspect_off`, `square_or_promo`, `no_ps4_banner`, `wrong_platform` and `low_resolution`. Thresholds are calibrated against the owner's own decisions.
+
+```sh
+python tools/cover-quality-audit.py features    # fetch (cached by sha256, gitignored) and measure every image
+python tools/cover-quality-audit.py calibrate   # precision / recall on the owner's APPROVE and REPLACE decisions
+python tools/cover-quality-audit.py audit       # census-wide states and honest coverage
+```
+
+Run the first two baseline commands above first (the audit reads `audit-out/perfect-shelf/work/cover-visual-audit.json`). Each identity gets exactly one state:
+- `OWNER_APPROVED`: the ledger APPROVE still matches the bytes shown;
+- `AUTO_VERIFIED`: every measurement fits a flat front, quoted with the measured precision, and never an approval;
+- `UNRESOLVED_*`: flagged, owner-rejected image still shown, owner-deferred, synthetic recreation, or unfetchable;
+- `MISSING`.
+
+Output: `audit-out/perfect-shelf/quality-003/calibration.json` and `census-audit.json`. Re-tune thresholds only by re-running `calibrate` and reporting both halves of the split.
+
+**Candidates.** Order: REPLACE backlog, then missing, then synthetic, then newly flagged.
+1. Run `python tools/perfect-shelf-campaign.py round <n> pricecharting --ids <ids.json>`; `--ids` targets covers the backlog never listed.
+2. Run `python tools/perfect-shelf-tweak.py <n> --rectify auto --from current --only <ids.txt>`.
+3. Run `python tools/perfect-shelf-quality-candidates.py <n>`. It adds images already retained in the repository for the identity, and carries forward undecided earlier candidates with their `sourceGallery`. It then screens `replace-<n>` and `rectify-<n>` in place.
+
+A candidate is offered only if all of these hold:
+- the detectors measure it FLAT_FRONT;
+- it is not an image the owner rejected: not the same sha256 or URL, and not within 6 bits of difference hash;
+- it was not excluded after visual review;
+- it is not the image shown now.
+
+Owner-deferred identities are skipped unless `recovery/owner-reconsiderations.json` lists them for the batch. Identities with no acceptable candidate go to `quality-003/manual-intervention-<n>.json`. Every candidate is still checked by eye before the gallery opens, and decisions are imported only through `perfect-shelf-recovery-accept.mjs`, `perfect-shelf-promote.mjs` and `cover-approval-ledger.mjs apply`.
+
+**Approved-cover regression check.** Run `node tools/perfect-shelf-approved-display-test.mjs` (add `--fetch` to re-download remote approvals). It fails unless every cover pinned in `quality-003/approved-display-baseline.json` (the 616 of release 9ea4473):
+- is still in the owner layer, or is superseded there by a recorded owner approval;
+- is returned by the app's `coverFor()`;
+- is not hidden or downgraded by a title label in `cover-manual-qa.json` or `cover-runtime-qa.json`;
+- still has its approved bytes.
+
+Run it with the recovery test and the cover regression gate before every commit.
 
 #### Outstanding cover queue
 As of Data batch 001 (PR #142, 2026-12-11), 27 covers are queued for future recovery: 24 new identities and 3 existing identities whose GameEye or Gamereactor images now return HTTP 403 (DioField Chronicle, Fatal Fury: Battle Archives Volume 2, Black Desert). These sources were already tried and are exhausted or unsuitable: LaunchBox, PriceCharting, Wikipedia (original-platform key art) and GameFAQs (blocks automated requests). See `docs/maintenance/2026-12-11-data-omissions-handoff.md` and `covers.coverNeeded` in `audit-out/data-handoff-2026-12-11-ledger.json` on that branch.

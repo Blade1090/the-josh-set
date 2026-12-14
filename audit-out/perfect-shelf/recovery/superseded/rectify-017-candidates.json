@@ -1,0 +1,610 @@
+{
+ "summary": {
+  "campaign": "rectify-017",
+  "generatedAt": "2026-12-13T03:49:52+00:00",
+  "sourceBatch": "replace-current",
+  "selection": "auto",
+  "perspectiveOnly": true,
+  "targets": 2,
+  "targetIds": [
+   1476,
+   1477,
+   1478,
+   1479,
+   1481,
+   1482,
+   1484,
+   1485,
+   1486,
+   1487,
+   1488,
+   1489,
+   1490,
+   1491,
+   1549,
+   1794,
+   1795,
+   1871,
+   2048,
+   2085,
+   2368,
+   2442,
+   2770,
+   2773,
+   2774,
+   2776,
+   2777,
+   2778,
+   2779,
+   2780,
+   2812,
+   3207
+  ],
+  "byPriority": {
+   "missing artwork": 0,
+   "key-art replacement": 0,
+   "no PS4 banner": 0,
+   "other": 2
+  },
+  "refinementsOfApproved": 0,
+  "manualBoundaries": 0,
+  "candidates": 2,
+  "status": {
+   "candidate_ready": 2,
+   "flagged_only": 0,
+   "no_candidate": 0
+  },
+  "attempted": 32,
+  "perspective": 2,
+  "crop": 0,
+  "refused": 30,
+  "visualReview": {
+   "at": "2026-12-13T03:52:05+00:00",
+   "excluded": [],
+   "alreadyOffered": [],
+   "kept": 2
+  }
+ },
+ "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+ "standard": "Experimental corrected versions of existing candidate images (pilot). Perspective correction resamples real pixels onto PS4 case proportions; nothing is generated or reconstructed. Each version names its source image and the owner's verdict on it. Screening is not approval.",
+ "units": [
+  {
+   "id": 2770,
+   "title": "You Suck at Parking",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/9cafc54d2d4f1c391724f76416ee4ca10f0b18157efb4d1619235994450fb279/1600.jpg",
+    "sha256": "213ac07aa136149e83fa41b4272fae7dee7c1c88b2c543607072009ca3e5587c",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 1190,
+    "height": 1500
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2770",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-017/2770-213ac07aa1.jpg",
+     "sha256": "665b4f3db091a57bb835443e0c7e47d146c60c067b29e68f82daadeaba634be9",
+     "width": 1188,
+     "height": 1496,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.633,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/9cafc54d2d4f1c391724f76416ee4ca10f0b18157efb4d1619235994450fb279/1600.jpg",
+      "sha256": "213ac07aa136149e83fa41b4272fae7dee7c1c88b2c543607072009ca3e5587c",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 253, 250)",
+      "spineFraction": 0.0156,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.633,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/9cafc54d2d4f1c391724f76416ee4ca10f0b18157efb4d1619235994450fb279/1600.jpg",
+      "sourceSha256": "213ac07aa136149e83fa41b4272fae7dee7c1c88b2c543607072009ca3e5587c",
+      "method": "perspective",
+      "quad": [
+       [
+        19,
+        2.0
+       ],
+       [
+        1187.0,
+        2.0
+       ],
+       [
+        1187.0,
+        1498.0
+       ],
+       [
+        22,
+        1498.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/9cafc54d2d4f1c391724f76416ee4ca10f0b18157efb4d1619235994450fb279/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "213ac07aa136149e83fa41b4272fae7dee7c1c88b2c543607072009ca3e5587c",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/9cafc54d2d4f1c391724f76416ee4ca10f0b18157efb4d1619235994450fb279/1600.jpg (sha256 213ac07aa136149e83fa41b4272fae7dee7c1c88b2c543607072009ca3e5587c); front-face corners [(19, 2.0), (1187.0, 2.0), (1187.0, 1498.0), (22, 1498.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2048,
+   "title": "Ys X: Nordics",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://cdn.thegamesdb.net/images/original/boxart/front/129794-1.jpg",
+    "sha256": "e652f802c735a76b4ca93647f1cf213230b01868b97b2defa0162d183e89aed4",
+    "source": "CURATED_TITLE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 793,
+    "height": 1000
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2048",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-017/2048-e652f802c7.jpg",
+     "sha256": "1858608a19f1608f818e23ff9dc7dae1b56928cb50ddd32cc72a63b06e2df6dc",
+     "width": 791,
+     "height": 996,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6764,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/129794-1.jpg",
+      "sha256": "e652f802c735a76b4ca93647f1cf213230b01868b97b2defa0162d183e89aed4",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(253, 255, 254)",
+      "spineFraction": 0.0152,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 20,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6764,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/129794-1.jpg",
+      "sourceSha256": "e652f802c735a76b4ca93647f1cf213230b01868b97b2defa0162d183e89aed4",
+      "method": "perspective",
+      "quad": [
+       [
+        34,
+        1.0
+       ],
+       [
+        789.0,
+        1.0
+       ],
+       [
+        789.0,
+        997.0
+       ],
+       [
+        34,
+        997.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 20,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/129794-1.jpg",
+      "sourceHost": "cdn.thegamesdb.net",
+      "sourcePage": null,
+      "sourceSha256": "e652f802c735a76b4ca93647f1cf213230b01868b97b2defa0162d183e89aed4",
+      "embedded": "ShelfCheck perspective correction of https://cdn.thegamesdb.net/images/original/boxart/front/129794-1.jpg (sha256 e652f802c735a76b4ca93647f1cf213230b01868b97b2defa0162d183e89aed4); front-face corners [(34, 1.0), (789.0, 1.0), (789.0, 997.0), (34, 997.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "id": 1549,
+   "title": "Yomawari: Lost in the Dark [Deluxe Edition]",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/1380951d9542d05682c788eeae3960850879fa23bd2643b541aa1b999d2b2524/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1476,
+   "title": "Yomawari: Midnight Shadows",
+   "sourceUrl": "https://images.launchbox-app.com/73143c80-e6b9-41f2-aa17-baa2f32b9996.png",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1477,
+   "title": "Yonder: The Cloud Catcher Chronicles",
+   "sourceUrl": "https://images.launchbox-app.com/ef19101e-177a-4d50-bc99-2413b6acba3e.png",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1478,
+   "title": "Yooka-Laylee",
+   "sourceUrl": "https://images.launchbox-app.com/d85e408f-b3a8-46bd-8580-2955b89e73f5.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1479,
+   "title": "Yooka-Laylee and the Impossible Lair",
+   "sourceUrl": "https://images.launchbox-app.com/069b452e-9b99-4e14-9b85-4c163cea047b.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2770,
+   "title": "You Suck at Parking",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/9cafc54d2d4f1c391724f76416ee4ca10f0b18157efb4d1619235994450fb279/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-017/2770-213ac07aa1.jpg"
+  },
+  {
+   "id": 2773,
+   "title": "Your Toy",
+   "sourceUrl": "https://images.launchbox-app.com/61674790-19b4-48e3-a854-a2186a008a32.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2774,
+   "title": "Youtubers Life OMG",
+   "sourceUrl": "https://images.launchbox-app.com/b9100712-f5e3-4ba2-836a-bec0c0462ca2.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2812,
+   "title": "Ys IX: Monstrum Nox",
+   "sourceUrl": "https://images.launchbox-app.com/0a3444fc-3d47-488f-bbc4-f6aedccdb7ef.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1481,
+   "title": "Ys VIII: Lacrimosa of DANA",
+   "sourceUrl": "https://images.launchbox-app.com/6da3ec01-57c2-4b79-950f-ca2cacd4e4d8.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2048,
+   "title": "Ys X: Nordics",
+   "sourceUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/129794-1.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-017/2048-e652f802c7.jpg"
+  },
+  {
+   "id": 1482,
+   "title": "Ys: Memories of Celceta",
+   "sourceUrl": "https://images.launchbox-app.com/905341ef-3ff9-4962-af9b-d8c17108dfed.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1484,
+   "title": "YU-NO: A Girl Who Chants Love at the Bound of this World",
+   "sourceUrl": "https://images.launchbox-app.com/25da627f-6bc4-4b56-acbd-984752e8f2df.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2442,
+   "title": "Yum Yum Cookstar",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/80c6e6b38a168a674954a8b8bc0fa45082d189e8c7e4d8b68800c7a89750c409/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2776,
+   "title": "Yuppie Psycho: Executive Edition",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/27cf7f8dd2b4a2aaf05c7a0c02939d2c8e9c68c09282c40ffb3eedf8a4ee8b15/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2777,
+   "title": "Yurukill: The Calumniation Games",
+   "sourceUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/101312-1.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2085,
+   "title": "Yuuna and the Haunted Hot Springs: Steam Dungeon",
+   "sourceUrl": "https://images.launchbox-app.com/0aa57a0a-f90d-4271-823e-80f5ce9f1fc7.png",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1871,
+   "title": "Z-Warp",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/348533826537966a7cce35b522c0587286bff0305ca3bdaabadbfbd3b02dbca4/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1485,
+   "title": "Zanki Zero: Last Beginning",
+   "sourceUrl": "https://images.launchbox-app.com/r2_480e2408-7fcc-4267-a233-10369c82c7d9.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1486,
+   "title": "Zero Escape: The Nonary Games",
+   "sourceUrl": "https://images.launchbox-app.com/3cc1d53b-e226-42d2-8fa3-21d72dc2fee1.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2778,
+   "title": "Zero Fire: Toaplan Arcade Garage",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/a8f874b0503076edc3dff38171486d2cae520e567d0125f2c0d5ff4515b7c5ba/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1794,
+   "title": "Zero Strain",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/59ee3bec179566a97b34e66f2c224eba71bffe84858ac6594a34b86c751ad498/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2368,
+   "title": "Zero Time Dilemma",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv9783NYMiP0f6vG6SIx9qGXap08frm51dja5ELGLblFGZ1SWc1pXqR9Q83r-4MHe2TVz4Aist068gNQVKV9EpQ35AZ5nbeX_VBVM7uZ737wamdMxDTKG9HvwXsQBIHbk8phbZfWRWcmKlBgUhne_rl6nP51WaA/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2779,
+   "title": "Zero: Tsukihami No Kamen",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/45a98df0ecbfd87496d5c75d8bfa2fca53b3eb2442abcf2afc66ccd5b97d2f73/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1487,
+   "title": "Ziggurat",
+   "sourceUrl": "https://images.launchbox-app.com/a2024780-61a1-49c4-b4d8-906e3ae8c667.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 3207,
+   "title": "ZOMBI",
+   "sourceUrl": "https://images.launchbox-app.com/r2_34accf0b-3f38-4366-b7c9-c8f31f9541f4.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1488,
+   "title": "Zombie Army 4: Dead War",
+   "sourceUrl": "https://images.launchbox-app.com/02bdaa9d-0852-4492-b9a4-a063a234a836.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1489,
+   "title": "Zombie Army Trilogy",
+   "sourceUrl": "https://images.launchbox-app.com/a8a9fe7d-3702-44bb-8f7f-c84d99408c25.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1490,
+   "title": "Zombie Vikings",
+   "sourceUrl": "https://images.launchbox-app.com/be46ec3c-e1fd-4755-9513-8e3429672121.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1795,
+   "title": "Zombieland: Double Tap - Road Trip",
+   "sourceUrl": "https://images.launchbox-app.com/r2_e02e623f-dd64-474f-91ce-c57730957d3d.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1491,
+   "title": "Zone of the Enders: The 2nd Runner MARS",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97rNoFhj5oz0DHAe-fnLcAajl0BdDAhC9aFiesMrIlj8O7heoWPjTf3t5OukyAqc2bKDtTj8YRX56buTf6zCl06-eHDFpR4Zmu5cIMJENmzpQdgEyGNK1VOV4Yyp7VEfh2w1o9TDvjnhYxJ-bmVqwfXMBLtrQ/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front is below 300 px"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.0888,
+   "edgeResidualPx": {
+    "top": 0.9,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.6634,
+   "bannerFullWidth": 1.0
+  },
+  {
+   "id": 2780,
+   "title": "Zorro the Chronicles",
+   "sourceUrl": "https://images.launchbox-app.com/9cfc6dd3-15f4-4a0a-b834-3e52b002f760.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  }
+ ]
+}

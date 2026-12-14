@@ -308,7 +308,28 @@ DECISION_BATCHES.sort((a, b) => batchOrder(a.batch) - batchOrder(b.batch));
 const PROMOTED = new Set(Object.values(META).map((m) => m.batch));
 const STAGED = DECISION_BATCHES.filter((b) => !PROMOTED.has(b.batch));
 // The latest owner ACCEPT (of a promoted batch) for an identity is the one in force (a later refinement supersedes an earlier approval).
-const ACCEPTS = [...new Map(DECISION_BATCHES.filter((b) => PROMOTED.has(b.batch)).flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT').map((d) => [d.id, { ...d, batch: b.batch }]))).values()];
+// Owner precedence rulings (recovery/owner-precedence.json): when one identity was decided in two galleries of a campaign,
+// only the named batch's decision is promoted; the overruled ACCEPT stays in the decision history.
+const PRECEDENCE_FILE = 'audit-out/perfect-shelf/recovery/owner-precedence.json';
+const PRECEDENCE = fs.existsSync(PRECEDENCE_FILE) ? JSON.parse(fs.readFileSync(PRECEDENCE_FILE, 'utf8')).entries : [];
+const OVERRULED = new Set(PRECEDENCE.map((r) => `${r.notPromoted.batch}:${r.id}`));
+const ACCEPTS = [...new Map(DECISION_BATCHES.filter((b) => PROMOTED.has(b.batch)).flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT' && !OVERRULED.has(`${b.batch}:${d.id}`)).map((d) => [d.id, { ...d, batch: b.batch }]))).values()];
+// Campaign 003: a card offered because the image detectors flagged the art shown (bucket "newly flagged by the detectors")
+// may carry the first owner decision on an identity (no earlier ledger decision). Read from the batch file itself.
+const FLAGGED_FIRST = new Set();
+for (const f of fs.readdirSync('audit-out/perfect-shelf/recovery').filter((x) => /^(replace|rectify)-\d+-candidates\.json$/.test(x))) {
+  const b = f.replace('-candidates.json', '');
+  for (const u of JSON.parse(fs.readFileSync(`audit-out/perfect-shelf/recovery/${f}`, 'utf8')).units || [])
+    if (u.bucket === 'newly flagged by the detectors' && (u.current?.detectorFlags || []).length) FLAGGED_FIRST.add(`${b}:${u.id}`);
+}
+await test('promotion: owner precedence rulings name real decisions, and only the named decision is promoted', () => {
+  for (const r of PRECEDENCE) {
+    const find = (x) => DECISION_BATCHES.find((b) => b.batch === x.batch)?.entries.find((d) => d.id === r.id && d.decision === x.decision && (d.sha256 || null) === (x.sha256 || null));
+    assert.ok(find(r.promote) && find(r.notPromoted), `${r.id} ruling matches the recorded decisions`);
+    assert.equal(r.authorizedBy, 'owner');
+    if (PROMOTED.has(r.promote.batch)) { assert.equal(META[r.id].sha256, r.promote.sha256, `${r.id} promotes the ruled image`); assert.equal(META[r.id].batch, r.promote.batch); }
+  }
+});
 await test('promotion: a staged (accepted, not yet promoted) batch has no image in the layer', () => {
   for (const b of STAGED) for (const d of b.entries.filter((x) => x.decision === 'ACCEPT')) assert.notEqual(META[d.id]?.sha256, d.sha256, `${b.batch} ${d.id} is partly promoted`);
 });
@@ -337,7 +358,8 @@ await test('promotion: stored derived images (crops and perspective corrections)
 await test('promotion: the owner layer loads last in the app and wins in every audit and resolver', () => {
   const menu = fs.readFileSync('maint-menu-v001.js', 'utf8');
   assert.ok(menu.indexOf("'cover-perfect-shelf.js") > menu.indexOf("'cover-launchbox-retail.js"), 'loaded after LaunchBox');
-  assert.match(menu, /s\.src='cover-perfect-shelf\.js\?v=3';/);
+  const v = menu.match(/s\.src='cover-perfect-shelf\.js\?v=(\d+)';/); assert.ok(v, 'layer loaded with a cache-busting version');
+  assert.ok(fs.readFileSync('sw.js', 'utf8').includes(`"cover-perfect-shelf.js?v=${v[1]}"`), 'service worker precaches the same layer version');
   const sa = fs.readFileSync('tools/cover-source-audit.mjs', 'utf8');
   assert.ok(sa.indexOf("Object.hasOwn(perfectShelf,key)") < sa.indexOf("source='LAUNCHBOX_BOX_FRONT'"), 'first source, own keys only');
   assert.match(fs.readFileSync('tools/lib/perfect-shelf.mjs', 'utf8'), /'cover-perfect-shelf\.js', 'cover-quality-v001\.js'/);
@@ -378,7 +400,8 @@ await test('promotion: the ledger records each ACCEPT as an APPROVE of the promo
       // a REPLACE, or an APPROVE of exactly the image the correction derives from (tools/perfect-shelf-recovery-accept.mjs auditOk).
       for (const h of hist.filter((x) => x.decision === 'APPROVE' && x.sha256 !== m.sha256)) assert.equal(h.sha256, m.derivedFrom.sha256, `${id} earlier APPROVE was of the corrected source`);
       assert.ok(hist.every((h) => ['APPROVE', 'REPLACE', 'REPLACE_SOURCE'].includes(h.decision)), `${id} history kept`);
-    } else assert.ok(hist.some((h) => ['REPLACE', 'REPLACE_SOURCE'].includes(h.decision)), `${id} original decision kept`);
+    } else if (!hist.length && FLAGGED_FIRST.has(`${m.batch}:${id}`)) continue;   // first owner decision on a detector-flagged card
+    else assert.ok(hist.some((h) => ['REPLACE', 'REPLACE_SOURCE'].includes(h.decision)), `${id} original decision kept`);
   }
 });
 await test('promotion: DEFER and NONE_SUITABLE decisions are not promoted and keep their original ledger decision', () => {
@@ -390,7 +413,10 @@ await test('promotion: DEFER and NONE_SUITABLE decisions are not promoted and ke
       assert.ok(!(d.rejectedSha256 || []).includes(META[d.id].sha256), `${d.id}: a rejected image is never promoted`);
       continue;
     }
-    assert.equal(META[d.id], undefined, `${d.id}`); assert.ok(REPLACE_TYPES.includes(LEDGER.entries.find((e) => e.id === d.id).decision), `${d.id}`);
+    assert.equal(META[d.id], undefined, `${d.id}`);
+    const led = LEDGER.entries.find((e) => e.id === d.id);
+    if (!led && FLAGGED_FIRST.has(`${b.batch}:${d.id}`)) continue;   // detector-flagged card with no earlier owner decision: nothing to keep
+    assert.ok(REPLACE_TYPES.includes(led?.decision), `${d.id}`);
   }
 });
 await test('promotion: shared artwork only within one verified physical package', async () => {
@@ -523,15 +549,27 @@ await test('pilot: gallery labels corrected versions and the accept tool takes r
 // ---- campaign galleries: numbered, incremental, no image offered twice ---------------------------------------
 await test('campaign: no image (sha256) is offered in two galleries, and new galleries never offer the image shown now', () => {
   const dir = 'audit-out/perfect-shelf/recovery', seen = new Map();
+  // identity -> galleries whose owner decisions cover it (a gallery's own decisions never block its carried-forward offers)
+  const decided = new Map();
+  for (const f of fs.readdirSync(dir).filter((f) => /-owner-decisions\.json$/.test(f))) {
+    const es = JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')).entries;
+    for (const e of Array.isArray(es) ? es : Object.values(es)) decided.set(e.id, [...(decided.get(e.id) || []), f.replace('-owner-decisions.json', '')]);
+  }
   const queue = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/review-queue.json', 'utf8'));
   const shown = new Map(queue.units.flatMap((u) => u.identities.map((x) => [x.id, x.url ? u.sha256 : null])));
-  for (const f of fs.readdirSync(dir).filter((f) => /^(tweak|replace|rectify)-\d+-candidates\.json$/.test(f)).sort()) {
+  const num = (f) => Number(f.match(/-(\d+)-/)[1]);
+  for (const f of fs.readdirSync(dir).filter((f) => /^(tweak|replace|rectify)-\d+-candidates\.json$/.test(f)).sort((a, b) => num(a) - num(b) || a.localeCompare(b))) {
     const n = Number(f.match(/-(\d+)-/)[1]);
     for (const u of JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')).units) for (const c of u.candidates) {
       const key = `${u.id}:${c.sha256}`;
-      assert.ok(!seen.has(key), `${f} re-offers ${u.id} ${c.sha256.slice(0, 10)} first offered in ${seen.get(key)}`);
+      // A consolidated gallery may carry forward an image from an earlier gallery the owner never decided on
+      // (unit or candidate names its sourceGallery). Anything the owner already decided is never offered again.
+      const carried = (u.sourceGallery || c.sourceGallery) && !(decided.get(u.id) || []).some((g) => g !== f.replace('-candidates.json', ''));
+      assert.ok(!seen.has(key) || carried, `${f} re-offers ${u.id} ${c.sha256.slice(0, 10)} first offered in ${seen.get(key)}`);
       seen.set(key, f);
-      if (n >= 2 && f.startsWith('replace')) assert.notEqual(c.sha256, shown.get(u.id), `${f} offers the image already shown for ${u.id}`);
+      // An earlier offer the owner later approved (it is shown now because of that approval) is history, not a re-offer.
+      const approvedNow = META[u.id]?.sha256 === c.sha256;
+      if (n >= 2 && f.startsWith('replace') && !approvedNow) assert.notEqual(c.sha256, shown.get(u.id), `${f} offers the image already shown for ${u.id}`);
     }
   }
 });

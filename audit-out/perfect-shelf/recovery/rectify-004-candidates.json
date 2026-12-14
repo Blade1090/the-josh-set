@@ -1,0 +1,583 @@
+{
+ "summary": {
+  "campaign": "rectify-004",
+  "generatedAt": "2026-12-13T00:56:15+00:00",
+  "sourceBatch": "replace-current",
+  "selection": "explicit",
+  "perspectiveOnly": false,
+  "targets": 8,
+  "pilotIds": [
+   25,
+   36,
+   155,
+   183,
+   201,
+   969,
+   1676,
+   2342
+  ],
+  "byPriority": {
+   "missing artwork": 0,
+   "key-art replacement": 0,
+   "no PS4 banner": 0,
+   "other": 8
+  },
+  "refinementsOfApproved": 0,
+  "manualBoundaries": 0,
+  "candidates": 4,
+  "status": {
+   "candidate_ready": 4,
+   "flagged_only": 0,
+   "no_candidate": 4
+  },
+  "attempted": 8,
+  "perspective": 2,
+  "crop": 2,
+  "refused": 4,
+  "visualReview": "checked by eye against the displayed image; all four corrections clean"
+ },
+ "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+ "standard": "Experimental corrected versions of existing candidate images (pilot). Perspective correction resamples real pixels onto PS4 case proportions; nothing is generated or reconstructed. Each version names its source image and the owner's verdict on it. Screening is not approval.",
+ "units": [
+  {
+   "id": 25,
+   "title": "Aaero",
+   "priority": 3,
+   "reason": "angled_product_shot",
+   "bucket": "FALLBACK",
+   "packages": [],
+   "current": {
+    "url": "https://images.launchbox-app.com/8dd72cbd-c780-445c-bd6f-877de71bac62.jpg",
+    "sha256": "7f574a5f625239c25b8130a2970b34c4140985912c564591d62686ecaefc0b9a",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "FALLBACK",
+    "auto": "FALLBACK",
+    "autoReason": "angled_product_shot",
+    "width": 1205,
+    "height": 1508
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:25",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/25-7f574a5f62.jpg",
+     "sha256": "871aafbc504ada71a5da90bbadab9ec4b2930286194f1d7678b671c3f85a43aa",
+     "width": 1205,
+     "height": 1508,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4944,
+     "sourcePage": null,
+     "note": "Cropped: padding and case edges removed, same pixels. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://images.launchbox-app.com/8dd72cbd-c780-445c-bd6f-877de71bac62.jpg",
+      "sha256": "7f574a5f625239c25b8130a2970b34c4140985912c564591d62686ecaefc0b9a",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "steps": []
+     },
+     "recipe": {
+      "sourceUrl": "https://images.launchbox-app.com/8dd72cbd-c780-445c-bd6f-877de71bac62.jpg",
+      "sourceSha256": "7f574a5f625239c25b8130a2970b34c4140985912c564591d62686ecaefc0b9a",
+      "method": "crop",
+      "box": [
+       0,
+       0,
+       1205,
+       1508
+      ],
+      "steps": [],
+      "flatten": "alpha over white",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://images.launchbox-app.com/8dd72cbd-c780-445c-bd6f-877de71bac62.jpg",
+      "sourceHost": "images.launchbox-app.com",
+      "sourcePage": null,
+      "sourceSha256": "7f574a5f625239c25b8130a2970b34c4140985912c564591d62686ecaefc0b9a",
+      "embedded": "ShelfCheck tweak of https://images.launchbox-app.com/8dd72cbd-c780-445c-bd6f-877de71bac62.jpg (sha256 7f574a5f625239c25b8130a2970b34c4140985912c564591d62686ecaefc0b9a); crop box [0, 0, 1205, 1508]; pixels unchanged, not resized"
+     }
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "title": "ADK Tamashii",
+   "priority": 3,
+   "reason": "angled_product_shot",
+   "bucket": "FALLBACK",
+   "packages": [],
+   "current": {
+    "url": "https://limitedrungames.com/cdn/shop/products/ADKProductImage.png?height=1080&v=1576795434",
+    "sha256": "ce9e6c4146985048007c236e3055ab0bde8fdc45d3e29b88d3538a11a574da68",
+    "source": "CURATED_TITLE",
+    "display": "FALLBACK",
+    "auto": "FALLBACK",
+    "autoReason": "angled_product_shot",
+    "width": 972,
+    "height": 1080
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:36",
+   "status": "no_candidate",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": []
+  },
+  {
+   "id": 155,
+   "title": "Below",
+   "priority": 3,
+   "reason": "wrong_region_or_edition",
+   "bucket": "FALLBACK",
+   "packages": [],
+   "current": {
+    "url": "https://meridiem-games.com/backoffice/public/ckfinder/userfiles/files/below_mockup_eng.png",
+    "sha256": "828a324e0a365b7c634efbdb66d953aa092c7081235f3d3bdf74876600940627",
+    "source": "CURATED_TITLE",
+    "display": "FALLBACK",
+    "auto": "FALLBACK",
+    "autoReason": "wrong_region_or_edition",
+    "width": 2000,
+    "height": 1125
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:155",
+   "status": "no_candidate",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": []
+  },
+  {
+   "id": 183,
+   "title": "Bleed",
+   "priority": 3,
+   "reason": "photo_of_case",
+   "bucket": "FALLBACK",
+   "packages": [],
+   "current": {
+    "url": "https://images.launchbox-app.com/b0ec8dfb-6ec0-4b93-95ac-6c903510c4fb.jpg",
+    "sha256": "9fac13e3dfdf8ae1e6f30beae674325e6adef897449013e453df4422a7d692c8",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "FALLBACK",
+    "auto": "FALLBACK",
+    "autoReason": "photo_of_case",
+    "width": 1194,
+    "height": 1500
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:183",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/183-9fac13e3df.jpg",
+     "sha256": "8d4b1975ac962f9184b24abed34c41f64648ebb0deee92cd106fdb4b579119e4",
+     "width": 1194,
+     "height": 1500,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5216,
+     "sourcePage": null,
+     "note": "Cropped: padding and case edges removed, same pixels. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://images.launchbox-app.com/b0ec8dfb-6ec0-4b93-95ac-6c903510c4fb.jpg",
+      "sha256": "9fac13e3dfdf8ae1e6f30beae674325e6adef897449013e453df4422a7d692c8",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "steps": []
+     },
+     "recipe": {
+      "sourceUrl": "https://images.launchbox-app.com/b0ec8dfb-6ec0-4b93-95ac-6c903510c4fb.jpg",
+      "sourceSha256": "9fac13e3dfdf8ae1e6f30beae674325e6adef897449013e453df4422a7d692c8",
+      "method": "crop",
+      "box": [
+       0,
+       0,
+       1194,
+       1500
+      ],
+      "steps": [],
+      "flatten": "alpha over white",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://images.launchbox-app.com/b0ec8dfb-6ec0-4b93-95ac-6c903510c4fb.jpg",
+      "sourceHost": "images.launchbox-app.com",
+      "sourcePage": null,
+      "sourceSha256": "9fac13e3dfdf8ae1e6f30beae674325e6adef897449013e453df4422a7d692c8",
+      "embedded": "ShelfCheck tweak of https://images.launchbox-app.com/b0ec8dfb-6ec0-4b93-95ac-6c903510c4fb.jpg (sha256 9fac13e3dfdf8ae1e6f30beae674325e6adef897449013e453df4422a7d692c8); crop box [0, 0, 1194, 1500]; pixels unchanged, not resized"
+     }
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "priority": 3,
+   "reason": "angled_product_shot",
+   "bucket": "FALLBACK",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/ae35772c247f24fc05ddc56c4514e87d9124574791dfc12c5fb2e36d0ebca367/1600.jpg",
+    "sha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "FALLBACK",
+    "auto": "FALLBACK",
+    "autoReason": "angled_product_shot",
+    "width": 950,
+    "height": 1200
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:201",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/201-1371dba638.jpg",
+     "sha256": "762b88d8ddc99dbe44ed5e1f0a7ddedb858b93aa1255f47e302b82f1611a9782",
+     "width": 952,
+     "height": 1199,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.7892,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/ae35772c247f24fc05ddc56c4514e87d9124574791dfc12c5fb2e36d0ebca367/1600.jpg",
+      "sha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 251, 254)",
+      "spineFraction": 0.0179,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.7892,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ae35772c247f24fc05ddc56c4514e87d9124574791dfc12c5fb2e36d0ebca367/1600.jpg",
+      "sourceSha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1",
+      "method": "perspective",
+      "quad": [
+       [
+        17,
+        0.0
+       ],
+       [
+        949.0,
+        0.0
+       ],
+       [
+        949.0,
+        1199.0
+       ],
+       [
+        17,
+        1199.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ae35772c247f24fc05ddc56c4514e87d9124574791dfc12c5fb2e36d0ebca367/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/ae35772c247f24fc05ddc56c4514e87d9124574791dfc12c5fb2e36d0ebca367/1600.jpg (sha256 1371dba6386cb4e52e81184ab04da42cd10feb2a4ec262cd24cca21cb73e07b1); front-face corners [(17, 0.0), (949.0, 0.0), (949.0, 1199.0), (17, 1199.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1676,
+   "title": "N++",
+   "priority": 3,
+   "reason": "angled_product_shot",
+   "bucket": "FALLBACK",
+   "packages": [],
+   "current": {
+    "url": "https://images.launchbox-app.com/c65cb4a2-48cc-4b1c-8da4-ddc4dd9d9b1f.jpg",
+    "sha256": "8f6bae8d6e21010c81c4b3742dbf9dc6cf07cbe97e680591613be792d7d009f5",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "FALLBACK",
+    "auto": "FALLBACK",
+    "autoReason": "angled_product_shot",
+    "width": 1201,
+    "height": 1513
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1676",
+   "status": "no_candidate",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": []
+  },
+  {
+   "id": 969,
+   "title": "Redout",
+   "priority": 3,
+   "reason": "photo_of_case",
+   "bucket": "FALLBACK",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95t_VfHSYesOmBrEzz_Hhe3xqltW2bbI4UMBhFyIxpwsU7MSehYxqPsM0tuKTYvbjEy7FEULpZCDjHAIcusi8N3TgeztLhauh4teBdymU7NQ_TUCrRvvP74jGFAMZQJYMsaMWueE6rr-B_UrVq81u06U7C7YQ/1600.jpg",
+    "sha256": "5043c7b8d151f1245b30f2b8088607c975e72be651bf2c34bb615b4bcf7b88e4",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "FALLBACK",
+    "auto": "FALLBACK",
+    "autoReason": "photo_of_case",
+    "width": 288,
+    "height": 360
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:969",
+   "status": "no_candidate",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": []
+  },
+  {
+   "id": 2342,
+   "title": "Scourge Bringer",
+   "priority": 3,
+   "reason": "angled_product_shot",
+   "bucket": "FALLBACK",
+   "packages": [],
+   "current": {
+    "url": "https://www.pixnlove.com/2793-large_default/scourgebringer-ps4.jpg",
+    "sha256": "34f6570199058b721bda07cddb55ee5ddf1c3831bc42e4bf02fae71ffc7baf33",
+    "source": "CURATED_TITLE",
+    "display": "FALLBACK",
+    "auto": "FALLBACK",
+    "autoReason": "angled_product_shot",
+    "width": 400,
+    "height": 745
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2342",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-004/2342-34f6570199.jpg",
+     "sha256": "5cac4657f086e5b3c27a56c14c42a15d19417ef32c51bb5191e0539537c93012",
+     "width": 401,
+     "height": 505,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 0.9889,
+     "bannerPixelRatio": 0.4829,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://www.pixnlove.com/2793-large_default/scourgebringer-ps4.jpg",
+      "sha256": "34f6570199058b721bda07cddb55ee5ddf1c3831bc42e4bf02fae71ffc7baf33",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.026,
+      "edgeResidualPx": {
+       "top": 0.5,
+       "bottom": 1.5,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 16,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 0.9889,
+      "bannerPixelRatio": 0.4829,
+      "bannerFullWidth": 0.9833
+     },
+     "recipe": {
+      "sourceUrl": "https://www.pixnlove.com/2793-large_default/scourgebringer-ps4.jpg",
+      "sourceSha256": "34f6570199058b721bda07cddb55ee5ddf1c3831bc42e4bf02fae71ffc7baf33",
+      "method": "perspective",
+      "quad": [
+       [
+        83,
+        87.64
+       ],
+       [
+        346.0,
+        94.01
+       ],
+       [
+        346.0,
+        594.74
+       ],
+       [
+        82,
+        592.31
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 16,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.pixnlove.com/2793-large_default/scourgebringer-ps4.jpg",
+      "sourceHost": "www.pixnlove.com",
+      "sourcePage": null,
+      "sourceSha256": "34f6570199058b721bda07cddb55ee5ddf1c3831bc42e4bf02fae71ffc7baf33",
+      "embedded": "ShelfCheck perspective correction of https://www.pixnlove.com/2793-large_default/scourgebringer-ps4.jpg (sha256 34f6570199058b721bda07cddb55ee5ddf1c3831bc42e4bf02fae71ffc7baf33); front-face corners [(83, 87.64), (346.0, 94.01), (346.0, 594.74), (82, 592.31)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "id": 25,
+   "title": "Aaero",
+   "sourceUrl": "https://images.launchbox-app.com/8dd72cbd-c780-445c-bd6f-877de71bac62.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-004/25-7f574a5f62.jpg"
+  },
+  {
+   "id": 36,
+   "title": "ADK Tamashii",
+   "sourceUrl": "https://limitedrungames.com/cdn/shop/products/ADKProductImage.png?height=1080&v=1576795434",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 55% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: no clear spine/front crease (spine fraction 0.290)",
+    "crop: content is not a flat rectangle (fill 0.674, edge tilt 0.850): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.561 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.2897,
+   "edgeResidualPx": {
+    "top": 5.1,
+    "bottom": 1.4,
+    "right": 0.8
+   },
+   "edgeInliers": {
+    "top": 0.693,
+    "bottom": 0.545,
+    "right": 0.839
+   },
+   "creaseRefinePx": 31
+  },
+  {
+   "id": 155,
+   "title": "Below",
+   "sourceUrl": "https://meridiem-games.com/backoffice/public/ckfinder/userfiles/files/below_mockup_eng.png",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.377 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 183,
+   "title": "Bleed",
+   "sourceUrl": "https://images.launchbox-app.com/b0ec8dfb-6ec0-4b93-95ac-6c903510c4fb.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-004/183-9fac13e3df.jpg"
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ae35772c247f24fc05ddc56c4514e87d9124574791dfc12c5fb2e36d0ebca367/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-004/201-1371dba638.jpg"
+  },
+  {
+   "id": 1676,
+   "title": "N++",
+   "sourceUrl": "https://images.launchbox-app.com/c65cb4a2-48cc-4b1c-8da4-ddc4dd9d9b1f.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.957, edge tilt 0.028): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 969,
+   "title": "Redout",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95t_VfHSYesOmBrEzz_Hhe3xqltW2bbI4UMBhFyIxpwsU7MSehYxqPsM0tuKTYvbjEy7FEULpZCDjHAIcusi8N3TgeztLhauh4teBdymU7NQ_TUCrRvvP74jGFAMZQJYMsaMWueE6rr-B_UrVq81u06U7C7YQ/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.966, edge tilt 0.022): render, angled or photographed case",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 2342,
+   "title": "Scourge Bringer",
+   "sourceUrl": "https://www.pixnlove.com/2793-large_default/scourgebringer-ps4.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-004/2342-34f6570199.jpg"
+  }
+ ]
+}

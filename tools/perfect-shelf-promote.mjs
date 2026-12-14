@@ -86,9 +86,21 @@ if (fs.existsSync(LAYER)) {
 }
 const fresh = [];
 const seen = new Set();
+// Owner rulings for an identity decided in two galleries of this campaign (recovery/owner-precedence.json): only the
+// named batch's decision is promoted; the other stays in the decision history. A ruling must match the recorded
+// decisions exactly (batch, decision, sha256), otherwise promotion stops.
+const PRECEDENCE = fs.existsSync(`${REC}/owner-precedence.json`) ? read(`${REC}/owner-precedence.json`).entries : [];
+const overruled = new Map();
+for (const r of PRECEDENCE) {
+  if (!batches.includes(r.promote.batch)) continue;
+  const find = (b, dec) => fs.existsSync(`${REC}/${b}-owner-decisions.json`) && list(`${REC}/${b}-owner-decisions.json`).find((x) => x.id === r.id && x.decision === dec.decision && (x.sha256 || null) === (dec.sha256 || null));
+  if (!find(r.promote.batch, r.promote) || !find(r.notPromoted.batch, r.notPromoted)) { fail(r, `owner precedence ruling does not match the recorded decisions in ${r.promote.batch} / ${r.notPromoted.batch}`); continue; }
+  overruled.set(`${r.notPromoted.batch}:${r.id}`, r);
+}
 for (const b of batches) {
   for (const d of list(`${REC}/${b}-owner-decisions.json`).filter((x) => x.decision === 'ACCEPT')) {
     if (prior[d.id]?.sha256 === d.sha256) continue;   // already promoted: carried forward below
+    if (overruled.has(`${b}:${d.id}`)) continue;      // owner chose the other gallery's decision for this identity
     if (seen.has(d.id)) { fail(d, 'accepted in two batches of this campaign'); continue; }
     seen.add(d.id);
     if (d.coverInputsHash !== liveHash) { fail(d, `ACCEPT was verified against cover inputs ${(d.coverInputsHash || 'none').slice(0, 12)}, repository is now ${liveHash.slice(0, 12)}: re-record it with tools/perfect-shelf-recovery-accept.mjs`); continue; }
