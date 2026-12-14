@@ -98,6 +98,13 @@
     {productTitle:"Gleylancer & Gynoug Combo Pack",sourceTitle:"Gleylancer & Gynoug Combo Pack",m:35.99,c:"Playstation 4"}, // Data batch 012, 2026-12-13
     {productTitle:"ExZeus: The Complete Collection",sourceTitle:"Exzeus The Complete Collection",m:37.39,c:"Playstation 4"}, // Data batch 012, 2026-12-13
     {productTitle:"A Boy and His Blob Retro Collection",sourceTitle:"A Boy And His Blob Retro Collection",m:30.76,c:"Playstation 4"}, // Data batch 012, 2026-12-13
+    {productTitle:"Deponia Collection",sourceTitle:"Deponia Collection",m:82.9,c:"PAL Playstation 4"}, // Data batch 015, 2026-12-14
+    {productTitle:"Atari Recharged Collection 1",sourceTitle:"Atari Recharged Collection 1",m:41.53,c:"Playstation 4"}, // Data batch 016, 2026-12-14
+    {productTitle:"Atari Recharged Collection 2",sourceTitle:"Atari Recharged Collection 2",m:46.11,c:"Playstation 4"}, // Data batch 016, 2026-12-14
+    {productTitle:"Atari Recharged Collection 3",sourceTitle:"Atari Recharged Collection 3",m:31.68,c:"Playstation 4"}, // Data batch 016, 2026-12-14
+    {productTitle:"Atari Recharged Collection 4",sourceTitle:"Atari Recharged Collection 4",m:35.75,c:"Playstation 4"}, // Data batch 016, 2026-12-14
+    {productTitle:"Clea Complete Collection",sourceTitle:"Clea: Complete Collection",m:39.97,c:"Playstation 4"}, // Data batch 018, 2026-12-14
+    {productTitle:"Enter/Exit the Gungeon",sourceTitle:"Enter-Exit The Gungeon",m:19.17,c:"PAL Playstation 4"}, // Data batch 018, 2026-12-14
     {productTitle:"Five Nights at Freddy's: Core Collection",sourceTitle:"Five Nights at Freddy's [Core Collection]",m:18.12,c:"Playstation 4"}, // Data handoff 2026-12-11
     {productTitle:"Klonoa Phantasy Reverie Series",sourceTitle:"Klonoa Phantasy Reverie Series",m:23.6,c:"PAL Playstation 4"}, // Data handoff 2026-12-11
     {productTitle:"Mass Effect Legendary Edition",sourceTitle:"Mass Effect [Legendary Edition]",m:68.07,c:"Playstation 4"}, // Data handoff 2026-12-11

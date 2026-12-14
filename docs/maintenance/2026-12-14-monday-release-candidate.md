@@ -73,3 +73,13 @@ Plus RC-only commits: the HLTB run for the new identities, its cache-bust, and t
    - prices for EDF6, Ankora/Deiland and Nobunaga (no CIB sale yet).
 6. **Unchanged from the weekend:** the 397 rectified covers in `rectify-008` to `rectify-017`, the 94 AWAITING_REVIEW covers, the
    eStarland lookups and the MobyGames key.
+
+## Added later on Monday 2026-12-14
+- **HLTB (740ab31).** Adds a guarded `ADD_OWNER_HLTB` decision path and a 179-row owner checklist,
+  `audit-out/hltb-owner-checklist-2026-12-14.csv`. howlongtobeat.com's robots.txt forbids automated retrieval, so Claude
+  does not read timings from it. New timings come from the GameEye mirror pipeline or from owner-read entries.
+- **Artwork (2ae56f6).** Promotes the 397 owner-approved perspective corrections (rectify 008–017), bringing the Perfect Shelf
+  layer to 566. See `2026-12-14-perfect-shelf-release-397.md`.
+- **Data batches 015–019.** 26 identities added (IDs 3287–3312) and one alias: Neptunia Riders VS Dogoos is the existing #2661.
+  INCLUDED goes from 2,831 to **2,857**; the expected 2,858 assumed the alias was new. Details in `2026-12-14-data-batches-015-019.md`.
+- **Still not merged or deployed.** Fuga (3208–3210) and Dark Ties remain on HOLD.

@@ -30,7 +30,7 @@
     if(!document.querySelector('script[data-shelfcheck-product-inherit-covers]')){
       const s=document.createElement('script');
       s.async=false;
-      s.src='cover-product-inherit.js?v=3';
+      s.src='cover-product-inherit.js?v=4';
       s.dataset.shelfcheckProductInheritCovers='1';
       s.onerror=()=>console.warn('ShelfCheck: product-cover inheritance layer unavailable.');
       document.body.appendChild(s);
@@ -39,7 +39,7 @@
     if(!document.querySelector('script[data-shelfcheck-pricecharting-covers]')){
       const s=document.createElement('script');
       s.async=false;
-      s.src='cover-pricecharting-retail.js?v=4';
+      s.src='cover-pricecharting-retail.js?v=5';
       s.dataset.shelfcheckPricechartingCovers='1';
       s.onerror=()=>console.warn('ShelfCheck: PriceCharting cover recovery layer unavailable.');
       document.body.appendChild(s);
