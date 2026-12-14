@@ -285,6 +285,8 @@ The owner asked for every displayed cover to be screened for an angled or slante
   imported with 99 applied and 0 rejected. These are staged and not promoted.
 - **rectify-012-013:** the owner accepted all 111. The export is archived and imported with 111 applied and 0 rejected. These are staged
   and not promoted.
+- **rectify-014-015:** the owner accepted all 108. The export is archived and imported with 108 applied and 0 rejected. These are staged
+  and not promoted.
 - **Test invariant made staging-aware.** "The layer holds exactly the owner ACCEPTs" now applies to promoted batches; a batch whose
   ACCEPTs are only staged (rectify-008) must have none of its images in the layer (tests 54/54). `perfect-shelf-promote.mjs` and the
   test accept combined names (`009-011`). Dry run `node tools/perfect-shelf-promote.mjs 008 --dry-run`: 0 problems. Promotion awaits
