@@ -59,7 +59,7 @@
     if(!document.querySelector('script[data-shelfcheck-perfect-shelf-covers]')){
       const s=document.createElement('script');
       s.async=false;
-      s.src='cover-perfect-shelf.js?v=1';
+      s.src='cover-perfect-shelf.js?v=2';
       s.dataset.shelfcheckPerfectShelfCovers='1';
       s.onerror=()=>console.warn('ShelfCheck: owner-approved cover layer unavailable.');
       document.body.appendChild(s);

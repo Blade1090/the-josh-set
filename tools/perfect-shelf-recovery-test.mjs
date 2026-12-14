@@ -321,16 +321,23 @@ await test('promotion: stored derived images (crops and perspective corrections)
   const src = JSON.parse(fs.readFileSync('covers/ps4/SOURCES.json', 'utf8')).covers;
   for (const [id, m] of Object.entries(META)) {
     if (!m.url.startsWith('covers/')) { assert.match(m.url, /^https:\/\//); continue; }
-    assert.equal(m.url, `covers/ps4/${id}.jpg`); assert.equal(sha256(fs.readFileSync(m.url)), m.sha256, `${id} bytes`);
+    assert.equal(m.url, src[id].file || `covers/ps4/${id}.jpg`); assert.equal(sha256(fs.readFileSync(m.url)), m.sha256, `${id} bytes`);
+    if (src[id].file) { // a correction of a curated original is stored beside it; the original is kept byte-for-byte
+      assert.equal(src[id].file, `covers/ps4/${id}-perfect-shelf.jpg`); assert.equal(src[id].keptOriginal, `covers/ps4/${id}.jpg`);
+      assert.equal(sha256(fs.readFileSync(src[id].keptOriginal)), src[id].originalSha256, `${id} curated original kept unchanged`);
+    }
     assert.equal(src[id].sha256, m.sha256); assert.equal(src[id].originalSha256, m.derivedFrom.sha256);
     if (m.derivedFrom.quad) assert.deepEqual(src[id].quad, m.derivedFrom.quad); else assert.deepEqual(src[id].cropBox, m.derivedFrom.box);
-    assert.match(src[id].original, /^https?:\/\//, `${id} names its source`);
+    if (!/^https?:\/\//.test(src[id].original)) { // a correction of a curated local file: that file is the source, kept unchanged
+      assert.match(src[id].original, /^covers\/ps4\/\d+\.jpg$/, `${id} names its source`);
+      assert.equal(sha256(fs.readFileSync(src[id].original)), src[id].originalSha256, `${id} local source kept unchanged`);
+    }
   }
 });
 await test('promotion: the owner layer loads last in the app and wins in every audit and resolver', () => {
   const menu = fs.readFileSync('maint-menu-v001.js', 'utf8');
   assert.ok(menu.indexOf("'cover-perfect-shelf.js") > menu.indexOf("'cover-launchbox-retail.js"), 'loaded after LaunchBox');
-  assert.match(menu, /s\.src='cover-perfect-shelf\.js\?v=1';/);
+  assert.match(menu, /s\.src='cover-perfect-shelf\.js\?v=2';/);
   const sa = fs.readFileSync('tools/cover-source-audit.mjs', 'utf8');
   assert.ok(sa.indexOf("Object.hasOwn(perfectShelf,key)") < sa.indexOf("source='LAUNCHBOX_BOX_FRONT'"), 'first source, own keys only');
   assert.match(fs.readFileSync('tools/lib/perfect-shelf.mjs', 'utf8'), /'cover-perfect-shelf\.js', 'cover-quality-v001\.js'/);
@@ -354,7 +361,13 @@ await test('promotion: the ledger records each ACCEPT as an APPROVE of the promo
   const cur = new Map(LEDGER.entries.map((e) => [e.id, e]));
   for (const [id, m] of Object.entries(META)) {
     const e = cur.get(Number(id)); assert.equal(e.decision, 'APPROVE', id); assert.equal(e.sha256, m.sha256); assert.equal(e.url, m.url); assert.match(e.evidence, PROMOTED_EVIDENCE);
-    assert.ok((LEDGER.history || []).some((h) => h.id === Number(id) && ['REPLACE', 'REPLACE_SOURCE'].includes(h.decision)), `${id} original decision kept`);
+    const hist = (LEDGER.history || []).filter((h) => h.id === Number(id));
+    if (/^rectify-(00[89]|01\d)/.test(m.batch)) {
+      // Census-wide perspective audit (2026-12-14): corrections of the displayed front. The identity had either no ledger decision,
+      // a REPLACE, or an APPROVE of exactly the image the correction derives from (tools/perfect-shelf-recovery-accept.mjs auditOk).
+      for (const h of hist.filter((x) => x.decision === 'APPROVE' && x.sha256 !== m.sha256)) assert.equal(h.sha256, m.derivedFrom.sha256, `${id} earlier APPROVE was of the corrected source`);
+      assert.ok(hist.every((h) => ['APPROVE', 'REPLACE', 'REPLACE_SOURCE'].includes(h.decision)), `${id} history kept`);
+    } else assert.ok(hist.some((h) => ['REPLACE', 'REPLACE_SOURCE'].includes(h.decision)), `${id} original decision kept`);
   }
 });
 await test('promotion: DEFER and NONE_SUITABLE decisions are not promoted and keep their original ledger decision', () => {
@@ -369,10 +382,13 @@ await test('promotion: DEFER and NONE_SUITABLE decisions are not promoted and ke
     assert.equal(META[d.id], undefined, `${d.id}`); assert.ok(REPLACE_TYPES.includes(LEDGER.entries.find((e) => e.id === d.id).decision), `${d.id}`);
   }
 });
-await test('promotion: shared artwork only within one verified physical package', () => {
+await test('promotion: shared artwork only within one verified physical package', async () => {
   const bySha = {}; for (const [id, m] of Object.entries(META)) (bySha[m.sha256] ||= []).push(Number(id));
   const shared = Object.values(bySha).filter((ids) => ids.length > 1);
-  assert.deepEqual(shared, [[2105, 2106, 2107]], 'only the Spyro Reignited Trilogy package is shared');
+  const { loadRuntimeCensus } = await import('./lib/runtime-census.mjs');
+  const census = await loadRuntimeCensus({ repo: process.cwd() });
+  assert.ok(shared.some((ids) => JSON.stringify(ids) === '[2105,2106,2107]'), 'the Spyro Reignited Trilogy front is shared');
+  for (const ids of shared) assert.ok(census.DATA.p.some((p) => ids.every((id) => (p[2] || []).includes(id))), `${ids} share art without one physical package containing them all`);
 });
 
 // ---- correction pilot (python tools/perfect-shelf-tweak.py 001 --rectify ...) ---------------------------

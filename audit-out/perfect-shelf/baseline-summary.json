@@ -1,64 +1,64 @@
 {
   "operation": "Operation Perfect Shelf (issue #147) phase 1 baseline",
-  "generatedAt": "2026-12-11T22:58:56.248Z",
-  "sourceAuditGeneratedAt": "2026-12-11T22:56:04.368Z",
-  "includedIdentities": 2755,
+  "generatedAt": "2026-12-14T14:50:52.062Z",
+  "sourceAuditGeneratedAt": "2026-12-14T14:47:55.702Z",
+  "includedIdentities": 2831,
   "productionDisplay": {
-    "REAL": 2580,
-    "SYNTHETIC": 148,
+    "REAL": 2629,
+    "SYNTHETIC": 146,
     "FALLBACK": 8,
-    "NONE": 19
+    "NONE": 48
   },
   "automatedQuality": {
-    "GOOD": 2580,
+    "GOOD": 2629,
     "WATCH": 12,
     "FALLBACK": 8,
-    "REVIEW": 155
+    "REVIEW": 182
   },
   "visualApproval": {
-    "UNREVIEWED": 2230,
+    "UNREVIEWED": 1944,
     "DEFERRED": 5,
-    "APPROVED": 307,
-    "REPLACE_PENDING": 213
+    "APPROVED": 680,
+    "REPLACE_PENDING": 202
   },
   "priorTitleLevelFixes": 91,
-  "distinctImages": 2555,
+  "distinctImages": 2602,
   "unfingerprinted": 134,
-  "reviewUnits": 2711,
-  "reviewUnitsNeedingDecision": 2214,
-  "identitiesCoveredByIntentionalCompilationUnits": 73,
+  "reviewUnits": 2784,
+  "reviewUnitsNeedingDecision": 1932,
+  "identitiesCoveredByIntentionalCompilationUnits": 76,
   "intentionalCompilationUnits": 29,
   "unitsByBucket": {
     "quarantined": 0,
-    "missing": 0,
+    "missing": 29,
     "broken": 0,
     "not_authentic": 2,
-    "questionable": 1,
-    "routine": 2208,
+    "questionable": 2,
+    "routine": 1896,
     "deferred": 3,
     "tweak_pending": 0,
-    "replace_pending": 213,
-    "approved": 284
+    "replace_pending": 202,
+    "approved": 650
   },
   "identitiesByBucket": {
     "quarantined": 0,
-    "missing": 0,
+    "missing": 29,
     "broken": 0,
     "not_authentic": 2,
-    "questionable": 1,
-    "routine": 2229,
+    "questionable": 2,
+    "routine": 1913,
     "deferred": 3,
     "tweak_pending": 0,
-    "replace_pending": 213,
-    "approved": 307
+    "replace_pending": 202,
+    "approved": 680
   },
   "identityFlags": {
-    "case_shell_framing": 164,
     "key_art_only": 122,
+    "case_shell_framing": 77,
     "low_res": 70,
-    "padded_or_mockup_suspect": 36,
-    "missing_cover": 21,
-    "missing_ps4_banner": 12,
+    "missing_cover": 47,
+    "padded_or_mockup_suspect": 26,
+    "missing_ps4_banner": 13,
     "fetch_blocked_host": 10,
     "square_art_suspect": 9,
     "known_fallback": 8,
@@ -69,45 +69,45 @@
     "mockup_suspect": 1
   },
   "sources": {
-    "GAMEYE": 910,
-    "LAUNCHBOX_BOX_FRONT": 807,
-    "CURATED_TITLE": 132,
-    "PRICECHARTING_BOX_FRONT": 516,
-    "OWNER_APPROVED": 169,
-    "PRODUCT_BOX_FRONT": 74,
+    "GAMEYE": 771,
+    "LAUNCHBOX_BOX_FRONT": 803,
+    "CURATED_TITLE": 105,
+    "PRICECHARTING_BOX_FRONT": 363,
+    "OWNER_APPROVED": 566,
+    "PRODUCT_BOX_FRONT": 51,
     "LEGACY_IGDB": 122,
-    "CURATED_ID": 4,
-    "MISSING": 21
+    "CURATED_ID": 3,
+    "MISSING": 47
   },
   "accounting": {
-    "includedIdentities": 2755,
-    "auditRows": 2755,
+    "includedIdentities": 2831,
+    "auditRows": 2831,
     "includedMissingFromAudit": [],
     "auditRowsNotIncluded": [],
-    "identitiesInUnits": 2755,
+    "identitiesInUnits": 2831,
     "includedMissingFromUnits": [],
     "unitIdentitiesNotIncluded": [],
     "identitiesInSeveralUnits": [],
     "unitsWithUnknownBucket": 0,
-    "ledgerEntries": 525,
-    "ledgerEntriesMatchedToCurrentArt": 525,
+    "ledgerEntries": 887,
+    "ledgerEntriesMatchedToCurrentArt": 887,
     "ledgerEntriesChangedSinceDecision": [],
     "ledgerEntriesNotIncluded": [],
     "ok": true
   },
   "quarantined": [],
-  "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+  "coverInputsHash": "d5f479bbeb1d77a9b6804902cd4d90ee932d81cb3026ea63fb869d10fb34fbcd",
   "candidateSets": {
     "2026-12-11 batches 001-002 gallery": {
       "listed": 71,
-      "stillDisplayed": 71,
-      "units": 57,
+      "stillDisplayed": 47,
+      "units": 42,
       "byBucket": {
         "routine": 1,
         "replace_pending": 1,
-        "approved": 55
+        "approved": 40
       }
     }
   },
-  "baselineId": "2026-12-11-2755-2711"
+  "baselineId": "2026-12-14-2831-2784"
 }

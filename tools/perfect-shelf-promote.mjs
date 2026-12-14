@@ -23,7 +23,10 @@
 //     package matches still in that physical package in the runtime census;
 //   - each carried-forward approval: still an INCLUDED identity with a unique title; a stored file still
 //     has its approved bytes (remote images are re-checked by the visual audit, not here);
-//   - shared artwork only within one physical package; no unrelated covers/ps4 file is overwritten.
+//   - shared artwork only within one physical package; no unrelated covers/ps4 file is overwritten. When
+//     covers/ps4/<id>.jpg is a curated original that the accepted correction was derived from (its sha256 is the
+//     recipe's sourceSha256), the correction is stored beside it as covers/ps4/<id>-perfect-shelf.jpg and the
+//     original is kept byte-for-byte (SOURCES.json records the file).
 // DEFER and NONE_SUITABLE decisions are never promoted; the ledger keeps the original reviews.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -38,6 +41,16 @@ if (!/^\d+(?:-\d+)?$/.test(BATCH || '')) { console.error('usage: node tools/perf
 const REC = 'audit-out/perfect-shelf/recovery';
 const LAYER = 'cover-perfect-shelf.js';
 const SOURCES = 'covers/ps4/SOURCES.json';
+const srcCovers = fs.existsSync(SOURCES) ? (JSON.parse(fs.readFileSync(SOURCES, 'utf8')).covers || {}) : {};
+// Where an accepted derived image is stored: covers/ps4/<id>.jpg, unless that path holds the curated original the
+// correction derives from (never overwritten), in which case covers/ps4/<id>-perfect-shelf.jpg.
+const storePath = (id, d) => {
+  if (srcCovers[id]?.perfectShelf && srcCovers[id].file) return srcCovers[id].file;
+  const base = `covers/ps4/${id}.jpg`;
+  if (!fs.existsSync(base) || srcCovers[id]?.perfectShelf) return base;
+  const have = sha256(fs.readFileSync(base));
+  return have !== d.sha256 && d.recipe?.sourceSha256 === have ? `covers/ps4/${id}-perfect-shelf.jpg` : base;
+};
 const KINDS = ['tweak', 'replace', 'rectify'];
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const list = (f) => { const e = read(f).entries; return Array.isArray(e) ? e : Object.values(e); };
@@ -88,7 +101,7 @@ for (const b of batches) {
       bytes = fs.readFileSync(d.imageUrl);
       if (sha256(bytes) !== d.sha256) { fail(d, 'derived preview no longer matches the reviewed bytes'); continue; }
       if (!d.recipe) { fail(d, 'derived image has no recipe (source URL and sha256)'); continue; }
-      url = `covers/ps4/${d.id}.jpg`;
+      url = storePath(d.id, d);
     } else {
       const fp = await fetchFingerprint(url);
       if (fp.error) { fail(d, `fetch failed: ${fp.error}`); continue; }
@@ -125,8 +138,8 @@ for (const [sha, ps] of bySha) {
 }
 const src = read(SOURCES);
 for (const p of fresh.filter((q) => q.bytes)) {
-  const dest = `covers/ps4/${p.id}.jpg`;
-  if (fs.existsSync(dest) && sha256(fs.readFileSync(dest)) !== p.d.sha256 && !src.covers[p.id]?.perfectShelf) fail(p.d, `refusing to overwrite unrelated ${dest}`);
+  const dest = p.url, own = src.covers[p.id]?.perfectShelf && (src.covers[p.id].file || `covers/ps4/${p.id}.jpg`) === dest;
+  if (fs.existsSync(dest) && sha256(fs.readFileSync(dest)) !== p.d.sha256 && !own) fail(p.d, `refusing to overwrite unrelated ${dest}`);
 }
 
 if (!fresh.length && !problems.length) { console.log(JSON.stringify({ batch: BATCH, batches, newAccepts: 0, note: 'nothing new to promote; nothing written' }, null, 2)); process.exit(0); }
@@ -159,9 +172,9 @@ if(typeof document!=='undefined'){(()=>{let n=0;const apply=()=>{n++;window.SHEL
 `;
 if (!DRY) {
   for (const p of fresh.filter((q) => q.bytes)) {
-    fs.writeFileSync(path.join('covers/ps4', `${p.id}.jpg`), p.bytes);
+    fs.writeFileSync(p.url, p.bytes);
     const a = p.cand.attribution || {}, r = p.d.recipe;
-    src.covers[p.id] = { title: p.title, original: r.sourceUrl, originalSha256: r.sourceSha256,
+    src.covers[p.id] = { title: p.title, ...(p.url !== `covers/ps4/${p.id}.jpg` ? { file: p.url, keptOriginal: `covers/ps4/${p.id}.jpg` } : {}), original: r.sourceUrl, originalSha256: r.sourceSha256,
       ...(r.box ? { cropBox: r.box } : { quad: r.quad, transform: r.transform, ...pick(r, ['boundary', 'creaseRefinePx']) }), steps: r.steps || [r.method], encode: r.encode, sha256: p.d.sha256,
       sourceHost: a.sourceHost || null, sourceLayer: a.sourceLayer || null,
       perfectShelf: `${p.batch} ACCEPT by owner ${p.d.decidedAt} (${p.d.export})`,
