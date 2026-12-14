@@ -45,10 +45,10 @@ const CENSUS = ['data0.txt', 'data1.txt', 'data2.txt', 'data3a.txt', 'data3b.txt
 // failing: Map(file -> number of failed attempts before it succeeds; Infinity = always fails)
 // putFailsAfter: simulate the worker being killed part-way through writing the cache
 const ORIGIN = 'https://joshscott.example/shelfcheck/';
-function scope({ failing = new Map(), offline = false, putFailsAfter = Infinity, stores = new Map() } = {}) {
+function scope({ failing = new Map(), offline = false, putFailsAfter = Infinity, stores = new Map(), dropAfter = Infinity, published = null, body = C } = {}) {
   const listeners = {}, log = { fetched: [], skipWaiting: 0, claimed: 0, puts: 0 };
   const keyOf = (r) => new URL(typeof r === 'string' ? r : r.url, ORIGIN).href;
-  class Resp { constructor(body, status = 200) { this.body = body; this.status = status; this.ok = status >= 200 && status < 300; this.type = 'basic'; } clone() { return new Resp(this.body, this.status); } static error() { return new Resp(null, 0); } }
+  class Resp { constructor(body, status = 200) { this.body = body; this.status = status; this.ok = status >= 200 && status < 300; this.type = 'basic'; } clone() { return new Resp(this.body, this.status); } async json() { return JSON.parse(this.body); } static error() { return new Resp(null, 0); } }
   class Req { constructor(u, init = {}) { this.url = keyOf(u); this.method = init.method || 'GET'; this.mode = init.mode || 'cors'; this.destination = init.destination || ''; this.cache = init.cache; } }
   const cacheFor = (name) => {
     if (!stores.has(name)) stores.set(name, new Map());
@@ -65,11 +65,12 @@ function scope({ failing = new Map(), offline = false, putFailsAfter = Infinity,
   const attempts = new Map();
   const fetch = async (r) => {
     const u = keyOf(r); log.fetched.push(u);
-    if (offline) throw new TypeError('offline');
+    if (offline || log.fetched.length > dropAfter) throw new TypeError('offline');
     const rel = u.slice(ORIGIN.length) || './';
+    if (rel.startsWith('version.json')) return new Resp(JSON.stringify({ build: published || C }));
     const n = (attempts.get(rel) || 0) + 1; attempts.set(rel, n);
     if (n <= (failing.get(rel) || 0)) return new Resp('nope', 503);
-    return new Resp(`${C} body of ${rel}`);
+    return new Resp(`${body} body of ${rel}`);
   };
   const self = {
     location: new URL(ORIGIN + 'sw.js'), addEventListener: (t, fn) => { (listeners[t] ||= []).push(fn); },
@@ -78,7 +79,7 @@ function scope({ failing = new Map(), offline = false, putFailsAfter = Infinity,
   vm.runInNewContext(SW, { self, caches, fetch, Request: Req, Response: Resp, URL, Promise, Error, TypeError, Set, Map, console, setTimeout: (f) => setTimeout(f, 0) });
   async function dispatch(type, extra = {}) {
     let waited = null, responded = null;
-    const ev = { ...extra, waitUntil: (p) => { waited = Promise.all([waited, p]); }, respondWith: (p) => { responded = Promise.resolve(p); } };
+    const ev = { ports: [], ...extra, waitUntil: (p) => { waited = Promise.all([waited, p]); }, respondWith: (p) => { responded = Promise.resolve(p); } };
     for (const fn of listeners[type] || []) fn(ev);
     const res = responded ? await responded : undefined;
     await waited;
@@ -214,12 +215,55 @@ await test('updates never touch personal data', () => {
   }
   assert.match(SW, /x\.startsWith\("shelfcheck-"\)&&x!==C&&x!==COVERS/, 'activate deletes only older shelfcheck-* caches');
   assert.match(SW, /if\(await complete\(\)\)await Promise\.all/, 'only after the new cache is verified complete');
-  assert.match(UPD, /if\(k\.startsWith\('shelfcheck-'\)\)await caches\.delete\(k\)/, 'refresh deletes only shelfcheck-* caches');
 });
-await test('refresh app files clears nothing unless the server is reachable', () => {
-  const body = UPD.slice(UPD.indexOf('refresh.onclick'));
-  assert.ok(body.indexOf("fetch(u,{cache:'no-store'})") > 0 && body.indexOf("fetch(u,{cache:'no-store'})") < body.indexOf('caches.delete'), 'reachability check runs before any cache is deleted');
-  assert.match(body, /nothing was changed/);
+// REFRESH APP FILES: the worker re-downloads its own release in place; the page never deletes or unregisters.
+async function installed() { const s = scope({ body: 'old' }); await s.dispatch('install'); return s.stores; }
+async function refresh(opts) {
+  const s = scope(opts); let reply;
+  await s.dispatch('message', { data: { type: 'refresh' }, ports: [{ postMessage: (m) => { reply = m; } }] });
+  return { reply, stores: s.stores };
+}
+const bodies = (stores) => [...stores.get(C).values()].map((r) => r.body);
+await test('refresh app files: a complete download replaces the copy in place', async () => {
+  const { reply, stores } = await refresh({ stores: await installed(), body: 'fresh' });
+  assert.equal(reply.ok, true);
+  assert.equal(stores.get(C).size, ALL.length);
+  assert.ok(bodies(stores).every((b) => b.startsWith('fresh')));
+});
+await test('refresh app files: a failing file changes nothing', async () => {
+  const { reply, stores } = await refresh({ stores: await installed(), body: 'fresh', failing: new Map([['data1.txt', Infinity]]) });
+  assert.equal(reply.ok, false);
+  assert.equal(stores.get(C).size, ALL.length);
+  assert.ok(bodies(stores).every((b) => b.startsWith('old')), 'every offline file still the working copy');
+});
+for (const n of [0, 1, 40, 150, ALL.length]) {
+  await test(`refresh app files: connection lost after ${n} requests leaves the working copy intact`, async () => {
+    const { reply, stores } = await refresh({ stores: await installed(), body: 'fresh', dropAfter: n });
+    assert.equal(reply.ok, false);
+    assert.equal(stores.get(C).size, ALL.length);
+    assert.ok(bodies(stores).every((b) => b.startsWith('old')));
+    const res = await offlineGet(stores, 'data0.txt');
+    assert.ok(res?.ok, 'still starts offline');
+  });
+}
+await test('refresh app files: worker killed while writing still leaves every file of this release in place', async () => {
+  const stores = await installed();
+  const s = scope({ stores, body: 'fresh', putFailsAfter: 60 }); let reply;
+  await s.dispatch('message', { data: { type: 'refresh' }, ports: [{ postMessage: (m) => { reply = m; } }] });
+  assert.equal(reply.ok, false);
+  assert.equal(stores.get(C).size, ALL.length, 'no file removed');
+  for (const n of CENSUS) assert.ok((await offlineGet(stores, n))?.ok, `offline ${n}`);
+});
+await test('refresh app files: refuses when a newer release is published (that goes through the atomic update)', async () => {
+  const { reply, stores } = await refresh({ stores: await installed(), body: 'fresh', published: 'shelfcheck-v999' });
+  assert.equal(reply.ok, false);
+  assert.ok(bodies(stores).every((b) => b.startsWith('old')));
+});
+await test('refresh app files: the page never deletes a cache or unregisters the worker', () => {
+  const code = UPD.replace(/^\s*\/\/.*$/gm, '');
+  assert.doesNotMatch(code, /caches\.delete|unregister\(/);
+  assert.match(code, /postMessage\(\{type:'refresh'\}/);
+  assert.match(code, /nothing was changed/);
 });
 await test('registration and update checks', () => {
   assert.match(APP, /navigator\.serviceWorker\.register\("sw\.js",\{updateViaCache:"none"\}\)/);

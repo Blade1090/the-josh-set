@@ -60,9 +60,11 @@ What it showed:
     - the app version;
     - the catalog total, your Josh Set total, and how many games you rejected;
     - **CHECK FOR UPDATES**;
-    - **REFRESH APP FILES**, shown only when a device cannot reach the published release. It deletes only `shelfcheck-*` caches and
-      the service worker registration, and never touches personal data. It first checks that the server is reachable, and changes
-      nothing if it is not, so a weak connection can't leave the app without an offline copy.
+    - **REFRESH APP FILES**, shown only when a device cannot reach the published release. It never deletes a cache or
+      unregisters the service worker. First it asks the browser to check for a newer release; if one exists, the normal
+      all-or-nothing update installs it. Otherwise the worker downloads a complete fresh copy of its own release, with
+      retries, and overwrites its cache only once every file has arrived. A failure or dropped connection at any point
+      changes nothing, and the current offline copy keeps working.
   - **Restore message:** it now says how many rejected games the backup contains and where they are listed.
 - **`josh-reject-v001.js`**: exposes `appliedIds()`, read-only, so the menu can count rejections.
 - **`version.json` (new)**: the published release name.
@@ -108,6 +110,13 @@ offline. Each scenario started from v239 with populated data: 120 owned, 6 wishl
 | Fixed v240, `data3b.txt` stalled mid-install, then the connection dropped | Install discarded; no partial v240 cache. Offline relaunch works with all personal data intact. |
 | Connection restored, no faults | Update completed by itself on the next launch. The v240 cache holds all 231 files and v239 is gone. Offline relaunch: v240 with all eight injected scripts loaded, including the approved covers table. |
 
+**REFRESH APP FILES** (follow-up review: it must not be able to remove the last working offline copy):
+
+| Scenario | Result |
+|---|---|
+| `data3b.txt` stalled mid-refresh, then the connection dropped | "Could not download a complete copy, so nothing was changed." Cache (233 entries), worker and registration all kept. Offline relaunch: full catalog, 616 approved covers, all personal data. |
+| Clean refresh online | Complete copy downloaded and swapped in; one reload; all personal data unchanged. |
+
 Known offline limit, unchanged from v239: the approved cover images themselves (`covers/ps4/`, 196 MB) are fetched when first shown,
 not precached. Offline, a cover that was never viewed shows the fallback. Online, every view shows the approved image.
 
@@ -115,12 +124,14 @@ not precached. Offline, a cover that was never viewed shows the fallback. Online
 - Every image shown equals what the cover policy resolves; 0 mismatches.
 
 **Tests:**
-- `node tools/pwa-update-test.mjs`: 21 checks, running the real `sw.js` in a simulated service-worker scope. They cover:
+- `node tools/pwa-update-test.mjs`: 30 checks, running the real `sw.js` in a simulated service-worker scope. They cover:
   - each of the five census files failing;
   - dossiers, HLTB or approved covers failing;
   - a transient failure that recovers on retry;
   - a worker killed while writing its cache, then retried;
-  - the precache list matching every file the code loads at runtime.
+  - the precache list matching every file the code loads at runtime;
+  - REFRESH APP FILES with a failed file, the connection dropping after 0, 1, 40, 150 or every request, a worker killed
+    mid-write, and a newer release published (refused), plus a check that the page never deletes caches or unregisters.
 
   Against revision 0a49e0b, 10 of them fail.
 - `tools/pwa-precache-consistency-test.mjs` passes, and all 18 test suites pass.

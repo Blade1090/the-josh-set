@@ -12,7 +12,11 @@ async function fetchFresh(x){let err;for(let i=0;i<3;i++){try{const y=await fetc
 async function complete(){if(!await caches.has(C))return false;const have=new Set((await(await caches.open(C)).keys()).map(r=>r.url));return ALL.every(x=>have.has(new URL(x,self.location).href))}
 self.addEventListener("install",e=>e.waitUntil((async()=>{const got=await Promise.allSettled(ALL.map(fetchFresh));const bad=ALL.filter((x,k)=>got[k].status==="rejected");if(bad.length)throw new Error("ShelfCheck update not installed (current release stays in use); failed: "+bad.join(", "));const c=await caches.open(C);await Promise.all(ALL.map((x,k)=>c.put(x,got[k].value)));if(!await complete())throw new Error("ShelfCheck update not installed: cache incomplete after write");await self.skipWaiting()})()));
 // The page asks which release this worker serves (app-update-v001.js).
-self.addEventListener("message",e=>{if(e.data&&e.data.type==="build"&&e.ports[0])e.ports[0].postMessage({build:C})});
+// REFRESH APP FILES (app-update-v001.js): re-download this release in place. The current copy stays in use and
+// untouched until a complete replacement has arrived; any failure (including losing the connection part-way)
+// changes nothing. Refuses if the server now publishes a different release: that goes through the normal update.
+async function refreshAll(){const v=await(await fetch("version.json?t="+Date.now(),{cache:"no-store"})).json();if(v.build!==C)throw new Error("published release is "+v.build);const got=await Promise.allSettled(ALL.map(fetchFresh));const bad=ALL.filter((x,k)=>got[k].status==="rejected");if(bad.length)throw new Error("failed: "+bad.join(", "));const c=await caches.open(C);await Promise.all(ALL.map((x,k)=>c.put(x,got[k].value)));if(!await complete())throw new Error("cache incomplete after write")}
+self.addEventListener("message",e=>{const d=e.data,p=e.ports&&e.ports[0];if(!d||!p)return;if(d.type==="build")p.postMessage({build:C});else if(d.type==="refresh")e.waitUntil(refreshAll().then(()=>p.postMessage({ok:true}),x=>p.postMessage({ok:false,error:String(x&&x.message||x)})))});
 // Cover images (cross-origin <img> loads) live in their own bounded cache, served cache-first.
 // App code/data stay network-first + no-store so freshness is unchanged. Cover URLs are
 // content-addressed (a changed mapping is a new URL), so cache-first never serves stale art.

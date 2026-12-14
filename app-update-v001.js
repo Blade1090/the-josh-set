@@ -106,7 +106,7 @@
   const menu=document.getElementById('maintMenu');
   if(menu){
     const box=document.createElement('div');box.className='app-version';
-    box.innerHTML=`<div><b>ShelfCheck ${label(BUILD)}</b></div><div id="appCounts"></div><div id="updateStatus" role="status"></div><button id="checkUpdatesBtn" type="button">CHECK FOR UPDATES</button><button id="refreshAppFilesBtn" type="button" hidden>REFRESH APP FILES</button><div id="refreshNote" class="muted" hidden>Reloads the app code only. Your collection, wishlist, prices and GameEye data stay on this device.</div>`;
+    box.innerHTML=`<div><b>ShelfCheck ${label(BUILD)}</b></div><div id="appCounts"></div><div id="updateStatus" role="status"></div><button id="checkUpdatesBtn" type="button">CHECK FOR UPDATES</button><button id="refreshAppFilesBtn" type="button" hidden>REFRESH APP FILES</button><div id="refreshNote" class="muted" hidden>Downloads a fresh copy of the app files and switches only when it is complete. Your collection, wishlist, prices and GameEye data stay on this device.</div>`;
     menu.appendChild(box);
     const status=box.querySelector('#updateStatus'),refresh=box.querySelector('#refreshAppFilesBtn');
     const paint=()=>{box.querySelector('#appCounts').textContent=countsText()};
@@ -121,16 +121,20 @@
       else status.textContent=`${label(r.published)} is published but this device is still on ${label(BUILD)}.`;
       refresh.hidden=box.querySelector('#refreshNote').hidden=!(r.state==='stuck'||r.state==='updating');
     };
+    // Never deletes a cache or unregisters the worker: the current offline copy stays in place until a complete
+    // replacement exists, so losing the connection at any moment cannot leave the app without one.
     refresh.onclick=async()=>{
-      if(!window.confirm('Reload ShelfCheck\'s app files from the server? Your collection, wishlist, prices, GameEye data and other personal data stay on this device and are not changed.'))return;
-      // Only clear the offline copy when the server is reachable right now, so a weak connection never leaves the
-      // app with nothing to start from.
-      try{const ok=await Promise.all(['version.json?t='+Date.now(),'index.html','data0.txt'].map(u=>fetch(u,{cache:'no-store'}).then(x=>x.ok)));if(ok.includes(false))throw 0}
-      catch{status.textContent='Could not reach ShelfCheck right now, so nothing was changed. Try again on a stronger connection.';return}
-      for(const k of await caches.keys())if(k.startsWith('shelfcheck-'))await caches.delete(k);
-      for(const r of sw?await sw.getRegistrations():[])await r.unregister();
-      sessionStorage.removeItem(GUARD);
-      location.reload();
+      if(!window.confirm('Download a fresh copy of ShelfCheck\'s app files? The current copy keeps working until the new one is complete. Your collection, wishlist, prices, GameEye data and other personal data are not changed.'))return;
+      status.textContent='Checking for a newer release…';
+      const reg=sw?await sw.getRegistration().catch(()=>null):null;
+      await reg?.update().catch(()=>{});
+      if(reg?.installing||reg?.waiting){status.textContent='Installing the new release. ShelfCheck reloads when it is complete.';return}
+      const ctl=sw?.controller;
+      if(!ctl){location.reload();return}
+      status.textContent='Downloading a complete copy. The current copy stays in use until it finishes…';
+      const r=await new Promise(res=>{const ch=new MessageChannel();const t=setTimeout(()=>res({ok:false,error:'timed out'}),180000);ch.port1.onmessage=e=>{clearTimeout(t);res(e.data||{ok:false})};ctl.postMessage({type:'refresh'},[ch.port2])});
+      if(r.ok){sessionStorage.removeItem(GUARD);location.reload();return}
+      status.textContent='Could not download a complete copy, so nothing was changed. Your current copy still works. Try again on a stronger connection.';
     };
   }
 })();
