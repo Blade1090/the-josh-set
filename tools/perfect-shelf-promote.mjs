@@ -31,6 +31,7 @@ import vm from 'node:vm';
 import { loadRuntimeCensus } from './lib/runtime-census.mjs';
 import { coverInputsHash, fetchFingerprint, sha256 } from './lib/perfect-shelf.mjs';
 
+const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o?.[k] !== undefined).map((k) => [k, o[k]]));
 const BATCH = process.argv[2];
 const DRY = process.argv.includes('--dry-run');
 if (!/^\d+$/.test(BATCH || '')) { console.error('usage: node tools/perfect-shelf-promote.mjs <batch number> [--dry-run]'); process.exit(2); }
@@ -142,7 +143,7 @@ for (const c of carried) meta[c.id] = c.meta;
 for (const p of fresh) {
   meta[p.id] = { title: p.title, url: p.url, sha256: p.d.sha256, batch: p.batch, decidedAt: p.d.decidedAt, decidedBy: p.d.decidedBy || 'owner',
     export: p.d.export, source: p.d.source, sourcePage: p.d.sourcePage || null,
-    ...(p.bytes ? { derivedFrom: { url: p.d.recipe.sourceUrl, sha256: p.d.recipe.sourceSha256, ...(p.d.recipe.box ? { box: p.d.recipe.box } : { quad: p.d.recipe.quad }) } } : {}),
+    ...(p.bytes ? { derivedFrom: { url: p.d.recipe.sourceUrl, sha256: p.d.recipe.sourceSha256, ...(p.d.recipe.box ? { box: p.d.recipe.box } : { quad: p.d.recipe.quad }), ...pick(p.d.recipe, ['boundary', 'creaseRefinePx']) } } : {}),
     ...(prior[p.id] ? { supersedes: { sha256: prior[p.id].sha256, batch: prior[p.id].batch } } : {}) };
 }
 const ordered = Object.keys(meta).map(Number).sort((a, b) => a - b);
@@ -161,7 +162,7 @@ if (!DRY) {
     fs.writeFileSync(path.join('covers/ps4', `${p.id}.jpg`), p.bytes);
     const a = p.cand.attribution || {}, r = p.d.recipe;
     src.covers[p.id] = { title: p.title, original: r.sourceUrl, originalSha256: r.sourceSha256,
-      ...(r.box ? { cropBox: r.box } : { quad: r.quad, transform: r.transform }), steps: r.steps || [r.method], encode: r.encode, sha256: p.d.sha256,
+      ...(r.box ? { cropBox: r.box } : { quad: r.quad, transform: r.transform, ...pick(r, ['boundary', 'creaseRefinePx']) }), steps: r.steps || [r.method], encode: r.encode, sha256: p.d.sha256,
       sourceHost: a.sourceHost || null, sourceLayer: a.sourceLayer || null,
       perfectShelf: `${p.batch} ACCEPT by owner ${p.d.decidedAt} (${p.d.export})`,
       verified: r.quad ? 'perspective-corrected front face of the source image: real pixels resampled, nothing generated; attribution embedded as JPEG comment'

@@ -10,6 +10,7 @@
   Serve the repo root and open (same port as the review gallery, so both stay on one origin):
     http://localhost:8124/tools/cover-candidate-gallery.html#batch=tweak-001     (clean-up of the current image)
     http://localhost:8124/tools/cover-candidate-gallery.html#batch=replace-001   (new source artwork)
+    http://localhost:8124/tools/cover-candidate-gallery.html#batch=rectify-001   (pilot: corrected versions of existing candidates)
   Launcher: tools/open-cover-review.cmd tweak | replace [batch number]
 
   Each card is one census identity the owner marked for a tweak or a new source. It shows the artwork displayed today and every
@@ -92,7 +93,7 @@
 
   function build(){
     const s=C.summary;
-    document.getElementById('title').textContent=/^tweak/.test(s.campaign)?'Operation Perfect Shelf — tweak batch (clean up current art)':'Operation Perfect Shelf — replacement batch (new source art)';
+    document.getElementById('title').textContent=/^tweak/.test(s.campaign)?'Operation Perfect Shelf — tweak batch (clean up current art)':/^rectify/.test(s.campaign)?'Operation Perfect Shelf — correction pilot (straightened / cropped versions of existing candidates, experimental)':'Operation Perfect Shelf — replacement batch (new source art)';
     document.getElementById('meta').textContent=`Batch ${s.campaign} · ${s.targets} identities · ${s.candidates} candidates · generated ${s.generatedAt.slice(0,16).replace('T',' ')} UTC. ${C.standard}`;
     const bar=document.createElement('div');bar.className='bar';
     bar.innerHTML=`<span id="chips"></span><input type="search" id="q" placeholder="Filter by title or ID"><label><input type="checkbox" id="hide"> Hide decided</label><label title="Show only screen-passing images inside each card"><input type="checkbox" id="hidef"${view.hideFlagged?' checked':''}> Hide flagged images</label>
@@ -141,9 +142,9 @@
     for(const c of t.candidates.filter(c=>!view.hideFlagged||c.screen==='PASS')){
       const chosen=d?.decision==='ACCEPT'&&d.sha256===c.sha256,rej=d?.decision==='NONE_SUITABLE';
       const tags=`<span class="tag ${c.screen==='PASS'?'pass':'flag'}">${c.screen==='PASS'?'screen pass':esc(c.screenFlags.join(', '))}</span><span class="tag">${esc(c.source)}</span><span class="tag">${esc(c.match)}</span>`;
-      const f=fig(src(c.imageUrl),`${tags}<br>${c.width}×${c.height} · sha ${c.sha256.slice(0,10)}${c.note?`<br>${esc(c.note)}`:''}${c.recipe?`<br>crop box ${c.recipe.box.join(',')} of the current image`:''}${(c.upgradeNotes||[]).length?`<br>⚠ ${esc(c.upgradeNotes.join('; '))}`:''}<br><a href="${esc(c.sourcePage||src(c.imageUrl))}" target="_blank" rel="noopener noreferrer" style="color:#9cc8ff">source page</a>`,(chosen?'chosen':'')+(rej?' rejected':''));
+      const f=fig(src(c.imageUrl),`${tags}<br>${c.width}×${c.height} · sha ${c.sha256.slice(0,10)}${c.note?`<br>${esc(c.note)}`:''}${c.recipe?.box&&!c.derivedFrom?`<br>crop box ${c.recipe.box.join(',')} of the current image`:''}${c.derivedFrom?`<br>Corrected version of ${esc(c.derivedFrom.source)} image sha ${esc(c.derivedFrom.sha256.slice(0,10))} (${esc(c.derivedFrom.ownerVerdict)}): <a href="${esc(c.derivedFrom.imageUrl)}" target="_blank" rel="noopener noreferrer" style="color:#9cc8ff">original</a>`:''}${(c.upgradeNotes||[]).length?`<br>⚠ ${esc(c.upgradeNotes.join('; '))}`:''}<br><a href="${esc(c.sourcePage||src(c.imageUrl))}" target="_blank" rel="noopener noreferrer" style="color:#9cc8ff">source page</a>`,(chosen?'chosen':'')+(rej?' rejected':''));
       const img=f.querySelector('img'),b=document.createElement('button');
-      b.textContent=chosen?'Accepted ✓':c.source==='tweak'?'Accept this tweak':'Accept this image';b.setAttribute('aria-pressed',chosen);
+      b.textContent=chosen?'Accepted ✓':c.source==='tweak'?'Accept this tweak':c.derivedFrom?'Accept this corrected version':'Accept this image';b.setAttribute('aria-pressed',chosen);
       const sync=()=>{b.disabled=!acceptable(c,loadedNow.has(c.sha256));b.title=b.disabled?'Image has not loaded here':''};
       img.addEventListener('load',()=>{loadedNow.add(c.sha256);store.probe[c.sha256]='ok';save();sync()});
       img.addEventListener('error',()=>{store.probe[c.sha256]='error';save();sync()});
