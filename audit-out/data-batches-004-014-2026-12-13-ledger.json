@@ -3,7 +3,8 @@
  "date": "2026-12-13",
  "sources": [
   "shelf-check-weekly-2026-12-13.md (Batches 004-013 reading guide; original incremental CSVs not available locally)",
-  "shelf-check-batch-014-2026-12-13.csv"
+  "shelf-check-batch-014-2026-12-13.csv",
+  "shelf-check-batch-004..013 original incremental CSVs (received 2026-12-14, reconciled; see reconciliation)"
  ],
  "idRange": [
   3217,
@@ -21,7 +22,7 @@
  },
  "sameIdCorrections": [
   "Ankora: Lost Days / Deiland: Pocket Planet EAN 8436016711388 (Batch 009 update to Batch 008)",
-  "Super Bomberman R 2 North American disc serial (Batch 009 update to Batch 008)"
+  "Super Bomberman R 2 North American disc: CUSA-33085, disc 20352-DL, container 20352-CS / 2108560 (Batch 009 update to Batch 008; same UPC 083717203520)"
  ],
  "notAdded": [
   "Dark Ties (Yakuza Kiwami 3 & Dark Ties) — held by Data pending PS4 payload proof",
@@ -884,7 +885,7 @@
    "aliases": [],
    "batch": "008",
    "package": "Super Bomberman R 2",
-   "identifiers": "UPC 083717203520 (NA disc serial per Data's Batch 009 correction)",
+   "identifiers": "UPC 083717203520; CUSA-33085; disc 20352-DL (Batch 009 correction)",
    "evidence": [
     "https://www.konami.com/games/us/en/topics/2264/"
    ],
@@ -1405,5 +1406,27 @@
    "pricechartingTitle": "The Falconeer [Warrior Edition]",
    "console": "Playstation 4"
   }
- ]
+ ],
+ "reconciliation": {
+  "date": "2026-12-14",
+  "source": "shelfcheck-monday-evidence-003-014.zip (original incremental CSVs, batches 003-014)",
+  "rows": 82,
+  "matched": "82 of 82: 79 identities (incl. HELD Fuga 3208-3210) + 3 Batch 009 correction rows for 3253, 3254, 3259",
+  "unmatchedRows": 0,
+  "ledgerIdsWithoutRow": 0,
+  "idChanges": 0,
+  "barcodeDifferences": 0,
+  "evidenceUpdates": [
+   "3259 Super Bomberman R 2: added CUSA-33085 and disc 20352-DL from Batch 009"
+  ],
+  "packageNameDifferences": {
+   "3235": "CSV: Trails into Reverie (Deluxe Edition); UPC 810023038191 resolves to the PriceCharting product used, price stands",
+   "3236": "CSV: Trails through Daybreak (Deluxe Edition); RC already priced from the Deluxe Edition listing",
+   "3237": "CSV: The Last Spell (First Edition); EAN 3770017623529 resolves to the PAL listing used",
+   "3247": "CSV: Gravity Circuit (First Edition); EAN not on PriceCharting, price is a title match to the PAL listing",
+   "3268": "CSV: El Mundo de Nubla (Spanish package title); EAN not on PriceCharting, price is a title match",
+   "3269": "CSV title uses accents (Astérix & Obélix); same identity"
+  },
+  "notInCsv": "Dark Ties and Monster Hunter Stories 2 have no rows (held / download code), consistent with RC; Fuga 1-3 rows present and remain HELD"
+ }
 }
