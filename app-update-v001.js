@@ -123,6 +123,10 @@
     };
     refresh.onclick=async()=>{
       if(!window.confirm('Reload ShelfCheck\'s app files from the server? Your collection, wishlist, prices, GameEye data and other personal data stay on this device and are not changed.'))return;
+      // Only clear the offline copy when the server is reachable right now, so a weak connection never leaves the
+      // app with nothing to start from.
+      try{const ok=await Promise.all(['version.json?t='+Date.now(),'index.html','data0.txt'].map(u=>fetch(u,{cache:'no-store'}).then(x=>x.ok)));if(ok.includes(false))throw 0}
+      catch{status.textContent='Could not reach ShelfCheck right now, so nothing was changed. Try again on a stronger connection.';return}
       for(const k of await caches.keys())if(k.startsWith('shelfcheck-'))await caches.delete(k);
       for(const r of sw?await sw.getRegistrations():[])await r.unregister();
       sessionStorage.removeItem(GUARD);

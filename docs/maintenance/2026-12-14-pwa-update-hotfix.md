@@ -23,16 +23,29 @@ What it showed:
   and dossiers were identical to a fresh install. Prices differed only where the seeded custom price was.
 
 **Real weaknesses in the update path, fixed here:**
-1. **Install was all-or-nothing over 220 files.** One failed download, such as a dropped request on mobile data, aborted the
-   whole update. The device then stayed on the old service worker until the browser happened to retry.
+1. **Install was all-or-nothing over 220 files with no retry.** One dropped request on mobile data aborted the whole update.
+   Nothing re-checked until the browser happened to, so the device stayed on the old release. Being all-or-nothing is the
+   right design, because it protects the offline copy. The fix keeps it, adds retries and checks again on every launch.
 2. **Failed responses were cached.** Any response was stored as the offline copy, including a 404 or 500 seen during a deploy.
 3. **Nothing re-checked for updates while the app stayed open or was resumed from the background.** There was no version display
    and no manual check. The only remedy was clearing all site data, which also wipes the collection.
 
 ## What changed (v240)
 - **`sw.js`**
-  - Install requires only the files the app cannot start without: `./`, `index.html`, `app.js`, `app-update-v001.js` and the manifest.
-    Other files are best-effort, and are fetched network-first anyway.
+  - **Install is all-or-nothing, with retries.**
+    - Every file must arrive: app code, the five census data files `loadData()` needs, dossiers, HLTB and the cover tables.
+    - Each file gets three attempts.
+    - Responses are held in memory and written only after the last one succeeds, so a failed or interrupted download never
+      leaves a partial release behind.
+    - If any file fails, the update does not install. The current release keeps running and keeps its cache, and the update is
+      retried at the next check (every launch and every return to the foreground).
+    - An earlier revision of this branch (0a49e0b) required only five shell files. Independent review found that a failed census
+      download could then activate, delete the previous cache and leave the app with no catalog offline. That was reproduced and
+      fixed; see Verification.
+  - **Activate deletes older caches only once the new cache is verified complete.**
+  - **Ten files the app loads at runtime are now precached** (`INJECTED`): seven scripts that other scripts inject, among them
+    `cover-perfect-shelf.js`, which holds the approved covers, plus the two cover-QA tables. Before, offline use silently fell
+    back to unapproved art. The test checks this list against every local `.src='…'` and `fetch('…')` in the code.
   - Only successful responses are cached.
   - `version.json` and `sw.js` are never cached.
   - Offline navigation falls back to the cached `index.html`.
@@ -48,7 +61,8 @@ What it showed:
     - the catalog total, your Josh Set total, and how many games you rejected;
     - **CHECK FOR UPDATES**;
     - **REFRESH APP FILES**, shown only when a device cannot reach the published release. It deletes only `shelfcheck-*` caches and
-      the service worker registration, and never touches personal data.
+      the service worker registration, and never touches personal data. It first checks that the server is reachable, and changes
+      nothing if it is not, so a weak connection can't leave the app without an offline copy.
   - **Restore message:** it now says how many rejected games the backup contains and where they are listed.
 - **`josh-reject-v001.js`**: exposes `appliedIds()`, read-only, so the menu can count rejections.
 - **`version.json` (new)**: the published release name.
@@ -84,12 +98,31 @@ profile data:
 **v228 → v240 directly**, with the same kinds of seeded data:
 - Took effect on the first launch, and every personal field was unchanged.
 
+**Failed and interrupted upgrades.** I used a lab server that can refuse or stall a chosen file, and stopped it to simulate going
+offline. Each scenario started from v239 with populated data: 120 owned, 6 wishlist, 73 rejections, a custom price and GameEye stats.
+
+| Scenario | Result |
+|---|---|
+| Pushed revision 0a49e0b, `data2.txt` refused during update | **Reproduces the review finding.** It activated without `data2.txt` and deleted the v239 cache. Offline relaunch: empty catalog ("Nothing matched."), `loadData` fails. Personal data survived. |
+| Fixed v240, `data2.txt` refused (3 attempts logged) | Update not installed; the 220-file v239 cache was untouched. Offline relaunch: full catalog (3,234 records, 2,784 Josh Set), dossiers, HLTB, all personal data. |
+| Fixed v240, `data3b.txt` stalled mid-install, then the connection dropped | Install discarded; no partial v240 cache. Offline relaunch works with all personal data intact. |
+| Connection restored, no faults | Update completed by itself on the next launch. The v240 cache holds all 231 files and v239 is gone. Offline relaunch: v240 with all eight injected scripts loaded, including the approved covers table. |
+
+Known offline limit, unchanged from v239: the approved cover images themselves (`covers/ps4/`, 196 MB) are fetched when first shown,
+not precached. Offline, a cover that was never viewed shows the fallback. Online, every view shows the approved image.
+
 **Search, detail views and Shelf Roulette (12 hands, 36 distinct games):**
 - Every image shown equals what the cover policy resolves; 0 mismatches.
 
 **Tests:**
-- `node tools/pwa-update-test.mjs`: 11 checks, running the real `sw.js` in a simulated service-worker scope. Against the previous
-  `sw.js`, 9 of them fail.
+- `node tools/pwa-update-test.mjs`: 21 checks, running the real `sw.js` in a simulated service-worker scope. They cover:
+  - each of the five census files failing;
+  - dossiers, HLTB or approved covers failing;
+  - a transient failure that recovers on retry;
+  - a worker killed while writing its cache, then retried;
+  - the precache list matching every file the code loads at runtime.
+
+  Against revision 0a49e0b, 10 of them fail.
 - `tools/pwa-precache-consistency-test.mjs` passes, and all 18 test suites pass.
 
 Not covered: Android Chrome itself (the lab is desktop Chromium), and the 15-minute foreground re-check. The foreground path calls the
