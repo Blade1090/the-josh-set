@@ -82,4 +82,5 @@ Plus RC-only commits: the HLTB run for the new identities, its cache-bust, and t
   layer to 566. See `2026-12-14-perfect-shelf-release-397.md`.
 - **Data batches 015–019.** 26 identities added (IDs 3287–3312) and one alias: Neptunia Riders VS Dogoos is the existing #2661.
   INCLUDED goes from 2,831 to **2,857**; the expected 2,858 assumed the alias was new. Details in `2026-12-14-data-batches-015-019.md`.
+- **Artwork, rectify-019:** 50 more owner-approved covers, bringing the layer to **616**. This includes the Braveland Trilogy DEFER, superseded by owner authorization. See the addendum in `2026-12-14-perfect-shelf-release-397.md`.
 - **Still not merged or deployed.** Fuga (3208–3210) and Dark Ties remain on HOLD.

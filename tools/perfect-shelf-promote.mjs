@@ -190,7 +190,8 @@ if (!DRY) {
     about: `APPROVE entries derived from owner ACCEPTs in recovery batch ${BATCH}; apply after promotion and rebaseline.`,
     decisions: fresh.map((p) => ({ decision: 'APPROVE', ids: [p.id], url: p.url, sha256: p.d.sha256, decidedBy: p.d.decidedBy || 'owner', decidedAt: p.d.decidedAt,
       note: p.bytes ? 'Perfect Shelf derived image accepted' : 'Perfect Shelf replacement accepted',
-      evidence: `${p.batch} owner ACCEPT (${p.d.export}); promoted by tools/perfect-shelf-promote.mjs` })),
+      evidence: `${p.batch} owner ACCEPT (${p.d.export}); promoted by tools/perfect-shelf-promote.mjs`
+        + (p.d.supersedes ? `; supersedes owner ${p.d.supersedes.decision} of ${p.d.supersedes.decidedAt} (sha256 ${p.d.supersedes.sha256.slice(0, 16)}) by explicit owner authorization ${p.d.supersedes.authorizedAt} (${p.d.supersedes.record})` : '') })),
   }, null, 1) + '\n');
 }
 console.log(JSON.stringify(summary, null, 2));

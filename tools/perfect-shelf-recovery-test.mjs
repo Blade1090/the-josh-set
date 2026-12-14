@@ -337,7 +337,7 @@ await test('promotion: stored derived images (crops and perspective corrections)
 await test('promotion: the owner layer loads last in the app and wins in every audit and resolver', () => {
   const menu = fs.readFileSync('maint-menu-v001.js', 'utf8');
   assert.ok(menu.indexOf("'cover-perfect-shelf.js") > menu.indexOf("'cover-launchbox-retail.js"), 'loaded after LaunchBox');
-  assert.match(menu, /s\.src='cover-perfect-shelf\.js\?v=2';/);
+  assert.match(menu, /s\.src='cover-perfect-shelf\.js\?v=3';/);
   const sa = fs.readFileSync('tools/cover-source-audit.mjs', 'utf8');
   assert.ok(sa.indexOf("Object.hasOwn(perfectShelf,key)") < sa.indexOf("source='LAUNCHBOX_BOX_FRONT'"), 'first source, own keys only');
   assert.match(fs.readFileSync('tools/lib/perfect-shelf.mjs', 'utf8'), /'cover-perfect-shelf\.js', 'cover-quality-v001\.js'/);
@@ -362,6 +362,17 @@ await test('promotion: the ledger records each ACCEPT as an APPROVE of the promo
   for (const [id, m] of Object.entries(META)) {
     const e = cur.get(Number(id)); assert.equal(e.decision, 'APPROVE', id); assert.equal(e.sha256, m.sha256); assert.equal(e.url, m.url); assert.match(e.evidence, PROMOTED_EVIDENCE);
     const hist = (LEDGER.history || []).filter((h) => h.id === Number(id));
+    // An owner DEFER may be superseded only through an explicit owner reconsideration for this batch and exact image
+    // (recovery/owner-reconsiderations.json); the DEFER stays in history and the APPROVE's evidence names it.
+    const reconFile = 'audit-out/perfect-shelf/recovery/owner-reconsiderations.json';
+    const recon = (fs.existsSync(reconFile) ? JSON.parse(fs.readFileSync(reconFile, 'utf8')).entries : [])
+      .find((r) => r.id === Number(id) && r.authorizes === 'supersede' && r.batch === m.batch && r.acceptSha256 === m.sha256);
+    const defers = hist.filter((h) => h.decision === 'DEFER');
+    if (defers.length) {
+      assert.ok(recon && defers.every((h) => h.sha256 === recon.supersedes.sha256 && h.decidedAt === recon.supersedes.decidedAt), `${id} DEFER superseded without an owner reconsideration`);
+      assert.match(e.evidence, /supersedes owner DEFER/, `${id} APPROVE evidence names the superseded DEFER`);
+      continue;
+    }
     if (/^rectify-(00[89]|01\d)/.test(m.batch)) {
       // Census-wide perspective audit (2026-12-14): corrections of the displayed front. The identity had either no ledger decision,
       // a REPLACE, or an APPROVE of exactly the image the correction derives from (tools/perfect-shelf-recovery-accept.mjs auditOk).
@@ -521,6 +532,19 @@ await test('campaign: no image (sha256) is offered in two galleries, and new gal
       assert.ok(!seen.has(key), `${f} re-offers ${u.id} ${c.sha256.slice(0, 10)} first offered in ${seen.get(key)}`);
       seen.set(key, f);
       if (n >= 2 && f.startsWith('replace')) assert.notEqual(c.sha256, shown.get(u.id), `${f} offers the image already shown for ${u.id}`);
+    }
+  }
+});
+
+await test('campaign: from rectify-019 on, a gallery never re-offers an owner-deferred identity without an explicit reconsideration for that batch', () => {
+  const dir = 'audit-out/perfect-shelf/recovery', led = JSON.parse(fs.readFileSync('audit-out/cover-approval-ledger.json', 'utf8'));
+  const rf = `${dir}/owner-reconsiderations.json`, recon = fs.existsSync(rf) ? JSON.parse(fs.readFileSync(rf, 'utf8')).entries : [];
+  const defers = [...led.entries, ...(led.history || [])].filter((e) => e.decision === 'DEFER' && (e.decidedBy || 'owner') === 'owner');
+  for (const f of fs.readdirSync(dir).filter((f) => /^(replace|rectify)-\d+-candidates\.json$/.test(f) && Number(f.match(/-(\d+)-/)[1]) >= 19)) {
+    const g = JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')), batch = f.replace('-candidates.json', ''), built = (g.summary?.generatedAt || '9999').slice(0, 10);
+    for (const u of g.units) {
+      const d = defers.find((e) => e.id === u.id && e.decidedAt <= built);
+      if (d) assert.ok(recon.some((r) => r.id === u.id && r.batch === batch), `${f} re-offers ${u.id} ${u.title}, deferred by the owner on ${d.decidedAt}, with no reconsideration request`);
     }
   }
 });
