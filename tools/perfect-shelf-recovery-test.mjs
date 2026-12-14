@@ -88,6 +88,18 @@ await test('accept: a refinement may replace only the exact approved image it na
   let r = await accept(set('b'.repeat(64)), [A(2)]); assert.equal(r.code, 0); assert.equal(r.applied, 1);
   r = await accept(set('c'.repeat(64)), [A(2)]); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /not the approved image this unit refines/);
 });
+await test('accept: an audit correction of the displayed image needs no prior owner decision, and may refine only the exact approved image', async () => {
+  const set = ({ ledger, derived = 'd'.repeat(64), current = 'd'.repeat(64) }) => { const dir = repo(), f = path.join(dir, 'audit-out/perfect-shelf/recovery/replace-901-candidates.json'), j = JSON.parse(fs.readFileSync(f, 'utf8'));
+    const l = path.join(dir, 'audit-out/cover-approval-ledger.json'), L = JSON.parse(fs.readFileSync(l, 'utf8'));
+    L.entries = L.entries.filter((e) => e.id !== 2); if (ledger) L.entries.push({ id: 2, title: 'Two', ...ledger }); fs.writeFileSync(l, JSON.stringify(L));
+    j.units[1].current = { url: 'https://old/2.jpg', sha256: current }; Object.assign(j.units[1].candidates[0], { source: 'corrected_current', derivedFrom: { sha256: derived } });
+    fs.writeFileSync(f, JSON.stringify(j)); return dir; };
+  let r = await accept(set({}), [A(2)]); assert.equal(r.code, 0); assert.equal(r.applied, 1);
+  r = await accept(set({ ledger: { decision: 'APPROVE', sha256: 'd'.repeat(64) } }), [A(2)]); assert.equal(r.code, 0); assert.equal(r.applied, 1);
+  r = await accept(set({ ledger: { decision: 'APPROVE', sha256: 'e'.repeat(64) } }), [A(2)]); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /APPROVE, not a REPLACE-type/);
+  r = await accept(set({ derived: 'f'.repeat(64) }), [A(2)]); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /none, not a REPLACE-type/);
+  r = await accept(set({ ledger: { decision: 'KEEP_CURRENT' } }), [A(2)]); assert.equal(r.code, 1);
+});
 await test('accept: an image that never loaded in the browser is rejected', async () => {
   const r = await accept(repo(), [A(1)], {}); assert.equal(r.code, 1); assert.match(r.rejectedDetail[0].why, /never loaded/);
 });
@@ -152,6 +164,29 @@ await test('accept: a tweak whose source image changed is rejected; an unchanged
   assert.deepEqual(e.recipe.box, [0, 0, 400, 500]);
 });
 server.close();
+
+// ---- image fetching: octet-stream image hosts and repository covers ---------------------------------------
+await test('fetch: octet-stream images and repository covers are read; non-images and paths outside the repo are refused', async () => {
+  const py = `
+import importlib.util,json,os,tempfile,http.server,threading
+s=importlib.util.spec_from_file_location('r','tools/perfect-shelf-recovery.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
+cover=next(os.path.join('covers/ps4',f) for f in sorted(os.listdir('covers/ps4')) if f.endswith('.jpg'))
+body={'/img':(open(cover,'rb').read(),'application/octet-stream'),'/html':(b'<html>challenge</html>','application/octet-stream'),'/page':(b'<html></html>','text/html')}
+class H(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        b,t=body[self.path];self.send_response(200);self.send_header('Content-Type',t);self.end_headers();self.wfile.write(b)
+    def log_message(self,*a):pass
+srv=http.server.HTTPServer(('127.0.0.1',0),H);threading.Thread(target=srv.serve_forever,daemon=True).start()
+base=f'http://127.0.0.1:{srv.server_port}'
+def ok(u):
+    try: m.fetch(u); return True
+    except Exception: return False
+print(json.dumps({'octet':ok(base+'/img'),'octetHtml':ok(base+'/html'),'html':ok(base+'/page'),'local':ok(cover),
+ 'outside':ok('../'+os.path.basename(os.getcwd())+'/'+cover),'abs':ok(os.path.abspath(cover)),'notImage':ok('README.md')}))
+srv.shutdown()`;
+  const r = JSON.parse((await run('python', ['-c', py], { cwd: ROOT, timeout: 60000 })).stdout);
+  assert.deepEqual(r, { octet: true, octetHtml: false, html: false, local: true, outside: false, abs: false, notImage: false });
+});
 
 // ---- research matching (python helpers) --------------------------------------------------------------
 await test('research: title normalisation and eStarland/Limited Run matching', async () => {
@@ -264,12 +299,19 @@ const layerSrc = fs.readFileSync('cover-perfect-shelf.js', 'utf8');
 const layerWin = {}; vm.runInNewContext(layerSrc, { window: layerWin });
 const META = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_META)), LCOVERS = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_COVERS));
 const ownerList = (f) => { const e = JSON.parse(fs.readFileSync(f, 'utf8')).entries; return Array.isArray(e) ? e : Object.values(e); };
-const DECISION_BATCHES = fs.readdirSync('audit-out/perfect-shelf/recovery').filter((f) => /^(tweak|replace|rectify)-\d+-owner-decisions\.json$/.test(f))
+const DECISION_BATCHES = fs.readdirSync('audit-out/perfect-shelf/recovery').filter((f) => /^(tweak|replace|rectify)-\d+(?:-\d+)?-owner-decisions\.json$/.test(f))
   .map((f) => ({ batch: f.replace('-owner-decisions.json', ''), entries: ownerList(`audit-out/perfect-shelf/recovery/${f}`) }));
 const batchOrder = (b) => { const [k, n] = b.split('-'); return Number(n) * 10 + (k === 'rectify' ? 1 : 0); };
 DECISION_BATCHES.sort((a, b) => batchOrder(a.batch) - batchOrder(b.batch));
-// The latest owner ACCEPT for an identity is the one in force (a later refinement supersedes an earlier approval).
-const ACCEPTS = [...new Map(DECISION_BATCHES.flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT').map((d) => [d.id, { ...d, batch: b.batch }]))).values()];
+// A batch is promoted once tools/perfect-shelf-promote.mjs has put it in the layer (every layer entry names its batch).
+// Owner ACCEPTs recorded by the accept tool but not yet promoted are STAGED: none of their images may be in the layer.
+const PROMOTED = new Set(Object.values(META).map((m) => m.batch));
+const STAGED = DECISION_BATCHES.filter((b) => !PROMOTED.has(b.batch));
+// The latest owner ACCEPT (of a promoted batch) for an identity is the one in force (a later refinement supersedes an earlier approval).
+const ACCEPTS = [...new Map(DECISION_BATCHES.filter((b) => PROMOTED.has(b.batch)).flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT').map((d) => [d.id, { ...d, batch: b.batch }]))).values()];
+await test('promotion: a staged (accepted, not yet promoted) batch has no image in the layer', () => {
+  for (const b of STAGED) for (const d of b.entries.filter((x) => x.decision === 'ACCEPT')) assert.notEqual(META[d.id]?.sha256, d.sha256, `${b.batch} ${d.id} is partly promoted`);
+});
 await test('promotion: the layer holds exactly the owner ACCEPTs, each bound to the reviewed sha256', () => {
   assert.deepEqual(Object.keys(META).map(Number).sort((a, b) => a - b), ACCEPTS.map((d) => d.id).sort((a, b) => a - b));
   for (const d of ACCEPTS) assert.equal(META[d.id].sha256, d.sha256, `${d.id}`);
@@ -450,6 +492,32 @@ await test('pilot: gallery labels corrected versions and the accept tool takes r
     const rr = R2.units.find((u) => u.id === 970); assert.equal(rr.candidates[0].recipe.boundary, 'manual');
   });
 }
+
+// ---- campaign galleries: numbered, incremental, no image offered twice ---------------------------------------
+await test('campaign: no image (sha256) is offered in two galleries, and new galleries never offer the image shown now', () => {
+  const dir = 'audit-out/perfect-shelf/recovery', seen = new Map();
+  const queue = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/review-queue.json', 'utf8'));
+  const shown = new Map(queue.units.flatMap((u) => u.identities.map((x) => [x.id, x.url ? u.sha256 : null])));
+  for (const f of fs.readdirSync(dir).filter((f) => /^(tweak|replace|rectify)-\d+-candidates\.json$/.test(f)).sort()) {
+    const n = Number(f.match(/-(\d+)-/)[1]);
+    for (const u of JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')).units) for (const c of u.candidates) {
+      const key = `${u.id}:${c.sha256}`;
+      assert.ok(!seen.has(key), `${f} re-offers ${u.id} ${c.sha256.slice(0, 10)} first offered in ${seen.get(key)}`);
+      seen.set(key, f);
+      if (n >= 2 && f.startsWith('replace')) assert.notEqual(c.sha256, shown.get(u.id), `${f} offers the image already shown for ${u.id}`);
+    }
+  }
+});
+
+await test('campaign: no gallery offers an image that a campaign log excluded after visual review', () => {
+  const logs = fs.existsSync('audit-out/perfect-shelf/campaign') ? fs.readdirSync('audit-out/perfect-shelf/campaign').filter((f) => /^research-log-\d+\.json$/.test(f)) : [];
+  const bad = new Set(logs.flatMap((f) => JSON.parse(fs.readFileSync(`audit-out/perfect-shelf/campaign/${f}`, 'utf8')).entries)
+    .filter((e) => e.result === 'excluded_after_visual_review' && !/^corrected /.test(e.detail || '')).flatMap((e) => [...(e.detail || '').matchAll(/\(([0-9a-f]{12})\)/g)].map((m) => `${e.id}:${m[1]}`)));
+  const dir = 'audit-out/perfect-shelf/recovery';
+  for (const f of fs.readdirSync(dir).filter((f) => /^(replace|rectify)-\d+-candidates\.json$/.test(f)))
+    for (const u of JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')).units) for (const c of u.candidates)
+      assert.ok(!bad.has(`${u.id}:${c.sha256.slice(0, 12)}`), `${f} offers ${u.id} ${c.sha256.slice(0, 12)}, excluded after visual review`);
+});
 
 // ---- promotion engine end to end: sequential campaigns on a temp copy of the real census ----------------
 {

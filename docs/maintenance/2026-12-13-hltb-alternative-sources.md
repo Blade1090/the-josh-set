@@ -1,5 +1,27 @@
 # HLTB — alternative legitimate sources for unmatched identities (2026-12-13)
 
+> **2026-12-14: approved by Josh, conditional on verifying the exact game and version before import.**
+> - **Constraint found:** howlongtobeat.com's robots.txt (Ziff Davis) prohibits automated retrieval and dataset creation, and names
+>   `anthropic-ai`. Claude therefore reads no HLTB pages. A person reads the timings.
+> - **Version check (Wikidata, CC0):**
+>
+>   | Result | Count |
+>   |---|---|
+>   | Linked item lists PlayStation 4, so game and version are confirmed (`WIKIDATA_PS4_LISTED`) | 119 of 179 |
+>   | Not listed, so a curator must set `CURATOR_CONFIRMED` before import | 60 |
+>
+>   The 60 include real version gaps: Klonoa, Lunar, Grandia, the Metal Gear collection and Mass Effect 2/3 link to the original
+>   releases.
+> - **Workflow:**
+>   1. Fill in `audit-out/hltb-owner-checklist-2026-12-14.csv` (main, optional extras/100%, reviewer).
+>   2. Run `node tools/hltb-owner-import.mjs <file>`.
+>   3. Run `node tools/hltb-research-build.mjs`.
+>
+>   The builder's new `ADD_OWNER_HLTB` decision requires: a census id and title, the HLTB URL in the evidence, positive hours, a
+>   versionCheck, a human reviewer, and no existing verified timing. Imported rows (q `OWNER_HLTB`) are protected by the rebuild guard
+>   like every verified row. Guard tests: 39 of 39.
+
+
 **State on `release/rc-2026-12-14`:** the Data batch 003–014 identities went through the established GameEye pipeline. 34 of the 76
 new identities gained a main time (layer 675 → 711 rows; regression gate: 2,381 kept, 0 regressions). **391** identities now have
 no verified HLTB time: the weekend's 351 plus 40 new ones. GameEye is exhausted for these and was not queried again. Nothing below

@@ -135,6 +135,43 @@ for (const [name, extra, why] of refusedCases) {
   fs.rmSync(dir, { recursive: true, force: true });
 }
 
+// 8b. ADD_OWNER_HLTB (owner-read HowLongToBeat page, Wikidata-assisted pass 2026-12-14).
+{
+  const qaRows = JSON.parse(fs.readFileSync(path.join(REPO, 'audit-out/hltb-runtime-qa.pre-v105.json'), 'utf8')).rows;
+  const free = qaRows.find((r) => r.class === 'NO_VERIFIED_MATCH' && !originalRows.some((x) => x[0] === r.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()) && /^[A-Za-z0-9 ]+$/.test(r.title));
+  const own = { id: free.id, title: free.title, action: 'ADD_OWNER_HLTB', hltbId: 4242, main: 7.5, extras: 9, completionist: null, versionCheck: 'WIKIDATA_PS4_LISTED',
+    evidence: 'test: read on https://howlongtobeat.com/game/4242', reviewer: 'test owner' };
+  const withOwn = (extra) => (d) => writeJson(d, 'audit-out/hltb-research-decisions.json', { ...originalDecisions, decisions: [...originalDecisions.decisions, ...extra] });
+  let dir = sandbox(withOwn([own]));
+  let r = run(dir);
+  let rows = rowsOf(read(dir, 'hltb-v105-research.js'));
+  const row = rows.find((x) => x[1] === free.title);
+  check(r.status === 0 && rows.length === originalRows.length + 1 && JSON.stringify(row?.slice(2, 8)) === JSON.stringify([7.5, 9, null, 'OWNER_HLTB', null, 'HLTB:4242'])
+    && JSON.stringify(rows.filter((x) => x[1] !== free.title)) === JSON.stringify(originalRows), 'a valid ADD_OWNER_HLTB adds exactly one OWNER_HLTB row');
+  const layerAfter = read(dir, 'hltb-v105-research.js');
+  r = run(dir);
+  check(r.status === 0 && read(dir, 'hltb-v105-research.js') === layerAfter, 'a rebuild keeps the owner row unchanged (not refused as already verified)');
+  const dec = JSON.parse(read(dir, 'audit-out/hltb-research-decisions.json'));
+  writeJson(dir, 'audit-out/hltb-research-decisions.json', { ...dec, decisions: dec.decisions.filter((x) => x.action !== 'ADD_OWNER_HLTB') });
+  r = run(dir);
+  check(r.status === 1 && /verified row would be dropped/.test(r.stderr) && read(dir, 'hltb-v105-research.js') === layerAfter, 'deleting an imported owner decision without evidence is refused');
+  fs.rmSync(dir, { recursive: true, force: true });
+  const ownerRefused = [
+    ['ADD_OWNER_HLTB without versionCheck', { ...own, versionCheck: undefined }, /versionCheck must be/],
+    ['ADD_OWNER_HLTB whose evidence does not cite the HLTB page', { ...own, evidence: 'test: looked it up' }, /evidence must cite howlongtobeat.com\/game\/4242/],
+    ['ADD_OWNER_HLTB with zero main', { ...own, main: 0 }, /main must be a positive number/],
+    ['ADD_OWNER_HLTB without reviewer', { ...own, reviewer: ' ' }, /missing reviewer/],
+    ['ADD_OWNER_HLTB for an identity that already has a verified timing', { ...own, id: victim.id, title: victim.title }, /already has a verified timing/],
+  ];
+  for (const [name, d, why] of ownerRefused) {
+    dir = sandbox(withOwn([d]));
+    const before = read(dir, 'hltb-v105-research.js'), beforeDec = read(dir, 'audit-out/hltb-research-decisions.json');
+    r = run(dir);
+    check(r.status === 1 && why.test(r.stderr) && read(dir, 'hltb-v105-research.js') === before && read(dir, 'audit-out/hltb-research-decisions.json') === beforeDec, `${name}: refused, nothing written`);
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+
 // 9. Explicit decisions must name a real census identity. The identity map is the runtime census, so
 //    the check still holds when the QA audit and candidates are stale or missing.
 const UNKNOWN_ID = 999999;

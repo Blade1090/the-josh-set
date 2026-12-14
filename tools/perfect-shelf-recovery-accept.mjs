@@ -69,7 +69,14 @@ for (const d of exp.decisions || []) {
   // The one exception to "an owner APPROVE is never overridden": a unit that offers a refined version of
   // exactly the image the owner approved (same identity, approved sha256 recorded on the unit).
   const refines = t.refinesApproved && led?.decision === 'APPROVE' && led.sha256 === t.refinesApproved.sha256;
-  if (!led || !(['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'].includes(led.decision) || refines)) { bad(`ledger decision is ${led?.decision || 'none'}, not a REPLACE-type decision${t.refinesApproved ? ' (or not the approved image this unit refines)' : ''}`); continue; }
+  // Census-wide angled-cover audit (checkpoint 8): a perspective correction of exactly the image the identity
+  // displays now (`corrected_current`, derivedFrom sha256 == unit.current sha256). The owner's ACCEPT may be the
+  // first owner decision on that identity, or refine exactly the image already approved. Any other owner verdict
+  // (or a correction of a different image) is still rejected; every image check below still applies.
+  const pick = d.decision === 'ACCEPT' ? t.candidates.find((x) => x.sha256 === d.sha256) : null;
+  const correctsShown = pick?.source === 'corrected_current' && !!t.current?.sha256 && pick.derivedFrom?.sha256 === t.current.sha256;
+  const auditOk = correctsShown && (!led?.decision || (led.decision === 'APPROVE' && led.sha256 === pick.derivedFrom.sha256));
+  if (!auditOk && (!led || !(['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'].includes(led.decision) || refines))) { bad(`ledger decision is ${led?.decision || 'none'}, not a REPLACE-type decision${t.refinesApproved ? ' (or not the approved image this unit refines)' : ''}`); continue; }
   const entry = { id: d.id, title: t.title, decision: d.decision, note: d.note || null, decidedAt: d.decidedAt || exp.exportedAt?.slice(0, 10), decidedBy: 'owner', export: file.split(/[\\/]/).pop(), coverInputsHash: liveHash, ...(moved ? { batchCoverInputsHash: cand.coverInputsHash } : {}) };
   if (d.decision === 'ACCEPT') {
     const c = t.candidates.find((x) => x.sha256 === d.sha256);

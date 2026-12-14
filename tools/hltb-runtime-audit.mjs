@@ -23,7 +23,7 @@ import { loadRuntimeCensus, indexScripts, norm } from './lib/runtime-census.mjs'
 const arg = (f) => (process.argv.includes(f) ? process.argv[process.argv.indexOf(f) + 1] : null);
 const OUT = arg('--out') || 'audit-out/hltb-runtime-qa.json';
 const EXCLUDE = new Set((arg('--exclude') || '').split(',').filter(Boolean)); // e.g. --exclude hltb-v105-research.js for a pre-layer baseline
-const VERIFIED_Q = new Set(['AUTO_OK', 'WEB_OK', 'MANUAL_OK', 'RESEARCH_OK', 'GAMEYE_HLTB']);
+const VERIFIED_Q = new Set(['AUTO_OK', 'WEB_OK', 'MANUAL_OK', 'RESEARCH_OK', 'GAMEYE_HLTB', 'OWNER_HLTB']);
 const EXCEPTION_Q = new Set(['COMPILATION_COMPONENT_TIMES', 'NO_FIXED_HLTB_TIME', 'JOSHSET_EXCLUDE_PSVR', 'CONTENT_OR_EDITION_REVIEW', 'NO_HLTB_ENTRY_VERIFIED']);
 const REJECTED_Q = new Set(['REJECTED_MAPPING']);
 
