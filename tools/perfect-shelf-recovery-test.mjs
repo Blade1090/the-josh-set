@@ -299,12 +299,19 @@ const layerSrc = fs.readFileSync('cover-perfect-shelf.js', 'utf8');
 const layerWin = {}; vm.runInNewContext(layerSrc, { window: layerWin });
 const META = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_META)), LCOVERS = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_COVERS));
 const ownerList = (f) => { const e = JSON.parse(fs.readFileSync(f, 'utf8')).entries; return Array.isArray(e) ? e : Object.values(e); };
-const DECISION_BATCHES = fs.readdirSync('audit-out/perfect-shelf/recovery').filter((f) => /^(tweak|replace|rectify)-\d+-owner-decisions\.json$/.test(f))
+const DECISION_BATCHES = fs.readdirSync('audit-out/perfect-shelf/recovery').filter((f) => /^(tweak|replace|rectify)-\d+(?:-\d+)?-owner-decisions\.json$/.test(f))
   .map((f) => ({ batch: f.replace('-owner-decisions.json', ''), entries: ownerList(`audit-out/perfect-shelf/recovery/${f}`) }));
 const batchOrder = (b) => { const [k, n] = b.split('-'); return Number(n) * 10 + (k === 'rectify' ? 1 : 0); };
 DECISION_BATCHES.sort((a, b) => batchOrder(a.batch) - batchOrder(b.batch));
-// The latest owner ACCEPT for an identity is the one in force (a later refinement supersedes an earlier approval).
-const ACCEPTS = [...new Map(DECISION_BATCHES.flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT').map((d) => [d.id, { ...d, batch: b.batch }]))).values()];
+// A batch is promoted once tools/perfect-shelf-promote.mjs has put it in the layer (every layer entry names its batch).
+// Owner ACCEPTs recorded by the accept tool but not yet promoted are STAGED: none of their images may be in the layer.
+const PROMOTED = new Set(Object.values(META).map((m) => m.batch));
+const STAGED = DECISION_BATCHES.filter((b) => !PROMOTED.has(b.batch));
+// The latest owner ACCEPT (of a promoted batch) for an identity is the one in force (a later refinement supersedes an earlier approval).
+const ACCEPTS = [...new Map(DECISION_BATCHES.filter((b) => PROMOTED.has(b.batch)).flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT').map((d) => [d.id, { ...d, batch: b.batch }]))).values()];
+await test('promotion: a staged (accepted, not yet promoted) batch has no image in the layer', () => {
+  for (const b of STAGED) for (const d of b.entries.filter((x) => x.decision === 'ACCEPT')) assert.notEqual(META[d.id]?.sha256, d.sha256, `${b.batch} ${d.id} is partly promoted`);
+});
 await test('promotion: the layer holds exactly the owner ACCEPTs, each bound to the reviewed sha256', () => {
   assert.deepEqual(Object.keys(META).map(Number).sort((a, b) => a - b), ACCEPTS.map((d) => d.id).sort((a, b) => a - b));
   for (const d of ACCEPTS) assert.equal(META[d.id].sha256, d.sha256, `${d.id}`);

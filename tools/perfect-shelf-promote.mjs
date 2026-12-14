@@ -34,7 +34,7 @@ import { coverInputsHash, fetchFingerprint, sha256 } from './lib/perfect-shelf.m
 const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o?.[k] !== undefined).map((k) => [k, o[k]]));
 const BATCH = process.argv[2];
 const DRY = process.argv.includes('--dry-run');
-if (!/^\d+$/.test(BATCH || '')) { console.error('usage: node tools/perfect-shelf-promote.mjs <batch number> [--dry-run]'); process.exit(2); }
+if (!/^\d+(?:-\d+)?$/.test(BATCH || '')) { console.error('usage: node tools/perfect-shelf-promote.mjs <batch number> [--dry-run]'); process.exit(2); }
 const REC = 'audit-out/perfect-shelf/recovery';
 const LAYER = 'cover-perfect-shelf.js';
 const SOURCES = 'covers/ps4/SOURCES.json';
