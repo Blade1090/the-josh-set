@@ -1,0 +1,5039 @@
+{
+ "summary": {
+  "campaign": "rectify-009",
+  "generatedAt": "2026-12-13T03:41:07+00:00",
+  "sourceBatch": "replace-current",
+  "selection": "auto",
+  "perspectiveOnly": true,
+  "targets": 27,
+  "targetIds": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   10,
+   11,
+   12,
+   13,
+   15,
+   16,
+   17,
+   18,
+   20,
+   25,
+   26,
+   27,
+   29,
+   35,
+   37,
+   38,
+   39,
+   40,
+   43,
+   44,
+   45,
+   46,
+   47,
+   49,
+   50,
+   51,
+   53,
+   54,
+   55,
+   56,
+   57,
+   59,
+   60,
+   62,
+   63,
+   64,
+   66,
+   67,
+   68,
+   69,
+   70,
+   72,
+   73,
+   74,
+   75,
+   77,
+   79,
+   80,
+   82,
+   83,
+   84,
+   85,
+   87,
+   88,
+   91,
+   93,
+   94,
+   97,
+   98,
+   99,
+   102,
+   103,
+   104,
+   107,
+   108,
+   110,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   120,
+   121,
+   124,
+   130,
+   133,
+   135,
+   136,
+   137,
+   140,
+   141,
+   143,
+   145,
+   146,
+   147,
+   153,
+   155,
+   156,
+   157,
+   158,
+   159,
+   166,
+   167,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   184,
+   187,
+   188,
+   189,
+   190,
+   191,
+   201,
+   969,
+   1492,
+   1494,
+   1495,
+   1496,
+   1497,
+   1534,
+   1550,
+   1558,
+   1566,
+   1568,
+   1570,
+   1571,
+   1572,
+   1573,
+   1574,
+   1631,
+   1676,
+   1796,
+   1801,
+   1811,
+   1823,
+   1828,
+   1830,
+   1841,
+   1850,
+   1863,
+   1942,
+   1977,
+   2047,
+   2070,
+   2071,
+   2072,
+   2073,
+   2074,
+   2078,
+   2080,
+   2087,
+   2111,
+   2241,
+   2273,
+   2274,
+   2278,
+   2279,
+   2280,
+   2281,
+   2282,
+   2283,
+   2287,
+   2342,
+   2412,
+   2444,
+   2465,
+   2476,
+   2479,
+   2480,
+   2481,
+   2483,
+   2484,
+   2486,
+   2487,
+   2488,
+   2489,
+   2490,
+   2491,
+   2499,
+   2501,
+   2502,
+   2503,
+   2505,
+   2506,
+   2507,
+   2508,
+   2509,
+   2511,
+   2513,
+   2516,
+   2523,
+   2524,
+   2525,
+   2526,
+   2527,
+   2528,
+   2529
+  ],
+  "byPriority": {
+   "missing artwork": 0,
+   "key-art replacement": 0,
+   "no PS4 banner": 3,
+   "other": 29
+  },
+  "refinementsOfApproved": 0,
+  "manualBoundaries": 0,
+  "candidates": 27,
+  "status": {
+   "candidate_ready": 32,
+   "flagged_only": 0,
+   "no_candidate": 0
+  },
+  "attempted": 205,
+  "perspective": 32,
+  "crop": 0,
+  "refused": 173,
+  "visualReview": {
+   "at": "2026-12-13T03:52:51+00:00",
+   "excluded": [
+    2241
+   ],
+   "alreadyOffered": [],
+   "kept": 27
+  }
+ },
+ "coverInputsHash": "0c7ee1999a8fd6ff29140edc9b6b20bfd3e5db252f27cb5e35b00bba2d4598b2",
+ "standard": "Experimental corrected versions of existing candidate images (pilot). Perspective correction resamples real pixels onto PS4 case proportions; nothing is generated or reconstructed. Each version names its source image and the owner's verdict on it. Screening is not approval.",
+ "units": [
+  {
+   "id": 82,
+   "title": "Ara Fell: Enhanced Edition",
+   "priority": 3,
+   "reason": "missing_ps4_banner",
+   "bucket": "SYNTHETIC",
+   "packages": [],
+   "current": {
+    "url": "https://www.tradeinn.com/f/14135/141350183/playstation-ps4-ara-fell-and-rise-of-the-third-power-import.webp",
+    "sha256": "9a4815c2dd741037118471fa8bf8038170baffbe35682a2f60a24a645b91efca",
+    "source": "CURATED_TITLE",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "missing_ps4_banner",
+    "width": 1000,
+    "height": 1000
+   },
+   "correctionPriority": "no PS4 banner",
+   "priorDecisions": [],
+   "unit": "rectify:82",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/82-9a4815c2dd.jpg",
+     "sha256": "bfaf8231bba40440bfbecc56455c73f5069e609a3449a93edd780a28c567c3d3",
+     "width": 780,
+     "height": 982,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6547,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://www.tradeinn.com/f/14135/141350183/playstation-ps4-ara-fell-and-rise-of-the-third-power-import.webp",
+      "sha256": "9a4815c2dd741037118471fa8bf8038170baffbe35682a2f60a24a645b91efca",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0585,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 2.1,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 22,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6547,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://www.tradeinn.com/f/14135/141350183/playstation-ps4-ara-fell-and-rise-of-the-third-power-import.webp",
+      "sourceSha256": "9a4815c2dd741037118471fa8bf8038170baffbe35682a2f60a24a645b91efca",
+      "method": "perspective",
+      "quad": [
+       [
+        247,
+        7.91
+       ],
+       [
+        815.29,
+        43.3
+       ],
+       [
+        816.3,
+        899.02
+       ],
+       [
+        241,
+        989.59
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 22,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.tradeinn.com/f/14135/141350183/playstation-ps4-ara-fell-and-rise-of-the-third-power-import.webp",
+      "sourceHost": "www.tradeinn.com",
+      "sourcePage": null,
+      "sourceSha256": "9a4815c2dd741037118471fa8bf8038170baffbe35682a2f60a24a645b91efca",
+      "embedded": "ShelfCheck perspective correction of https://www.tradeinn.com/f/14135/141350183/playstation-ps4-ara-fell-and-rise-of-the-third-power-import.webp (sha256 9a4815c2dd741037118471fa8bf8038170baffbe35682a2f60a24a645b91efca); front-face corners [(247, 7.91), (815.29, 43.3), (816.3, 899.02), (241, 989.59)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2465,
+   "title": "Rolling Gunner",
+   "priority": 3,
+   "reason": "missing_ps4_banner",
+   "bucket": "SYNTHETIC",
+   "packages": [],
+   "current": {
+    "url": "https://www.strictlylimitedgames.com/cdn/shop/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D_1200x.png?v=1743662952",
+    "sha256": "cbecdeec6967db88fa8471fc82a75bf1d202ccd56360985093208481173991c3",
+    "source": "CURATED_TITLE",
+    "display": "SYNTHETIC",
+    "auto": "REVIEW",
+    "autoReason": "missing_ps4_banner",
+    "width": 1200,
+    "height": 1200
+   },
+   "correctionPriority": "no PS4 banner",
+   "priorDecisions": [],
+   "unit": "rectify:2465",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2465-cbecdeec69.jpg",
+     "sha256": "105be149addc6e1ec98393edae97f7a356e8b086c47fee1c08e83ce519b464a0",
+     "width": 845,
+     "height": 1064,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6777,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://www.strictlylimitedgames.com/cdn/shop/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D_1200x.png?v=1743662952",
+      "sha256": "cbecdeec6967db88fa8471fc82a75bf1d202ccd56360985093208481173991c3",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0168,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 0.0,
+       "right": 0.6
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 8,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6777,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://www.strictlylimitedgames.com/cdn/shop/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D_1200x.png?v=1743662952",
+      "sourceSha256": "cbecdeec6967db88fa8471fc82a75bf1d202ccd56360985093208481173991c3",
+      "method": "perspective",
+      "quad": [
+       [
+        218,
+        59.2
+       ],
+       [
+        1025.38,
+        57.53
+       ],
+       [
+        1022.42,
+        1122.0
+       ],
+       [
+        214,
+        1122.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 8,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://www.strictlylimitedgames.com/cdn/shop/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D_1200x.png?v=1743662952",
+      "sourceHost": "www.strictlylimitedgames.com",
+      "sourcePage": null,
+      "sourceSha256": "cbecdeec6967db88fa8471fc82a75bf1d202ccd56360985093208481173991c3",
+      "embedded": "ShelfCheck perspective correction of https://www.strictlylimitedgames.com/cdn/shop/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D_1200x.png?v=1743662952 (sha256 cbecdeec6967db88fa8471fc82a75bf1d202ccd56360985093208481173991c3); front-face corners [(218, 59.2), (1025.38, 57.53), (1022.42, 1122.0), (214, 1122.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1863,
+   "title": "8Doors: Arum's Afterlife Adventure",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2981c57e-6c60-49f5-acea-feca87b27510.webp",
+    "sha256": "f02bcc4481244870214092e8a7086ad1ec841d196aa8960f9ebfa2ca3ef0c8c2",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 805,
+    "height": 1016
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1863",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1863-f02bcc4481.jpg",
+     "sha256": "97b9b81af3f6e18ea402c3ddd7980d54346dec49c1ed910e1f06d3f894d391ea",
+     "width": 806,
+     "height": 1015,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6297,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2981c57e-6c60-49f5-acea-feca87b27510.webp",
+      "sha256": "f02bcc4481244870214092e8a7086ad1ec841d196aa8960f9ebfa2ca3ef0c8c2",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(253, 254, 253)",
+      "spineFraction": 0.0149,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6297,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2981c57e-6c60-49f5-acea-feca87b27510.webp",
+      "sourceSha256": "f02bcc4481244870214092e8a7086ad1ec841d196aa8960f9ebfa2ca3ef0c8c2",
+      "method": "perspective",
+      "quad": [
+       [
+        12,
+        0.0
+       ],
+       [
+        804.0,
+        0.0
+       ],
+       [
+        804.0,
+        1015.0
+       ],
+       [
+        12,
+        1015.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2981c57e-6c60-49f5-acea-feca87b27510.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "f02bcc4481244870214092e8a7086ad1ec841d196aa8960f9ebfa2ca3ef0c8c2",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2981c57e-6c60-49f5-acea-feca87b27510.webp (sha256 f02bcc4481244870214092e8a7086ad1ec841d196aa8960f9ebfa2ca3ef0c8c2); front-face corners [(12, 0.0), (804.0, 0.0), (804.0, 1015.0), (12, 1015.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2476,
+   "title": "Adam Wolfe",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5da91c6b-c228-4451-a61f-f1aad76ddcd4.webp",
+    "sha256": "749b06c3458316d9bf8609c534f29355ec4ced3f3953a5ea78d2fd0a66f9ef4e",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 791,
+    "height": 1000
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2476",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2476-749b06c345.jpg",
+     "sha256": "f3638235e9b5b2e197c31c52959f618c955ad5008a65c478972b54fbda1e8d5b",
+     "width": 793,
+     "height": 999,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.7224,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5da91c6b-c228-4451-a61f-f1aad76ddcd4.webp",
+      "sha256": "749b06c3458316d9bf8609c534f29355ec4ced3f3953a5ea78d2fd0a66f9ef4e",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(250, 253, 251)",
+      "spineFraction": 0.0177,
+      "edgeResidualPx": {
+       "top": 1.9,
+       "bottom": 0.0,
+       "right": 1.9
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.7224,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5da91c6b-c228-4451-a61f-f1aad76ddcd4.webp",
+      "sourceSha256": "749b06c3458316d9bf8609c534f29355ec4ced3f3953a5ea78d2fd0a66f9ef4e",
+      "method": "perspective",
+      "quad": [
+       [
+        16,
+        0.15
+       ],
+       [
+        787.96,
+        -0.07
+       ],
+       [
+        788.11,
+        999.0
+       ],
+       [
+        12,
+        999.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5da91c6b-c228-4451-a61f-f1aad76ddcd4.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "749b06c3458316d9bf8609c534f29355ec4ced3f3953a5ea78d2fd0a66f9ef4e",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5da91c6b-c228-4451-a61f-f1aad76ddcd4.webp (sha256 749b06c3458316d9bf8609c534f29355ec4ced3f3953a5ea78d2fd0a66f9ef4e); front-face corners [(16, 0.15), (787.96, -0.07), (788.11, 999.0), (12, 999.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2071,
+   "title": "Adventure Academia: The Fractured Continent",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/48a6a86f-e557-4f08-8d2a-7f4ec25cf99d.webp",
+    "sha256": "02bf3465e00815a06619521aaf7b22229e351177c6667b38b61d97b6d1dec938",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 800,
+    "height": 1000
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2071",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2071-02bf3465e0.jpg",
+     "sha256": "6dd258b6ed91ab8d34ad6e820b6b7eb17e168e048f3f554d63623d638a3476cc",
+     "width": 787,
+     "height": 991,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6171,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/48a6a86f-e557-4f08-8d2a-7f4ec25cf99d.webp",
+      "sha256": "02bf3465e00815a06619521aaf7b22229e351177c6667b38b61d97b6d1dec938",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(252, 253, 252)",
+      "spineFraction": 0.0194,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.6
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 35,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6171,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/48a6a86f-e557-4f08-8d2a-7f4ec25cf99d.webp",
+      "sourceSha256": "02bf3465e00815a06619521aaf7b22229e351177c6667b38b61d97b6d1dec938",
+      "method": "perspective",
+      "quad": [
+       [
+        55,
+        2.0
+       ],
+       [
+        779.39,
+        2.0
+       ],
+       [
+        776.74,
+        993.0
+       ],
+       [
+        61,
+        993.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 35,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/48a6a86f-e557-4f08-8d2a-7f4ec25cf99d.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "02bf3465e00815a06619521aaf7b22229e351177c6667b38b61d97b6d1dec938",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/48a6a86f-e557-4f08-8d2a-7f4ec25cf99d.webp (sha256 02bf3465e00815a06619521aaf7b22229e351177c6667b38b61d97b6d1dec938); front-face corners [(55, 2.0), (779.39, 2.0), (776.74, 993.0), (61, 993.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2072,
+   "title": "Agatha Christie - Hercule Poirot: The First Cases",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4d547da3-ef0e-4fa1-887c-f8147ccd27e8.webp",
+    "sha256": "a0077e147d6e13abd9b0fe0565b62e87b3ef8c36163fd1c0422ceb6f0b588b4e",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 1054,
+    "height": 1340
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2072",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2072-a0077e147d.jpg",
+     "sha256": "828ee3fd61c776a1e7d5fd8086dec1c8f56292663c301228214ae9ca24d04e4d",
+     "width": 1063,
+     "height": 1339,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6004,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4d547da3-ef0e-4fa1-887c-f8147ccd27e8.webp",
+      "sha256": "a0077e147d6e13abd9b0fe0565b62e87b3ef8c36163fd1c0422ceb6f0b588b4e",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(247, 252, 248)",
+      "spineFraction": 0.0161,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6004,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4d547da3-ef0e-4fa1-887c-f8147ccd27e8.webp",
+      "sourceSha256": "a0077e147d6e13abd9b0fe0565b62e87b3ef8c36163fd1c0422ceb6f0b588b4e",
+      "method": "perspective",
+      "quad": [
+       [
+        17,
+        0.0
+       ],
+       [
+        1053.0,
+        0.0
+       ],
+       [
+        1053.0,
+        1339.0
+       ],
+       [
+        17,
+        1339.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4d547da3-ef0e-4fa1-887c-f8147ccd27e8.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "a0077e147d6e13abd9b0fe0565b62e87b3ef8c36163fd1c0422ceb6f0b588b4e",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4d547da3-ef0e-4fa1-887c-f8147ccd27e8.webp (sha256 a0077e147d6e13abd9b0fe0565b62e87b3ef8c36163fd1c0422ceb6f0b588b4e); front-face corners [(17, 0.0), (1053.0, 0.0), (1053.0, 1339.0), (17, 1339.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1977,
+   "title": "Air Twister",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141433_d0c0ae59-3fa7-4b2f-ba0e-46ae7fd36889.webp",
+    "sha256": "75a4c2595e0e2844539f8edd36121859d1e2516b4e9f5f21d82495e4c45d4353",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 946,
+    "height": 1474
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1977",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1977-75a4c2595e.jpg",
+     "sha256": "4a37fb022015b2c7f56e3c4004983a9e21019e06ac362e16c05ed5da7ff64457",
+     "width": 1159,
+     "height": 1460,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.67,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141433_d0c0ae59-3fa7-4b2f-ba0e-46ae7fd36889.webp",
+      "sha256": "75a4c2595e0e2844539f8edd36121859d1e2516b4e9f5f21d82495e4c45d4353",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(0, 0, 0)",
+      "spineFraction": 0.072,
+      "edgeResidualPx": {
+       "top": 0.7,
+       "bottom": 1.0,
+       "right": 0.6
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.67,
+      "bannerFullWidth": 0.9967
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141433_d0c0ae59-3fa7-4b2f-ba0e-46ae7fd36889.webp",
+      "sourceSha256": "75a4c2595e0e2844539f8edd36121859d1e2516b4e9f5f21d82495e4c45d4353",
+      "method": "perspective",
+      "quad": [
+       [
+        71,
+        -0.1
+       ],
+       [
+        927.94,
+        62.59
+       ],
+       [
+        931.34,
+        1302.67
+       ],
+       [
+        80,
+        1459.92
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141433_d0c0ae59-3fa7-4b2f-ba0e-46ae7fd36889.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "75a4c2595e0e2844539f8edd36121859d1e2516b4e9f5f21d82495e4c45d4353",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141433_d0c0ae59-3fa7-4b2f-ba0e-46ae7fd36889.webp (sha256 75a4c2595e0e2844539f8edd36121859d1e2516b4e9f5f21d82495e4c45d4353); front-face corners [(71, -0.1), (927.94, 62.59), (931.34, 1302.67), (80, 1459.92)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2273,
+   "title": "Airoheart",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dcb5c955-7c38-4cab-b522-405176e979ba.webp",
+    "sha256": "a30837a99feac6809f4c80e734a37fcc4a4780be9c652cc8b560073399739700",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 900,
+    "height": 1151
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2273",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2273-a30837a99f.jpg",
+     "sha256": "e93a8cbcd888c0346f9afbd1efb3c40d6ef76bf99069a034e3d7ff34454e81bc",
+     "width": 908,
+     "height": 1143,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6287,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dcb5c955-7c38-4cab-b522-405176e979ba.webp",
+      "sha256": "a30837a99feac6809f4c80e734a37fcc4a4780be9c652cc8b560073399739700",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(253, 255, 255)",
+      "spineFraction": 0.0157,
+      "edgeResidualPx": {
+       "top": 0.5,
+       "bottom": 0.0,
+       "right": 0.7
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 10,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6287,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dcb5c955-7c38-4cab-b522-405176e979ba.webp",
+      "sourceSha256": "a30837a99feac6809f4c80e734a37fcc4a4780be9c652cc8b560073399739700",
+      "method": "perspective",
+      "quad": [
+       [
+        29,
+        4.44
+       ],
+       [
+        896.51,
+        2.74
+       ],
+       [
+        893.31,
+        1146.0
+       ],
+       [
+        25,
+        1146.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 10,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dcb5c955-7c38-4cab-b522-405176e979ba.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "a30837a99feac6809f4c80e734a37fcc4a4780be9c652cc8b560073399739700",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dcb5c955-7c38-4cab-b522-405176e979ba.webp (sha256 a30837a99feac6809f4c80e734a37fcc4a4780be9c652cc8b560073399739700); front-face corners [(29, 4.44), (896.51, 2.74), (893.31, 1146.0), (25, 1146.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2479,
+   "title": "Akiba's Trip: Hellbound & Debriefed",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139843_db213c79-01e6-4ea2-982d-f2aaad090b11.webp",
+    "sha256": "547ab8583533288eeffe06f516bdecd2079887d7de2a5ce038d256a16ab111e0",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 906,
+    "height": 1152
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2479",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2479-547ab85835.jpg",
+     "sha256": "d6a2b3e50ac560fb17c39c0af76a996ea80d879093417a81a81c53740e5105e7",
+     "width": 900,
+     "height": 1134,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6255,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139843_db213c79-01e6-4ea2-982d-f2aaad090b11.webp",
+      "sha256": "547ab8583533288eeffe06f516bdecd2079887d7de2a5ce038d256a16ab111e0",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(254, 255, 255)",
+      "spineFraction": 0.0159,
+      "edgeResidualPx": {
+       "top": 1.0,
+       "bottom": 0.0,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6255,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139843_db213c79-01e6-4ea2-982d-f2aaad090b11.webp",
+      "sourceSha256": "547ab8583533288eeffe06f516bdecd2079887d7de2a5ce038d256a16ab111e0",
+      "method": "perspective",
+      "quad": [
+       [
+        26,
+        8.02
+       ],
+       [
+        890.91,
+        7.99
+       ],
+       [
+        889.54,
+        1142.0
+       ],
+       [
+        22,
+        1142.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139843_db213c79-01e6-4ea2-982d-f2aaad090b11.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "547ab8583533288eeffe06f516bdecd2079887d7de2a5ce038d256a16ab111e0",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139843_db213c79-01e6-4ea2-982d-f2aaad090b11.webp (sha256 547ab8583533288eeffe06f516bdecd2079887d7de2a5ce038d256a16ab111e0); front-face corners [(26, 8.02), (890.91, 7.99), (889.54, 1142.0), (22, 1142.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "title": "Alfred Hitchcock: Vertigo [Limited Edition]",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140004_c9b1d839-602c-4e5c-a864-1820dfecb714.webp",
+    "sha256": "89031f1f58a62ceb0228b18237108b030a0247550b04972f0f6db98c9062876a",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 1191,
+    "height": 1500
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:63",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/63-89031f1f58.jpg",
+     "sha256": "7a53e8307ff5cb483ef2c947ab7d01d6446f17264ff9ca0c4c4a0557dfb5aca4",
+     "width": 1190,
+     "height": 1499,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.422,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140004_c9b1d839-602c-4e5c-a864-1820dfecb714.webp",
+      "sha256": "89031f1f58a62ceb0228b18237108b030a0247550b04972f0f6db98c9062876a",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(254, 255, 242)",
+      "spineFraction": 0.0168,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.422,
+      "bannerFullWidth": 0.9967
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140004_c9b1d839-602c-4e5c-a864-1820dfecb714.webp",
+      "sourceSha256": "89031f1f58a62ceb0228b18237108b030a0247550b04972f0f6db98c9062876a",
+      "method": "perspective",
+      "quad": [
+       [
+        18,
+        0.0
+       ],
+       [
+        1189.0,
+        0.0
+       ],
+       [
+        1189.0,
+        1499.0
+       ],
+       [
+        24,
+        1499.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140004_c9b1d839-602c-4e5c-a864-1820dfecb714.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "89031f1f58a62ceb0228b18237108b030a0247550b04972f0f6db98c9062876a",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140004_c9b1d839-602c-4e5c-a864-1820dfecb714.webp (sha256 89031f1f58a62ceb0228b18237108b030a0247550b04972f0f6db98c9062876a); front-face corners [(18, 0.0), (1189.0, 0.0), (1189.0, 1499.0), (24, 1499.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2484,
+   "title": "Aliens: Fireteam Elite",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/45eb5760-ce0d-4282-ad60-68d2072f4069.webp",
+    "sha256": "6c3e86b64fdb6841406aa2d318f39ba01a1e905ecef75bf44e744899efa315eb",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 692,
+    "height": 885
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2484",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2484-6c3e86b64f.jpg",
+     "sha256": "c8dc721117f683905bbda2521982bd8b1967d8425e81fe522ed60839c616fd46",
+     "width": 702,
+     "height": 884,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.581,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/45eb5760-ce0d-4282-ad60-68d2072f4069.webp",
+      "sha256": "6c3e86b64fdb6841406aa2d318f39ba01a1e905ecef75bf44e744899efa315eb",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(248, 247, 243)",
+      "spineFraction": 0.0173,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.581,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/45eb5760-ce0d-4282-ad60-68d2072f4069.webp",
+      "sourceSha256": "6c3e86b64fdb6841406aa2d318f39ba01a1e905ecef75bf44e744899efa315eb",
+      "method": "perspective",
+      "quad": [
+       [
+        12,
+        0.0
+       ],
+       [
+        690.51,
+        0.0
+       ],
+       [
+        688.52,
+        884.0
+       ],
+       [
+        12,
+        884.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/45eb5760-ce0d-4282-ad60-68d2072f4069.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "6c3e86b64fdb6841406aa2d318f39ba01a1e905ecef75bf44e744899efa315eb",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/45eb5760-ce0d-4282-ad60-68d2072f4069.webp (sha256 6c3e86b64fdb6841406aa2d318f39ba01a1e905ecef75bf44e744899efa315eb); front-face corners [(12, 0.0), (690.51, 0.0), (688.52, 884.0), (12, 884.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "title": "Always Sometimes Monsters",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/27f67a87-5587-4eaf-99d6-08444de028eb.webp",
+    "sha256": "2358aa3c6aa93960a20f7316bdf58aa2faeaa64dd219f875194e10a3227677be",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 781,
+    "height": 1200
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:68",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/68-2358aa3c6a.jpg",
+     "sha256": "6c9e519da3996c5ad0541de31b3d0b11892c37303a7dd9501a052d663ded0826",
+     "width": 950,
+     "height": 1197,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6033,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/27f67a87-5587-4eaf-99d6-08444de028eb.webp",
+      "sha256": "2358aa3c6aa93960a20f7316bdf58aa2faeaa64dd219f875194e10a3227677be",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0512,
+      "edgeResidualPx": {
+       "top": 0.7,
+       "bottom": 0.8,
+       "right": 0.9
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 36,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6033,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/27f67a87-5587-4eaf-99d6-08444de028eb.webp",
+      "sourceSha256": "2358aa3c6aa93960a20f7316bdf58aa2faeaa64dd219f875194e10a3227677be",
+      "method": "perspective",
+      "quad": [
+       [
+        70,
+        -0.55
+       ],
+       [
+        778.6,
+        43.32
+       ],
+       [
+        779.96,
+        1091.03
+       ],
+       [
+        82,
+        1196.25
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 36,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/27f67a87-5587-4eaf-99d6-08444de028eb.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "2358aa3c6aa93960a20f7316bdf58aa2faeaa64dd219f875194e10a3227677be",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/27f67a87-5587-4eaf-99d6-08444de028eb.webp (sha256 2358aa3c6aa93960a20f7316bdf58aa2faeaa64dd219f875194e10a3227677be); front-face corners [(70, -0.55), (778.6, 43.32), (779.96, 1091.03), (82, 1196.25)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "title": "American Fugitive",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c1d379a3-7aee-4fac-839c-16910114bc04.webp",
+    "sha256": "464ddcaedb096b42e676f34ac4d31b3077dc8a7194aa2ee97bed49812cadcf83",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 745,
+    "height": 954
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:70",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/70-464ddcaedb.jpg",
+     "sha256": "d324649043140150ca6e6add089aac18714dfe69e754b0dc6e0b4431ed9a4a44",
+     "width": 755,
+     "height": 951,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6093,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c1d379a3-7aee-4fac-839c-16910114bc04.webp",
+      "sha256": "464ddcaedb096b42e676f34ac4d31b3077dc8a7194aa2ee97bed49812cadcf83",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0161,
+      "edgeResidualPx": {
+       "top": 1.4,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6093,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c1d379a3-7aee-4fac-839c-16910114bc04.webp",
+      "sourceSha256": "464ddcaedb096b42e676f34ac4d31b3077dc8a7194aa2ee97bed49812cadcf83",
+      "method": "perspective",
+      "quad": [
+       [
+        12,
+        1.61
+       ],
+       [
+        744.0,
+        2.04
+       ],
+       [
+        744.0,
+        953.0
+       ],
+       [
+        12,
+        953.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c1d379a3-7aee-4fac-839c-16910114bc04.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "464ddcaedb096b42e676f34ac4d31b3077dc8a7194aa2ee97bed49812cadcf83",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c1d379a3-7aee-4fac-839c-16910114bc04.webp (sha256 464ddcaedb096b42e676f34ac4d31b3077dc8a7194aa2ee97bed49812cadcf83); front-face corners [(12, 1.61), (744.0, 2.04), (744.0, 953.0), (12, 953.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1830,
+   "title": "Anodyne 2: Return to Dust",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147883_d17e7cd2-9951-469f-a26a-252fad990faf.webp",
+    "sha256": "c96c2829cb1e5f35443abd898d5797840ae912aad4541568f15131da1e4477b0",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 402,
+    "height": 610
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1830",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1830-c96c2829cb.jpg",
+     "sha256": "765729b318b609dd6d79f119a410df482cf2a0477d7d7d544155107e676e24b6",
+     "width": 467,
+     "height": 588,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6034,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147883_d17e7cd2-9951-469f-a26a-252fad990faf.webp",
+      "sha256": "c96c2829cb1e5f35443abd898d5797840ae912aad4541568f15131da1e4477b0",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(0, 0, 0)",
+      "spineFraction": 0.0482,
+      "edgeResidualPx": {
+       "top": 0.7,
+       "bottom": 1.3,
+       "right": 0.6
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 18,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6034,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147883_d17e7cd2-9951-469f-a26a-252fad990faf.webp",
+      "sourceSha256": "c96c2829cb1e5f35443abd898d5797840ae912aad4541568f15131da1e4477b0",
+      "method": "perspective",
+      "quad": [
+       [
+        46,
+        14.61
+       ],
+       [
+        393.26,
+        36.22
+       ],
+       [
+        394.29,
+        550.85
+       ],
+       [
+        49,
+        602.41
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 18,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147883_d17e7cd2-9951-469f-a26a-252fad990faf.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "c96c2829cb1e5f35443abd898d5797840ae912aad4541568f15131da1e4477b0",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147883_d17e7cd2-9951-469f-a26a-252fad990faf.webp (sha256 c96c2829cb1e5f35443abd898d5797840ae912aad4541568f15131da1e4477b0); front-face corners [(46, 14.61), (393.26, 36.22), (394.29, 550.85), (49, 602.41)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1534,
+   "title": "Ascent",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cfa8dfcd-3afe-40ad-916c-7f8720234735.webp",
+    "sha256": "4f2b76e575b3e960218a8112bc5f78b634eed0e3b879c3461996f018530b1ae0",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 457,
+    "height": 584
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1534",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1534-4f2b76e575.jpg",
+     "sha256": "5aad601a1373c79b9443f24e3a9523989952245628fc458b346b4730258853b4",
+     "width": 463,
+     "height": 583,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5778,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cfa8dfcd-3afe-40ad-916c-7f8720234735.webp",
+      "sha256": "4f2b76e575b3e960218a8112bc5f78b634eed0e3b879c3461996f018530b1ae0",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(243, 246, 255)",
+      "spineFraction": 0.0153,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5778,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cfa8dfcd-3afe-40ad-916c-7f8720234735.webp",
+      "sourceSha256": "4f2b76e575b3e960218a8112bc5f78b634eed0e3b879c3461996f018530b1ae0",
+      "method": "perspective",
+      "quad": [
+       [
+        7,
+        0.0
+       ],
+       [
+        456.56,
+        0.0
+       ],
+       [
+        454.65,
+        583.0
+       ],
+       [
+        7,
+        583.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cfa8dfcd-3afe-40ad-916c-7f8720234735.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "4f2b76e575b3e960218a8112bc5f78b634eed0e3b879c3461996f018530b1ae0",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cfa8dfcd-3afe-40ad-916c-7f8720234735.webp (sha256 4f2b76e575b3e960218a8112bc5f78b634eed0e3b879c3461996f018530b1ae0); front-face corners [(7, 0.0), (456.56, 0.0), (454.65, 583.0), (7, 583.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1572,
+   "title": "Asdivine Kamura",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8845aba4-a620-4b93-8c8b-b4cf0d1c30c4.webp",
+    "sha256": "5dace6cff6ea0bca57890956cfa33f4b716499a059520b5d1cfb8e2463601afe",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 776,
+    "height": 1191
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1572",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1572-5dace6cff6.jpg",
+     "sha256": "41cfef43fe5b9444dabfd0c3255b0dd615c607015e9cee0e53579c7fad44ac7a",
+     "width": 942,
+     "height": 1187,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.603,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8845aba4-a620-4b93-8c8b-b4cf0d1c30c4.webp",
+      "sha256": "5dace6cff6ea0bca57890956cfa33f4b716499a059520b5d1cfb8e2463601afe",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.049,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 0.6,
+       "right": 0.7
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 39,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.603,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8845aba4-a620-4b93-8c8b-b4cf0d1c30c4.webp",
+      "sourceSha256": "5dace6cff6ea0bca57890956cfa33f4b716499a059520b5d1cfb8e2463601afe",
+      "method": "perspective",
+      "quad": [
+       [
+        74,
+        -0.19
+       ],
+       [
+        773.68,
+        43.35
+       ],
+       [
+        774.74,
+        1083.05
+       ],
+       [
+        82,
+        1187.27
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 39,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8845aba4-a620-4b93-8c8b-b4cf0d1c30c4.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "5dace6cff6ea0bca57890956cfa33f4b716499a059520b5d1cfb8e2463601afe",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8845aba4-a620-4b93-8c8b-b4cf0d1c30c4.webp (sha256 5dace6cff6ea0bca57890956cfa33f4b716499a059520b5d1cfb8e2463601afe); front-face corners [(74, -0.19), (773.68, 43.35), (774.74, 1083.05), (82, 1187.27)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2047,
+   "title": "Atelier Marie Remake: The Alchemist of Salburg",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6624fd21-023c-4eb5-a877-d3ad948d8160.webp",
+    "sha256": "4fa0cee413001ca892869a6979a1eb30e3f45a31736ab59c971a8b9af9f88950",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 863,
+    "height": 1110
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2047",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2047-4fa0cee413.jpg",
+     "sha256": "0c33419e2dc4b765aa74355cf4b1457342bb0b0c03b9cfa48a4750472918dd91",
+     "width": 881,
+     "height": 1109,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5903,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6624fd21-023c-4eb5-a877-d3ad948d8160.webp",
+      "sha256": "4fa0cee413001ca892869a6979a1eb30e3f45a31736ab59c971a8b9af9f88950",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(231, 243, 242)",
+      "spineFraction": 0.0162,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5903,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6624fd21-023c-4eb5-a877-d3ad948d8160.webp",
+      "sourceSha256": "4fa0cee413001ca892869a6979a1eb30e3f45a31736ab59c971a8b9af9f88950",
+      "method": "perspective",
+      "quad": [
+       [
+        12,
+        0.0
+       ],
+       [
+        862.0,
+        0.0
+       ],
+       [
+        862.0,
+        1109.0
+       ],
+       [
+        16,
+        1109.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6624fd21-023c-4eb5-a877-d3ad948d8160.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "4fa0cee413001ca892869a6979a1eb30e3f45a31736ab59c971a8b9af9f88950",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6624fd21-023c-4eb5-a877-d3ad948d8160.webp (sha256 4fa0cee413001ca892869a6979a1eb30e3f45a31736ab59c971a8b9af9f88950); front-face corners [(12, 0.0), (862.0, 0.0), (862.0, 1109.0), (16, 1109.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2280,
+   "title": "Atomfall",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7a07e785-65aa-4d3b-b513-2cd8a4152e30.webp",
+    "sha256": "329aa016e986a8cc25d25671778483e87168938ad101929da6956bf9342e8eac",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 852,
+    "height": 1058
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2280",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2280-329aa016e9.jpg",
+     "sha256": "c58edfbf7eed971ebd56122f39ac38ebbc7f8928777432d4fb882b4cc51a656f",
+     "width": 834,
+     "height": 1050,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6413,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7a07e785-65aa-4d3b-b513-2cd8a4152e30.webp",
+      "sha256": "329aa016e986a8cc25d25671778483e87168938ad101929da6956bf9342e8eac",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 254, 255)",
+      "spineFraction": 0.018,
+      "edgeResidualPx": {
+       "top": 0.7,
+       "bottom": 0.9,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6413,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7a07e785-65aa-4d3b-b513-2cd8a4152e30.webp",
+      "sourceSha256": "329aa016e986a8cc25d25671778483e87168938ad101929da6956bf9342e8eac",
+      "method": "perspective",
+      "quad": [
+       [
+        17,
+        3.37
+       ],
+       [
+        835.0,
+        3.77
+       ],
+       [
+        835.0,
+        1053.98
+       ],
+       [
+        19,
+        1052.64
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7a07e785-65aa-4d3b-b513-2cd8a4152e30.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "329aa016e986a8cc25d25671778483e87168938ad101929da6956bf9342e8eac",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7a07e785-65aa-4d3b-b513-2cd8a4152e30.webp (sha256 329aa016e986a8cc25d25671778483e87168938ad101929da6956bf9342e8eac); front-face corners [(17, 3.37), (835.0, 3.77), (835.0, 1053.98), (19, 1052.64)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2506,
+   "title": "Avatar: The Last Airbender - Quest for Balance",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141501_03d60e21-c398-4b29-9aab-b9f57f94f249.webp",
+    "sha256": "ea5ee371df67da5a2482f6376e09bd7f63daa09904387220d18dcfb73df995b8",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 778,
+    "height": 1000
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2506",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2506-ea5ee371df.jpg",
+     "sha256": "94ecaa33450553b1a7901fa98b1eabd4592d2ed2b4c86aeea680b5ad31318a6e",
+     "width": 793,
+     "height": 999,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5905,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141501_03d60e21-c398-4b29-9aab-b9f57f94f249.webp",
+      "sha256": "ea5ee371df67da5a2482f6376e09bd7f63daa09904387220d18dcfb73df995b8",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(250, 253, 249)",
+      "spineFraction": 0.018,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 23,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5905,
+      "bannerFullWidth": 0.9933
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141501_03d60e21-c398-4b29-9aab-b9f57f94f249.webp",
+      "sourceSha256": "ea5ee371df67da5a2482f6376e09bd7f63daa09904387220d18dcfb73df995b8",
+      "method": "perspective",
+      "quad": [
+       [
+        39,
+        0.0
+       ],
+       [
+        777.0,
+        0.0
+       ],
+       [
+        777.0,
+        999.0
+       ],
+       [
+        35,
+        999.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 23,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141501_03d60e21-c398-4b29-9aab-b9f57f94f249.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "ea5ee371df67da5a2482f6376e09bd7f63daa09904387220d18dcfb73df995b8",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141501_03d60e21-c398-4b29-9aab-b9f57f94f249.webp (sha256 ea5ee371df67da5a2482f6376e09bd7f63daa09904387220d18dcfb73df995b8); front-face corners [(39, 0.0), (777.0, 0.0), (777.0, 999.0), (35, 999.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2507,
+   "title": "Away: The Survival Series",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8ba79f35-f92e-4a5c-a631-3c91f812d98f.webp",
+    "sha256": "1e3d7424eb25a12469711c02d1efdad1a7c537b2633dd2246f78931ee0ceb5fd",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 781,
+    "height": 1000
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2507",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2507-1e3d7424eb.jpg",
+     "sha256": "4ed7165f941d1607d18531b08afad65fe000b53fe2193234338fe5991b7d3b14",
+     "width": 793,
+     "height": 999,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6121,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8ba79f35-f92e-4a5c-a631-3c91f812d98f.webp",
+      "sha256": "1e3d7424eb25a12469711c02d1efdad1a7c537b2633dd2246f78931ee0ceb5fd",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(250, 252, 255)",
+      "spineFraction": 0.0154,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 18,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6121,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8ba79f35-f92e-4a5c-a631-3c91f812d98f.webp",
+      "sourceSha256": "1e3d7424eb25a12469711c02d1efdad1a7c537b2633dd2246f78931ee0ceb5fd",
+      "method": "perspective",
+      "quad": [
+       [
+        30,
+        0.0
+       ],
+       [
+        780.0,
+        0.0
+       ],
+       [
+        780.0,
+        999.0
+       ],
+       [
+        30,
+        999.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 18,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8ba79f35-f92e-4a5c-a631-3c91f812d98f.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "1e3d7424eb25a12469711c02d1efdad1a7c537b2633dd2246f78931ee0ceb5fd",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8ba79f35-f92e-4a5c-a631-3c91f812d98f.webp (sha256 1e3d7424eb25a12469711c02d1efdad1a7c537b2633dd2246f78931ee0ceb5fd); front-face corners [(30, 0.0), (780.0, 0.0), (780.0, 999.0), (30, 999.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1495,
+   "title": "Ayo the Clown",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/51328394-29d2-4793-bb78-a82ad5b268e1.webp",
+    "sha256": "6f304cf1629270a70960186774337d54e84f96e45186924ff2a1dc7f3abb71e6",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 522,
+    "height": 726
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1495",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1495-6f304cf162.jpg",
+     "sha256": "2c7b1c6ff416e7b75f20ad15f412d0494be1e0f53a782759ddadc0c0113cc642",
+     "width": 544,
+     "height": 685,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.7238,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/51328394-29d2-4793-bb78-a82ad5b268e1.webp",
+      "sha256": "6f304cf1629270a70960186774337d54e84f96e45186924ff2a1dc7f3abb71e6",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(244, 241, 233)",
+      "spineFraction": 0.0408,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 1.7,
+       "right": 1.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 25,
+      "backgroundMarkPx": 7,
+      "backgroundMarkTouchingPx": 4,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.7238,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/51328394-29d2-4793-bb78-a82ad5b268e1.webp",
+      "sourceSha256": "6f304cf1629270a70960186774337d54e84f96e45186924ff2a1dc7f3abb71e6",
+      "method": "perspective",
+      "quad": [
+       [
+        79,
+        26.1
+       ],
+       [
+        478.6,
+        50.96
+       ],
+       [
+        480.03,
+        649.02
+       ],
+       [
+        87,
+        711.2
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 25,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/51328394-29d2-4793-bb78-a82ad5b268e1.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "6f304cf1629270a70960186774337d54e84f96e45186924ff2a1dc7f3abb71e6",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/51328394-29d2-4793-bb78-a82ad5b268e1.webp (sha256 6f304cf1629270a70960186774337d54e84f96e45186924ff2a1dc7f3abb71e6); front-face corners [(79, 26.1), (478.6, 50.96), (480.03, 649.02), (87, 711.2)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2087,
+   "title": "Azure Striker Gunvolt 3",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e09291c4-9d6d-45b5-84f5-0fea82ddf53e.webp",
+    "sha256": "585ee11efaa080b1eb61ae4bc2342f7f921132c0dfdf26576a58622ff98aaf2e",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 633,
+    "height": 950
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2087",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2087-585ee11efa.jpg",
+     "sha256": "cc559d616d47481d150611f885a7a93e7876d1db1c893eea99775eb4c710eb68",
+     "width": 734,
+     "height": 925,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.697,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e09291c4-9d6d-45b5-84f5-0fea82ddf53e.webp",
+      "sha256": "585ee11efaa080b1eb61ae4bc2342f7f921132c0dfdf26576a58622ff98aaf2e",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0426,
+      "edgeResidualPx": {
+       "top": 0.5,
+       "bottom": 1.7,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 29,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.697,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e09291c4-9d6d-45b5-84f5-0fea82ddf53e.webp",
+      "sourceSha256": "585ee11efaa080b1eb61ae4bc2342f7f921132c0dfdf26576a58622ff98aaf2e",
+      "method": "perspective",
+      "quad": [
+       [
+        66,
+        1.63
+       ],
+       [
+        613.0,
+        35.64
+       ],
+       [
+        613.0,
+        841.43
+       ],
+       [
+        73,
+        926.76
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 29,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e09291c4-9d6d-45b5-84f5-0fea82ddf53e.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "585ee11efaa080b1eb61ae4bc2342f7f921132c0dfdf26576a58622ff98aaf2e",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e09291c4-9d6d-45b5-84f5-0fea82ddf53e.webp (sha256 585ee11efaa080b1eb61ae4bc2342f7f921132c0dfdf26576a58622ff98aaf2e); front-face corners [(66, 1.63), (613.0, 35.64), (613.0, 841.43), (73, 926.76)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1823,
+   "title": "Batora: Lost Haven",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147882_1a86249a-e73f-47a0-9cbd-de20172b1adf.webp",
+    "sha256": "bcd29536dbdc5517d10512848f8837ac72bedd0bfdc9fc7769f77b26bef97605",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 402,
+    "height": 610
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1823",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1823-bcd29536db.jpg",
+     "sha256": "8f58104ed29fe6111405f0c54632931b810dd85d9079eaf61c7e163f0f30ce71",
+     "width": 467,
+     "height": 588,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6216,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147882_1a86249a-e73f-47a0-9cbd-de20172b1adf.webp",
+      "sha256": "bcd29536dbdc5517d10512848f8837ac72bedd0bfdc9fc7769f77b26bef97605",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(0, 0, 0)",
+      "spineFraction": 0.047,
+      "edgeResidualPx": {
+       "top": 0.8,
+       "bottom": 1.8,
+       "right": 0.7
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 17,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6216,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147882_1a86249a-e73f-47a0-9cbd-de20172b1adf.webp",
+      "sourceSha256": "bcd29536dbdc5517d10512848f8837ac72bedd0bfdc9fc7769f77b26bef97605",
+      "method": "perspective",
+      "quad": [
+       [
+        46,
+        14.59
+       ],
+       [
+        393.13,
+        36.17
+       ],
+       [
+        394.33,
+        550.87
+       ],
+       [
+        48,
+        602.69
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 17,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147882_1a86249a-e73f-47a0-9cbd-de20172b1adf.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "bcd29536dbdc5517d10512848f8837ac72bedd0bfdc9fc7769f77b26bef97605",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147882_1a86249a-e73f-47a0-9cbd-de20172b1adf.webp (sha256 bcd29536dbdc5517d10512848f8837ac72bedd0bfdc9fc7769f77b26bef97605); front-face corners [(46, 14.59), (393.13, 36.17), (394.33, 550.87), (48, 602.69)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 2513,
+   "title": "Battle Of Rebels",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7b0627f3-ff61-4003-9522-75b529d306df.webp",
+    "sha256": "d2fd43be6631e1b5fab5ce36a4c08caf3f3f65c022329593196de3adae898497",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 792,
+    "height": 1000
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2513",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/2513-d2fd43be66.jpg",
+     "sha256": "932ada8854ba8f7973c9e0e418fb067a26149e8ffe36215e7ca88ca9190fb9b5",
+     "width": 792,
+     "height": 997,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.629,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7b0627f3-ff61-4003-9522-75b529d306df.webp",
+      "sha256": "d2fd43be6631e1b5fab5ce36a4c08caf3f3f65c022329593196de3adae898497",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(248, 245, 252)",
+      "spineFraction": 0.0164,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.629,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7b0627f3-ff61-4003-9522-75b529d306df.webp",
+      "sourceSha256": "d2fd43be6631e1b5fab5ce36a4c08caf3f3f65c022329593196de3adae898497",
+      "method": "perspective",
+      "quad": [
+       [
+        14,
+        2.0
+       ],
+       [
+        791.0,
+        2.0
+       ],
+       [
+        791.0,
+        999.0
+       ],
+       [
+        12,
+        999.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7b0627f3-ff61-4003-9522-75b529d306df.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "d2fd43be6631e1b5fab5ce36a4c08caf3f3f65c022329593196de3adae898497",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7b0627f3-ff61-4003-9522-75b529d306df.webp (sha256 d2fd43be6631e1b5fab5ce36a4c08caf3f3f65c022329593196de3adae898497); front-face corners [(14, 2.0), (791.0, 2.0), (791.0, 999.0), (12, 999.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 1841,
+   "title": "Blade Runner: Enhanced Edition",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/97045_3f35fcdf-9f6b-443a-b21c-44e4a31d068f.webp",
+    "sha256": "a5df172021137af53ead428502b07a475ecbe62269b79b8ce0f7ce90f51604a9",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 383,
+    "height": 576
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1841",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/1841-a5df172021.jpg",
+     "sha256": "25bd59c6835daaa937f544bf4c76a4640f3503a24f84b5aaea31b005aff01fb3",
+     "width": 445,
+     "height": 560,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.619,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/97045_3f35fcdf-9f6b-443a-b21c-44e4a31d068f.webp",
+      "sha256": "a5df172021137af53ead428502b07a475ecbe62269b79b8ce0f7ce90f51604a9",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "transparent",
+      "spineFraction": 0.0606,
+      "edgeResidualPx": {
+       "top": 0.5,
+       "bottom": 1.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 14,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.619,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/97045_3f35fcdf-9f6b-443a-b21c-44e4a31d068f.webp",
+      "sourceSha256": "a5df172021137af53ead428502b07a475ecbe62269b79b8ce0f7ce90f51604a9",
+      "method": "perspective",
+      "quad": [
+       [
+        48,
+        2.11
+       ],
+       [
+        371.0,
+        22.22
+       ],
+       [
+        371.0,
+        509.79
+       ],
+       [
+        42,
+        561.86
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 14,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/97045_3f35fcdf-9f6b-443a-b21c-44e4a31d068f.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "a5df172021137af53ead428502b07a475ecbe62269b79b8ce0f7ce90f51604a9",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/97045_3f35fcdf-9f6b-443a-b21c-44e4a31d068f.webp (sha256 a5df172021137af53ead428502b07a475ecbe62269b79b8ce0f7ce90f51604a9); front-face corners [(48, 2.11), (371.0, 22.22), (371.0, 509.79), (42, 561.86)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "title": "Blaster Master Zero",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3f59b9ac-e70b-401a-862a-cab9d83bdc6a.webp",
+    "sha256": "acd33dbac2ea6c1c2a2e4442848dd50666a53e4890354c081f34368faaf96583",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 769,
+    "height": 1000
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:177",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/177-acd33dbac2.jpg",
+     "sha256": "cf123ea24386ad74c5d7be3cd7525b7f14b63ce61790f9e4006ac1c81f5be94a",
+     "width": 792,
+     "height": 998,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6248,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3f59b9ac-e70b-401a-862a-cab9d83bdc6a.webp",
+      "sha256": "acd33dbac2ea6c1c2a2e4442848dd50666a53e4890354c081f34368faaf96583",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(248, 246, 240)",
+      "spineFraction": 0.0182,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 16,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6248,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3f59b9ac-e70b-401a-862a-cab9d83bdc6a.webp",
+      "sourceSha256": "acd33dbac2ea6c1c2a2e4442848dd50666a53e4890354c081f34368faaf96583",
+      "method": "perspective",
+      "quad": [
+       [
+        30,
+        1.0
+       ],
+       [
+        768.0,
+        1.0
+       ],
+       [
+        768.0,
+        999.0
+       ],
+       [
+        30,
+        999.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 16,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3f59b9ac-e70b-401a-862a-cab9d83bdc6a.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "acd33dbac2ea6c1c2a2e4442848dd50666a53e4890354c081f34368faaf96583",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3f59b9ac-e70b-401a-862a-cab9d83bdc6a.webp (sha256 acd33dbac2ea6c1c2a2e4442848dd50666a53e4890354c081f34368faaf96583); front-face corners [(30, 1.0), (768.0, 1.0), (768.0, 999.0), (30, 999.0)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "title": "Bloodroots",
+   "priority": 3,
+   "reason": "strong_ps4_header",
+   "bucket": "REAL",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fa8c7df1-6b59-4a4f-9a6e-601de0c64c40.webp",
+    "sha256": "1a3bdd45e68d108e0a59f8b9fb0a4dd7a687078b9a02ba38d60c48e69064a25a",
+    "source": "GAMEYE",
+    "display": "REAL",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "width": 757,
+    "height": 1138
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:188",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-009/188-1a3bdd45e6.jpg",
+     "sha256": "7b2f90a55fb160a59e85e1746523921ab27882a849b1d3ad1d08350da12ef6e7",
+     "width": 891,
+     "height": 1122,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6702,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fa8c7df1-6b59-4a4f-9a6e-601de0c64c40.webp",
+      "sha256": "1a3bdd45e68d108e0a59f8b9fb0a4dd7a687078b9a02ba38d60c48e69064a25a",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(0, 0, 0)",
+      "spineFraction": 0.0478,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 2.3,
+       "right": 0.9
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 33,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6702,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fa8c7df1-6b59-4a4f-9a6e-601de0c64c40.webp",
+      "sourceSha256": "1a3bdd45e68d108e0a59f8b9fb0a4dd7a687078b9a02ba38d60c48e69064a25a",
+      "method": "perspective",
+      "quad": [
+       [
+        77,
+        7.71
+       ],
+       [
+        741.96,
+        49.09
+       ],
+       [
+        742.07,
+        1031.21
+       ],
+       [
+        83,
+        1129.58
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 33,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fa8c7df1-6b59-4a4f-9a6e-601de0c64c40.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "1a3bdd45e68d108e0a59f8b9fb0a4dd7a687078b9a02ba38d60c48e69064a25a",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fa8c7df1-6b59-4a4f-9a6e-601de0c64c40.webp (sha256 1a3bdd45e68d108e0a59f8b9fb0a4dd7a687078b9a02ba38d60c48e69064a25a); front-face corners [(77, 7.71), (741.96, 49.09), (742.07, 1031.21), (83, 1129.58)]; bicubic resample, nothing generated"
+     }
+    }
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "id": 82,
+   "title": "Ara Fell: Enhanced Edition",
+   "sourceUrl": "https://www.tradeinn.com/f/14135/141350183/playstation-ps4-ara-fell-and-rise-of-the-third-power-import.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/82-9a4815c2dd.jpg"
+  },
+  {
+   "id": 1497,
+   "title": "Chants of Sennaar",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/143584_2ee8b262-a72c-4675-b8b7-5e2bc18b463f.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1942,
+   "title": "Fullblast",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/23c29a14-07e9-4287-83f1-633760375583.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1631,
+   "title": "GunLord X",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/576a01f1-b6ea-4abc-bf49-7e3cd1a2b2c3.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1850,
+   "title": "Lost Ruins",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b1d7a4b3-8051-4e58-bfac-8d3579ce6371.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 9% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 11.6px > 8.8px): collector box, watermark or overlapping object",
+    "perspective: top-right corner falls outside the image",
+    "perspective: bottom-left corner falls outside the image"
+   ],
+   "background": "plain rgb(7, 7, 7)",
+   "spineFraction": 0.1763,
+   "edgeResidualPx": {
+    "top": 10.1,
+    "bottom": 9.1,
+    "right": 11.6
+   },
+   "edgeInliers": {
+    "top": 0.093,
+    "bottom": 0.109,
+    "right": 0.245
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 2465,
+   "title": "Rolling Gunner",
+   "sourceUrl": "https://www.strictlylimitedgames.com/cdn/shop/files/ROG-Rolling-Gunner-Overpower-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D_1200x.png?v=1743662952",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2465-cbecdeec69.jpg"
+  },
+  {
+   "id": 2241,
+   "title": "Steel Empire Chronicles",
+   "sourceUrl": "https://www.strictlylimitedgames.com/cdn/shop/files/STE-Steel-Empire-Chronicles-Playstation-4-PS4-Limited-Edition-Physical-Copy-Box-Art-2D_1024x1024.png?v=1743662291",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2241-748b6a87a0.jpg"
+  },
+  {
+   "id": 1,
+   "title": ".hack//G.U. Last Recode",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c54deb73-499a-4917-8464-fd30d5334b32.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "1001 Spikes",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4a896d08-735a-42b7-83bc-1c7db8100051.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "11-11: Memories Retold",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8a2d1337-8102-4489-b39f-8ae9ac482d1c.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "13 Sentinels: Aegis Rim",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8a8a1a3f-eef8-46a0-ace4-304ace32d967.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "1971 Project Helios",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a8cf1c38-ebb4-4ddb-9634-1b6084917819.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 10,
+   "title": "3D MiniGolf",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e65d7292-ccde-4ddb-8726-fc398058de2f.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2070,
+   "title": "41 Hours",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141394_7b48ac7f-02f8-4998-8a93-7610ff9daae9.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "428: Shibuya Scramble",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c56bbb95-9b68-4d27-a395-bdc712f8365b.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "7 Days to Die",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e0913600-511c-4115-b07a-3bcf3d61334d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1558,
+   "title": "7th Sector",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/584cb586-ebfc-46a0-9804-ca0f62ac0e1e.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1558-fa66816302.jpg"
+  },
+  {
+   "id": 13,
+   "title": "8 to Glory: The Official Game of the PBR",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/953e29d8-e711-4c90-b81b-6b78d6b1bbfb.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 15,
+   "title": "8-Bit Armies",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8c8220e7-5827-41d4-bbe1-62593fa5253e.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 16,
+   "title": "8-Bit Hordes",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8b43ae45-4459-4bdd-a5bf-e06b396c4668.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 17,
+   "title": "8-Bit Invaders!",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a42ef51d-4a0c-4b14-a83d-985120a85eb3.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 18,
+   "title": "88 Heroes",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6f135e16-3dfe-4207-b91f-057da4c21e55.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1863,
+   "title": "8Doors: Arum's Afterlife Adventure",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2981c57e-6c60-49f5-acea-feca87b27510.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1863-f02bcc4481.jpg"
+  },
+  {
+   "id": 20,
+   "title": "A Hat in Time",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/049a624b-1a84-4ab4-9c40-ff7a96e4469f.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 25,
+   "title": "Aaero",
+   "sourceUrl": "https://images.launchbox-app.com/8dd72cbd-c780-445c-bd6f-877de71bac62.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 26,
+   "title": "Absolute Drift: Zen Edition",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/287ca1fd-d6b8-46ee-bec5-a4c9ccd58ef2.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 27,
+   "title": "Absolver",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/abef1df7-90a1-44e6-96a1-d77ed29dc3b7.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 29,
+   "title": "ABZU",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/9f00c7ce-93db-45c2-a7ba-14f7a39ba693.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2476,
+   "title": "Adam Wolfe",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5da91c6b-c228-4451-a61f-f1aad76ddcd4.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2476-749b06c345.jpg"
+  },
+  {
+   "id": 35,
+   "title": "Adam's Venture: Origins",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/baf3e5ed-f423-4f3a-b1cd-add3f4e58077.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2071,
+   "title": "Adventure Academia: The Fractured Continent",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/48a6a86f-e557-4f08-8d2a-7f4ec25cf99d.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2071-02bf3465e0.jpg"
+  },
+  {
+   "id": 37,
+   "title": "Adventure Time: Finn and Jake Investigations",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a95ccebf-156d-421b-b0ac-ab941f710314.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 38,
+   "title": "Adventure Time: Pirates of the Enchiridion",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c70d4140-6449-4657-a66d-24ce29e696ee.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 39,
+   "title": "Aegis Defenders",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/13fcbb66-1cc5-4416-bdfb-2474da5b9885.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 40,
+   "title": "Aegis of Earth: Protonovus Assault",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0f0b77c5-dafd-4a6b-95db-607f0d24a6ff.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 43,
+   "title": "AeternoBlade II",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e372887e-bcc4-4644-a9bb-0a03016e70a8.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 44,
+   "title": "Afterimage [Deluxe Edition]",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8ea8bff1-ac07-4b1b-be05-5407e5f29fd9.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 45,
+   "title": "Afterparty",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a236a9d4-2451-4739-980e-b5b2e29ec5da.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2072,
+   "title": "Agatha Christie - Hercule Poirot: The First Cases",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4d547da3-ef0e-4fa1-887c-f8147ccd27e8.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2072-a0077e147d.jpg"
+  },
+  {
+   "id": 2073,
+   "title": "Agatha Christie - Hercule Poirot: The London Case",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141430_e3f10716-dcd1-4870-a05b-a0cf69837beb.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 46,
+   "title": "Agatha Christie's The ABC Murders",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/bf097435-ac09-4110-b5aa-d450a07c614f.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 47,
+   "title": "Age of Wonders: Planetfall",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/58525cf8-90f3-44e6-94bc-048176abd903.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 49,
+   "title": "Aggelos",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/145407_573ad8a2-debf-4cdd-b31a-584aad609f40.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 50,
+   "title": "Agony",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0540c3bc-e9ab-4efc-a8d0-e87b453a935c.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 51,
+   "title": "AI: The Somnium Files",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4f579d2c-9226-4cee-ae1a-2cc7ddd6c8e9.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2074,
+   "title": "AI: THE SOMNIUM FILES - nirvanA Initiative",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a2e4432d-327e-4c47-a7e1-60bde508bc44.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 53,
+   "title": "Air Conflicts: Pacific Carriers",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/19286216-1a2b-47f6-8f65-078c7afde44e.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 54,
+   "title": "Air Conflicts: Secret Wars - Ultimate Edition",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cf08ea04-5e44-4e48-89d1-586a97280cd3.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 55,
+   "title": "Air Conflicts: Vietnam Ultimate Edition",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/898a83f6-c76d-4546-ad15-8ff9a06c73c0.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 56,
+   "title": "Air Missions: HIND",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a8142de4-50c5-4956-b6a0-426b0b985090.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1977,
+   "title": "Air Twister",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141433_d0c0ae59-3fa7-4b2f-ba0e-46ae7fd36889.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1977-75a4c2595e.jpg"
+  },
+  {
+   "id": 57,
+   "title": "Airheart: Tales of Broken Wings",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/39bbf3b1-615a-4e87-8db1-2560d6c60028.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2273,
+   "title": "Airoheart",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dcb5c955-7c38-4cab-b522-405176e979ba.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2273-a30837a99f.jpg"
+  },
+  {
+   "id": 59,
+   "title": "Akiba's Beat",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3a27f7e8-8a00-4176-8077-ec1429933457.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2479,
+   "title": "Akiba's Trip: Hellbound & Debriefed",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139843_db213c79-01e6-4ea2-982d-f2aaad090b11.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2479-547ab85835.jpg"
+  },
+  {
+   "id": 60,
+   "title": "Akiba's Trip: Undead & Undressed",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/873abcfb-a367-4e18-9ed7-6b0ee5fbd32d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1828,
+   "title": "Akka Arrh",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141329_de04753d-4679-4daa-9ba9-8c4fce51a7fe.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2480,
+   "title": "Alan Wake Remastered",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/18765b2c-371d-4dc2-aeaf-0bc8c17f35df.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2274,
+   "title": "Alchemic Cutie",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140933_f7cab53f-7d16-4add-9481-3d74913d301b.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 62,
+   "title": "Alekhine's Gun",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae2cbbfc-5fd9-46e6-8b59-6397bf72bafa.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1796,
+   "title": "Aleste Collection",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cff32018-6a48-4e7e-9523-c0796fe5428e.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2481,
+   "title": "Alex Kidd in Miracle World DX",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3fe20a38-bc4a-4129-878b-6c9f41a9d215.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 63,
+   "title": "Alfred Hitchcock: Vertigo [Limited Edition]",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140004_c9b1d839-602c-4e5c-a864-1820dfecb714.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/63-89031f1f58.jpg"
+  },
+  {
+   "id": 64,
+   "title": "Alien: Isolation",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c2845741-373c-4128-b1ca-2344c2a8d6c3.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2483,
+   "title": "Aliens: Dark Descent",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/f3b20a2d-664c-40ed-b176-a29d7973d2c9.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2484,
+   "title": "Aliens: Fireteam Elite",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/45eb5760-ce0d-4282-ad60-68d2072f4069.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2484-6c3e86b64f.jpg"
+  },
+  {
+   "id": 66,
+   "title": "All-Star Fruit Racing",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/45e6b1ee-46b0-4861-9cd5-55bed8a939c7.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 67,
+   "title": "Alone With You",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/363396a9-dd59-4adc-bdf9-fdbad128f120.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1811,
+   "title": "Alphadia Genesis",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e3a5377e-0e45-47b0-9f0a-f3ee9a8de16d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1566,
+   "title": "Alvastia Chronicles",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/76709211-694e-4aed-ae7b-4808b55e0341.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 68,
+   "title": "Always Sometimes Monsters",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/27f67a87-5587-4eaf-99d6-08444de028eb.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/68-2358aa3c6a.jpg"
+  },
+  {
+   "id": 69,
+   "title": "America's Greatest Game Shows: Wheel of Fortune & Jeopardy!",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0521afe3-1a6e-4806-b2ca-525d3263b5d6.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 70,
+   "title": "American Fugitive",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c1d379a3-7aee-4fac-839c-16910114bc04.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/70-464ddcaedb.jpg"
+  },
+  {
+   "id": 2078,
+   "title": "American Ninja Warrior Challenge",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/62074142-fd3e-4fd5-815d-a3dd5f333951.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 72,
+   "title": "Among the Sleep",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3a55fb48-3dd6-4c8a-af84-709d592e0180.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 73,
+   "title": "Ancestors Legacy",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/817f211c-16bb-4c54-859b-4e3a0559e821.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2080,
+   "title": "Angry Alligator",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dce35d04-70b4-4aae-941c-c771d4f7fc8e.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 74,
+   "title": "Angry Birds Star Wars",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4af15acd-539f-4c26-9b72-72e19ebb318c.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 75,
+   "title": "Anima: Gate of Memories",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b0957715-49cf-4bed-9118-c6d5f31fd24c.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1492,
+   "title": "ANNO: Mutationem",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/57fb439f-14cb-4ea4-b9dc-370be4a7a657.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1830,
+   "title": "Anodyne 2: Return to Dust",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147883_d17e7cd2-9951-469f-a26a-252fad990faf.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1830-c96c2829cb.jpg"
+  },
+  {
+   "id": 77,
+   "title": "Another Sight",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fce6544a-9fa3-4014-bdf5-ba1e25528011.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2444,
+   "title": "Antarctica 88",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/42875845-5232-40a1-9599-073ea53dbb5b.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 79,
+   "title": "Anthem",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2d597462-2853-46ed-addb-92af9f4e9dbc.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 80,
+   "title": "Antiquia Lost",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c49367eb-3de4-4dfa-a3b7-4c079c1c497f.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1568,
+   "title": "Aqua Kitty: Milk Mine Defender DX",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/008ffda9-e812-406b-beaa-3fc2b398f10c.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 83,
+   "title": "Aragami",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2830d15b-6a78-4328-8d63-e93deb6cd4d7.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 84,
+   "title": "Aragami 2",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8dd53a96-0688-4602-a0df-ade533d964fd.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 85,
+   "title": "Arc of Alchemist",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/406dc3ad-6915-4437-826d-f41ab8ee5b89.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 87,
+   "title": "Arcade Spirits",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/13d89615-3b16-4f00-8d3c-bdb6d97e44d1.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 88,
+   "title": "Arcadegeddon",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140028_d7a4b12a-e136-4120-8d4d-ec96ffe557b8.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2486,
+   "title": "Archetype Arcadia",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141444_8cedf48f-0517-48a8-ab74-8038e698bece.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2487,
+   "title": "Are You Smarter Than A 5th Grader",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139930_5f011af6-f4b2-413f-979f-8751d47a3d44.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2488,
+   "title": "Ariana And The Elder Codex",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3737d641-c837-4b3d-bf4d-ffd701dfb17d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 91,
+   "title": "ARK: Survival Evolved",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c21f0f8d-3977-4d46-bf0a-43104b879e95.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2489,
+   "title": "Arkanoid Eternal Battle",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/86edf112-dd48-434c-ba42-d198e0473933.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 93,
+   "title": "Armello",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5126911c-2833-4b37-8c65-05cbb86cc398.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2490,
+   "title": "Armored Core VI: Fires Of Rubicon",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/165287ec-ecf6-47bb-9db0-4db781aeca97.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 94,
+   "title": "Arslan: The Warriors of Legend",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/d2a25975-3ec4-4ff5-9c54-db22ee28216d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2491,
+   "title": "Art of Rally",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/122560d0-ac75-4d7a-abb1-2215d00910e3.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1534,
+   "title": "Ascent",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cfa8dfcd-3afe-40ad-916c-7f8720234735.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1534-4f2b76e575.jpg"
+  },
+  {
+   "id": 1570,
+   "title": "Asdivine Dios",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/15bcd041-b6d1-4bac-99e9-c306d2ebe80f.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1570-ee652df949.jpg"
+  },
+  {
+   "id": 1571,
+   "title": "Asdivine Hearts II",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/146475_b44341bc-7673-4591-a7fc-c2cadab5598f.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1572,
+   "title": "Asdivine Kamura",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8845aba4-a620-4b93-8c8b-b4cf0d1c30c4.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1572-5dace6cff6.jpg"
+  },
+  {
+   "id": 1573,
+   "title": "Asdivine Menace",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/f135406f-22f4-4378-8d25-59e5e4bd706d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 97,
+   "title": "Assassin's Creed Chronicles",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/bf58c934-950d-4650-b004-f55c0c63c479.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 98,
+   "title": "Assassin's Creed III Remastered",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2aba873d-cd67-4d0c-96af-c44bac1bc14c.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 27% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 13.6px > 11.6px): collector box, watermark or overlapping object"
+   ],
+   "background": "plain rgb(16, 17, 14)",
+   "spineFraction": 0.1562,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 13.6,
+    "right": 7.8
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.267,
+    "right": 0.996
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 99,
+   "title": "Assassin's Creed IV: Black Flag",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7e2e85e9-0951-48f2-9077-7af524b94895.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1801,
+   "title": "Assassin's Creed Mirage",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139733_9f36251c-2af3-44f9-be73-0b71ce021822.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 102,
+   "title": "Assassin's Creed Rogue Remastered",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/27e00c02-1574-48fc-99a6-88f76c493bb0.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 103,
+   "title": "Assassin's Creed Syndicate",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/010e2cd2-2733-4339-b5db-d8a6cf3cfabc.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 104,
+   "title": "Assassin's Creed Unity",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2ef355ee-343e-4845-9775-5f8de208cc5a.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 107,
+   "title": "Assault Suit Leynos",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/85cc1b2c-868c-47dc-b911-d7d76c793e92.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 108,
+   "title": "Assetto Corsa",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/59b9fde3-9601-44a5-9298-ab720c48aa7d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1494,
+   "title": "Astalon: Tears of the Earth",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e7cc18b9-3e4e-4de0-b101-615fa7ebb55a.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1574,
+   "title": "Astebreed",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8ee46f68-17f1-45ef-ac97-23d3a1bfa4f9.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2278,
+   "title": "Astria Ascending",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/f0298fbd-62c3-4b6e-8975-57edeb6f7a9c.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 110,
+   "title": "ASTRONEER",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b4a46594-125c-4776-abcb-aa326b3040ac.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2279,
+   "title": "Astronite",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5577d891-a44a-443e-8f72-dd93bf8d4667.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2499,
+   "title": "Atari 50: The Anniversary Celebration",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8a1f7fd8-062b-459e-b115-8f7cf99f94c4.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 113,
+   "title": "Atelier Firis: The Alchemist and the Mysterious Journey",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b61962ea-d898-43c2-a836-f30837a7144e.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 114,
+   "title": "Atelier Lulua: The Scion of Arland",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/286af96c-f52d-4ab4-b6dc-0be721d14279.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 115,
+   "title": "Atelier Lydie & Suelle: The Alchemists and the Mysterious Paintings",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/bd90b98a-b7ae-43be-9c9b-8444effd1903.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2047,
+   "title": "Atelier Marie Remake: The Alchemist of Salburg",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6624fd21-023c-4eb5-a877-d3ad948d8160.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2047-4fa0cee413.jpg"
+  },
+  {
+   "id": 2501,
+   "title": "Atelier Ryza 2: Lost Legends & the Secret Fairy",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cebdb04e-2b99-456b-9810-4eac683ef7fa.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2502,
+   "title": "Atelier Ryza 3: Alchemist of the End & the Secret Key",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/d997f313-0b29-4e50-9254-4342539ac198.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 116,
+   "title": "Atelier Ryza: Ever Darkness & the Secret Hideout",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7b8e4a8f-fe4e-45b1-9eb4-63317183fcef.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2503,
+   "title": "Atelier Sophie 2: The Alchemist of the Mysterious Dream",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/99ec6e4f-59a3-4323-aab0-4afde63ddadf.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 117,
+   "title": "Atelier Sophie: The Alchemist of the Mysterious Book",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8afb55b4-62ac-4655-9b64-ab89b4bd5c84.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2280,
+   "title": "Atomfall",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7a07e785-65aa-4d3b-b513-2cd8a4152e30.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2280-329aa016e9.jpg"
+  },
+  {
+   "id": 2505,
+   "title": "Atomic Heart",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6f90db5a-062e-4cf7-a752-dcd21b8daeb6.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2281,
+   "title": "Atomicrops",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/bc038990-f364-4666-8c03-aafe800e9453.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 118,
+   "title": "Attack on Titan",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a639768f-f270-461d-b7b9-32ddc1724f74.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 120,
+   "title": "Attack on Titan 2: Final Battle",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/64077ef9-fe25-4328-99f4-31a6f26fe364.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2412,
+   "title": "ATV Renegades",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6d9d8734-1237-4fc1-81ff-eb47a297c55a.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2282,
+   "title": "Autonauts",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/345cb284-ae52-4e44-bb21-17949f5ffe8c.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2506,
+   "title": "Avatar: The Last Airbender - Quest for Balance",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141501_03d60e21-c398-4b29-9aab-b9f57f94f249.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2506-ea5ee371df.jpg"
+  },
+  {
+   "id": 121,
+   "title": "Aven Colony",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a50310db-2ef2-4c1f-a594-55e4478f88a5.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2507,
+   "title": "Away: The Survival Series",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8ba79f35-f92e-4a5c-a631-3c91f812d98f.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2507-1e3d7424eb.jpg"
+  },
+  {
+   "id": 124,
+   "title": "Awesomenauts Assemble!",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0f21c907-6f1f-42bf-94fd-0b6a1f540890.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1495,
+   "title": "Ayo the Clown",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/51328394-29d2-4793-bb78-a82ad5b268e1.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1495-6f304cf162.jpg"
+  },
+  {
+   "id": 2087,
+   "title": "Azure Striker Gunvolt 3",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e09291c4-9d6d-45b5-84f5-0fea82ddf53e.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2087-585ee11efa.jpg"
+  },
+  {
+   "id": 2508,
+   "title": "Baby Shark: Sing & Swim Party",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140038_a91fa448-e3a4-4425-a79b-437cd4152f75.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2509,
+   "title": "Back 4 Blood",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c0318b67-325d-4d5c-a1e9-6b208ec44ca3.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2283,
+   "title": "Balan Wonderworld",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/1026d7a5-009a-43ce-b720-c0f5757dae9d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2511,
+   "title": "Barbie Project Friendship",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/af60f37c-11f7-4bbb-8af4-8de98a05dee1.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 130,
+   "title": "Bard's Gold",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4d3029b3-9454-4f2d-a1ed-e4cb0b3790fe.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 133,
+   "title": "Batman: Arkham Knight",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6928c825-6ff2-44eb-a9c4-0e6a63c7c986.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 135,
+   "title": "Batman: The Enemy Within - The Telltale Series",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/29bf553f-917b-4c7e-b100-44184e9f99fa.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 136,
+   "title": "Batman: The Telltale Series",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/1d8b1cc4-de1c-485f-80a3-71e17a83b0b7.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1823,
+   "title": "Batora: Lost Haven",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147882_1a86249a-e73f-47a0-9cbd-de20172b1adf.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1823-bcd29536db.jpg"
+  },
+  {
+   "id": 137,
+   "title": "Battle Chasers: Nightwar",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a6ea9afc-4de8-4f59-bc8b-e61a9293b353.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2513,
+   "title": "Battle Of Rebels",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7b0627f3-ff61-4003-9522-75b529d306df.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2513-d2fd43be66.jpg"
+  },
+  {
+   "id": 140,
+   "title": "Battle Princess Madelyn",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7213a41a-eaf3-4736-b3b3-b587e4f32b47.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 141,
+   "title": "Battle Worlds: Kronos",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b8665319-969d-4919-ad1f-389a01d39158.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.62): spine left in or banner cut"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0169,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 0.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4208,
+   "bannerFullWidth": 0.6167
+  },
+  {
+   "id": 143,
+   "title": "Battlefield 1",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a2c073ea-aad8-4599-846c-dcd7d082b457.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 145,
+   "title": "Battlefield Hardline",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/7b825bf8-11d5-4f7e-9a5e-53f73790c102.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 146,
+   "title": "Battlefield V",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4e212d08-d2a2-436c-a132-da6d8eb9ad01.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 147,
+   "title": "Battlezone",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a192ed34-5dc1-4de0-9936-866d3a2f4864.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 153,
+   "title": "Bee Simulator",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/95a62f9c-1d66-4f54-8552-3a2a20e44899.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2516,
+   "title": "Beholder 3",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140936_0df65192-57a1-4120-921d-e853843a932f.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 155,
+   "title": "Below",
+   "sourceUrl": "https://meridiem-games.com/backoffice/public/ckfinder/userfiles/files/below_mockup_eng.png",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 156,
+   "title": "Ben 10",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4b1b02c6-f931-4f9e-8daf-6d570da5e6ab.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 157,
+   "title": "Ben 10: Power Trip",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/032ec47a-6972-4ae8-917c-f3ee7be25a8a.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 158,
+   "title": "Bendy and the Ink Machine",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dfe38408-76ec-4c4b-947d-4362ffa19a9e.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 159,
+   "title": "Berserk and the Band of the Hawk",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a5a27ebb-5a41-4ebc-8bc8-4ddc52c09991.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2111,
+   "title": "Beyond: Two Souls",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/9433e6fe-d7d3-4bc5-b202-e898a485a63b.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2287,
+   "title": "Biomutant",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a21158ce-ec8c-4ed9-8d07-86beaad97046.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 166,
+   "title": "Birthdays the Beginning",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6fe320c1-5d2d-4251-a7ba-7d4e33264237.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 167,
+   "title": "Black Clover: Quartet Knights",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/f78f77c8-0e64-4b25-9bfd-e72e0ee785ad.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 169,
+   "title": "Black Mirror",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c355b96e-bf9f-44a2-8845-996b411ed0a4.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 170,
+   "title": "Blackguards 2",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/93db5cd3-51fa-4766-91ab-3c824131e3b5.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 171,
+   "title": "BLACKHOLE: Complete Edition",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c33c4cd0-fb3e-494f-abcc-ca2ceea0cf46.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 172,
+   "title": "Blacksad: Under the Skin",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/46342e02-618a-4a7b-923a-22d5c4521af9.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1496,
+   "title": "Blacksea Odyssey",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a1823843-b66e-458c-883f-51b8153d19a9.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 5.4px > 3.8px): collector box, watermark or overlapping object",
+    "perspective: top-left corner falls outside the image"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0692,
+   "edgeResidualPx": {
+    "top": 3.8,
+    "bottom": 4.9,
+    "right": 5.4
+   },
+   "edgeInliers": {
+    "top": 0.989,
+    "bottom": 0.847,
+    "right": 0.807
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 2524,
+   "title": "Blade Arcus from Shining EX",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e55c6952-4bfc-44a8-9e4b-cbd2c8b34337.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2523,
+   "title": "Blade Arcus Rebellion from Shining",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/9e79e808-d126-4ccb-9687-90c77a5fa2c8.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2525,
+   "title": "Blade Assault",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/136716_f3217099-b2cc-4291-bab5-7269a029b600.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1841,
+   "title": "Blade Runner: Enhanced Edition",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/97045_3f35fcdf-9f6b-443a-b21c-44e4a31d068f.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/1841-a5df172021.jpg"
+  },
+  {
+   "id": 173,
+   "title": "Blade Strangers",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a7cd2347-0bfa-4f80-b498-eeb7ec94e103.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2526,
+   "title": "Bladed Fury",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5a9e2409-e97f-41ed-860a-2621a4e42e19.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 174,
+   "title": "Bladestorm: Nightmare",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/d4705205-8748-4f28-a2c2-b29d83ac574f.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 175,
+   "title": "Blair Witch",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a941d606-cc61-42bc-a1c9-fff76e4e9417.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 176,
+   "title": "Blasphemous",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/918f04d3-e4eb-4a58-989b-6c9fb93ee2b2.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 177,
+   "title": "Blaster Master Zero",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3f59b9ac-e70b-401a-862a-cab9d83bdc6a.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/177-acd33dbac2.jpg"
+  },
+  {
+   "id": 178,
+   "title": "Blaster Master Zero II",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/de385521-c512-4121-8d99-b72bc1260ddb.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: a mark on the background touches the case front (576 px): refused, never removed"
+   ],
+   "background": "plain rgb(226, 226, 226)",
+   "spineFraction": 0.1181,
+   "edgeResidualPx": {
+    "top": 2.9,
+    "bottom": 4.7,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 0.799,
+    "bottom": 0.838,
+    "right": 0.854
+   },
+   "creaseRefinePx": 17,
+   "backgroundMarkPx": 9978,
+   "backgroundMarkTouchingPx": 576
+  },
+  {
+   "id": 179,
+   "title": "BlazBlue: Central Fiction",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5ec79f0a-7c1d-49c3-9c31-4ff07d19790e.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 180,
+   "title": "BlazBlue: Chrono Phantasma Extend",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ac8d6be8-e68a-4960-8240-887ffc173264.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 181,
+   "title": "BlazBlue: Cross Tag Battle",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/86cbb038-2bfe-4bda-a51e-4fc623be2e06.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2527,
+   "title": "Blaze and the Monster Machines: Axle City Racers",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/51aa8005-e7a3-4489-b958-5be5df411e17.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 182,
+   "title": "Blazing Chrome",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cc7521a0-e981-4b2f-b8d2-d4458d14bcd6.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2528,
+   "title": "Blazing Strike",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fa2a6743-0da1-404b-acc7-37a92b065d5a.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2529,
+   "title": "Bleach: Rebirth Of Souls",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/1bd662bd-d14c-45c0-9da6-ae733f3f39fe.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 183,
+   "title": "Bleed",
+   "sourceUrl": "https://images.launchbox-app.com/b0ec8dfb-6ec0-4b93-95ac-6c903510c4fb.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 184,
+   "title": "Bleed 2",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2ed69eb3-cb8c-42d8-8990-1409b6d47784.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 187,
+   "title": "Bloodborne",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/29b4765b-83a6-4711-bfd1-d97c4684732a.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 188,
+   "title": "Bloodroots",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fa8c7df1-6b59-4a4f-9a6e-601de0c64c40.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/188-1a3bdd45e6.jpg"
+  },
+  {
+   "id": 189,
+   "title": "Bloodstained: Curse of the Moon",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/21dc8446-4f79-4600-83eb-a89b4e8b887b.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 190,
+   "title": "Bloodstained: Curse of the Moon 2",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/13e680a6-b868-4076-b342-c9f710533447.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 191,
+   "title": "Bloodstained: Ritual of the Night",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/63d89382-aca2-4f59-a9b1-b47dda4527f2.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 1550,
+   "title": "Blue Fire",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/86c055d1-512c-4a7c-bf42-db066546dd2d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 201,
+   "title": "Braveland Trilogy",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ae35772c247f24fc05ddc56c4514e87d9124574791dfc12c5fb2e36d0ebca367/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/201-1371dba638.jpg"
+  },
+  {
+   "id": 1676,
+   "title": "N++",
+   "sourceUrl": "https://images.launchbox-app.com/c65cb4a2-48cc-4b1c-8da4-ddc4dd9d9b1f.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 969,
+   "title": "Redout",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95t_VfHSYesOmBrEzz_Hhe3xqltW2bbI4UMBhFyIxpwsU7MSehYxqPsM0tuKTYvbjEy7FEULpZCDjHAIcusi8N3TgeztLhauh4teBdymU7NQ_TUCrRvvP74jGFAMZQJYMsaMWueE6rr-B_UrVq81u06U7C7YQ/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image"
+   ]
+  },
+  {
+   "id": 2342,
+   "title": "Scourge Bringer",
+   "sourceUrl": "https://www.pixnlove.com/2793-large_default/scourgebringer-ps4.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-009/2342-34f6570199.jpg"
+  }
+ ]
+}

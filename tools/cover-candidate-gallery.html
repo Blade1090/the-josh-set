@@ -114,7 +114,7 @@
     // Counts in each group follow the other group's selection (e.g. Passing within Priority 1).
     const inP=t=>!view.p||String(t.priority)===view.p,inS=t=>!view.s||t.status===view.s;
     document.getElementById('chips').innerHTML=`<span class="meta">Status:</span> ${chip('s','','All',n(inP))} ${Object.entries(STATUS).map(([k,l])=>chip('s',k,l,n(t=>inP(t)&&t.status===k))).join(' ')}
-      <span class="meta" style="margin-left:10px">Priority:</span> ${chip('p','','All',n(inS))} ${[1,2,3].map(p=>chip('p',String(p),String(p),n(t=>inS(t)&&t.priority===p))).join(' ')}`;
+      <span class="meta" style="margin-left:10px">Priority:</span> ${chip('p','','All',n(inS))} ${[...new Set([1,2,3,...T.map(t=>t.priority)])].sort().map(p=>chip('p',String(p),String(p),n(t=>inS(t)&&t.priority===p))).join(' ')}`;
     document.querySelectorAll('#chips .chip').forEach(b=>b.onclick=()=>{view[b.dataset.k]=view[b.dataset.k]===b.dataset.v&&b.dataset.v?'':b.dataset.v;view.page=0;syncHash();render()});
     const c={ACCEPT:0,NONE_SUITABLE:0,DEFER:0,SUGGEST:0};for(const t of T){const d=decisionFor(t);if(d)c[d.decision]++}
     const done=c.ACCEPT+c.NONE_SUITABLE+c.DEFER+c.SUGGEST;
@@ -136,9 +136,9 @@
   function card(t){
     const d=decisionFor(t),sec=document.createElement('section');sec.className='target';sec.dataset.decision=d?.decision||'';
     const pk=(t.packages||[]).map(p=>`<span class="tag">package: ${esc(p.title)}</span>`).join('');
-    sec.innerHTML=`<div class="head"><b>${esc(t.title)}</b><span class="meta">#${t.id}</span><span class="tag p${t.priority}">priority ${t.priority}</span><span class="tag">${esc(t.reason||'owner: replace')}</span><span class="tag">${esc(STATUS[t.status])}</span>${pk}</div><div class="row"></div><div class="acts"></div>`;
+    sec.innerHTML=`<div class="head">${t.seq?`<span class="meta">${t.seq}.</span>`:''}<b>${esc(t.title)}</b><span class="meta">#${t.id}</span><span class="tag p${t.priority}">priority ${t.priority}</span>${t.bucket&&t.current?.state?`<span class="tag">${esc(t.bucket)}</span>`:''}<span class="tag">${esc(t.reason||'owner: replace')}</span><span class="tag">${esc(STATUS[t.status])}</span>${pk}</div><div class="row"></div><div class="acts"></div>`;
     const row=sec.querySelector('.row'),cur=t.current||{};
-    row.append(fig(cur.url,`<b>Shown today</b><br>${esc(cur.source||'')} ${esc(cur.display||'')}${cur.width?` · ${cur.width}×${cur.height}`:''}`,'current'));
+    row.append(fig(cur.url,`<b>Shown today</b><br>${esc(cur.source||'')} ${esc(cur.display||'')}${cur.width?` · ${cur.width}×${cur.height}`:''}${(cur.detectorFlags||[]).length?`<br>detectors: ${esc(cur.detectorFlags.join(', '))}`:''}`,'current'));
     for(const c of t.candidates.filter(c=>!view.hideFlagged||c.screen==='PASS')){
       const chosen=d?.decision==='ACCEPT'&&d.sha256===c.sha256,rej=d?.decision==='NONE_SUITABLE';
       const tags=`<span class="tag ${c.screen==='PASS'?'pass':'flag'}">${c.screen==='PASS'?'screen pass':esc(c.screenFlags.join(', '))}</span><span class="tag">${esc(c.source)}</span><span class="tag">${esc(c.match)}</span>`;

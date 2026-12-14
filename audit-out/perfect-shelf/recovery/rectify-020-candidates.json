@@ -1,0 +1,5453 @@
+{
+ "summary": {
+  "campaign": "rectify-020",
+  "generatedAt": "2026-12-14T18:42:14+00:00",
+  "sourceBatch": "replace-current",
+  "selection": "auto",
+  "perspectiveOnly": false,
+  "targets": 20,
+  "targetIds": [
+   36,
+   43,
+   45,
+   123,
+   136,
+   155,
+   178,
+   209,
+   234,
+   281,
+   297,
+   335,
+   386,
+   396,
+   434,
+   435,
+   449,
+   469,
+   559,
+   583,
+   615,
+   644,
+   655,
+   686,
+   688,
+   728,
+   732,
+   733,
+   775,
+   791,
+   831,
+   832,
+   851,
+   858,
+   882,
+   960,
+   1000,
+   1004,
+   1016,
+   1034,
+   1047,
+   1050,
+   1083,
+   1086,
+   1104,
+   1140,
+   1144,
+   1167,
+   1198,
+   1229,
+   1277,
+   1278,
+   1300,
+   1334,
+   1371,
+   1378,
+   1472,
+   1485,
+   1491,
+   1496,
+   1530,
+   1537,
+   1557,
+   1558,
+   1570,
+   1594,
+   1598,
+   1602,
+   1633,
+   1639,
+   1648,
+   1649,
+   1652,
+   1653,
+   1683,
+   1694,
+   1702,
+   1711,
+   1713,
+   1719,
+   1790,
+   1799,
+   1802,
+   1828,
+   1844,
+   1858,
+   1860,
+   1867,
+   1872,
+   1878,
+   1882,
+   1883,
+   1885,
+   1887,
+   1888,
+   1894,
+   1897,
+   1898,
+   1904,
+   1906,
+   1907,
+   1913,
+   1928,
+   1931,
+   1935,
+   1981,
+   1984,
+   1985,
+   2000,
+   2003,
+   2004,
+   2007,
+   2020,
+   2031,
+   2032,
+   2040,
+   2044,
+   2046,
+   2076,
+   2079,
+   2081,
+   2082,
+   2110,
+   2121,
+   2195,
+   2196,
+   2218,
+   2239,
+   2250,
+   2253,
+   2255,
+   2275,
+   2276,
+   2288,
+   2290,
+   2300,
+   2302,
+   2307,
+   2333,
+   2412,
+   2437,
+   2442,
+   2446,
+   2447,
+   2452,
+   2471,
+   2500,
+   2503,
+   2511,
+   2519,
+   2522,
+   2541,
+   2586,
+   2588,
+   2595,
+   2597,
+   2648,
+   2650,
+   2656,
+   2677,
+   2691,
+   2724,
+   2729,
+   2751,
+   2753,
+   2780,
+   2782,
+   2786,
+   2837,
+   2847,
+   2848,
+   2859,
+   2920,
+   2934,
+   2942,
+   2959,
+   2977,
+   3078,
+   3087,
+   3091,
+   3097,
+   3098,
+   3160,
+   3211,
+   3212,
+   3213,
+   3214,
+   3215,
+   3220,
+   3223,
+   3233,
+   3234,
+   3235,
+   3236,
+   3243,
+   3260,
+   3286,
+   3300,
+   3308,
+   3309
+  ],
+  "byPriority": {
+   "newly flagged by the detectors": 20
+  },
+  "refinementsOfApproved": 0,
+  "manualBoundaries": 0,
+  "candidates": 20,
+  "status": {
+   "candidate_ready": 80,
+   "flagged_only": 0,
+   "no_candidate": 0
+  },
+  "attempted": 200,
+  "perspective": 37,
+  "crop": 43,
+  "refused": 120,
+  "units": 20,
+  "screenedBy": "tools/lib/cover_detectors.py FLAT_FRONT (campaign 003)",
+  "visualReview": {
+   "at": "2026-12-14T18:42:05+00:00",
+   "excluded": [
+    449,
+    732,
+    733,
+    832,
+    1004,
+    1558,
+    1570,
+    1602,
+    1648,
+    1985,
+    2031,
+    2040,
+    2333,
+    2437,
+    2782,
+    3220,
+    3223,
+    3235,
+    3236,
+    3260
+   ],
+   "alreadyOffered": [
+    2471
+   ],
+   "kept": 20
+  }
+ },
+ "coverInputsHash": "a5381f6bdfd3ac3fdc60a61b34576de1ca8715c7e46eafb28ad88efb3eee9df8",
+ "standard": "Corrected versions of the image shown now (perspective or crop of real pixels; nothing generated). Every correction measured FLAT_FRONT by tools/lib/cover_detectors.py (campaign 003). Screening is not approval.",
+ "units": [
+  {
+   "id": 3243,
+   "title": "Arcade Spirits: The New Challengers",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/6decae40f14cfb44ad85da55fef732a5139a86ffc6ac768362026ef8c649f16b/1600.jpg",
+    "sha256": "95dddd7c6406f69a0c23a4ddff27f8b109c743ee9d50d6f6cbf552afdbdda4b9",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3243",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3243-95dddd7c64.jpg",
+     "sha256": "914975a23d615df229109e511b1993a5cf9fb79a77631e56cde33acf867dc754",
+     "width": 1181,
+     "height": 1488,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.7652,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/6decae40f14cfb44ad85da55fef732a5139a86ffc6ac768362026ef8c649f16b/1600.jpg",
+      "sha256": "95dddd7c6406f69a0c23a4ddff27f8b109c743ee9d50d6f6cbf552afdbdda4b9",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(250, 250, 250)",
+      "spineFraction": 0.0147,
+      "edgeResidualPx": {
+       "top": 0.8,
+       "bottom": 0.0,
+       "right": 0.6
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 12,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.7652,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/6decae40f14cfb44ad85da55fef732a5139a86ffc6ac768362026ef8c649f16b/1600.jpg",
+      "sourceSha256": "95dddd7c6406f69a0c23a4ddff27f8b109c743ee9d50d6f6cbf552afdbdda4b9",
+      "method": "perspective",
+      "quad": [
+       [
+        41,
+        3.14
+       ],
+       [
+        1169.5,
+        2.73
+       ],
+       [
+        1165.57,
+        1491.0
+       ],
+       [
+        41,
+        1491.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 12,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/6decae40f14cfb44ad85da55fef732a5139a86ffc6ac768362026ef8c649f16b/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "95dddd7c6406f69a0c23a4ddff27f8b109c743ee9d50d6f6cbf552afdbdda4b9",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/6decae40f14cfb44ad85da55fef732a5139a86ffc6ac768362026ef8c649f16b/1600.jpg (sha256 95dddd7c6406f69a0c23a4ddff27f8b109c743ee9d50d6f6cbf552afdbdda4b9); front-face corners [(41, 3.14), (1169.5, 2.73), (1165.57, 1491.0), (41, 1491.0)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3243,
+     "title": "Arcade Spirits: The New Challengers"
+    }
+   ],
+   "seq": 1,
+   "ownerLedger": null
+  },
+  {
+   "id": 3308,
+   "title": "Colossus Down",
+   "priority": 4,
+   "reason": "angled_banner",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/f165821dee606e4dc7e952fad08c0dae67d0c1befb8537c2c50b2267cf0b0ce8/1600.jpg",
+    "sha256": "fc7330ceefdaeec8a71bfc19e96e0e666ccdb3c7b41c38f150586f58456fe23a",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "angled_banner",
+     "banner_not_at_top",
+     "aspect_off"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3308",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3308-fc7330ceef.jpg",
+     "sha256": "1804aee2a049a2312c43cffb1c82b80c4e71fbba8be591eb6d1b9844919f976d",
+     "width": 1185,
+     "height": 1493,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.9217,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/f165821dee606e4dc7e952fad08c0dae67d0c1befb8537c2c50b2267cf0b0ce8/1600.jpg",
+      "sha256": "fc7330ceefdaeec8a71bfc19e96e0e666ccdb3c7b41c38f150586f58456fe23a",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0504,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 1.4,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.9217,
+      "bannerFullWidth": 0.99
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f165821dee606e4dc7e952fad08c0dae67d0c1befb8537c2c50b2267cf0b0ce8/1600.jpg",
+      "sourceSha256": "fc7330ceefdaeec8a71bfc19e96e0e666ccdb3c7b41c38f150586f58456fe23a",
+      "method": "perspective",
+      "quad": [
+       [
+        62,
+        6.08
+       ],
+       [
+        964.12,
+        61.82
+       ],
+       [
+        965.36,
+        1366.65
+       ],
+       [
+        41,
+        1499.15
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f165821dee606e4dc7e952fad08c0dae67d0c1befb8537c2c50b2267cf0b0ce8/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "fc7330ceefdaeec8a71bfc19e96e0e666ccdb3c7b41c38f150586f58456fe23a",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/f165821dee606e4dc7e952fad08c0dae67d0c1befb8537c2c50b2267cf0b0ce8/1600.jpg (sha256 fc7330ceefdaeec8a71bfc19e96e0e666ccdb3c7b41c38f150586f58456fe23a); front-face corners [(62, 6.08), (964.12, 61.82), (965.36, 1366.65), (41, 1499.15)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3308,
+     "title": "Colossus Down"
+    }
+   ],
+   "seq": 2,
+   "ownerLedger": null
+  },
+  {
+   "id": 3309,
+   "title": "DARQ",
+   "priority": 4,
+   "reason": "angled_banner",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/60b8b2f6d323eb74149ae3ad8b08244aa80a0f79e912396701475f19571f82f0/1600.jpg",
+    "sha256": "3320949858802fc55fd823e3cb5be0f555e26610348c69be4cb2c9dc207a0725",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "angled_banner",
+     "banner_not_at_top",
+     "aspect_off",
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3309",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3309-3320949858.jpg",
+     "sha256": "dbde231de78cfbec21361e60758ab38a4c5952a25f0714ab670d8406d3019cac",
+     "width": 969,
+     "height": 1220,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.572,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/60b8b2f6d323eb74149ae3ad8b08244aa80a0f79e912396701475f19571f82f0/1600.jpg",
+      "sha256": "3320949858802fc55fd823e3cb5be0f555e26610348c69be4cb2c9dc207a0725",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0471,
+      "edgeResidualPx": {
+       "top": 0.6,
+       "bottom": 2.4,
+       "right": 0.8
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 38,
+      "backgroundMarkPx": 2,
+      "backgroundMarkTouchingPx": 2,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.572,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/60b8b2f6d323eb74149ae3ad8b08244aa80a0f79e912396701475f19571f82f0/1600.jpg",
+      "sourceSha256": "3320949858802fc55fd823e3cb5be0f555e26610348c69be4cb2c9dc207a0725",
+      "method": "perspective",
+      "quad": [
+       [
+        177,
+        13.52
+       ],
+       [
+        888.71,
+        57.77
+       ],
+       [
+        889.13,
+        1122.69
+       ],
+       [
+        183,
+        1233.94
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 38,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/60b8b2f6d323eb74149ae3ad8b08244aa80a0f79e912396701475f19571f82f0/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "3320949858802fc55fd823e3cb5be0f555e26610348c69be4cb2c9dc207a0725",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/60b8b2f6d323eb74149ae3ad8b08244aa80a0f79e912396701475f19571f82f0/1600.jpg (sha256 3320949858802fc55fd823e3cb5be0f555e26610348c69be4cb2c9dc207a0725); front-face corners [(177, 13.52), (888.71, 57.77), (889.13, 1122.69), (183, 1233.94)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7952,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3309,
+     "title": "DARQ"
+    }
+   ],
+   "seq": 3,
+   "ownerLedger": null
+  },
+  {
+   "id": 1802,
+   "title": "Dungeon Munchies",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b07ffcb3-72e8-45a1-9523-6248dde83890.webp",
+    "sha256": "419e76478e9e136f9453eba1def1532cf823c2630e75df3749f468d60df81f81",
+    "source": "GAMEYE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1802",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/1802-419e76478e.jpg",
+     "sha256": "3643d834063a0c06416e7a028e866afd250f7bd8c33a0b5cef4dfc3a6ad25327",
+     "width": 374,
+     "height": 480,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6212,
+     "sourcePage": null,
+     "note": "Cropped: padding and case edges removed, same pixels. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b07ffcb3-72e8-45a1-9523-6248dde83890.webp",
+      "sha256": "419e76478e9e136f9453eba1def1532cf823c2630e75df3749f468d60df81f81",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "steps": [
+       "trim uniform border/padding"
+      ]
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b07ffcb3-72e8-45a1-9523-6248dde83890.webp",
+      "sourceSha256": "419e76478e9e136f9453eba1def1532cf823c2630e75df3749f468d60df81f81",
+      "method": "crop",
+      "box": [
+       6,
+       6,
+       380,
+       486
+      ],
+      "steps": [
+       "trim uniform border/padding"
+      ],
+      "flatten": "alpha over white",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b07ffcb3-72e8-45a1-9523-6248dde83890.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "419e76478e9e136f9453eba1def1532cf823c2630e75df3749f468d60df81f81",
+      "embedded": "ShelfCheck tweak of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b07ffcb3-72e8-45a1-9523-6248dde83890.webp (sha256 419e76478e9e136f9453eba1def1532cf823c2630e75df3749f468d60df81f81); crop box [6, 6, 380, 486]; pixels unchanged, not resized"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7786,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 1802,
+     "title": "Dungeon Munchies"
+    }
+   ],
+   "seq": 4,
+   "ownerLedger": null
+  },
+  {
+   "id": 2586,
+   "title": "Garden Simulator",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/9ea9b5d8e287083cebf2bbc737e15e38df604f6a2d487a4a66f572cee92e0b2c/1600.jpg",
+    "sha256": "81ea4d2f0f345f2af2b6d3c06ea24a85aecaa584a7947c9dc3abaa24a0c9d0ae",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2586",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2586-81ea4d2f0f.jpg",
+     "sha256": "bb31157b55deb924bd6c098f6de888e9369b554e81ee49a1fa0656e20c6691b9",
+     "width": 1181,
+     "height": 1488,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6226,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/9ea9b5d8e287083cebf2bbc737e15e38df604f6a2d487a4a66f572cee92e0b2c/1600.jpg",
+      "sha256": "81ea4d2f0f345f2af2b6d3c06ea24a85aecaa584a7947c9dc3abaa24a0c9d0ae",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(250, 250, 250)",
+      "spineFraction": 0.0147,
+      "edgeResidualPx": {
+       "top": 0.8,
+       "bottom": 0.0,
+       "right": 0.6
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 69,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6226,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/9ea9b5d8e287083cebf2bbc737e15e38df604f6a2d487a4a66f572cee92e0b2c/1600.jpg",
+      "sourceSha256": "81ea4d2f0f345f2af2b6d3c06ea24a85aecaa584a7947c9dc3abaa24a0c9d0ae",
+      "method": "perspective",
+      "quad": [
+       [
+        98,
+        3.1
+       ],
+       [
+        1169.49,
+        2.78
+       ],
+       [
+        1165.57,
+        1491.0
+       ],
+       [
+        98,
+        1491.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 69,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/9ea9b5d8e287083cebf2bbc737e15e38df604f6a2d487a4a66f572cee92e0b2c/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "81ea4d2f0f345f2af2b6d3c06ea24a85aecaa584a7947c9dc3abaa24a0c9d0ae",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/9ea9b5d8e287083cebf2bbc737e15e38df604f6a2d487a4a66f572cee92e0b2c/1600.jpg (sha256 81ea4d2f0f345f2af2b6d3c06ea24a85aecaa584a7947c9dc3abaa24a0c9d0ae); front-face corners [(98, 3.1), (1169.49, 2.78), (1165.57, 1491.0), (98, 1491.0)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 2586,
+     "title": "Garden Simulator"
+    }
+   ],
+   "seq": 5,
+   "ownerLedger": null
+  },
+  {
+   "id": 3233,
+   "title": "God of Rock",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/159b80fdf57315e7b4dd190044fb70a816c27bc277f737d1473819edc62e09f5/1600.jpg",
+    "sha256": "3a069ef6ad60ffd4d53cfb02faaeaeeecdb53328951c41d690bf75e023a362da",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3233",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3233-3a069ef6ad.jpg",
+     "sha256": "98bfad2383f5ed9aed9d7e427ab15529b43a6c6341d9c05d2d35b3fea06c8339",
+     "width": 1181,
+     "height": 1488,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.645,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/159b80fdf57315e7b4dd190044fb70a816c27bc277f737d1473819edc62e09f5/1600.jpg",
+      "sha256": "3a069ef6ad60ffd4d53cfb02faaeaeeecdb53328951c41d690bf75e023a362da",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(250, 250, 250)",
+      "spineFraction": 0.0147,
+      "edgeResidualPx": {
+       "top": 0.8,
+       "bottom": 0.0,
+       "right": 0.6
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 10,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.645,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/159b80fdf57315e7b4dd190044fb70a816c27bc277f737d1473819edc62e09f5/1600.jpg",
+      "sourceSha256": "3a069ef6ad60ffd4d53cfb02faaeaeeecdb53328951c41d690bf75e023a362da",
+      "method": "perspective",
+      "quad": [
+       [
+        39,
+        3.14
+       ],
+       [
+        1169.5,
+        2.73
+       ],
+       [
+        1165.57,
+        1491.0
+       ],
+       [
+        39,
+        1491.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 10,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/159b80fdf57315e7b4dd190044fb70a816c27bc277f737d1473819edc62e09f5/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "3a069ef6ad60ffd4d53cfb02faaeaeeecdb53328951c41d690bf75e023a362da",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/159b80fdf57315e7b4dd190044fb70a816c27bc277f737d1473819edc62e09f5/1600.jpg (sha256 3a069ef6ad60ffd4d53cfb02faaeaeeecdb53328951c41d690bf75e023a362da); front-face corners [(39, 3.14), (1169.5, 2.73), (1165.57, 1491.0), (39, 1491.0)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3233,
+     "title": "God of Rock"
+    }
+   ],
+   "seq": 6,
+   "ownerLedger": null
+  },
+  {
+   "id": 688,
+   "title": "Lair of the Clockwork God",
+   "priority": 4,
+   "reason": "angled_banner",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/02b4ee2d-70b5-40c7-b0db-42871d4772b3.webp",
+    "sha256": "5cfe85629be6a4d0ff088c1403c50ef37508fe78ec2c53900e9ffebaa2d108c7",
+    "source": "GAMEYE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "angled_banner",
+     "banner_not_at_top",
+     "aspect_off"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:688",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/688-5cfe85629b.jpg",
+     "sha256": "03daadfa5704cb3a781bdbb7541f5b799dcb43bc17343b43abd5cdd2af20f939",
+     "width": 1413,
+     "height": 1779,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5374,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/02b4ee2d-70b5-40c7-b0db-42871d4772b3.webp",
+      "sha256": "5cfe85629be6a4d0ff088c1403c50ef37508fe78ec2c53900e9ffebaa2d108c7",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(243, 243, 243)",
+      "spineFraction": 0.0978,
+      "edgeResidualPx": {
+       "top": 2.8,
+       "bottom": 3.8,
+       "right": 0.9
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 250,
+      "backgroundMarkTouchingPx": 250,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5374,
+      "bannerFullWidth": 0.9967
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/02b4ee2d-70b5-40c7-b0db-42871d4772b3.webp",
+      "sourceSha256": "5cfe85629be6a4d0ff088c1403c50ef37508fe78ec2c53900e9ffebaa2d108c7",
+      "method": "perspective",
+      "quad": [
+       [
+        32,
+        -8.37
+       ],
+       [
+        1136.85,
+        59.5
+       ],
+       [
+        1138.7,
+        1612.75
+       ],
+       [
+        191,
+        1763.09
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/02b4ee2d-70b5-40c7-b0db-42871d4772b3.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "5cfe85629be6a4d0ff088c1403c50ef37508fe78ec2c53900e9ffebaa2d108c7",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/02b4ee2d-70b5-40c7-b0db-42871d4772b3.webp (sha256 5cfe85629be6a4d0ff088c1403c50ef37508fe78ec2c53900e9ffebaa2d108c7); front-face corners [(32, -8.37), (1136.85, 59.5), (1138.7, 1612.75), (191, 1763.09)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7952,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 688,
+     "title": "Lair of the Clockwork God"
+    }
+   ],
+   "seq": 7,
+   "ownerLedger": null
+  },
+  {
+   "id": 1653,
+   "title": "Legend of the Tetrarchs",
+   "priority": 4,
+   "reason": "angled_banner",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a8beea02-a326-4e3f-ae9f-a28d792b56a6.webp",
+    "sha256": "426e2c1776abf77d79884b51e21cb1bd0cc343bfc7bf8560ccbe96e894489ec9",
+    "source": "GAMEYE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "angled_banner",
+     "banner_not_at_top",
+     "aspect_off"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1653",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/1653-426e2c1776.jpg",
+     "sha256": "e3cb32f1d792e7030f89301c7f88737a3771f03eb7ac30036c4d0123c366924b",
+     "width": 949,
+     "height": 1195,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6048,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a8beea02-a326-4e3f-ae9f-a28d792b56a6.webp",
+      "sha256": "426e2c1776abf77d79884b51e21cb1bd0cc343bfc7bf8560ccbe96e894489ec9",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 254, 253)",
+      "spineFraction": 0.0556,
+      "edgeResidualPx": {
+       "top": 0.7,
+       "bottom": 0.7,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6048,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a8beea02-a326-4e3f-ae9f-a28d792b56a6.webp",
+      "sourceSha256": "426e2c1776abf77d79884b51e21cb1bd0cc343bfc7bf8560ccbe96e894489ec9",
+      "method": "perspective",
+      "quad": [
+       [
+        40,
+        -2.08
+       ],
+       [
+        773.0,
+        43.56
+       ],
+       [
+        773.0,
+        1083.17
+       ],
+       [
+        46,
+        1192.52
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a8beea02-a326-4e3f-ae9f-a28d792b56a6.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "426e2c1776abf77d79884b51e21cb1bd0cc343bfc7bf8560ccbe96e894489ec9",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a8beea02-a326-4e3f-ae9f-a28d792b56a6.webp (sha256 426e2c1776abf77d79884b51e21cb1bd0cc343bfc7bf8560ccbe96e894489ec9); front-face corners [(40, -2.08), (773.0, 43.56), (773.0, 1083.17), (46, 1192.52)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7952,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 1653,
+     "title": "Legend of the Tetrarchs"
+    }
+   ],
+   "seq": 8,
+   "ownerLedger": null
+  },
+  {
+   "id": 3234,
+   "title": "Library of Ruina",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg",
+    "sha256": "5a16ab16be2d3091a785d622aa5060287de299ff285a8aea1dbe51f771280e9e",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3234",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3234-5a16ab16be.jpg",
+     "sha256": "36bfb4b4fe0b03e6d1d645eb0e05af400a439519d63ef913c5de2b3d8edd1003",
+     "width": 446,
+     "height": 562,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5969,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg",
+      "sha256": "5a16ab16be2d3091a785d622aa5060287de299ff285a8aea1dbe51f771280e9e",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.0223,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 1.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5969,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg",
+      "sourceSha256": "5a16ab16be2d3091a785d622aa5060287de299ff285a8aea1dbe51f771280e9e",
+      "method": "perspective",
+      "quad": [
+       [
+        25,
+        19.0
+       ],
+       [
+        461.98,
+        19.0
+       ],
+       [
+        462.01,
+        581.0
+       ],
+       [
+        25,
+        581.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "5a16ab16be2d3091a785d622aa5060287de299ff285a8aea1dbe51f771280e9e",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg (sha256 5a16ab16be2d3091a785d622aa5060287de299ff285a8aea1dbe51f771280e9e); front-face corners [(25, 19.0), (461.98, 19.0), (462.01, 581.0), (25, 581.0)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3234,
+     "title": "Library of Ruina"
+    }
+   ],
+   "seq": 9,
+   "ownerLedger": null
+  },
+  {
+   "id": 3211,
+   "title": "Metal Gear",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+    "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+    "source": "PRODUCT_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3211",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3211-4516ef2ca4.jpg",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "width": 669,
+     "height": 843,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6112,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(249, 249, 249)",
+      "spineFraction": 0.0213,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.9,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 13,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6112,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "method": "perspective",
+      "quad": [
+       [
+        31,
+        3.0
+       ],
+       [
+        661.3,
+        3.0
+       ],
+       [
+        659.44,
+        845.84
+       ],
+       [
+        35,
+        846.03
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 13,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg (sha256 4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed); front-face corners [(31, 3.0), (661.3, 3.0), (659.44, 845.84), (35, 846.03)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3211,
+     "title": "Metal Gear"
+    }
+   ],
+   "seq": 10,
+   "ownerLedger": null
+  },
+  {
+   "id": 3212,
+   "title": "Metal Gear 2: Solid Snake",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+    "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+    "source": "PRODUCT_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3212",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3212-4516ef2ca4.jpg",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "width": 669,
+     "height": 843,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6112,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(249, 249, 249)",
+      "spineFraction": 0.0213,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.9,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 13,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6112,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "method": "perspective",
+      "quad": [
+       [
+        31,
+        3.0
+       ],
+       [
+        661.3,
+        3.0
+       ],
+       [
+        659.44,
+        845.84
+       ],
+       [
+        35,
+        846.03
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 13,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg (sha256 4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed); front-face corners [(31, 3.0), (661.3, 3.0), (659.44, 845.84), (35, 846.03)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3212,
+     "title": "Metal Gear 2: Solid Snake"
+    }
+   ],
+   "seq": 11,
+   "ownerLedger": null
+  },
+  {
+   "id": 3213,
+   "title": "Metal Gear Solid",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+    "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+    "source": "PRODUCT_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3213",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3213-4516ef2ca4.jpg",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "width": 669,
+     "height": 843,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6112,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(249, 249, 249)",
+      "spineFraction": 0.0213,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.9,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 13,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6112,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "method": "perspective",
+      "quad": [
+       [
+        31,
+        3.0
+       ],
+       [
+        661.3,
+        3.0
+       ],
+       [
+        659.44,
+        845.84
+       ],
+       [
+        35,
+        846.03
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 13,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg (sha256 4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed); front-face corners [(31, 3.0), (661.3, 3.0), (659.44, 845.84), (35, 846.03)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3213,
+     "title": "Metal Gear Solid"
+    }
+   ],
+   "seq": 12,
+   "ownerLedger": null
+  },
+  {
+   "id": 3214,
+   "title": "Metal Gear Solid 2: Sons of Liberty",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+    "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+    "source": "PRODUCT_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3214",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3214-4516ef2ca4.jpg",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "width": 669,
+     "height": 843,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6112,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(249, 249, 249)",
+      "spineFraction": 0.0213,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.9,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 13,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6112,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "method": "perspective",
+      "quad": [
+       [
+        31,
+        3.0
+       ],
+       [
+        661.3,
+        3.0
+       ],
+       [
+        659.44,
+        845.84
+       ],
+       [
+        35,
+        846.03
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 13,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg (sha256 4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed); front-face corners [(31, 3.0), (661.3, 3.0), (659.44, 845.84), (35, 846.03)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3214,
+     "title": "Metal Gear Solid 2: Sons of Liberty"
+    }
+   ],
+   "seq": 13,
+   "ownerLedger": null
+  },
+  {
+   "id": 3215,
+   "title": "Metal Gear Solid 3: Snake Eater",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+    "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+    "source": "PRODUCT_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3215",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3215-4516ef2ca4.jpg",
+     "sha256": "31d8c9c40652f6ab1503e6efb5b09515e07fbe54aefd00d727ab6ea6963dabc0",
+     "width": 669,
+     "height": 843,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6112,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(249, 249, 249)",
+      "spineFraction": 0.0213,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.9,
+       "right": 0.5
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 13,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.6112,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "method": "perspective",
+      "quad": [
+       [
+        31,
+        3.0
+       ],
+       [
+        661.3,
+        3.0
+       ],
+       [
+        659.44,
+        845.84
+       ],
+       [
+        35,
+        846.03
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 13,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg (sha256 4516ef2ca4190a41fb475c1f648e779df5732090f9b160bd3b9b170a17fe56ed); front-face corners [(31, 3.0), (661.3, 3.0), (659.44, 845.84), (35, 846.03)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3215,
+     "title": "Metal Gear Solid 3: Snake Eater"
+    }
+   ],
+   "seq": 14,
+   "ownerLedger": null
+  },
+  {
+   "id": 2691,
+   "title": "Paw Patrol Grand Prix",
+   "priority": 4,
+   "reason": "aspect_off",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae79098c-474f-4250-9465-5ea15ce84ac8.webp",
+    "sha256": "6d1359f928e75f2e07ae269af9d3ab65012f272a2e64de11e7b5b25448ccf7d6",
+    "source": "GAMEYE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "aspect_off"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2691",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2691-6d1359f928.jpg",
+     "sha256": "5ceda76b1a5242c7c583ce3db675e0ce6bb03046fee13cf7630888c243331516",
+     "width": 1124,
+     "height": 1416,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.719,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae79098c-474f-4250-9465-5ea15ce84ac8.webp",
+      "sha256": "6d1359f928e75f2e07ae269af9d3ab65012f272a2e64de11e7b5b25448ccf7d6",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(232, 248, 255)",
+      "spineFraction": 0.1567,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.719,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae79098c-474f-4250-9465-5ea15ce84ac8.webp",
+      "sourceSha256": "6d1359f928e75f2e07ae269af9d3ab65012f272a2e64de11e7b5b25448ccf7d6",
+      "method": "perspective",
+      "quad": [
+       [
+        17,
+        0.0
+       ],
+       [
+        1065.0,
+        0.0
+       ],
+       [
+        1065.0,
+        1384.0
+       ],
+       [
+        317,
+        1384.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae79098c-474f-4250-9465-5ea15ce84ac8.webp",
+      "sourceHost": "dt.gameye.app",
+      "sourcePage": null,
+      "sourceSha256": "6d1359f928e75f2e07ae269af9d3ab65012f272a2e64de11e7b5b25448ccf7d6",
+      "embedded": "ShelfCheck perspective correction of https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae79098c-474f-4250-9465-5ea15ce84ac8.webp (sha256 6d1359f928e75f2e07ae269af9d3ab65012f272a2e64de11e7b5b25448ccf7d6); front-face corners [(17, 0.0), (1065.0, 0.0), (1065.0, 1384.0), (317, 1384.0)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7929,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 2691,
+     "title": "Paw Patrol Grand Prix"
+    }
+   ],
+   "seq": 15,
+   "ownerLedger": null
+  },
+  {
+   "id": 1198,
+   "title": "Tales from the Borderlands: A Telltale Game Series",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/f2ebf3d77c855a6df8f83e36753b79e5edd7174565976090e7729d535a236fa8/1600.jpg",
+    "sha256": "a412c28b457bc421627b234c589d15c86b88b73b7a5ec586cfba41fbaeaf910e",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:1198",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/1198-a412c28b45.jpg",
+     "sha256": "87df3a74bfc6f0a6531714fa6388dfc0d00287f9ba3eea0dfd578f9fadafb90c",
+     "width": 392,
+     "height": 489,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 0.9972,
+     "bannerPixelRatio": 0.5227,
+     "sourcePage": null,
+     "note": "Cropped: padding and case edges removed, same pixels. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/f2ebf3d77c855a6df8f83e36753b79e5edd7174565976090e7729d535a236fa8/1600.jpg",
+      "sha256": "a412c28b457bc421627b234c589d15c86b88b73b7a5ec586cfba41fbaeaf910e",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "steps": [
+       "trim uniform border/padding"
+      ]
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f2ebf3d77c855a6df8f83e36753b79e5edd7174565976090e7729d535a236fa8/1600.jpg",
+      "sourceSha256": "a412c28b457bc421627b234c589d15c86b88b73b7a5ec586cfba41fbaeaf910e",
+      "method": "crop",
+      "box": [
+       4,
+       5,
+       396,
+       494
+      ],
+      "steps": [
+       "trim uniform border/padding"
+      ],
+      "flatten": "alpha over white",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f2ebf3d77c855a6df8f83e36753b79e5edd7174565976090e7729d535a236fa8/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "a412c28b457bc421627b234c589d15c86b88b73b7a5ec586cfba41fbaeaf910e",
+      "embedded": "ShelfCheck tweak of https://storage.googleapis.com/images.pricecharting.com/f2ebf3d77c855a6df8f83e36753b79e5edd7174565976090e7729d535a236fa8/1600.jpg (sha256 a412c28b457bc421627b234c589d15c86b88b73b7a5ec586cfba41fbaeaf910e); crop box [4, 5, 396, 494]; pixels unchanged, not resized"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.8024,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 1198,
+     "title": "Tales from the Borderlands: A Telltale Game Series"
+    }
+   ],
+   "seq": 16,
+   "ownerLedger": null
+  },
+  {
+   "id": 3286,
+   "title": "The Falconeer",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/80bb20aadd97ddb3f66fe4d9333997c8de40beb3acff05bd8caa42761ccd4f68/1600.jpg",
+    "sha256": "4cac3f1ae2617c4b90d5e0b39751b5aaa0225c0c83b5e92a78f6504356f570f9",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:3286",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/3286-4cac3f1ae2.jpg",
+     "sha256": "acbc2978f31567621d2d08a829a4327293c3f19320374ef32a5f7dad35c4da68",
+     "width": 972,
+     "height": 1224,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5986,
+     "sourcePage": null,
+     "note": "Perspective-corrected: front face only, spine and background removed, resampled to PS4 case proportions. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/80bb20aadd97ddb3f66fe4d9333997c8de40beb3acff05bd8caa42761ccd4f68/1600.jpg",
+      "sha256": "4cac3f1ae2617c4b90d5e0b39751b5aaa0225c0c83b5e92a78f6504356f570f9",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "background": "plain rgb(255, 255, 255)",
+      "spineFraction": 0.018,
+      "edgeResidualPx": {
+       "top": 0.0,
+       "bottom": 0.0,
+       "right": 0.0
+      },
+      "edgeInliers": {
+       "top": 1.0,
+       "bottom": 1.0,
+       "right": 1.0
+      },
+      "creaseRefinePx": 0,
+      "backgroundMarkPx": 0,
+      "backgroundMarkTouchingPx": 0,
+      "bannerColumnSpan": 1.0,
+      "bannerPixelRatio": 0.5986,
+      "bannerFullWidth": 1.0
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/80bb20aadd97ddb3f66fe4d9333997c8de40beb3acff05bd8caa42761ccd4f68/1600.jpg",
+      "sourceSha256": "4cac3f1ae2617c4b90d5e0b39751b5aaa0225c0c83b5e92a78f6504356f570f9",
+      "method": "perspective",
+      "quad": [
+       [
+        53,
+        12.0
+       ],
+       [
+        980.0,
+        12.0
+       ],
+       [
+        980.0,
+        1236.0
+       ],
+       [
+        53,
+        1236.0
+       ]
+      ],
+      "aspect": 0.794,
+      "creaseRefinePx": 0,
+      "transform": "perspective, bicubic, 0.4% inset",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/80bb20aadd97ddb3f66fe4d9333997c8de40beb3acff05bd8caa42761ccd4f68/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "4cac3f1ae2617c4b90d5e0b39751b5aaa0225c0c83b5e92a78f6504356f570f9",
+      "embedded": "ShelfCheck perspective correction of https://storage.googleapis.com/images.pricecharting.com/80bb20aadd97ddb3f66fe4d9333997c8de40beb3acff05bd8caa42761ccd4f68/1600.jpg (sha256 4cac3f1ae2617c4b90d5e0b39751b5aaa0225c0c83b5e92a78f6504356f570f9); front-face corners [(53, 12.0), (980.0, 12.0), (980.0, 1236.0), (53, 1236.0)]; bicubic resample, nothing generated"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7952,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 3286,
+     "title": "The Falconeer"
+    }
+   ],
+   "seq": 17,
+   "ownerLedger": null
+  },
+  {
+   "id": 2959,
+   "title": "Tin Hearts",
+   "priority": 4,
+   "reason": "padded",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/a0f30a38157ddd18cd56c88239be5f29991154ad7b097990106bb80739f53aa7/1600.jpg",
+    "sha256": "5bed81a38d8fb782d2a9b4aa35e06673b9a06c4485858b431970227d88d208fb",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "padded"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2959",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2959-5bed81a38d.jpg",
+     "sha256": "d7cccbec8da2cb70669bb4b76bf4fc675c1421b66cf11946c01a24ec580d59e4",
+     "width": 772,
+     "height": 994,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4381,
+     "sourcePage": null,
+     "note": "Cropped: padding and case edges removed, same pixels. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/a0f30a38157ddd18cd56c88239be5f29991154ad7b097990106bb80739f53aa7/1600.jpg",
+      "sha256": "5bed81a38d8fb782d2a9b4aa35e06673b9a06c4485858b431970227d88d208fb",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "steps": [
+       "trim uniform border/padding"
+      ]
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/a0f30a38157ddd18cd56c88239be5f29991154ad7b097990106bb80739f53aa7/1600.jpg",
+      "sourceSha256": "5bed81a38d8fb782d2a9b4aa35e06673b9a06c4485858b431970227d88d208fb",
+      "method": "crop",
+      "box": [
+       8,
+       2,
+       780,
+       996
+      ],
+      "steps": [
+       "trim uniform border/padding"
+      ],
+      "flatten": "alpha over white",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/a0f30a38157ddd18cd56c88239be5f29991154ad7b097990106bb80739f53aa7/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "5bed81a38d8fb782d2a9b4aa35e06673b9a06c4485858b431970227d88d208fb",
+      "embedded": "ShelfCheck tweak of https://storage.googleapis.com/images.pricecharting.com/a0f30a38157ddd18cd56c88239be5f29991154ad7b097990106bb80739f53aa7/1600.jpg (sha256 5bed81a38d8fb782d2a9b4aa35e06673b9a06c4485858b431970227d88d208fb); crop box [8, 2, 780, 996]; pixels unchanged, not resized"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7762,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 2959,
+     "title": "Tin Hearts"
+    }
+   ],
+   "seq": 18,
+   "ownerLedger": null
+  },
+  {
+   "id": 2920,
+   "title": "Trek to Yomi",
+   "priority": 4,
+   "reason": "aspect_off",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/bb714ee0e5bbb007dbc0ac2987ed5cd11b3980b02546d28e3dfbf59f0e3a6aa1/1600.jpg",
+    "sha256": "70bfce400427c6509cccaec7e0739e25f38ca58db4d62da7aa2adb9b7c87a7f9",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "aspect_off"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2920",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2920-70bfce4004.jpg",
+     "sha256": "158be533e8148415793bc328f193a4fc4e2a65d7c8302c2cacb585fd18a22401",
+     "width": 798,
+     "height": 1034,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6261,
+     "sourcePage": null,
+     "note": "Cropped: padding and case edges removed, same pixels. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/bb714ee0e5bbb007dbc0ac2987ed5cd11b3980b02546d28e3dfbf59f0e3a6aa1/1600.jpg",
+      "sha256": "70bfce400427c6509cccaec7e0739e25f38ca58db4d62da7aa2adb9b7c87a7f9",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "steps": []
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/bb714ee0e5bbb007dbc0ac2987ed5cd11b3980b02546d28e3dfbf59f0e3a6aa1/1600.jpg",
+      "sourceSha256": "70bfce400427c6509cccaec7e0739e25f38ca58db4d62da7aa2adb9b7c87a7f9",
+      "method": "crop",
+      "box": [
+       0,
+       4,
+       798,
+       1038
+      ],
+      "steps": [],
+      "flatten": "alpha over white",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/bb714ee0e5bbb007dbc0ac2987ed5cd11b3980b02546d28e3dfbf59f0e3a6aa1/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "70bfce400427c6509cccaec7e0739e25f38ca58db4d62da7aa2adb9b7c87a7f9",
+      "embedded": "ShelfCheck tweak of https://storage.googleapis.com/images.pricecharting.com/bb714ee0e5bbb007dbc0ac2987ed5cd11b3980b02546d28e3dfbf59f0e3a6aa1/1600.jpg (sha256 70bfce400427c6509cccaec7e0739e25f38ca58db4d62da7aa2adb9b7c87a7f9); crop box [0, 4, 798, 1038]; pixels unchanged, not resized"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7714,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 2920,
+     "title": "Trek to Yomi"
+    }
+   ],
+   "seq": 19,
+   "ownerLedger": null
+  },
+  {
+   "id": 2848,
+   "title": "World of Outlaws: Dirt Racing",
+   "priority": 4,
+   "reason": "aspect_off",
+   "bucket": "newly flagged by the detectors",
+   "packages": [],
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/3853cb988ca9108342cd5968b50ef59e8b5361d36825cd619cc5cd2cc45231c4/1600.jpg",
+    "sha256": "8290dfe31e1f8c9b5c7fd3424b29a8054e8a3c68c09351e579c7bde033671347",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAGGED",
+    "detectorFlags": [
+     "aspect_off"
+    ],
+    "state": "UNRESOLVED_FLAGGED"
+   },
+   "correctionPriority": "other",
+   "priorDecisions": [],
+   "unit": "rectify:2848",
+   "status": "candidate_ready",
+   "ownerDecision": null,
+   "ownerLookup": [],
+   "candidates": [
+    {
+     "source": "corrected_current",
+     "match": "image displayed now",
+     "imageUrl": "audit-out/perfect-shelf/work/rectify-020/2848-8290dfe31e.jpg",
+     "sha256": "724d53e72b49e12cff96d5b49eed90077e8877c5a92040df3d1a58eac44965f2",
+     "width": 1170,
+     "height": 1518,
+     "screen": "PASS",
+     "screenFlags": [],
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5769,
+     "sourcePage": null,
+     "note": "Cropped: padding and case edges removed, same pixels. Derived from an image not yet reviewed.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/3853cb988ca9108342cd5968b50ef59e8b5361d36825cd619cc5cd2cc45231c4/1600.jpg",
+      "sha256": "8290dfe31e1f8c9b5c7fd3424b29a8054e8a3c68c09351e579c7bde033671347",
+      "source": "current",
+      "ownerVerdict": "not yet reviewed"
+     },
+     "shape": {
+      "steps": []
+     },
+     "recipe": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/3853cb988ca9108342cd5968b50ef59e8b5361d36825cd619cc5cd2cc45231c4/1600.jpg",
+      "sourceSha256": "8290dfe31e1f8c9b5c7fd3424b29a8054e8a3c68c09351e579c7bde033671347",
+      "method": "crop",
+      "box": [
+       0,
+       3,
+       1170,
+       1521
+      ],
+      "steps": [],
+      "flatten": "alpha over white",
+      "encode": "JPEG q92 optimize subsampling=0, Pillow 12.3.0"
+     },
+     "attribution": {
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/3853cb988ca9108342cd5968b50ef59e8b5361d36825cd619cc5cd2cc45231c4/1600.jpg",
+      "sourceHost": "storage.googleapis.com",
+      "sourcePage": null,
+      "sourceSha256": "8290dfe31e1f8c9b5c7fd3424b29a8054e8a3c68c09351e579c7bde033671347",
+      "embedded": "ShelfCheck tweak of https://storage.googleapis.com/images.pricecharting.com/3853cb988ca9108342cd5968b50ef59e8b5361d36825cd619cc5cd2cc45231c4/1600.jpg (sha256 8290dfe31e1f8c9b5c7fd3424b29a8054e8a3c68c09351e579c7bde033671347); crop box [0, 3, 1170, 1521]; pixels unchanged, not resized"
+     },
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "contentAspect": 0.7714,
+      "bannerTilt": 0.0
+     }
+    }
+   ],
+   "identities": [
+    {
+     "id": 2848,
+     "title": "World of Outlaws: Dirt Racing"
+    }
+   ],
+   "seq": 20,
+   "ownerLedger": null
+  }
+ ],
+ "attempts": [
+  {
+   "id": 1557,
+   "title": "112th Seed",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/abc08106ab5e7cf37508bfca8bf3039d5b3c8bb48f68716f66ade97e7445e8bc/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 7% of an edge is straight): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.691, edge tilt 0.182): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0257,
+   "edgeResidualPx": {
+    "top": 0.9,
+    "bottom": 6.9,
+    "right": 7.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.071,
+    "right": 0.134
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1558,
+   "title": "7th Sector",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/584cb586-ebfc-46a0-9804-ca0f62ac0e1e.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1558-fa66816302.jpg"
+  },
+  {
+   "id": 3220,
+   "title": "A Space for the Unbound",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/73697a30128a3f4d1fd4f18b1ae9bb927840252c368b87265596a4d55393337c/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3220-802f5ca3df.jpg"
+  },
+  {
+   "id": 36,
+   "title": "ADK Tamashii",
+   "sourceUrl": "https://limitedrungames.com/cdn/shop/products/ADKProductImage.png?height=1080&v=1576795434",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 55% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: no clear spine/front crease (spine fraction 0.290)",
+    "crop: content is not a flat rectangle (fill 0.674, edge tilt 0.850): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.561 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.2897,
+   "edgeResidualPx": {
+    "top": 5.1,
+    "bottom": 1.4,
+    "right": 0.8
+   },
+   "edgeInliers": {
+    "top": 0.693,
+    "bottom": 0.545,
+    "right": 0.839
+   },
+   "creaseRefinePx": 31
+  },
+  {
+   "id": 43,
+   "title": "AeternoBlade II",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e372887e-bcc4-4644-a9bb-0a03016e70a8.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/43-1866258e60.jpg"
+  },
+  {
+   "id": 45,
+   "title": "Afterparty",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a236a9d4-2451-4739-980e-b5b2e29ec5da.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.967, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.646 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1867,
+   "title": "Aground",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/6ec36b826795bd1ad157567e68db8a0c2b14c4e43f8da1f85e54385824499773/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.61): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.935, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0528,
+   "edgeResidualPx": {
+    "top": 1.0,
+    "bottom": 0.8,
+    "right": 0.7
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 36,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.5694,
+   "bannerFullWidth": 0.6067
+  },
+  {
+   "id": 1828,
+   "title": "Akka Arrh",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141329_de04753d-4679-4daa-9ba9-8c4fce51a7fe.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1828-c746f5f495.jpg"
+  },
+  {
+   "id": 2076,
+   "title": "Ambition Record",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141470_27e197f5-c3bc-4e3b-8664-661054e93f70.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.950, edge tilt 0.110): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.631 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2079,
+   "title": "Among Us",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/jx3ohgqjrfo5ubkm/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2079-ebff99b2af.jpg"
+  },
+  {
+   "id": 2275,
+   "title": "Apico",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/945a2f72-dc40-4413-a922-97ca07e1b91b.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.939, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.652 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0565,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 24,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4278,
+   "bannerFullWidth": 0.5767
+  },
+  {
+   "id": 3243,
+   "title": "Arcade Spirits: The New Challengers",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/6decae40f14cfb44ad85da55fef732a5139a86ffc6ac768362026ef8c649f16b/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3243-95dddd7c64.jpg"
+  },
+  {
+   "id": 2276,
+   "title": "Armed Emeth",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/140220_0d706cda-67a1-4537-bd99-067f038788d7.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.969, edge tilt 0.242): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.582 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1570,
+   "title": "Asdivine Dios",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/15bcd041-b6d1-4bac-99e9-c306d2ebe80f.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1570-ee652df949.jpg"
+  },
+  {
+   "id": 3260,
+   "title": "Asterix & Obelix: Slap Them All! 2",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/12be531eb5ba3baece7be0978ce443b4797c977c3dcc53e8a5f3fa5a04462df5/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3260-854cc566a2.jpg"
+  },
+  {
+   "id": 2500,
+   "title": "Atari Mania",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/147818_01803de0-2952-470c-a10b-97debb7aee7a.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2500-fae45cfec9.jpg"
+  },
+  {
+   "id": 2503,
+   "title": "Atelier Sophie 2: The Alchemist of the Mysterious Dream",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/99ec6e4f-59a3-4323-aab0-4afde63ddadf.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.827, edge tilt 0.020): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 2412,
+   "title": "ATV Renegades",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6d9d8734-1237-4fc1-81ff-eb47a297c55a.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2412-8204ad75e3.jpg"
+  },
+  {
+   "id": 123,
+   "title": "Away: Journey to the Unexpected",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/65ced169-113b-4e81-ad0c-d15067d042c6.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no clear spine/front crease (spine fraction 0.232)",
+    "crop: content is not a flat rectangle (fill 0.955, edge tilt 0.092): render, angled or photographed case",
+    "crop: cropped aspect 0.655 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(250, 251, 248)",
+   "spineFraction": 0.2316,
+   "edgeResidualPx": {
+    "top": 0.8,
+    "bottom": 0.7,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 2511,
+   "title": "Barbie Project Friendship",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/af60f37c-11f7-4bbb-8af4-8de98a05dee1.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2511-b94609b400.jpg"
+  },
+  {
+   "id": 1897,
+   "title": "Batbarian: Testament of the Primordials",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/cdb6339f0ed025f759c276cb806bb9626625b1bac5f4597d6df13187577a2cbf/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 8% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 11.9px > 7.8px): collector box, watermark or overlapping object",
+    "perspective: bottom-left corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.832, edge tilt 0.140): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0304,
+   "edgeResidualPx": {
+    "top": 1.0,
+    "bottom": 8.2,
+    "right": 11.9
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.078,
+    "right": 0.159
+   },
+   "creaseRefinePx": 22
+  },
+  {
+   "id": 136,
+   "title": "Batman: The Telltale Series",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/1d8b1cc4-de1c-485f-80a3-71e17a83b0b7.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.663 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 155,
+   "title": "Below",
+   "sourceUrl": "https://meridiem-games.com/backoffice/public/ckfinder/userfiles/files/below_mockup_eng.png",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 1.377 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2519,
+   "title": "Beyond Good & Evil: 20th Anniversary Edition",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/of2wt2r33t2zqbyp/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.54): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.893, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.649 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(242, 238, 226)",
+   "spineFraction": 0.1103,
+   "edgeResidualPx": {
+    "top": 1.6,
+    "bottom": 2.8,
+    "right": 2.9
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 106,
+   "backgroundMarkTouchingPx": 48,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3321,
+   "bannerFullWidth": 0.5433
+  },
+  {
+   "id": 2522,
+   "title": "Black Book",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/137703_889b18e7-d8c2-43e8-96b2-7a1839e20107.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped aspect 0.665 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1496,
+   "title": "Blacksea Odyssey",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a1823843-b66e-458c-883f-51b8153d19a9.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 5.4px > 3.8px): collector box, watermark or overlapping object",
+    "perspective: top-left corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.897, edge tilt 0.105): render, angled or photographed case",
+    "crop: cropped aspect 0.709 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0692,
+   "edgeResidualPx": {
+    "top": 3.8,
+    "bottom": 4.9,
+    "right": 5.4
+   },
+   "edgeInliers": {
+    "top": 0.989,
+    "bottom": 0.847,
+    "right": 0.807
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 178,
+   "title": "Blaster Master Zero II",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/de385521-c512-4121-8d99-b72bc1260ddb.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: a mark on the background touches the case front (576 px): refused, never removed",
+    "crop: content is not a flat rectangle (fill 0.801, edge tilt 0.787): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.623 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(226, 226, 226)",
+   "spineFraction": 0.1181,
+   "edgeResidualPx": {
+    "top": 2.9,
+    "bottom": 4.7,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 0.799,
+    "bottom": 0.838,
+    "right": 0.854
+   },
+   "creaseRefinePx": 17,
+   "backgroundMarkPx": 9978,
+   "backgroundMarkTouchingPx": 576
+  },
+  {
+   "id": 2288,
+   "title": "Blazing Beaks",
+   "sourceUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/94909-1.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.935, edge tilt 0.113): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 2290,
+   "title": "Bloodrayne: ReVamped",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/8ccc5057-c38e-40c5-aebc-c9dc11deb08b.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.954, edge tilt 0.102): render, angled or photographed case",
+    "crop: cropped aspect 0.645 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2032,
+   "title": "Bloodshore",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2e769555-c1b7-4572-b876-18fa8a9e688d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped aspect 0.641 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2446,
+   "title": "Boxville",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/145156_ed180fae-eae0-4e70-98dc-75f4e6b56959.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2446-d8aa01f80f.jpg"
+  },
+  {
+   "id": 2239,
+   "title": "Breakers Collection",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6529984c-209a-4d58-8c4f-4a1290fb10ab.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.956, edge tilt 0.125): render, angled or photographed case",
+    "crop: cropped aspect 0.717 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 2081,
+   "title": "Brigandine: The Legend of Runersia",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/3978dcda582ab67eb2414671fd79c79a973656d8801fa1ffff9252effaf06349/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2081-6a11eada88.jpg"
+  },
+  {
+   "id": 1913,
+   "title": "Brotherhood United",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/7c98e0e4da8f9749d35559260195e86edf8cc6346c4d1dbf3ee34bfdd0fa793e/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.62): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.936, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.0456,
+   "edgeResidualPx": {
+    "top": 0.7,
+    "bottom": 0.7,
+    "right": 0.7
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 50,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.6774,
+   "bannerFullWidth": 0.62
+  },
+  {
+   "id": 2447,
+   "title": "Brunswick Pro Bowling",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/f46f1546-a7db-41f3-9d96-82b6980e50fa.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 16% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 9.3px > 8.6px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.594, edge tilt 0.873): render, angled or photographed case"
+   ],
+   "background": "plain rgb(7, 7, 7)",
+   "spineFraction": 0.019,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 9.3,
+    "right": 9.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.659,
+    "right": 0.155
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 209,
+   "title": "Buddy Simulator 1984",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141631_c4b557db-b7ee-4ca5-9126-bcb9776aa2eb.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/209-985bd085f6.jpg"
+  },
+  {
+   "id": 2541,
+   "title": "Buried Stars",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/87cfb570d97a2efb2bd488021a89f5fcc4c8c44a3c4eaddd36000f3e334ba1ea/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2541-d9a973f8fb.jpg"
+  },
+  {
+   "id": 234,
+   "title": "Cat Quest",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c8d1eb35-d26f-448b-b2f1-fa446d7f56e5.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.963, edge tilt 0.040): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 1898,
+   "title": "Catty & Batty: The Spirit Guide",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/80ea5f32352cd89e10497877b90c28afe866245027e32700d534ee617210f1a9/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.54): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.943, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.655 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0632,
+   "edgeResidualPx": {
+    "top": 1.0,
+    "bottom": 0.5,
+    "right": 4.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4487,
+   "bannerFullWidth": 0.5433
+  },
+  {
+   "id": 2253,
+   "title": "Clockwork Aquario",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/955dd8f3-8153-40bf-8dcc-6ff92283bcb0.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2253-b9576f5b6c.jpg"
+  },
+  {
+   "id": 3308,
+   "title": "Colossus Down",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f165821dee606e4dc7e952fad08c0dae67d0c1befb8537c2c50b2267cf0b0ce8/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3308-fc7330ceef.jpg"
+  },
+  {
+   "id": 2300,
+   "title": "Core Keeper",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3e19c383-ae0d-4c87-9c76-5a932eaff831.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2300-2702f3e94a.jpg"
+  },
+  {
+   "id": 2250,
+   "title": "Cotton Fantasy",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2aa0c0e7-81bf-4fac-8746-eb2ba5886a28.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2250-66f53a6cc1.jpg"
+  },
+  {
+   "id": 1594,
+   "title": "Crash Dummy",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/cddc908494d2033a6a86fae9b5225fed43af769413f586d96f95107a0228d3e2/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.819, edge tilt 0.100): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.521 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 281,
+   "title": "Crossing Souls",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/68fe2d23-c5e6-4221-a2a3-78583f0193cd.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/281-324aa027c5.jpg"
+  },
+  {
+   "id": 297,
+   "title": "Dangun Feveron",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/bb7fbc2c-1b4e-4a8c-88d3-f0976ef0aea9.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/297-b5ed004c2b.jpg"
+  },
+  {
+   "id": 2302,
+   "title": "Darius Cozmic Revelation",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/138314_a33465a1-8d70-4b03-929e-7f11fd7026e1.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front is below 300 px",
+    "crop: content is not a flat rectangle (fill 0.916, edge tilt 0.073): render, angled or photographed case",
+    "crop: cropped aspect 0.707 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0889,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.7,
+    "right": 2.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 5,
+   "backgroundMarkTouchingPx": 5,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.675,
+   "bannerFullWidth": 1.0
+  },
+  {
+   "id": 3309,
+   "title": "DARQ",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/60b8b2f6d323eb74149ae3ad8b08244aa80a0f79e912396701475f19571f82f0/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3309-3320949858.jpg"
+  },
+  {
+   "id": 2218,
+   "title": "Dead Island Definitive Edition",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/bf9a8297-0658-4edf-ab78-b0c102585996.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.947, edge tilt 0.091): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 335,
+   "title": "DEADBOLT",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/da1031a9cc4ce2eb811b83ededf7ef17ab07271fe925eed6ab7344b914f18fc1/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: a mark on the background touches the case front (246 px): refused, never removed",
+    "crop: content is not a flat rectangle (fill 0.936, edge tilt 0.043): render, angled or photographed case",
+    "crop: cropped aspect 0.632 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.162,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.9,
+    "right": 0.9
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.931,
+    "right": 0.981
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 940,
+   "backgroundMarkTouchingPx": 246
+  },
+  {
+   "id": 1598,
+   "title": "Deathwish Enforcers",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/28667e4bd3ec25c8919bd53c1381450540a7bd765be35ed0adb5be12f57117be/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.634 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2859,
+   "title": "Deer Hunter Reloaded",
+   "sourceUrl": "https://images.launchbox-app.com/r2_5eeb48b9-0155-4c50-aae0-58fe7708f744.png",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.415 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2007,
+   "title": "Demon's Tilt",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/223a0dabfcf6155613e69174137a1ddcbfd4599428f9779a1a14beef17d6a2bb/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop"
+   ]
+  },
+  {
+   "id": 1602,
+   "title": "Desert Child",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e7ed4ae3-6f19-4b33-9ad9-6e700022ff4a.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1602-3eee6b6686.jpg"
+  },
+  {
+   "id": 1985,
+   "title": "Dogurai",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/a70dcfe995b10d5e2c4487b4d737c83825277403ee60872ce566adac79a00988/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1985-452f766d00.jpg"
+  },
+  {
+   "id": 386,
+   "title": "Don't Starve Together: Console Edition",
+   "sourceUrl": "https://images.launchbox-app.com/a74a21e1-39a0-497a-a689-3260510d3690.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 14% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.6px > 3.0px): collector box, watermark or overlapping object",
+    "perspective: bottom-left corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.877, edge tilt 0.033): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(16, 13, 8)",
+   "spineFraction": 0.1316,
+   "edgeResidualPx": {
+    "top": 2.5,
+    "bottom": 3.6,
+    "right": 3.6
+   },
+   "edgeInliers": {
+    "top": 0.144,
+    "bottom": 0.592,
+    "right": 0.418
+   },
+   "creaseRefinePx": 14
+  },
+  {
+   "id": 1799,
+   "title": "Don't Starve: Console Edition",
+   "sourceUrl": "https://images.launchbox-app.com/f87f4e96-d723-4f65-aed9-433f3618e719.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 7% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.7px > 3.3px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.796, edge tilt 0.240): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(21, 15, 27)",
+   "spineFraction": 0.0598,
+   "edgeResidualPx": {
+    "top": 3.7,
+    "bottom": 3.5,
+    "right": 3.7
+   },
+   "edgeInliers": {
+    "top": 0.069,
+    "bottom": 0.364,
+    "right": 0.28
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 396,
+   "title": "Downwell",
+   "sourceUrl": "https://images.launchbox-app.com/95d8a852-82b5-484d-a230-ccbda46dda1a.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 11% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 5.5px > 4.9px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.225, edge tilt 0.007): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0225,
+   "edgeResidualPx": {
+    "top": 5.5,
+    "bottom": 3.5,
+    "right": 2.6
+   },
+   "edgeInliers": {
+    "top": 0.108,
+    "bottom": 0.142,
+    "right": 0.117
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 3223,
+   "title": "DreadOut 2",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/fb7c93c87a5c28b37fcf67636d5e5ef8886d7d16b4e730389301017b5fb4cb8e/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3223-486d270dc0.jpg"
+  },
+  {
+   "id": 1802,
+   "title": "Dungeon Munchies",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/b07ffcb3-72e8-45a1-9523-6248dde83890.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1802-419e76478e.jpg"
+  },
+  {
+   "id": 3160,
+   "title": "Dungeons II",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/bbad9ad4279f6ab37238dc40e68c61adaf76e40fe3c4b380c29b64917809678d/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.923, edge tilt 0.048): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.391 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2031,
+   "title": "Dustwind - The Last Resort",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/cd847096-3e8c-4a4e-9b56-5a635ff30d01.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2031-950514217b.jpg"
+  },
+  {
+   "id": 434,
+   "title": "Effie",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/eb788a2a-ecd7-46af-b9a8-1892a9b81b94.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.937, edge tilt 0.033): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: cropped aspect 0.718 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 435,
+   "title": "Elex",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/598d171c8c601a42c9a4e68719ad7a69c3fbbc05272d1c533bc650bec41f8452/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.565 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1872,
+   "title": "Enter Digiton: Heart of Corruption",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/7f4d88fae33134fe857153cdc277617d182d19c93f314f1d84a4b955459bf1be/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.57): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.933, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0546,
+   "edgeResidualPx": {
+    "top": 0.9,
+    "bottom": 0.9,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3857,
+   "bannerFullWidth": 0.57
+  },
+  {
+   "id": 1928,
+   "title": "Escape From Tethys",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/19e70d2402f1363bd3b86d4ffa0cdffd1301f131db57064ca0ac65280a3b8877/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 11% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 14.9px > 9.4px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.727, edge tilt 0.125): render, angled or photographed case"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0173,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 14.9,
+    "right": 10.5
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.192,
+    "right": 0.105
+   },
+   "creaseRefinePx": 45
+  },
+  {
+   "id": 449,
+   "title": "Evoland: Legendary Edition",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/eb51d3c25ca4aa4bb84b7f808b534758150c37425252771220a22ec0f61687d4/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/449-3ecb9e7e5a.jpg"
+  },
+  {
+   "id": 2307,
+   "title": "Exophobia",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/6fea99bb-e488-4e72-b19e-b2ff9eac78b1.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: a mark on the background touches the case front (3229 px): refused, never removed",
+    "crop: crop would cut part of the PS4 banner"
+   ],
+   "background": "plain rgb(47, 92, 166)",
+   "spineFraction": 0.1559,
+   "edgeResidualPx": {
+    "top": 6.9,
+    "bottom": 0.0,
+    "right": 0.9
+   },
+   "edgeInliers": {
+    "top": 0.982,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 16660,
+   "backgroundMarkTouchingPx": 3229
+  },
+  {
+   "id": 2837,
+   "title": "Farming Simulator 22",
+   "sourceUrl": "https://images.launchbox-app.com/c1a53aa6-64b0-4d81-8098-3b01d8cb8ed0.png",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2837-072fca5b56.jpg"
+  },
+  {
+   "id": 3300,
+   "title": "Fashion Police Squad",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/8511493f092ed841c75a88c6e07223a0117ae86a4b5853445c25780a447be6e8/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop"
+   ]
+  },
+  {
+   "id": 469,
+   "title": "Fat Princess Adventures",
+   "sourceUrl": "https://images.launchbox-app.com/471116ee-27c1-44cf-b151-1c1700d3cb85.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.873, edge tilt 0.113): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1537,
+   "title": "Forgotten City",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/143005_2eb045c2-87c0-4219-a055-8299dc002685.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1537-91a63525e8.jpg"
+  },
+  {
+   "id": 2586,
+   "title": "Garden Simulator",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/9ea9b5d8e287083cebf2bbc737e15e38df604f6a2d487a4a66f572cee92e0b2c/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2586-81ea4d2f0f.jpg"
+  },
+  {
+   "id": 2588,
+   "title": "Gargoyles Remastered",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/278b04eb-2962-4279-8858-c0a5f8ac0fb6.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2588-3bee557ea6.jpg"
+  },
+  {
+   "id": 2471,
+   "title": "Get Star / Guardian",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/z6fadzmemer75v5k/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2471-fd429ebae3.jpg"
+  },
+  {
+   "id": 2595,
+   "title": "Gigantosaurus: Dino Sports",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/wnvizvwyprogosgt/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.907, edge tilt 0.045): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.699 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2082,
+   "title": "Ginga Force",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/93416f147c48d6c7cd4f3b742038387e39bd547ae54d029c3eee3e27b204ec7b/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 3.7px > 3.2px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.934, edge tilt 0.100): render, angled or photographed case",
+    "crop: cropped aspect 0.651 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 252, 255)",
+   "spineFraction": 0.0447,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 3.7,
+    "right": 3.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.989,
+    "right": 0.878
+   },
+   "creaseRefinePx": 7
+  },
+  {
+   "id": 2597,
+   "title": "Girls und Panzer: Dream Tank Match",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/71adc395-920b-45f2-b656-abb8b55d6512.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2597-b18b83f504.jpg"
+  },
+  {
+   "id": 3233,
+   "title": "God of Rock",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/159b80fdf57315e7b4dd190044fb70a816c27bc277f737d1473819edc62e09f5/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3233-3a069ef6ad.jpg"
+  },
+  {
+   "id": 1883,
+   "title": "Golf Club Wasteland",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/c91e2f52-3b34-4af6-a4b7-3ceb4c5eb72d.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.928, edge tilt 0.013): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: cropped aspect 0.704 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 559,
+   "title": "Guacamelee! Super Turbo Championship Edition",
+   "sourceUrl": "https://images.launchbox-app.com/aae2e31e-f0e9-420c-8c58-1a1334340929.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.917, edge tilt 0.018): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1633,
+   "title": "Hatsune Miku: Project Diva Future Tone",
+   "sourceUrl": "https://images.launchbox-app.com/40d9182a-4073-4b3d-8fa4-e5d07fbaac87.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.601 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1882,
+   "title": "Heidelberg 1693",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/7d4c69d7a7890c9a12e858eb8e3eddd4cb38a8997f10b33f009ef2bcf4f176d0/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 11% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 14.1px > 7.8px): collector box, watermark or overlapping object",
+    "perspective: top-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.926, edge tilt 0.115): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0234,
+   "edgeResidualPx": {
+    "top": 1.0,
+    "bottom": 8.5,
+    "right": 14.1
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.111,
+    "right": 0.252
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 583,
+   "title": "Hello Neighbor: Hide & Seek",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/884e3887-d6ab-4a4f-a1ce-d33acb7a2129.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/583-240e5d555f.jpg"
+  },
+  {
+   "id": 1888,
+   "title": "Helvetii",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/0e8c49ba99a911eca7a968ab0c5bc0286aae8a7823228e7abe669c92c234ff8d/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.51): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.944, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.062,
+   "edgeResidualPx": {
+    "top": 0.7,
+    "bottom": 1.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 0.996
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3237,
+   "bannerFullWidth": 0.51
+  },
+  {
+   "id": 1639,
+   "title": "Home: A Unique Horror Adventure",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/decb108f-ec6b-412f-a8d4-00e2c403bb31.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front is below 300 px",
+    "crop: content is not a flat rectangle (fill 0.941, edge tilt 0.111): render, angled or photographed case",
+    "crop: cropped aspect 0.649 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "plain rgb(244, 255, 251)",
+   "spineFraction": 0.058,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.6,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 9,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.5812,
+   "bannerFullWidth": 1.0
+  },
+  {
+   "id": 2020,
+   "title": "I Saw Black Clouds",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/6c45bc0acde3c8a2f4b170da298457c0754107e3b872a364096c9e8acc101fa5/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop"
+   ]
+  },
+  {
+   "id": 615,
+   "title": "Illusion of L'Phalcia",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/88ac4c25-e42f-47e9-9430-061511c01661.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.962, edge tilt 0.028): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 644,
+   "title": "Jotun: Valhalla Edition",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/d838fba6-aae6-46b6-ba98-f0d21aed003b.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped aspect 0.643 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 655,
+   "title": "Kandagawa Jet Girls",
+   "sourceUrl": "https://images.launchbox-app.com/1959a00d-4e58-48d4-be39-c58c002eafa1.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.906, edge tilt 0.000): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: cropped aspect 1.067 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1648,
+   "title": "Kill the Bad Guy",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fced42d6-8fcb-4471-905f-0a8a4e928143.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1648-b59f399f21.jpg"
+  },
+  {
+   "id": 1906,
+   "title": "Kingdom of Arcadia",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/eb6e72c0bfd12dfcdc771a85878d5d9d6341c634405d3538d3755b44903bb49d/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.56): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.931, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.051,
+   "edgeResidualPx": {
+    "top": 1.1,
+    "bottom": 1.2,
+    "right": 0.7
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3832,
+   "bannerFullWidth": 0.5567
+  },
+  {
+   "id": 1649,
+   "title": "La-Mulana",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/e2c3eed57cd9f6f0316d0edbf1bb64329d70b4e4af45c1e8381049c66bfa78c0/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 70% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 9.5px > 9.5px): collector box, watermark or overlapping object",
+    "perspective: bottom-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.876, edge tilt 0.100): render, angled or photographed case"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.1643,
+   "edgeResidualPx": {
+    "top": 9.5,
+    "bottom": 8.1,
+    "right": 1.9
+   },
+   "edgeInliers": {
+    "top": 0.988,
+    "bottom": 0.695,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 686,
+   "title": "La-Mulana 2",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/e2c3eed57cd9f6f0316d0edbf1bb64329d70b4e4af45c1e8381049c66bfa78c0/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 70% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 9.5px > 9.5px): collector box, watermark or overlapping object",
+    "perspective: bottom-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.876, edge tilt 0.100): render, angled or photographed case"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.1643,
+   "edgeResidualPx": {
+    "top": 9.5,
+    "bottom": 8.1,
+    "right": 1.9
+   },
+   "edgeInliers": {
+    "top": 0.988,
+    "bottom": 0.695,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 688,
+   "title": "Lair of the Clockwork God",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/02b4ee2d-70b5-40c7-b0db-42871d4772b3.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/688-5cfe85629b.jpg"
+  },
+  {
+   "id": 1652,
+   "title": "Leap of Fate",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97qMv7feYrY2R0RNzAKqkHZ_xj2rm4wYyV1RknqLgwy1wuW3qN4DEvBUb-Lha0FqhGOCGuoYwVxD-41ngWja5qQcB8AUI-os3CLFmR849q_nn2-inc19CiiBz9Ey1xz3AAwzl5AndcSc04HE-vLMtwcpzCP_g/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 3.5px > 3.0px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.907, edge tilt 0.100): render, angled or photographed case",
+    "crop: cropped aspect 0.686 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.0724,
+   "edgeResidualPx": {
+    "top": 3.5,
+    "bottom": 0.7,
+    "right": 0.5
+   },
+   "edgeInliers": {
+    "top": 0.973,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 2648,
+   "title": "Legend Of Heroes: Trails From Zero",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/fd62d90c-b8da-4d2f-99a1-1e568946d267.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.529 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2650,
+   "title": "Legend of Mana Remastered",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/06626cb8-ee15-4112-b700-d83eecb13c73.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.61): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.958, edge tilt 0.080): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.669 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.074,
+   "edgeResidualPx": {
+    "top": 0.7,
+    "bottom": 0.7,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 22,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.367,
+   "bannerFullWidth": 0.6133
+  },
+  {
+   "id": 1653,
+   "title": "Legend of the Tetrarchs",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a8beea02-a326-4e3f-ae9f-a28d792b56a6.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1653-426e2c1776.jpg"
+  },
+  {
+   "id": 3234,
+   "title": "Library of Ruina",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/5b6d6c74763e51c15a08f40e54ed9328bf97e0f5d5af7f24f3f3afb36e70d3fe/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3234-5a16ab16be.jpg"
+  },
+  {
+   "id": 1904,
+   "title": "Light Fairytale Episode 1",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/70f99bdc9077255c72e5fca56cb029781d5f3a93e8df41d90055ebea4939d56a/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.935, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0468,
+   "edgeResidualPx": {
+    "top": 0.9,
+    "bottom": 0.8,
+    "right": 0.9
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3897,
+   "bannerFullWidth": 0.5767
+  },
+  {
+   "id": 728,
+   "title": "Lord of the Rings: Gollum",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139848_d417cc32-1c18-4b87-a397-47878fb12688.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/728-4863ce8073.jpg"
+  },
+  {
+   "id": 732,
+   "title": "Lovers in a Dangerous Spacetime",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0f0aa5a7-3d5b-458d-80e1-1c6975096635.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/732-e6df60a729.jpg"
+  },
+  {
+   "id": 733,
+   "title": "Lumines Remastered",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/0b0e69aa-0709-4811-986e-9fb654171e1b.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/733-e963ac8b25.jpg"
+  },
+  {
+   "id": 1844,
+   "title": "MACROSS -Shooting Insight-",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/rigmzw2qbu5xllxu/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.59): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.936, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(254, 255, 255)",
+   "spineFraction": 0.0456,
+   "edgeResidualPx": {
+    "top": 0.7,
+    "bottom": 0.8,
+    "right": 0.7
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3968,
+   "bannerFullWidth": 0.5867
+  },
+  {
+   "id": 1894,
+   "title": "Mayhem Brawler",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/214a69cf3db9d9bb2774f30aa18ebbdc8e44823aad526bb192a95c689cbb06c2/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.56): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.895, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.051,
+   "edgeResidualPx": {
+    "top": 1.1,
+    "bottom": 1.0,
+    "right": 1.1
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.381,
+   "bannerFullWidth": 0.5567
+  },
+  {
+   "id": 3211,
+   "title": "Metal Gear",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3211-4516ef2ca4.jpg"
+  },
+  {
+   "id": 3212,
+   "title": "Metal Gear 2: Solid Snake",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3212-4516ef2ca4.jpg"
+  },
+  {
+   "id": 3213,
+   "title": "Metal Gear Solid",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3213-4516ef2ca4.jpg"
+  },
+  {
+   "id": 3214,
+   "title": "Metal Gear Solid 2: Sons of Liberty",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3214-4516ef2ca4.jpg"
+  },
+  {
+   "id": 3215,
+   "title": "Metal Gear Solid 3: Snake Eater",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/corry4rzmbqawecambrb/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3215-4516ef2ca4.jpg"
+  },
+  {
+   "id": 775,
+   "title": "Metropolis: Lux Obscura",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/696f1069cbef1388ecce5fd2cb15be39f890de51bd473047589ed0a1f3225d6b/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 15% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 11.7px > 7.8px): collector box, watermark or overlapping object",
+    "perspective: bottom-left corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.865, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0269,
+   "edgeResidualPx": {
+    "top": 0.9,
+    "bottom": 10.5,
+    "right": 11.7
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.254,
+    "right": 0.146
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1887,
+   "title": "Milli & Greg",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f65b8481cbb35e0cf6c3db5a1372057abe1ee8c8e644a91d6b0ce6519424bb5f/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.56): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.933, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.051,
+   "edgeResidualPx": {
+    "top": 1.1,
+    "bottom": 1.0,
+    "right": 1.1
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.381,
+   "bannerFullWidth": 0.5567
+  },
+  {
+   "id": 791,
+   "title": "Monster Hunter: World",
+   "sourceUrl": "https://images.launchbox-app.com/b93bd761-acb8-4c74-9cef-959771ba1f0a.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.952, edge tilt 0.025): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 3087,
+   "title": "My Universe: Fashion Boutique",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/5bf00807eb53f233d29aed71e87b35e65eb43410495f2ab53a5202313823dc40/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.913, edge tilt 0.000): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 3091,
+   "title": "My Universe: School Teacher",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/28bfe72f0fd562925c9943ffdd65900e83cae71d9a2f7d2a21d687c799f28802/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3091-f075804d03.jpg"
+  },
+  {
+   "id": 2656,
+   "title": "Naruto x Boruto: Ultimate Ninja Storm Connections",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/78e38523-63cd-48ae-b8a6-ee83694ba2a9.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2656-d2bbe83ce2.jpg"
+  },
+  {
+   "id": 2847,
+   "title": "Need for Speed: Hot Pursuit Remastered",
+   "sourceUrl": "https://images.launchbox-app.com/r2_afed234d-4ec0-4699-82ff-3321817a83bd.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.432 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 831,
+   "title": "Neon City Riders",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/587dc29a-d636-412e-9435-ba51319b0412.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.61): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.938, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.652 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 254, 255)",
+   "spineFraction": 0.062,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.9,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 35,
+   "backgroundMarkPx": 6,
+   "backgroundMarkTouchingPx": 6,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4098,
+   "bannerFullWidth": 0.61
+  },
+  {
+   "id": 832,
+   "title": "NeuroVoider",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/282f482269deba1ce88788016c87b4cc7d79a17d58ddf86d6933acb00abdcec8/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/832-1a9b1ea224.jpg"
+  },
+  {
+   "id": 2934,
+   "title": "Nickelodeon All-Star Brawl",
+   "sourceUrl": "https://images.launchbox-app.com/fd6d3c8d-81f2-4c99-bc94-91130a77dd89.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.958, edge tilt 0.020): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.384 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 851,
+   "title": "No More Heroes III [Day 1 Edition]",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/333dfc39-48af-435c-8010-365e1b8cc204.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/851-38a9573630.jpg"
+  },
+  {
+   "id": 1683,
+   "title": "Obey Me",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/eb334481c975e55476cf2434e95ca7ec235876fb435db9e6aaa3385aab4cba89/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.922, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0468,
+   "edgeResidualPx": {
+    "top": 1.0,
+    "bottom": 0.9,
+    "right": 0.8
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3902,
+   "bannerFullWidth": 0.58
+  },
+  {
+   "id": 858,
+   "title": "Observer",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/018f69d7-ef89-4f95-b2b5-4b7cafed836b.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.903, edge tilt 0.033): render, angled or photographed case",
+    "crop: cropped aspect 0.644 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2786,
+   "title": "OlliOlli2: Welcome to Olliwood",
+   "sourceUrl": "https://ecommerce.datablitz.com.ph/cdn/shop/products/1_2_b8cccdea-3bea-46b0-b863-3d8dc6f346e7.jpg?v=1676787204",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 5% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: bottom-right corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.521, edge tilt 0.005): render, angled or photographed case"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.0272,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 6.1,
+    "right": 8.5
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.056,
+    "right": 0.051
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 2677,
+   "title": "Outbreak Contagious Memories",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/aaf4e4fe-7824-48b7-acbc-1b2115cc16b2.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: a mark on the background touches the case front (3115 px): refused, never removed",
+    "crop: content is not a flat rectangle (fill 0.931, edge tilt 0.110): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: cropped aspect 0.648 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(29, 97, 67)",
+   "spineFraction": 0.0912,
+   "edgeResidualPx": {
+    "top": 2.7,
+    "bottom": 4.1,
+    "right": 3.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 0.938
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 7137,
+   "backgroundMarkTouchingPx": 3115
+  },
+  {
+   "id": 882,
+   "title": "Outer Wilds",
+   "sourceUrl": "https://images.launchbox-app.com/041ea783-aa2b-41c9-ae6b-7d8a8020934d.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/882-b1bb41aef1.jpg"
+  },
+  {
+   "id": 1885,
+   "title": "Pato Box",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/335297c239c8fd7018b149e4f1db9cab605543290f124303bed1077ec5b7f0fb/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 14% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 11.5px > 7.8px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.868, edge tilt 0.125): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0234,
+   "edgeResidualPx": {
+    "top": 1.0,
+    "bottom": 8.7,
+    "right": 11.5
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.137,
+    "right": 0.443
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 2691,
+   "title": "Paw Patrol Grand Prix",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ae79098c-474f-4250-9465-5ea15ce84ac8.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2691-6d1359f928.jpg"
+  },
+  {
+   "id": 2333,
+   "title": "Persona 3 Portable",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/139120_acc188c3-9b2c-40b9-b437-c74550fee743.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2333-fd5d521f46.jpg"
+  },
+  {
+   "id": 1694,
+   "title": "Popcorn Rocket",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/y4xx5kq4rhlnknap/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1694-55d82d0824.jpg"
+  },
+  {
+   "id": 2942,
+   "title": "Pro Fishing Simulator",
+   "sourceUrl": "https://images.launchbox-app.com/ee97eee8-3465-4641-b80b-7cecb89bf4e4.png",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.936, edge tilt 0.018): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 3078,
+   "title": "Pure Pool",
+   "sourceUrl": "https://images.launchbox-app.com/326690b3-eb67-4bd5-b24a-20f5606a183e.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.599, edge tilt 0.087): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.675 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 960,
+   "title": "Rainbow Skies",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/ec4756b0-c029-4c73-ae1d-db68dc0d6899.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.956, edge tilt 0.090): render, angled or photographed case",
+    "crop: cropped aspect 0.635 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1907,
+   "title": "Ravva and the Cyclops Curse",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/053184a637bb5c416bc09a56ff84580fba0d94fbeb10075448181d14e954c427/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.56): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.932, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.051,
+   "edgeResidualPx": {
+    "top": 1.1,
+    "bottom": 1.0,
+    "right": 1.1
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4047,
+   "bannerFullWidth": 0.5567
+  },
+  {
+   "id": 1702,
+   "title": "Red Death",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/a5e442bd049e45d5f5f7efb405bc3a8f5ead187ed5bcf3c3738e22a02cea8c2c/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.56): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.927, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(249, 255, 255)",
+   "spineFraction": 0.0498,
+   "edgeResidualPx": {
+    "top": 0.8,
+    "bottom": 0.8,
+    "right": 0.9
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3829,
+   "bannerFullWidth": 0.56
+  },
+  {
+   "id": 2044,
+   "title": "Redemption Reapers",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/143291_8ee88c3f-9a19-4f72-9606-5b23b9af30bc.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped aspect 0.700 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2452,
+   "title": "Rendering Ranger R2 Rewind",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/5521e78b-fe5e-4edf-8432-6a24d14a22ab.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.940, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.651 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "transparent",
+   "spineFraction": 0.0389,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 32,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.406,
+   "bannerFullWidth": 0.58
+  },
+  {
+   "id": 2121,
+   "title": "Resident Evil HD Remaster",
+   "sourceUrl": "https://images.launchbox-app.com/ebedd92d-d279-4ed6-a266-e6591f513261.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.839, edge tilt 0.030): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1000,
+   "title": "Risk of Rain 2",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/a0f0a296-a750-4235-8fff-09d997ab202f.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.946, edge tilt 0.022): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 1004,
+   "title": "Riverbond",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/3ac7a83f-7954-42aa-bf39-2d5861fcc6e4.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1004-ca8b18ee31.jpg"
+  },
+  {
+   "id": 1711,
+   "title": "Robozarro",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/712bb98f6a261d304710a65b688c8937a0c200c55993cee4ef01d6939b7c2cb5/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.56): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.932, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.653 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.051,
+   "edgeResidualPx": {
+    "top": 1.1,
+    "bottom": 1.2,
+    "right": 0.6
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3796,
+   "bannerFullWidth": 0.56
+  },
+  {
+   "id": 2003,
+   "title": "Rocketbirds: Hardboiled Chicken",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e2b86a6c-0e68-4633-849e-d9362ca3a82c.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped aspect 0.646 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1713,
+   "title": "Rogue Aces",
+   "sourceUrl": "https://images.launchbox-app.com/6b453c99-5379-4281-87fe-4dd241a963d6.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.928, edge tilt 0.095): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1016,
+   "title": "Rogue Legacy",
+   "sourceUrl": "https://images.launchbox-app.com/46a9f68b-325e-4eb0-8c45-df9aa8381ce9.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.775, edge tilt 0.128): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 2782,
+   "title": "Russian Subway Dogs",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/038785ae-26ba-40e9-96b3-74a05ebcee1f.webp",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2782-b70607328b.jpg"
+  },
+  {
+   "id": 1719,
+   "title": "Saints Row: Gat Out of Hell",
+   "sourceUrl": "https://images.launchbox-app.com/fc735582-ba47-4897-9b85-556a3694479d.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1034,
+   "title": "Samurai Shodown V Special",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/e6c0cfc3aa8264a5ea89c90465a1f70b5d4749001e33c2cc7ce2b862fc7651b6/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped aspect 0.652 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2004,
+   "title": "Scott Pilgrim vs. The World: The Game - Complete Edition",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/53dcf359-4d4c-42fd-ae86-a03107f86824.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.968, edge tilt 0.102): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2724,
+   "title": "Seed Of Life",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/2ef0e80c-00d3-4a4f-a99d-b4c9024200e6.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2724-20e7c53713.jpg"
+  },
+  {
+   "id": 1047,
+   "title": "Semispheres",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94-iI2nd3E51J8eZ3KUjctWPeP6_DqMDR9Wv5B0UZa2T2UyFDZ_j7WYNNBxNpOTclD5MfBloeIjMEfK0UgiaKcpZ3c1CXqD0Qa02Ha9X58INIfitdn1QQjPrK3_SHn5g9WAUD9--wGP4mHMQT56yQ5DbWDvYw/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front is below 300 px",
+    "crop: content is not a flat rectangle (fill 0.913, edge tilt 0.156): render, angled or photographed case",
+    "crop: cropped aspect 0.674 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "plain rgb(254, 254, 254)",
+   "spineFraction": 0.1081,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 0.6,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.5554,
+   "bannerFullWidth": 1.0
+  },
+  {
+   "id": 1050,
+   "title": "Senran Kagura: Estival Versus",
+   "sourceUrl": "https://images.launchbox-app.com/5df971c1-cec3-450c-826c-d02604393912.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1050-f630149a2c.jpg"
+  },
+  {
+   "id": 1858,
+   "title": "Shinorubi",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f6aa198feab57fea48651b6b04e0b75560824af13f0a352c70ab67d8fe8f1d6e/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.55): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.942, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.655 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(254, 252, 255)",
+   "spineFraction": 0.0659,
+   "edgeResidualPx": {
+    "top": 0.7,
+    "bottom": 0.7,
+    "right": 3.7
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 0.979
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3271,
+   "bannerFullWidth": 0.5467
+  },
+  {
+   "id": 2437,
+   "title": "Skyhill",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/6638ccdc8e9921ec30da92512862459f3d0f5dee754ce64a85bce66dd3a2a4b2/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2437-1631b2273b.jpg"
+  },
+  {
+   "id": 1083,
+   "title": "Skylanders Imaginators",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/d16c5e37-00e9-48c5-8188-c6ddd321a611.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.965, edge tilt 0.022): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 1086,
+   "title": "Skylanders Trap Team",
+   "sourceUrl": "https://images.launchbox-app.com/2bf985db-d334-4702-8a35-719a2a2773cd.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 25% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.3px > 3.0px): collector box, watermark or overlapping object",
+    "perspective: top-left corner falls outside the image",
+    "perspective: bottom-left corner falls outside the image",
+    "crop: content is not a flat rectangle (fill 0.760, edge tilt 0.050): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: cropped aspect 0.925 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "plain rgb(0, 141, 212)",
+   "spineFraction": 0.1553,
+   "edgeResidualPx": {
+    "top": 3.3,
+    "bottom": 3.0,
+    "right": 3.3
+   },
+   "edgeInliers": {
+    "top": 0.531,
+    "bottom": 0.245,
+    "right": 0.415
+   },
+   "creaseRefinePx": 12
+  },
+  {
+   "id": 1530,
+   "title": "Slain: Back from Hell",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e29cec0a-9b7c-403a-ae8a-f3e278563aea.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped aspect 0.667 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1860,
+   "title": "Smelter",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/3b2a015c8ea7f0a56cf3b731906f4fd484fb294e4d2a10f2fe2a1491d979765f/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.46): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.939, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.655 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(254, 255, 255)",
+   "spineFraction": 0.0689,
+   "edgeResidualPx": {
+    "top": 0.8,
+    "bottom": 0.7,
+    "right": 1.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3237,
+   "bannerFullWidth": 0.4633
+  },
+  {
+   "id": 1104,
+   "title": "Song of Memories",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/4ce73908-4c12-489b-9305-89d454f490a1.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped aspect 0.713 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1878,
+   "title": "Sophstar",
+   "sourceUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/110193-1.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 7% of an edge is straight): collector box, watermark or overlapping object",
+    "crop: crop would cut part of the PS4 banner"
+   ],
+   "background": "plain rgb(59, 107, 177)",
+   "spineFraction": 0.0154,
+   "edgeResidualPx": {
+    "top": 0.0,
+    "bottom": 2.0,
+    "right": 5.6
+   },
+   "edgeInliers": {
+    "top": 0.547,
+    "bottom": 1.0,
+    "right": 0.065
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 3098,
+   "title": "Spike Volleyball",
+   "sourceUrl": "https://images.launchbox-app.com/6a64b4b3-39db-4854-8cc5-386950b8f027.png",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.948, edge tilt 0.022): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 1140,
+   "title": "Stardew Valley",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/875e7276-b528-4088-b9dc-065d82b41c10.webp",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: cropped front is below 300 px"
+   ]
+  },
+  {
+   "id": 1144,
+   "title": "SteamWorld Dig 2",
+   "sourceUrl": "https://images.launchbox-app.com/2bb08f11-0d0f-4380-8d87-26977b2fb890.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.742, edge tilt 0.475): render, angled or photographed case",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1981,
+   "title": "SturmFront - The Mutant War: Übel Edition",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/546402f0c8418d5df06d88a17436e985b42211af67663ba8355fa9545ed66b98/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.55): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.945, edge tilt 0.107): render, angled or photographed case",
+    "crop: cropped aspect 0.647 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(253, 255, 253)",
+   "spineFraction": 0.0684,
+   "edgeResidualPx": {
+    "top": 0.7,
+    "bottom": 0.7,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 0.997
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.3104,
+   "bannerFullWidth": 0.55
+  },
+  {
+   "id": 1167,
+   "title": "Subnautica",
+   "sourceUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/dd5635d3-7ca4-469b-8283-c246b1c37dab.webp",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1167-63d2ecb425.jpg"
+  },
+  {
+   "id": 2000,
+   "title": "Super Daryl Deluxe",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/b19cc9b2a8ca34acf0ff79d96a8f04c20a3aee8ddf6f2c347a69d2d7539e5791/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.61): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.938, edge tilt 0.113): render, angled or photographed case",
+    "crop: cropped aspect 0.652 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.0556,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 1.0,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 34,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.4216,
+   "bannerFullWidth": 0.6133
+  },
+  {
+   "id": 1931,
+   "title": "Super Skull Smash GO! 2 Turbo",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/51720576930f33f89771ee44461bfcb1600d1583c73db92d02fd822cfda2f6f2/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 32% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 11.8px > 9.5px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.954, edge tilt 0.045): render, angled or photographed case"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0186,
+   "edgeResidualPx": {
+    "top": 0.6,
+    "bottom": 11.8,
+    "right": 7.5
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.323,
+    "right": 0.971
+   },
+   "creaseRefinePx": 17
+  },
+  {
+   "id": 2729,
+   "title": "Tadeo Jones: La Tabla Esmeralda",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/3a7594979be994d7543e4a8daf3231467487adccf9e2c983597bab2728d52cef/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 1198,
+   "title": "Tales from the Borderlands: A Telltale Game Series",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f2ebf3d77c855a6df8f83e36753b79e5edd7174565976090e7729d535a236fa8/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1198-a412c28b45.jpg"
+  },
+  {
+   "id": 1229,
+   "title": "The Complex",
+   "sourceUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/82015-1.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1229-5293da2ccb.jpg"
+  },
+  {
+   "id": 3286,
+   "title": "The Falconeer",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/80bb20aadd97ddb3f66fe4d9333997c8de40beb3acff05bd8caa42761ccd4f68/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3286-4cac3f1ae2.jpg"
+  },
+  {
+   "id": 3235,
+   "title": "The Legend of Heroes: Trails into Reverie",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/e74048bed7d4086bc9d789dd7f596a5f221593571bdcd96a30d7d64f7a09439b/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3235-2063e281fe.jpg"
+  },
+  {
+   "id": 3236,
+   "title": "The Legend of Heroes: Trails through Daybreak",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/7flc5qfvpaw6vawa/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/3236-f903db1147.jpg"
+  },
+  {
+   "id": 1277,
+   "title": "The Missing: JJ Macfield and the Island of Memories",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/f90a0ba149e810117177b2fce2ab439ff0d89f7e151b498f9c3ab7065aeb1ee1/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1277-3b65560e87.jpg"
+  },
+  {
+   "id": 1278,
+   "title": "The Mummy Demastered",
+   "sourceUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/62699-1.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop"
+   ]
+  },
+  {
+   "id": 2046,
+   "title": "The TakeOver",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/81c1cda863b82d629e13e9b6ed8f44140078b1e1c5381c8843507a00bf407f25/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (residual 9.5px > 8.9px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.924, edge tilt 0.040): render, angled or photographed case",
+    "crop: cropped aspect 0.635 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.1595,
+   "edgeResidualPx": {
+    "top": 9.5,
+    "bottom": 2.4,
+    "right": 1.2
+   },
+   "edgeInliers": {
+    "top": 0.995,
+    "bottom": 0.882,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0
+  },
+  {
+   "id": 1300,
+   "title": "The Talos Principle: Deluxe Edition",
+   "sourceUrl": "https://images.launchbox-app.com/e8a8d55d-35c2-4884-8bab-053fdeb94ab0.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.958, edge tilt 0.040): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 2959,
+   "title": "Tin Hearts",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/a0f30a38157ddd18cd56c88239be5f29991154ad7b097990106bb80739f53aa7/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2959-5bed81a38d.jpg"
+  },
+  {
+   "id": 1334,
+   "title": "Tokyo Ghoul: re Call to Exist",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95R30bTy9cqTRsDV2HpR5IcNtQAUlEiv5IT0AgqSwfx159Po73aIt7FMvwJDAy6EplC9dsRKire1_hMt2U75bDu4TWhOoSeXw3qhTRKWA9CNDsdw05JLy3OZqp9ruV8S5H96TDwbcd_jvhJI7MfK-Yk3Sy_nA/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.966, edge tilt 0.020): render, angled or photographed case",
+    "crop: cropped aspect 0.709 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2195,
+   "title": "Tomb Raider II",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/aruncwqyjud2vrdq/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2195-fc610246a1.jpg"
+  },
+  {
+   "id": 2196,
+   "title": "Tomb Raider III: Adventures of Lara Croft",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/aruncwqyjud2vrdq/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2196-fc610246a1.jpg"
+  },
+  {
+   "id": 2920,
+   "title": "Trek to Yomi",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/bb714ee0e5bbb007dbc0ac2987ed5cd11b3980b02546d28e3dfbf59f0e3a6aa1/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2920-70bfce4004.jpg"
+  },
+  {
+   "id": 1371,
+   "title": "Trover Saves the Universe",
+   "sourceUrl": "https://images.launchbox-app.com/1154aaa3-0b1f-44cf-9fc3-f26ce0095546.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1371-268a464cea.jpg"
+  },
+  {
+   "id": 1378,
+   "title": "Unbox: Newbie's Adventure",
+   "sourceUrl": "https://images.launchbox-app.com/d6b0a778-3d5b-4189-857e-27fcbe758612.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1378-7db7a92bdf.jpg"
+  },
+  {
+   "id": 2110,
+   "title": "Uncharted 3: Drake's Deception Remastered",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/ebf1d5a4bf1bad00e17c9e1d45d7a41a94858a2830ea0be58d7d3bccd9f0e2a3/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.889, edge tilt 0.055): render, angled or photographed case"
+   ]
+  },
+  {
+   "id": 2751,
+   "title": "Unruly Heroes",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/e7e4598a263eb59465a004dbd5cadb3868782c70c0ea68fa40f01878e4dbcdf0/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.93): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.940, edge tilt 0.035): render, angled or photographed case",
+    "crop: cropped aspect 0.573 is outside a PS4 front (0.72-0.86): needs manual crop or straightening",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "plain rgb(248, 236, 252)",
+   "spineFraction": 0.055,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 14,
+   "backgroundMarkPx": 35,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 0.9972,
+   "bannerPixelRatio": 0.417,
+   "bannerFullWidth": 0.9333
+  },
+  {
+   "id": 1984,
+   "title": "Unto The End",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/84f258686c7358c94c8086be37c836544b173bfa70a312ddff99c3313097c6e4/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: banner does not run edge to edge (0.58): spine left in or banner cut",
+    "crop: content is not a flat rectangle (fill 0.904, edge tilt 0.110): render, angled or photographed case",
+    "crop: cropped aspect 0.654 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.0468,
+   "edgeResidualPx": {
+    "top": 1.0,
+    "bottom": 0.9,
+    "right": 1.2
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.39,
+   "bannerFullWidth": 0.58
+  },
+  {
+   "id": 2977,
+   "title": "V-Rally 4",
+   "sourceUrl": "https://images.launchbox-app.com/235763ac-26c9-4cb5-b719-948e3b95fb25.png",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2977-242e715ae7.jpg"
+  },
+  {
+   "id": 2753,
+   "title": "Vampire: The Masquerade Swansong",
+   "sourceUrl": "https://images.launchbox-app.com/47eb5f13-6fa9-44b5-8d30-c37970a9bf79.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2753-77891e10a3.jpg"
+  },
+  {
+   "id": 1935,
+   "title": "War Theatre",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/adf58c065da1fccde168805cd83167ac6dbaac31f12811d56b0a9d1076bb62dc/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: outline is not a clean case edge (only 16% of an edge is straight): collector box, watermark or overlapping object",
+    "perspective: outline is not a clean case edge (residual 3.1px > 3.0px): collector box, watermark or overlapping object",
+    "crop: content is not a flat rectangle (fill 0.909, edge tilt 0.068): render, angled or photographed case"
+   ],
+   "background": "plain rgb(0, 0, 0)",
+   "spineFraction": 0.028,
+   "edgeResidualPx": {
+    "top": 0.5,
+    "bottom": 3.1,
+    "right": 2.8
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 0.162,
+    "right": 0.724
+   },
+   "creaseRefinePx": 9
+  },
+  {
+   "id": 2040,
+   "title": "Who Pressed Mute on Uncle Marcus?",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/6450516669c044049afb7181fb023c6a9f85423059d1cdc4a7e93cc08bf86c37/1600.jpg",
+   "sourceSource": "current",
+   "result": "perspective",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2040-b9dff79c9f.jpg"
+  },
+  {
+   "id": 2255,
+   "title": "Wonder Boy Anniversary Collection",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/6870398d0401af0a9fd9d53dedb576b19a544cc6b44dee5ad35dd6d9173aa816/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.524 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 2848,
+   "title": "World of Outlaws: Dirt Racing",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/3853cb988ca9108342cd5968b50ef59e8b5361d36825cd619cc5cd2cc45231c4/1600.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2848-8290dfe31e.jpg"
+  },
+  {
+   "id": 1790,
+   "title": "Worms Battlegrounds",
+   "sourceUrl": "https://images.launchbox-app.com/27422062-5b5e-477c-9843-fffd2c53e4d7.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/1790-dd482adae4.jpg"
+  },
+  {
+   "id": 3097,
+   "title": "Worms Rumble",
+   "sourceUrl": "https://images.launchbox-app.com/9bba8838-739d-43f5-9a5d-1471d83d97a7.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.945, edge tilt 0.013): render, angled or photographed case",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.300 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1472,
+   "title": "Yakuza Kiwami",
+   "sourceUrl": "https://images.launchbox-app.com/669e8560-b4f9-4f42-8b23-65a2d6475686.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: no PS4 banner found in the top band"
+   ]
+  },
+  {
+   "id": 2442,
+   "title": "Yum Yum Cookstar",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/80c6e6b38a168a674954a8b8bc0fa45082d189e8c7e4d8b68800c7a89750c409/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: content is not a flat rectangle (fill 0.891, edge tilt 0.020): render, angled or photographed case",
+    "crop: crop would cut part of the PS4 banner",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.504 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1485,
+   "title": "Zanki Zero: Last Beginning",
+   "sourceUrl": "https://images.launchbox-app.com/r2_480e2408-7fcc-4267-a233-10369c82c7d9.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: no plain background: photo or full-bleed image",
+    "crop: crop would remove more than thin case edges (possible artwork loss): needs manual crop",
+    "crop: cropped aspect 0.442 is outside a PS4 front (0.72-0.86): needs manual crop or straightening"
+   ]
+  },
+  {
+   "id": 1491,
+   "title": "Zone of the Enders: The 2nd Runner MARS",
+   "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97rNoFhj5oz0DHAe-fnLcAajl0BdDAhC9aFiesMrIlj8O7heoWPjTf3t5OukyAqc2bKDtTj8YRX56buTf6zCl06-eHDFpR4Zmu5cIMJENmzpQdgEyGNK1VOV4Yyp7VEfh2w1o9TDvjnhYxJ-bmVqwfXMBLtrQ/1600.jpg",
+   "sourceSource": "current",
+   "result": "refused",
+   "why": [
+    "perspective: corrected front is below 300 px",
+    "crop: cropped front is below 300 px"
+   ],
+   "background": "plain rgb(255, 255, 255)",
+   "spineFraction": 0.0888,
+   "edgeResidualPx": {
+    "top": 0.9,
+    "bottom": 0.5,
+    "right": 0.0
+   },
+   "edgeInliers": {
+    "top": 1.0,
+    "bottom": 1.0,
+    "right": 1.0
+   },
+   "creaseRefinePx": 0,
+   "backgroundMarkPx": 0,
+   "backgroundMarkTouchingPx": 0,
+   "bannerColumnSpan": 1.0,
+   "bannerPixelRatio": 0.6634,
+   "bannerFullWidth": 1.0
+  },
+  {
+   "id": 2780,
+   "title": "Zorro the Chronicles",
+   "sourceUrl": "https://images.launchbox-app.com/9cfc6dd3-15f4-4a0a-b834-3e52b002f760.jpg",
+   "sourceSource": "current",
+   "result": "crop",
+   "preview": "audit-out/perfect-shelf/work/rectify-020/2780-fd31ed26c8.jpg"
+  }
+ ]
+}
