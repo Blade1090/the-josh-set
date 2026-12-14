@@ -1,5 +1,17 @@
 # Compilation pricing model — proposal for approval (2026-12-13)
 
+> **Approved and implemented 2026-12-14.** Josh approved Model A, the package-price label and the Buy-tool qualifier.
+> - **Detail page:** under CIB MARKET it reads "via BioShock: The Collection (3 games): package price, not a standalone price for this
+>   game" (`price-fix.js`).
+> - **Buy tool:** shows "$X package price" plus an explanation line. Verdict math is unchanged (`fun-features-v103.js`).
+>   `price-product-inherited-v086.js` adds `productGames`.
+> - **`tools/price-runtime-audit.mjs`** now matches the app: INCLUDED 2,831, priced 2,821, pending 10, no-reliable-data 0, Model A
+>   139 identities via 66 packages. The fixes:
+>   - it runs the real `census-finalize.js`;
+>   - it loads `model-fix.js`;
+>   - it loads the price layers that pages append at runtime (`price-maintenance-v001.js`, `price-nrd-cleanup-v091.js`).
+
+
 Builds on `audit-out/compilation-pricing-model-design.md` (Models A/B/C). Measured on `release/rc-2026-12-14` in the running app
 (the in-page `priceFor()`, INCLUDED 2,831).
 

@@ -56,7 +56,13 @@ const writeJson = (dir, f, v) => fs.writeFileSync(path.join(dir, f), JSON.string
 // 3. A silently deleted ADD_GAMEYE decision is refused and nothing is written.
 const victim = originalDecisions.decisions.filter((d) => d.action === 'ADD_GAMEYE').at(-1);
 {
-  const dir = sandbox((d) => writeJson(d, 'audit-out/hltb-research-decisions.json', { ...originalDecisions, decisions: originalDecisions.decisions.filter((x) => x !== victim && !(x.id === victim.id && x.action === 'ADD_GAMEYE')) }));
+  // Also drop the victim's GameEye candidate evidence: with its evidence present the builder legitimately
+  // re-derives the same row (nothing is lost), which is not the silent deletion this case must catch.
+  const dir = sandbox((d) => {
+    writeJson(d, 'audit-out/hltb-research-decisions.json', { ...originalDecisions, decisions: originalDecisions.decisions.filter((x) => x !== victim && !(x.id === victim.id && x.action === 'ADD_GAMEYE')) });
+    const cp = path.join(d, 'audit-out/gameye-hltb-candidates.json'), cand = JSON.parse(fs.readFileSync(cp, 'utf8'));
+    delete cand[String(victim.id)]; writeJson(d, 'audit-out/gameye-hltb-candidates.json', cand);
+  });
   const before = read(dir, 'hltb-v105-research.js'), beforeDec = read(dir, 'audit-out/hltb-research-decisions.json');
   const r = run(dir);
   check(r.status === 1 && /verified row would be dropped/.test(r.stderr), `deleting the decision for "${victim.title}" without evidence is refused`);

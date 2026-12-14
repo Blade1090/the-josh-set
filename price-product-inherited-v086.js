@@ -175,6 +175,8 @@
         pc:best.group.title, c:best.rec.c,
         source:'PriceCharting verified — product-inherited (Model A)',
         productInherited:true, productTitle:best.group.title,
+        // INCLUDED identities this package covers, for the owner-approved (2026-12-14) "via <package>" label.
+        productGames:new Set((best.group.ids||[]).filter(id=>typeof byId==='undefined'||byId.get(id)?.set==='INCLUDED')).size,
       };
     };
     window.SHELFCHECK_PRODUCT_INHERITED_PRICING={registeredProducts:PRODUCT_PRICES.length,version:1};
