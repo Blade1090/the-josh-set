@@ -26,3 +26,23 @@ const records=s.collectionRecords(s.parse(header+',metacritic,Developer,ReleaseT
 assert.equal(records.mean,12);assert.equal(records.median,12);assert.equal(records.longest,3);assert.equal(records.rated.length,2);assert.equal(records.meanRating,61.5);assert.equal(records.paid.length,1);assert.equal(records.valued[0].title,'B');assert.equal(records.valued.at(-1).title,'A');assert.equal(records.bands.reduce((n,b)=>n+b[1],0),2);assert.equal(records.bargains.length,1);assert.equal(records.days,4);
 const play=s.playtimeRecords([{title:'Long',h:50},{title:'Short',h:3},{title:'Unknown',h:null},{title:'Zero',h:0}],x=>x.h);assert.equal(play.known.length,2);assert.equal(play.long.x.title,'Long');assert.equal(play.short.x.title,'Short');assert.equal(play.total,53);assert.equal(play.mean,26.5);assert.equal(s.collectionRecords([]).median,null);assert.equal(s.playtimeRecords([],()=>null).long,null);
 console.log('collection records: price/paid separation, score coverage, streak, bands, HLTB extrema and empty data passed');
+
+const games=[{id:1,title:'A'},{id:2,title:'B'},{id:3,title:'C'},{id:4,title:'D'}];
+const mapped=s.matchRouletteRecords([
+ {title:'A [Premium Edition]',platform:'PS4',rating:97,value:15,date:'2026-01-01'},
+ {title:'B',platform:'PS4',rating:33,value:4,date:'2025-01-01'},
+ {title:'Bundle',platform:'PS4',rating:99,value:90,date:'2024-01-01'},
+ {title:'D',platform:'Nintendo Switch',rating:100,value:1,date:'2023-01-01'},
+ {title:'A',platform:'PS4',rating:97,value:16,date:'2026-02-01'}
+],games,{normalize:v=>String(v).toLowerCase(),products:k=>k==='bundle'?{ids:[3,4]}:null});
+assert.equal(mapped.size,2);assert.equal(mapped.get(1).rating,97);assert.equal(mapped.get(1).value,null);assert.equal(mapped.get(1).date,'2026-01-01');assert.equal(mapped.get(2).rating,33);
+const rw={},rd={readyState:'loading',createElement:()=>({textContent:''}),head:{appendChild(){}},addEventListener(){}};
+vm.runInContext(read('shelf-roulette-v001.js'),vm.createContext({window:rw,document:rd}));
+const rr=rw.SHELFCHECK_ROULETTE,ps=[{id:1,title:'A',h:5},{id:2,title:'B',h:41},{id:3,title:'C',h:0},{id:4,title:'D',h:6},{id:5,title:'E',h:50}];
+const meta=new Map([[1,{rating:90,value:19,date:'2026-01-01'}],[2,{rating:33,value:9,date:'2025-01-01'}],[3,{rating:80,value:50,date:'2026-03-01'}],[4,{rating:null,value:0,date:null}],[5,{rating:60,value:10,date:'2026-04-01'}]]);
+const mode=(id,ready=true)=>Array.from(rr.filterMode(id,ps,ps,meta,x=>x.h,x=>x.id!==4,ready),x=>x.id);
+assert.equal(rr.modes.length,10);
+for(const [id,expected] of Object.entries({classic:[1,2,3,4,5],dumpster:[2],critical:[1],gems:[1],quick:[1],commitment:[2,5],expensive:[3],dust:[2],cheap:[2],blind:[]}))assert.deepEqual(mode(id),expected,id);
+assert.deepEqual(mode('dumpster',false),[]);assert.deepEqual(mode('quick',false),[1]);
+assert.deepEqual(Array.from(rr.filterMode('blind',ps,ps,meta,x=>x.h,()=>true,true),x=>x.id),[4]);
+console.log('roulette modes: all ten rules, missing data, exact identity matching and compilation isolation passed');

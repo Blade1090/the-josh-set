@@ -145,6 +145,32 @@ function install(){
  // The stats parse is independent; any error must not block or modify ownership.
  if(typeof importCSV==='function'){const original=importCSV;importCSV=async function(f){const before=stateCache?.ownershipAudit?.at;const result=await original.apply(this,arguments);try{if(stateCache?.ownershipAudit?.at&&stateCache.ownershipAudit.at!==before){const d=date(f.name.match(/\d{4}[-_]\d{2}[-_]\d{2}/)?.[0])||day();write(addInventory(read(),parse(await f.text(),f.name,d)))}}catch(err){console.warn('Stats capture skipped',err)}return result}}
 }
-window.SHELFCHECK_STATS={parse,aggregate,addInventory,date,price,current,recordLive,milestoneRows,collectionRecords,playtimeRecords};
+// Match imported PS4 records to individual games; never spread bundle metadata.
+function matchRouletteRecords(rows,games,opts={}){
+ const normalize=opts.normalize||key,aliases=opts.aliases||(()=>[]),products=opts.products||(()=>null);
+ const canonical=new Map(),alias=new Map(),byGame=new Map(),out=new Map();
+ const index=(map,k,id)=>{if(k){if(!map.has(k))map.set(k,new Set());map.get(k).add(id)}};
+ for(const g of games){byGame.set(g.id,g);index(canonical,normalize(g.title),g.id);for(const a of aliases(g)||[])index(alias,normalize(a),g.id)}
+ const lookup=k=>{const p=products(k);if(p&&new Set(p.ids||[]).size>1)return{stop:true};const exact=canonical.get(k);if(exact)return exact.size===1?{id:[...exact][0]}:{stop:true};if(p){const ids=[...new Set(p.ids||[])];if(ids.length===1&&byGame.has(ids[0]))return{id:ids[0]};return{stop:true}}const a=alias.get(k);return a?(a.size===1?{id:[...a][0]}:{stop:true}):null};
+ const article=k=>k.startsWith('the ')?k.slice(4):'the '+k;
+ for(const r of rows){
+  if(!ps4(r.platform))continue;const k=normalize(r.title);if(!k)continue;let hit=lookup(k)||lookup(article(k));
+  if(!hit){const base=r.title.replace(/\s*(?:\[(?:premium|deluxe|gold|ultimate|standard|day one|limited|collector'?s|game of the year|goty|launch) edition\]|\((?:premium|deluxe|gold|ultimate|standard|day one|limited|collector'?s|game of the year|goty|launch) edition\))\s*$/i,'');
+   if(base!==r.title){const b=normalize(base);hit=lookup(b)||lookup(article(b))}
+  }
+  if(!hit||hit.stop||!byGame.has(hit.id))continue;
+  if(!out.has(hit.id))out.set(hit.id,[]);out.get(hit.id).push(r);
+ }
+ const consistent=(rs,k,valid)=>{const vals=[...new Set(rs.map(r=>r[k]).filter(valid))];return vals.length===1?vals[0]:null};
+ return new Map([...out].map(([id,rs])=>[id,{rating:consistent(rs,'rating',n=>Number.isFinite(n)&&n>=0&&n<=100),value:consistent(rs,'value',n=>Number.isFinite(n)&&n>0),date:rs.map(r=>r.date).filter(d=>date(d)).sort()[0]||null}]));
+}
+function rouletteRecords(){
+ const snapshot=read().inventories.filter(i=>i.rows.some(r=>ps4(r.platform))).sort((a,b)=>b.observed.localeCompare(a.observed))[0];
+ if(!snapshot||typeof items==='undefined'||typeof norm!=='function')return{ready:false,records:new Map()};
+ const games=items.filter(g=>g.set==='INCLUDED');
+ const products=k=>typeof productMap!=='undefined'?productMap.get(k)||null:null;
+ return {ready:true,records:matchRouletteRecords(snapshot.rows,games,{normalize:norm,aliases:g=>typeof aliasesById!=='undefined'?aliasesById.get(g.id)||[]:[],products})};
+}
+window.SHELFCHECK_STATS={parse,aggregate,addInventory,date,price,current,recordLive,milestoneRows,collectionRecords,playtimeRecords,matchRouletteRecords,rouletteRecords};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install);else install();
 })();
