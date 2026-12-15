@@ -47,6 +47,28 @@ try{
  await page.getByRole('heading',{name:'Critical acclaim',exact:true}).waitFor();
  await page.locator('.scstats-tile').filter({hasText:'Highest rated'}).getByText('97/100',{exact:true}).waitFor();
  await page.locator('.scstats-tile').filter({hasText:'Lowest rated'}).getByText('33/100',{exact:true}).waitFor();
+ // Use actual unplayed owned identities, excluding multi-game product names.
+ const owned=await page.evaluate(()=>items.filter(x=>x.set==='INCLUDED'&&effectiveStatus(x)==='OWNED'&&!window.SHELFCHECK_ROULETTE.isPlayed(x)&&!window.SHELFCHECK_ROULETTE.isBeaten(x)&&!(productMap.get(norm(x.title))?.ids?.length>1)).slice(0,4).map(x=>({id:x.id,title:x.title})));
+ assert.ok(owned.length>=3,'test needs at least 3 baseline owned games');
+ const quote=v=>'"'+String(v).replaceAll('"','""')+'"';
+ const rouletteCsv=['Platform,Category,UserRecordType,Title,CreatedAt,YourPrice,PricePaid,metacritic',...owned.map((x,i)=>['PS4','Games','Owned',quote(x.title),'2026-01-01',i===0?5:15,'?',i===0?33:i===1?97:i===2?85:'?'].join(','))].join('\r\n');
+ await page.locator('#scstatsFile').setInputFiles({name:'2026_12_15_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(rouletteCsv)});
+ await page.locator('.scstats-tile').filter({hasText:'Highest rated'}).getByText('97/100',{exact:true}).waitFor();
+ await page.evaluate(()=>dlg.close());
+ await page.locator('#shelfRouletteBtn').click();
+ assert.equal(await page.locator('.roulette-mode-grid button').count(),10);
+ await page.locator('[data-mode="dumpster"]').click();
+ await page.locator('.roulette-card').filter({hasText:owned[0].title}).getByText('Metacritic 33/100',{exact:true}).waitFor();
+ assert.equal(await page.locator('.roulette-card').count(),1);
+ await page.locator('[data-mode="critical"]').click();
+ await page.locator('.roulette-card').filter({hasText:owned[1].title}).getByText('Metacritic 97/100',{exact:true}).waitFor();
+ await page.locator('[data-mode="classic"]').click();
+ assert.equal(await page.locator('[data-mode="classic"]').getAttribute('aria-pressed'),'true');
+ await page.evaluate(()=>dlg.close());
+ await page.getByRole('button',{name:'📊 COLLECTION STATS',exact:true}).click();
+ await page.locator('#scstatsFile').setInputFiles({name:'2026_12_15_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(ratedCsv)});
+ await page.locator('.scstats-tile').filter({hasText:'Lowest rated'}).getByText('33/100',{exact:true}).waitFor();
+
  await page.getByRole('button',{name:'2026 Wrapped'}).click();
  await page.getByText('1 games recorded',{exact:true}).waitFor();
  assert.equal(await page.locator('.scstats-wall,.scstats-game').count(),0,'Wrapped must not render a full game gallery');
@@ -62,7 +84,7 @@ try{
  // Confirm the local app can precache and enter the stats page while offline.
  await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:90000});
  const build=await page.evaluate(()=>window.SHELFCHECK_UPDATE.workerBuild());
- assert.equal(build,'shelfcheck-v246');
+ assert.equal(build,'shelfcheck-v247');
  await ctx.setOffline(true);
  await page.reload({waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});
