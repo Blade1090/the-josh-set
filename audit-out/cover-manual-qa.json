@@ -1,19 +1,11 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "notes": "Art Department QA synchronized to the live physical-only census. All actionable cover REVIEW cases from the audited queue are now either fixed, intentionally retained as verified physical FALLBACK art, or canonically excluded from the census when no qualifying physical PS4 release exists.",
   "confirmed_bad": [],
   "fallback": [
     {
-      "title": "ADK Tamashii",
-      "reason": "real physical product shot, but angled instead of clean straight-on front"
-    },
-    {
       "title": "N++",
       "reason": "official Limited Run physical package render, angled rather than a flat front scan"
-    },
-    {
-      "title": "Below",
-      "reason": "official Meridiem Games physical PS4 boxed-edition product render; clean retail package but not a flat front scan"
     },
     {
       "title": "Redout",
@@ -315,6 +307,14 @@
     {
       "title": "Scourge Bringer",
       "reason": "fixed 2026-12-14: replaced by an owner-approved corrected front (Perfect Shelf rectify-019, covers/ps4/2342.jpg, sha256 5cac4657f086e5b3); earlier fallback label: official Pix'n Love physical PS4 product shot; angled rather than a flat front scan"
+    },
+    {
+      "title": "ADK Tamashii",
+      "reason": "fixed 2026-12-15: replaced by an owner-approved front (Perfect Shelf replace-032, https://images.launchbox-app.com/609089b1-1034-493b-b0fe-159e72b8057a.jpg, sha256 c1be0dbd9f3af08f); earlier fallback label: real physical product shot, but angled instead of clean straight-on front"
+    },
+    {
+      "title": "Below",
+      "reason": "fixed 2026-12-15: replaced by an owner-approved front (Perfect Shelf replace-030, covers/ps4/155.jpg, sha256 04f12843343c0a5c); earlier fallback label: official Meridiem Games physical PS4 boxed-edition product render; clean retail package but not a flat front scan"
     }
   ],
   "eligibility": []

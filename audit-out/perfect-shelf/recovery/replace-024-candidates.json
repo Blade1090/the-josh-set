@@ -1,0 +1,1675 @@
+{
+ "summary": {
+  "campaign": "replace-024",
+  "generatedAt": "2026-12-15T00:32:37+00:00",
+  "round": "consolidated: round 023 (limitedrun+estarland+stores+redart+wikipedia) + round 024 (pricecharting+pricecharting_variant) over the phase-2 flags, screened and visually QC-ed",
+  "targets": 135,
+  "units": 27,
+  "candidates": 28,
+  "pass": 28,
+  "byPriority": {
+   "REPLACE backlog (owner rejected the image shown)": 10,
+   "missing artwork": 16,
+   "newly flagged by the detectors": 15,
+   "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)": 94
+  },
+  "stopped": null,
+  "screenedBy": "tools/lib/cover_detectors.py FLAT_FRONT (campaign 003)",
+  "screenedUnits": 135,
+  "screenedCandidates": 235,
+  "sources": {
+   "pricecharting": 18,
+   "estarland": 10
+  },
+  "visualReview": {
+   "at": "2026-12-15T00:35:06+00:00",
+   "rejected": 84,
+   "movedToReplace021": 23,
+   "note": "candidates for identities already open in replace-021 were added to that card (one record per identity)"
+  },
+  "offerAs": "not offered as a gallery: its visually passed candidates are offered in replace-021"
+ },
+ "coverInputsHash": "2f2bb5b77815f7f07f8f2ab8e718c94700a16e6b6153eae5188d902a5a8f76d9",
+ "standard": "Authentic, flat, front-facing PS4 retail front with the genuine blue PS4 banner. Every image measured FLAT_FRONT by tools/lib/cover_detectors.py (campaign 003) and is not an image the owner rejected. Screening is not approval.",
+ "units": [],
+ "consolidatedUnits": [
+  {
+   "unit": "replace:1811",
+   "identities": [
+    {
+     "id": 1811,
+     "title": "Alphadia Genesis"
+    }
+   ],
+   "id": 1811,
+   "title": "Alphadia Genesis",
+   "seq": 43,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e3a5377e-0e45-47b0-9f0a-f3ee9a8de16d.webp",
+    "sha256": "95cf8468bcc4d6fe493fe347c4c5e696e1248b7523e6c5f78679339dcd47c736",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/e3a5377e-0e45-47b0-9f0a-f3ee9a8de16d.webp",
+    "source": "GAMEYE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/alphadia-genesis",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/765f8a317b1a162bf4fa3ed09b835a98cbda97f122ad86c2db17c19cfc903770/1600.jpg",
+     "sha256": "6fe0951954ca6a84df0f963694a4217e4faef96dc0e7a3900ab9947d0cf1a31a",
+     "dhash": "c46f65794d23938d",
+     "width": 700,
+     "height": 873,
+     "bytes": 149276,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.3579,
+     "padFrac": 0.0,
+     "contentAspect": 0.8024,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/765f8a317b1a162bf4fa3ed09b835a98cbda97f122ad86c2db17c19cfc903770/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:3222",
+   "identities": [
+    {
+     "id": 3222,
+     "title": "Classic Racers Elite"
+    }
+   ],
+   "id": 3222,
+   "title": "Classic Racers Elite",
+   "seq": 52,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/fldlxnjmow22mcib/1600.jpg",
+    "sha256": "b04002ce13704f51ebb443932241458694716a48d8d32d47a94e13c7e189b510",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/fldlxnjmow22mcib/1600.jpg",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/classic-racers-elite",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/uzmeg65k3folyomv/1600.jpg",
+     "sha256": "14635f856f8dc738d9afdeb9e40e8653131b07c46f66d5a8273f4c4ba296c856",
+     "dhash": "c2a6a8ca9e30baf2",
+     "width": 1283,
+     "height": 1600,
+     "bytes": 233252,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5328,
+     "padFrac": 0.0,
+     "contentAspect": 0.8024,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/uzmeg65k3folyomv/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:3055",
+   "identities": [
+    {
+     "id": 3055,
+     "title": "Days of Doom"
+    }
+   ],
+   "id": 3055,
+   "title": "Days of Doom",
+   "seq": 55,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/bb301c8e529051f1f34a7daf6508ebbcabae6088f7974b33e4a93693fb2942b3/1600.jpg",
+    "sha256": "b6aded9928401d5e3644256aa3d4ab0fafc5a940c5747fdc4f8dac06b3bdca3a",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/bb301c8e529051f1f34a7daf6508ebbcabae6088f7974b33e4a93693fb2942b3/1600.jpg",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Days-of-Doom/75296",
+     "estarlandProduct": "Days-of-Doom",
+     "url": "https://now.estarland.com/images/products/96/75296/PS4-Days-of-Doom-large-image.jpg",
+     "sha256": "ac6b7a2a2e27f480b96e35cc5f896a24a8ecfd852bf4e4ae4e214944fd98616c",
+     "dhash": "d1161f4ff16cf83b",
+     "width": 500,
+     "height": 624,
+     "bytes": 61771,
+     "bannerColumnSpan": 0.9958,
+     "bannerPixelRatio": 0.5131,
+     "padFrac": 0.0,
+     "contentAspect": 0.8024,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/96/75296/PS4-Days-of-Doom-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:2416",
+   "identities": [
+    {
+     "id": 2416,
+     "title": "Distrust"
+    }
+   ],
+   "id": 2416,
+   "title": "Distrust",
+   "seq": 60,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/f94b06998fd876d58caa19eb86a4e2460e430e81480fb93c887ba678cc251d11/1600.jpg",
+    "sha256": "3068c0f80c7b7483fa3d8f70078032ef504f9b90c160c28170a9cd408c926ec7",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/f94b06998fd876d58caa19eb86a4e2460e430e81480fb93c887ba678cc251d11/1600.jpg",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Distrust/75867",
+     "estarlandProduct": "Distrust",
+     "url": "https://now.estarland.com/images/products/67/75867/PS4-Distrust-large-image.jpg",
+     "sha256": "9837a6878d2928f1d2ee1b31e63a7e43c9b281a933fc15a9f180a3f0e526e96f",
+     "dhash": "d00b07272673595c",
+     "width": 500,
+     "height": 618,
+     "bytes": 51380,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5872,
+     "padFrac": 0.0,
+     "contentAspect": 0.8095,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/67/75867/PS4-Distrust-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:2824",
+   "identities": [
+    {
+     "id": 2824,
+     "title": "Dynasty Warriors 9: Empires"
+    }
+   ],
+   "id": 2824,
+   "title": "Dynasty Warriors 9: Empires",
+   "seq": 64,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/aaa27941-a93a-483f-a532-78aa6d8a0d2d.png",
+    "sha256": "83bb7678a3c8a9a5e57247cbc8c061a7ce61c4e01d15da3400bae5fce6793c68",
+    "displayedUrl": "https://images.launchbox-app.com/aaa27941-a93a-483f-a532-78aa6d8a0d2d.png",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Dynasty-Warriors-9-Empires/66831",
+     "estarlandProduct": "Dynasty-Warriors-9-Empires",
+     "url": "https://now.estarland.com/images/products/31/66831/PS4-Dynasty-Warriors-9-Empires-large-image.jpg",
+     "sha256": "370a9f9291222dbf4be83a3bd8b27081374e53a10e1d9fb207cc2e245b24d4b8",
+     "dhash": "d008211b123b7ad8",
+     "width": 500,
+     "height": 620,
+     "bytes": 45593,
+     "bannerColumnSpan": 0.9917,
+     "bannerPixelRatio": 0.5047,
+     "padFrac": 0.0,
+     "contentAspect": 0.8071,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/31/66831/PS4-Dynasty-Warriors-9-Empires-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:1501",
+   "identities": [
+    {
+     "id": 1501,
+     "title": "Evil West"
+    }
+   ],
+   "id": 1501,
+   "title": "Evil West",
+   "seq": 66,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/27e024a7-44f4-461e-998c-915b6bbeb97e.webp",
+    "sha256": "1a94a3c3c15bded65480ecdc975ca39dfd6fa0c1c55958c15016f784b1e173f0",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/27e024a7-44f4-461e-998c-915b6bbeb97e.webp",
+    "source": "GAMEYE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Evil-West/73217",
+     "estarlandProduct": "Evil-West",
+     "url": "https://now.estarland.com/images/products/17/73217/PS4-Evil-West-large-image.jpg",
+     "sha256": "d3251d79251b7d9d858e61de93d442d759e9d2a66c481c44e6b7f5306a7adc84",
+     "dhash": "cc0633333335a2db",
+     "width": 500,
+     "height": 636,
+     "bytes": 104492,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5191,
+     "padFrac": 0.0,
+     "contentAspect": 0.7857,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/17/73217/PS4-Evil-West-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:3255",
+   "identities": [
+    {
+     "id": 3255,
+     "title": "Fishing Sim World"
+    }
+   ],
+   "id": 3255,
+   "title": "Fishing Sim World",
+   "seq": 69,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/4a858b12986865f3d4ad343d60e9d6ce7abfc25bb35507cf14b0fee24c16cce6/1600.jpg",
+    "sha256": "1a30e5c20ce88970f58eab8c342f9a3155a4c439b2f9249087c51c38fd7ba681",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/4a858b12986865f3d4ad343d60e9d6ce7abfc25bb35507cf14b0fee24c16cce6/1600.jpg",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Fishing-Sim-World/56414",
+     "estarlandProduct": "Fishing-Sim-World",
+     "url": "https://now.estarland.com/images/products/14/56414/PS4-Fishing-Sim-World-large-image.jpg",
+     "sha256": "bd0f87485edd3282a58c07ff0bbeb4f89dd4429dfc568e8b8f167bb1b036fbc8",
+     "dhash": "f1ecec63bab9fc79",
+     "width": 500,
+     "height": 608,
+     "bytes": 58864,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.405,
+     "padFrac": 0.0,
+     "contentAspect": 0.8214,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/14/56414/PS4-Fishing-Sim-World-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:589",
+   "identities": [
+    {
+     "id": 589,
+     "title": "Hitman"
+    }
+   ],
+   "id": 589,
+   "title": "Hitman",
+   "seq": 72,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/19feacc6-062d-4bb4-a188-d4a2f5c75e44.webp",
+    "sha256": "512bb944ad6b0a2af24f3a412bb0a2702c8bdfc0533f13bf19c6b6be6f7e4370",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/19feacc6-062d-4bb4-a188-d4a2f5c75e44.webp",
+    "source": "GAMEYE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/hitman",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/4335bc307146a0a17f11749c6bc6f156f2bda460c75015848c25a7d1c4b9417a/1600.jpg",
+     "sha256": "429d1e5c3ebb3df4c434a45f1aa781d1d381cbb3a9460433490447897d53c64b",
+     "dhash": "f0101c1820b0b43c",
+     "width": 1192,
+     "height": 1500,
+     "bytes": 196488,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5042,
+     "padFrac": 0.0,
+     "contentAspect": 0.7952,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/4335bc307146a0a17f11749c6bc6f156f2bda460c75015848c25a7d1c4b9417a/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition.",
+      "Hitman: The Complete First Season Steelbook Edition package: confirm the edition is acceptable."
+     ],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:741",
+   "identities": [
+    {
+     "id": 741,
+     "title": "Maid of Sker"
+    }
+   ],
+   "id": 741,
+   "title": "Maid of Sker",
+   "seq": 81,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/28c348f7-b247-43a5-97ed-6201976e14b3.jpg",
+    "sha256": "c62bfa95e654b6ccf0e68f3a6cb42e009a1b4cc01389bafa26c0215de403d190",
+    "displayedUrl": "https://images.launchbox-app.com/28c348f7-b247-43a5-97ed-6201976e14b3.jpg",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Maid-of-Sker/61604",
+     "estarlandProduct": "Maid-of-Sker",
+     "url": "https://now.estarland.com/images/products/4/61604/PS4-Maid-of-Sker-large-image.jpg",
+     "sha256": "4d5c1f8036c53f0f691b60e90ad6c960857d5955be0d9c5e9a1919c98727f48c",
+     "dhash": "b1bbda4f462fefc6",
+     "width": 500,
+     "height": 634,
+     "bytes": 74098,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5214,
+     "padFrac": 0.0,
+     "contentAspect": 0.7881,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/4/61604/PS4-Maid-of-Sker-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:743",
+   "identities": [
+    {
+     "id": 743,
+     "title": "Mark McMorris Infinite Air"
+    }
+   ],
+   "id": 743,
+   "title": "Mark McMorris Infinite Air",
+   "seq": 82,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/f07b5c9c-a340-485f-991c-62e8dad5a1f0.png",
+    "sha256": "553dce1e4201fc9762205aa4e8c9c01e3b2f49640461fec31aa61376b929e006",
+    "displayedUrl": "https://images.launchbox-app.com/f07b5c9c-a340-485f-991c-62e8dad5a1f0.png",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/mark-mcmorris-infinite-air",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/6947e3231ad76180b32f9dc66a2dfa9a02161cde9f3891f0f43452174311e557/1600.jpg",
+     "sha256": "6673d4f74ad5871e3b85bf50159598fbf50f2e4ef4efcf9e902e03495a89153f",
+     "dhash": "d1c2d2f29292133a",
+     "width": 1235,
+     "height": 1500,
+     "bytes": 269935,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4492,
+     "padFrac": 0.0,
+     "contentAspect": 0.8238,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/6947e3231ad76180b32f9dc66a2dfa9a02161cde9f3891f0f43452174311e557/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:856",
+   "identities": [
+    {
+     "id": 856,
+     "title": "Northgard"
+    }
+   ],
+   "id": 856,
+   "title": "Northgard",
+   "seq": 90,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94EORtPNpymZTrRsr8ass0v36_f67gG_iqVr75djtjFXxC95gEa3-zG_WbPdHMKQonHS1SBI1rB71-3H2c1GqCHtdwEvZJLP4t99o8AImiNviLD5APrwnHVPxUJLU5rUb0Xzhv2BB1-nPKDXnd8tpBViq1oPQ/1600.jpg",
+    "sha256": "9763b0ee50773677039cae1105277fa7054d7d208b395b274ec12418d1468d01",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94EORtPNpymZTrRsr8ass0v36_f67gG_iqVr75djtjFXxC95gEa3-zG_WbPdHMKQonHS1SBI1rB71-3H2c1GqCHtdwEvZJLP4t99o8AImiNviLD5APrwnHVPxUJLU5rUb0Xzhv2BB1-nPKDXnd8tpBViq1oPQ/1600.jpg",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Northgard/58638",
+     "estarlandProduct": "Northgard",
+     "url": "https://now.estarland.com/images/products/38/58638/PS4-Northgard-large-image.jpg",
+     "sha256": "948b10f7857d83bd0fd2d31567882359df53061f622c83d691625fb12a36938d",
+     "dhash": "d1f37367a7e7f3c3",
+     "width": 500,
+     "height": 635,
+     "bytes": 60094,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5194,
+     "padFrac": 0.0,
+     "contentAspect": 0.7881,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/38/58638/PS4-Northgard-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:884",
+   "identities": [
+    {
+     "id": 884,
+     "title": "Outward"
+    }
+   ],
+   "id": 884,
+   "title": "Outward",
+   "seq": 91,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/01a27115-adc4-47ed-9853-1abc0cac4027.webp",
+    "sha256": "50979f4ff35f8c7c9da0a8ac392d3d0ec12687d22b798d09c540727f148cabd5",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/01a27115-adc4-47ed-9853-1abc0cac4027.webp",
+    "source": "GAMEYE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/outward",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/efbccf121c6e7aeb4585798d796a5209b3e62f4b383467970b7e13627034bd9a/1600.jpg",
+     "sha256": "9372b1ffcb6f9d595949520b76bf464101be90bddd43ea44c81ba91303a08be7",
+     "dhash": "c90f1357e7e663c1",
+     "width": 560,
+     "height": 700,
+     "bytes": 79535,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.587,
+     "padFrac": 0.0,
+     "contentAspect": 0.8,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/efbccf121c6e7aeb4585798d796a5209b3e62f4b383467970b7e13627034bd9a/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition.",
+      "Replaces a wrong-game image (OlliOlli art is shown for Outward today)."
+     ],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:2684",
+   "identities": [
+    {
+     "id": 2684,
+     "title": "Paleo Pines: The Dino Valley"
+    }
+   ],
+   "id": 2684,
+   "title": "Paleo Pines: The Dino Valley",
+   "seq": 92,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141503_017f2275-64dc-4430-87ea-da9918242cab.webp",
+    "sha256": "ae0c50d2c5e12886991fee0fed7f427b7f2cb41a8976d36a613fa5d467d5d42c",
+    "displayedUrl": "https://dt.gameye.app/data/streaming/images/items/v1/art_front/46/141503_017f2275-64dc-4430-87ea-da9918242cab.webp",
+    "source": "GAMEYE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/paleo-pines-the-dino-valley",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/432a0afa9ad4cf87ffa5d9676d5c464036d12815f0b54813b15f3cf069134d2e/1600.jpg",
+     "sha256": "dc0b186e640db637ed879bfaad7ffce2beadb72a6ac0b0611d61b8ea018c59c3",
+     "dhash": "d371e022364d6971",
+     "width": 1204,
+     "height": 1500,
+     "bytes": 226137,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.8048,
+     "padFrac": 0.0,
+     "contentAspect": 0.8024,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/432a0afa9ad4cf87ffa5d9676d5c464036d12815f0b54813b15f3cf069134d2e/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:2680",
+   "identities": [
+    {
+     "id": 2680,
+     "title": "PAW Patrol The Movie: Adventure City Calls"
+    }
+   ],
+   "id": 2680,
+   "title": "PAW Patrol The Movie: Adventure City Calls",
+   "seq": 93,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/fa99c46f2892ce6450c45fe65254ca674ae44943d6e13581e966616d84087e39/1600.jpg",
+    "sha256": "c6961a3df257b99dd50e794fba2616cacbccbc4d2b746be9ebb2648bf43aab00",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/fa99c46f2892ce6450c45fe65254ca674ae44943d6e13581e966616d84087e39/1600.jpg",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/paw-patrol-the-movie-adventure-city-calls",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/abd7e69398a07ffb010a880040fcbd1911150d10896b57bd4130fc855c93fbb1/1600.jpg",
+     "sha256": "b72918b3f8ad0096d51f040f4041c42fac6fb68d38dc23654ace39c873282743",
+     "dhash": "d99cb5155e5e5bdb",
+     "width": 497,
+     "height": 621,
+     "bytes": 76130,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5159,
+     "padFrac": 0.0,
+     "contentAspect": 0.8,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/abd7e69398a07ffb010a880040fcbd1911150d10896b57bd4130fc855c93fbb1/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:908",
+   "identities": [
+    {
+     "id": 908,
+     "title": "Pillars of Eternity: Complete Edition"
+    }
+   ],
+   "id": 908,
+   "title": "Pillars of Eternity: Complete Edition",
+   "seq": 97,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/f9b4048e-7416-4667-ab62-60058b7d6349.jpg",
+    "sha256": "1ac4ca6e4e8b099dee67f6e14373fb216f78cd5e9c795fdd346de223915fc981",
+    "displayedUrl": "https://images.launchbox-app.com/f9b4048e-7416-4667-ab62-60058b7d6349.jpg",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/pillars-of-eternity-complete-edition",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95hBJeNbuCGwu9qfPWkyqlHwAiWNKzKFBJK3rZnWo7mGkaddLIm9ykkAwbq5otSNHa9tAWroAdpWaACBGLRYv9QNZG4Gm0EcOGKxNw9-573s5RBwEoQ6Q0y7afDWsubRHGU9AckwF4s_zFcxo1Ll8dOhgzraA/1600.jpg",
+     "sha256": "1f9ffc20760986e65dd02130e1ed2ca10068f7fe02265046fe3cc5dd382b2b3b",
+     "dhash": "d0c8e8fceeccdcd4",
+     "width": 288,
+     "height": 360,
+     "bytes": 27067,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5132,
+     "padFrac": 0.0,
+     "contentAspect": 0.8,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv95hBJeNbuCGwu9qfPWkyqlHwAiWNKzKFBJK3rZnWo7mGkaddLIm9ykkAwbq5otSNHa9tAWroAdpWaACBGLRYv9QNZG4Gm0EcOGKxNw9-573s5RBwEoQ6Q0y7afDWsubRHGU9AckwF4s_zFcxo1Ll8dOhgzraA/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:930",
+   "identities": [
+    {
+     "id": 930,
+     "title": "Prison Architect"
+    }
+   ],
+   "id": 930,
+   "title": "Prison Architect",
+   "seq": 100,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/6a870d0026b985525bcbb9fcf4b1909fd17ae1df0aa722cfa3d427b09871ec3f/1600.jpg",
+    "sha256": "d28959f074b7c6b38999c53fd973ec4ab3ea333a42f117a9e95105455c9243ce",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/6a870d0026b985525bcbb9fcf4b1909fd17ae1df0aa722cfa3d427b09871ec3f/1600.jpg",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/prison-architect",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/ffb92ab418e1922f55808eabce9d71ccff5af339410409974e20dee9c462fb53/1600.jpg",
+     "sha256": "51f201514bf43c02852e41755cdcc83bd2e98576bb0520e74207afcd5c667ae1",
+     "dhash": "d01143d89b5b49cf",
+     "width": 473,
+     "height": 600,
+     "bytes": 57223,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5109,
+     "padFrac": 0.0,
+     "contentAspect": 0.7881,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/ffb92ab418e1922f55808eabce9d71ccff5af339410409974e20dee9c462fb53/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:1699",
+   "identities": [
+    {
+     "id": 1699,
+     "title": "Race with Ryan"
+    }
+   ],
+   "id": 1699,
+   "title": "Race with Ryan",
+   "seq": 102,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/f465af9146ecd806b30c07c1ef2ab09a4d3a0024bd6917ba8ddcdf9181c16ecf/1600.jpg",
+    "sha256": "168b1201913ba7626ac710a0f4a4cc37d6294588f58ae1b284280b797f64e2c1",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/f465af9146ecd806b30c07c1ef2ab09a4d3a0024bd6917ba8ddcdf9181c16ecf/1600.jpg",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/race-with-ryan",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/277c53de140fe957e43c24c89a436b7f123655c170dc0b734aade25e8297302d/1600.jpg",
+     "sha256": "980f6293121cd5ba0371f2630932044e85bf76bd443efa5b2752c2b2b7423502",
+     "dhash": "d0ebaf4dd496fb68",
+     "width": 1203,
+     "height": 1500,
+     "bytes": 250141,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.8084,
+     "padFrac": 0.0,
+     "contentAspect": 0.8024,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/277c53de140fe957e43c24c89a436b7f123655c170dc0b734aade25e8297302d/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:953",
+   "identities": [
+    {
+     "id": 953,
+     "title": "Raid: World War II"
+    }
+   ],
+   "id": 953,
+   "title": "Raid: World War II",
+   "seq": 103,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/567d2055-813f-4676-935f-19c8f986ce9f.png",
+    "sha256": "568fa97fbd53a7d441f4b296eca48ef6979574565c75d215453dd9be1862744e",
+    "displayedUrl": "https://images.launchbox-app.com/567d2055-813f-4676-935f-19c8f986ce9f.png",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/raid-world-war-ii",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97xAlr0Lzpkq5rvv85SQ7-q9GZ8jvVXfkHB1ROwijH-0XKuZHWh7xbgZe9mxfRFnqAutngaPW0T0ue4_klMDjST7q7RZDpnl0jWS0X6O-b6J4qzv7lqmXTeieb2gz28k1WeoJANuF7P3B14Y4MG1-iB37phPg/1600.jpg",
+     "sha256": "566435c987e258d9e4b5ad2035c06aa8802862e78ad2ce527a5ff3ab5fcb589d",
+     "dhash": "d30ed5333b1bb33f",
+     "width": 410,
+     "height": 512,
+     "bytes": 41388,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5219,
+     "padFrac": 0.0,
+     "contentAspect": 0.8,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97xAlr0Lzpkq5rvv85SQ7-q9GZ8jvVXfkHB1ROwijH-0XKuZHWh7xbgZe9mxfRFnqAutngaPW0T0ue4_klMDjST7q7RZDpnl0jWS0X6O-b6J4qzv7lqmXTeieb2gz28k1WeoJANuF7P3B14Y4MG1-iB37phPg/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    },
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/raid-world-war-ii",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97WnpasP8GdcWBKEZmfaKKcqNZutDGobS1WrxgFkcIW1UHapRIJgIlGa9w_uVWEpWJjoAB7ZBRW8OrqfkmDQ5bBSUzKBVkhtu5hrC-Omr-dBeaxr5e36G83ubkaiyrIiYd9nScj6jlDb55D8pdMwOr0JgkawA/1600.jpg",
+     "sha256": "0efe654906fa4b5ffefd7aa6d7cecc2e03161a477370e6c7b1c5d0e8669239af",
+     "dhash": "d30fd5333b1bb3bf",
+     "width": 288,
+     "height": 360,
+     "bytes": 24220,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5165,
+     "padFrac": 0.0,
+     "contentAspect": 0.8,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97WnpasP8GdcWBKEZmfaKKcqNZutDGobS1WrxgFkcIW1UHapRIJgIlGa9w_uVWEpWJjoAB7ZBRW8OrqfkmDQ5bBSUzKBVkhtu5hrC-Omr-dBeaxr5e36G83ubkaiyrIiYd9nScj6jlDb55D8pdMwOr0JgkawA/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:1707",
+   "identities": [
+    {
+     "id": 1707,
+     "title": "RIDE 3"
+    }
+   ],
+   "id": 1707,
+   "title": "RIDE 3",
+   "seq": 106,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/80f01235-af6d-4a69-a913-edc7eaad5782.jpg",
+    "sha256": "097707ca37d5d4886a8d54457f9e4fe8a30686e0a795bb48cb98d34e70aa919a",
+    "displayedUrl": "https://images.launchbox-app.com/80f01235-af6d-4a69-a913-edc7eaad5782.jpg",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/ride-3",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97cVH6z3JFEoLB_qsA5r5Jom-yc1JJJCLSI_mLOzmLpnGTGX6FxY1x2yjnxbSJCEnfnpNsZtIZCobFRVEE0mX1ZvubiaxPJG4W9ByDt5KsxV5mf-quQxErsTjIXbqsv5efXZopJ3EbpTkEAO48HUmoPWisE7A/1600.jpg",
+     "sha256": "5eb2018f3bc75ddafed7d2436f857ac3bf89eb952501992422622c4e6012ec81",
+     "dhash": "e3470e3a4dc8c4fc",
+     "width": 288,
+     "height": 360,
+     "bytes": 22054,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5514,
+     "padFrac": 0.0,
+     "contentAspect": 0.8,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv97cVH6z3JFEoLB_qsA5r5Jom-yc1JJJCLSI_mLOzmLpnGTGX6FxY1x2yjnxbSJCEnfnpNsZtIZCobFRVEE0mX1ZvubiaxPJG4W9ByDt5KsxV5mf-quQxErsTjIXbqsv5efXZopJ3EbpTkEAO48HUmoPWisE7A/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:1081",
+   "identities": [
+    {
+     "id": 1081,
+     "title": "Skully"
+    }
+   ],
+   "id": 1081,
+   "title": "Skully",
+   "seq": 110,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://cdn.thegamesdb.net/images/original/boxart/front/121605-1.jpg",
+    "sha256": "59298f365d19e1925b3bb4e9d530bab63abb0d872c89d68219dabdd8b99a5b3b",
+    "displayedUrl": "https://cdn.thegamesdb.net/images/original/boxart/front/121605-1.jpg",
+    "source": "CURATED_TITLE",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/skully?q=skully+playstation+4",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/4904062f6f03172d9cde75749c32171c6f0085873d5acb3a9bd19cdf15621f0f/1600.jpg",
+     "sha256": "ae823f0850c66522399cddf2f2faee23c5fafacb286643103298396b975958de",
+     "dhash": "d03b0f0f3b0bd3d4",
+     "width": 1000,
+     "height": 1215,
+     "bytes": 151140,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5044,
+     "padFrac": 0.0,
+     "contentAspect": 0.8238,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/4904062f6f03172d9cde75749c32171c6f0085873d5acb3a9bd19cdf15621f0f/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:1112",
+   "identities": [
+    {
+     "id": 1112,
+     "title": "Space Hulk"
+    }
+   ],
+   "id": 1112,
+   "title": "Space Hulk",
+   "seq": 112,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/b34e7167-3a90-43f6-905a-9253ca9dac38.png",
+    "sha256": "0fc81cb38be714c0b410110d8f35ccf2b2b44418e09c9aca47310c172ae52eab",
+    "displayedUrl": "https://images.launchbox-app.com/b34e7167-3a90-43f6-905a-9253ca9dac38.png",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Space-Hulk/56397",
+     "estarlandProduct": "Space-Hulk",
+     "url": "https://now.estarland.com/images/products/97/56397/PS4-Space-Hulk-large-image.jpg",
+     "sha256": "0a55715446c9fc512ace9f9bbbdb3424f4e364ef6ac5df3280c81bf6a2b1ef7c",
+     "dhash": "d05907960f33e1c5",
+     "width": 500,
+     "height": 630,
+     "bytes": 29704,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5826,
+     "padFrac": 0.0,
+     "contentAspect": 0.7929,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/97/56397/PS4-Space-Hulk-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:2895",
+   "identities": [
+    {
+     "id": 2895,
+     "title": "The Smurfs 2: Prisoner of the Green Stone"
+    }
+   ],
+   "id": 2895,
+   "title": "The Smurfs 2: Prisoner of the Green Stone",
+   "seq": 119,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/04435bb8-72f5-43b3-9c28-371cdb8eae68.jpg",
+    "sha256": "bbbe0970610b7b30786410c7f3e3704f989166ea532a1d95f359d15647921046",
+    "displayedUrl": "https://images.launchbox-app.com/04435bb8-72f5-43b3-9c28-371cdb8eae68.jpg",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/the-smurfs-2-prisoner-of-the-green-stone",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/181c77c6e5e7def3875c8f1e5cdfe1e9b40d190ef0fd0287ef6b2f5f0226ef37/1600.jpg",
+     "sha256": "68a063de67ad2d8f413291c1a5793cd87436ecb9e3ae4cbb4dcc2d9abf1e5f5c",
+     "dhash": "d34af5ad8b9b5ae9",
+     "width": 792,
+     "height": 1000,
+     "bytes": 178787,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6222,
+     "padFrac": 0.0,
+     "contentAspect": 0.7929,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/181c77c6e5e7def3875c8f1e5cdfe1e9b40d190ef0fd0287ef6b2f5f0226ef37/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0026
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:1316",
+   "identities": [
+    {
+     "id": 1316,
+     "title": "theHunter: Call of the Wild"
+    }
+   ],
+   "id": 1316,
+   "title": "theHunter: Call of the Wild",
+   "seq": 121,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/48ef7ae3-7bcf-490e-b893-26f4c96b0be1.jpg",
+    "sha256": "5629712f039de97f61f4a4238bb07598bba4331ff84198c452e695e91343e89f",
+    "displayedUrl": "https://images.launchbox-app.com/48ef7ae3-7bcf-490e-b893-26f4c96b0be1.jpg",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/the-hunter-call-of-the-wild",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94NR-jeo_arH7HABQPN691N1tr1oknKtejPm5tc-O0MsdOt8aX-qGRPnMe0ojEGPaqVS6DMm3cNRDPDH2tPMIIhvhNDCphFcoZD8SEDOYbXNcDg8ft1j_xpE2yJ0gJ4K3-neqtl2taT-HaoB7HxXg4Ah0prLA/1600.jpg",
+     "sha256": "791fc057bacaaea7276c9e563cb76e970345c9544de40d66e810d4751e89e067",
+     "dhash": "c14549f31bccccf0",
+     "width": 288,
+     "height": 360,
+     "bytes": 25164,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.3411,
+     "padFrac": 0.0,
+     "contentAspect": 0.8,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv94NR-jeo_arH7HABQPN691N1tr1oknKtejPm5tc-O0MsdOt8aX-qGRPnMe0ojEGPaqVS6DMm3cNRDPDH2tPMIIhvhNDCphFcoZD8SEDOYbXNcDg8ft1j_xpE2yJ0gJ4K3-neqtl2taT-HaoB7HxXg4Ah0prLA/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:1346",
+   "identities": [
+    {
+     "id": 1346,
+     "title": "Toukiden: Kiwami"
+    }
+   ],
+   "id": 1346,
+   "title": "Toukiden: Kiwami",
+   "seq": 124,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/4dc849b9-f68b-44bf-b8e5-9f181dfb9d40.jpg",
+    "sha256": "8296dde0f68a131744267d69d360bbf864bcd58bfcdb41b119e9f6a97e9fc3b3",
+    "displayedUrl": "https://images.launchbox-app.com/4dc849b9-f68b-44bf-b8e5-9f181dfb9d40.jpg",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "US/NTSC product page",
+     "sourcePage": "https://www.pricecharting.com/game/playstation-4/toukiden-kiwami",
+     "region": "US/NTSC",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96WLip9GL_q4tk_XeaVLbnCztQ9VvjLlhMPjv8uN3ExicO9XZAyYz6O2LFW0YgOmJKIn9gN0IGfhvT9JHww24i37W2zeBwjuRt-UIt8OTa5X-iCkKmDTYGiiHQNEIIlYIZ7pWUPFOTxmxmxNQzjyUP1R5WuAg/1600.jpg",
+     "sha256": "232d482a0c21793865b5a93dd63d129b3fdfb36f72740b5706acfda594292848",
+     "dhash": "d111124061654d4d",
+     "width": 200,
+     "height": 250,
+     "bytes": 15111,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5033,
+     "padFrac": 0.0,
+     "contentAspect": 0.8,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/AMIfv96WLip9GL_q4tk_XeaVLbnCztQ9VvjLlhMPjv8uN3ExicO9XZAyYz6O2LFW0YgOmJKIn9gN0IGfhvT9JHww24i37W2zeBwjuRt-UIt8OTa5X-iCkKmDTYGiiHQNEIIlYIZ7pWUPFOTxmxmxNQzjyUP1R5WuAg/1600.jpg",
+     "upgradeNotes": [],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:1776",
+   "identities": [
+    {
+     "id": 1776,
+     "title": "Valthirian Arc: Hero School Story"
+    }
+   ],
+   "id": 1776,
+   "title": "Valthirian Arc: Hero School Story",
+   "seq": 129,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/8710da99-adfe-4d93-b344-706d57ac5be3.jpg",
+    "sha256": "6188d400959ca87dfc7de86291d278a57616c6af52d3359a53122f5167bb2247",
+    "displayedUrl": "https://images.launchbox-app.com/8710da99-adfe-4d93-b344-706d57ac5be3.jpg",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "pricecharting",
+     "match": "PAL product page",
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/valthirian-arc-hero-school-story?q=valthirian+arc%3A+hero+school+story+playstation+4",
+     "region": "PAL",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/fa2fb8d3c52868bc3dbcb1a054887ef2e66aaabcc4345ebe96ddee31c2c94f4f/1600.jpg",
+     "sha256": "b350420562e9428e759702f51e8120a1b7ddf8705ca22b57651911dc8a779f9a",
+     "dhash": "d0f06951d473f0bd",
+     "width": 497,
+     "height": 643,
+     "bytes": 83154,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6015,
+     "padFrac": 0.0,
+     "contentAspect": 0.7738,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/fa2fb8d3c52868bc3dbcb1a054887ef2e66aaabcc4345ebe96ddee31c2c94f4f/1600.jpg",
+     "upgradeNotes": [
+      "Source is the PAL edition."
+     ],
+     "origin": "replace-024",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     },
+     "sourceGallery": "replace-024"
+    }
+   ]
+  },
+  {
+   "unit": "replace:1409",
+   "identities": [
+    {
+     "id": 1409,
+     "title": "Warborn"
+    }
+   ],
+   "id": 1409,
+   "title": "Warborn",
+   "seq": 131,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://images.launchbox-app.com/02c7c311-1bc6-4b8b-9981-0cd7e0fad240.jpg",
+    "sha256": "804aaccb98d6dc7f40b99d3172d86b6021f3fea9993f8e9afcc2c6f88c5f5daf",
+    "displayedUrl": "https://images.launchbox-app.com/02c7c311-1bc6-4b8b-9981-0cd7e0fad240.jpg",
+    "source": "LAUNCHBOX_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "launchbox_box_front",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Warborn/60649",
+     "estarlandProduct": "Warborn",
+     "url": "https://now.estarland.com/images/products/49/60649/PS4-Warborn-large-image.jpg",
+     "sha256": "baa1d713045f3406f9acecfe7d67a9666928594ecb9a5d06d9399efd731f0209",
+     "dhash": "d6e77bc90e1ccc4d",
+     "width": 500,
+     "height": 634,
+     "bytes": 44748,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6916,
+     "padFrac": 0.0,
+     "contentAspect": 0.7881,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/49/60649/PS4-Warborn-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "unit": "replace:1549",
+   "identities": [
+    {
+     "id": 1549,
+     "title": "Yomawari: Lost in the Dark [Deluxe Edition]"
+    }
+   ],
+   "id": 1549,
+   "title": "Yomawari: Lost in the Dark [Deluxe Edition]",
+   "seq": 135,
+   "priority": 5,
+   "bucket": "detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)",
+   "reason": "auto_verified",
+   "ownerLedger": null,
+   "current": {
+    "url": "https://storage.googleapis.com/images.pricecharting.com/1380951d9542d05682c788eeae3960850879fa23bd2643b541aa1b999d2b2524/1600.jpg",
+    "sha256": "18dbe6ff13bfda12e6322b3005dc62947f40f2dab46297ca11b0ca10357f72ae",
+    "displayedUrl": "https://storage.googleapis.com/images.pricecharting.com/1380951d9542d05682c788eeae3960850879fa23bd2643b541aa1b999d2b2524/1600.jpg",
+    "source": "PRICECHARTING_BOX_FRONT",
+    "display": "GOOD",
+    "auto": "GOOD",
+    "autoReason": "strong_ps4_header",
+    "detector": "FLAT_FRONT",
+    "detectorFlags": [],
+    "state": "AUTO_VERIFIED"
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "estarland",
+     "match": "exact",
+     "sourcePage": "https://www.estarland.com/product-description/Playstation4/Yomawari-Lost-In-The-Dark-Deluxe-Edition/71000",
+     "estarlandProduct": "Yomawari-Lost-In-The-Dark-Deluxe-Edition",
+     "url": "https://now.estarland.com/images/products/0/71000/PS4-Yomawari-Lost-In-The-Dark-Deluxe-Edition-large-image.jpg",
+     "sha256": "c623a902ffaddc3ba594f96214da368e7f6254b1f535e5e57f8dda6ff07cc69a",
+     "dhash": "d0594bcf8da78fcd",
+     "width": 500,
+     "height": 623,
+     "bytes": 48293,
+     "bannerColumnSpan": 0.9958,
+     "bannerPixelRatio": 0.5126,
+     "padFrac": 0.0,
+     "contentAspect": 0.8024,
+     "screen": "PASS",
+     "screenFlags": [],
+     "imageUrl": "https://now.estarland.com/images/products/0/71000/PS4-Yomawari-Lost-In-The-Dark-Deluxe-Edition-large-image.jpg",
+     "upgradeNotes": [],
+     "sourceGallery": "replace-023",
+     "origin": "carried:replace-023",
+     "detector": {
+      "verdict": "FLAT_FRONT",
+      "bannerTilt": 0.0046
+     }
+    }
+   ]
+  }
+ ],
+ "consolidatedInto": "replace-021"
+}

@@ -1,0 +1,181 @@
+{
+ "about": "Operation Perfect Shelf overnight campaign 2026-12-14 (issue #147). Persistent progress ledger: rebuilt from the campaign files at each checkpoint. Candidates here are discoveries, not owner approvals.",
+ "branch": "claude/perfect-shelf-overnight-2026-12-14",
+ "base": "main 9da078d (production v242)",
+ "updatedAt": "2026-12-15T00:42:15+00:00",
+ "protected": {
+  "ownerApproved": 782,
+  "rule": "never targeted; exact images, hashes, mappings and visibility unchanged (checked by perfect-shelf-approved-display-test)"
+ },
+ "phase1": {
+  "targets": 293,
+  "targetFile": "audit-out/perfect-shelf/overnight-2026-12-14/phase1-target-ids.json",
+  "ownerDeferredSkipped": 26,
+  "rounds": {
+   "021": {
+    "sources": "pricecharting,pricecharting_variant,limitedrun,estarland,stores,redart,wikipedia",
+    "log": "audit-out/perfect-shelf/campaign/research-log-021.json",
+    "logWritten": true,
+    "entries": 1795,
+    "bySourceResult": {
+     "estarland:candidate_flagged": 3,
+     "estarland:candidate_pass": 14,
+     "estarland:excluded_after_visual_review": 5,
+     "estarland:image_unavailable": 16,
+     "estarland:no_match": 134,
+     "estarland:owner_lookup_needed": 182,
+     "limitedrun:candidate_flagged": 55,
+     "limitedrun:candidate_pass": 1,
+     "limitedrun:no_match": 114,
+     "pricecharting:already_offered_or_shown": 26,
+     "pricecharting:candidate_flagged": 27,
+     "pricecharting:candidate_pass": 23,
+     "pricecharting:excluded_after_visual_review": 6,
+     "pricecharting:no_match": 33,
+     "pricecharting_variant:no_match": 34,
+     "pricecharting_variant:no_variant": 193,
+     "redart:already_offered_or_shown": 16,
+     "redart:candidate_flagged": 279,
+     "redart:image_unavailable": 1,
+     "redart:no_match": 163,
+     "stores:candidate_flagged": 22,
+     "stores:no_match": 218,
+     "wikipedia:already_offered_or_shown": 1,
+     "wikipedia:candidate_flagged": 70,
+     "wikipedia:no_infobox_image": 2,
+     "wikipedia:no_match": 157
+    }
+   }
+  },
+  "blockers": [
+   "MobyGames: no API key in MOBYGAMES_API_KEY or %USERPROFILE%\\.shelfcheck\\mobygames-api-key.txt (owner key needed; never in the repo)",
+   "IGDB: needs Twitch client credentials (account); not used",
+   "GameFAQs box images: host blocks embedding/automated fetch; not used",
+   "eStarland product pages: bot-challenged; only the public sitemap is used"
+  ]
+ },
+ "phase2": {
+  "set": "AUTO_VERIFIED (1,756 identities, 1,744 distinct images)",
+  "sheets": 59,
+  "sheetsInspected": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59
+  ],
+  "identitiesInspected": 1756,
+  "flagged": 153,
+  "byCode": {
+   "PROVISIONAL_ART": 79,
+   "CASE_BORDER": 61,
+   "SUSPECT_NOT_PACKAGING": 1,
+   "BLURRY": 2,
+   "PHOTO_GLARE": 5,
+   "LOW_QUALITY": 4,
+   "WRONG_GAME": 1
+  },
+  "curatorNotes": 28,
+  "method": "Each sheet rendered and examined by eye (tiles 244x306); suspicious tiles cropped at full size. OCR (Windows.Media.Ocr) pass over every image for small provisional or watermark text.",
+  "record": "audit-out/perfect-shelf/overnight-2026-12-14/phase2-inspection-verified.json"
+ },
+ "galleries": [
+  {
+   "gallery": "replace-021",
+   "kind": "replacement",
+   "identities": 101,
+   "candidates": 151,
+   "sources": {
+    "launchbox": 76,
+    "pricecharting": 55,
+    "estarland": 19,
+    "weekend-cover-remediation": 1
+   },
+   "byGroup": {
+    "1": 10,
+    "2": 16,
+    "4": 15,
+    "5": 60
+   },
+   "imagesVerifiedLoading": 243,
+   "consolidates": [
+    "replace-021",
+    "replace-022",
+    "replace-023",
+    "replace-024"
+   ],
+   "status": "READY_FOR_OWNER_REVIEW",
+   "open": "tools\\open-cover-review.cmd replace 021"
+  },
+  {
+   "gallery": "rectify-025",
+   "kind": "rectification",
+   "identities": 2,
+   "candidates": 2,
+   "status": "READY_FOR_OWNER_REVIEW",
+   "open": "tools\\open-cover-review.cmd rectify 025",
+   "note": "images local in gitignored work/rectify-025 (as earlier rectify batches)"
+  }
+ ],
+ "resumePoint": "Campaign night complete. Galleries READY: replace-021 (101 ids, 151 cands; consolidates 021-024) and rectify-025 (2). 343 MANUAL_INTERVENTION remain after free sources; next: owner review, then MobyGames/IGDB credentials or manual eStarland lookups. See MORNING-REPORT.md.",
+ "blockers": [
+  "MobyGames: no API key on this machine",
+  "IGDB: needs Twitch credentials",
+  "eStarland: bot-challenged product pages (372 lookups need the owner)",
+  "GameFAQs: not used"
+ ]
+}

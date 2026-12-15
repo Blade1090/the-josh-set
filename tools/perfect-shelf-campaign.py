@@ -14,7 +14,7 @@ python tools/perfect-shelf-campaign.py ledger
       NEVER_RESEARCHED      no research recorded
 python tools/perfect-shelf-campaign.py round <n> <source,...> [--step NEXT_STEP,...] [--limit N] [--ids 1,2,3 | --ids ids.json]
     Sources: pricecharting, limitedrun, estarland, stores (Strictly Limited, eastasiasoft, Super Rare, Premium
-    Edition, Funstock public Shopify search), pricecharting_variant (shorter title forms), redart (Red Art Games PS4 catalogue, crawled once), wikipedia (infobox image via the MediaWiki API), mobygames (PS4 front-cover scans via the MobyGames API; needs the owner's key in MOBYGAMES_API_KEY or ~/.shelfcheck/mobygames-api-key.txt, never in the repo). Default step RETRY_RETAINED; e.g. round 2 used
+    Edition, Funstock public Shopify search), pricecharting_variant (shorter title forms), redart (Red Art Games PS4 catalogue, crawled once), wikipedia (infobox image via the MediaWiki API), mobygames (PS4 front-cover scans via the MobyGames API; needs the owner's key in MOBYGAMES_API_KEY or ~/.shelfcheck/mobygames-api-key.txt, never in the repo), launchbox (added on the overnight 2026-12-14 campaign branch: every 'Box - Front' image of the matching PS4 game in the public LaunchBox Games Database export, all regions, never 'Reconstructed' fronts; read-only, runtime files untouched). Default step RETRY_RETAINED; e.g. round 2 used
     `round 003 pricecharting,limitedrun,estarland --step NEVER_RESEARCHED`.
     Research round n for the RETRY_RETAINED identities whose PriceCharting outcome is not final (missing covers
     first): exact-title PS4 product search on PriceCharting (normalized or compact exact match, US then PAL /
@@ -206,6 +206,58 @@ def redart_lookup(R, names, catalog):
     return out
 
 
+LB_META = 'https://gamesdb.launchbox-app.com/Metadata.zip'   # public LaunchBox Games Database export
+LB_IMG = 'https://images.launchbox-app.com/'
+
+
+def launchbox_index(R):
+    """Overnight 2026-12-14 campaign source (read-only): every PS4 game in the public LaunchBox Games Database export
+    with its 'Box - Front' images and their regions. 'Box - Front - Reconstructed' and other image types are never
+    used. The export is downloaded once into the gitignored work folder and reduced to work/launchbox-ps4-index.json;
+    nothing here touches cover-launchbox-retail.js or any runtime file (tools/launchbox-cover-recovery.py does)."""
+    import urllib.request, zipfile, xml.etree.ElementTree as ET
+    idx_path = f'{PS}/work/launchbox-ps4-index.json'
+    if os.path.exists(idx_path): return load(idx_path)['games']
+    zpath = f'{PS}/work/launchbox-metadata.zip'
+    if not os.path.exists(zpath):
+        req = urllib.request.Request(LB_META, headers={'User-Agent': R.UA})
+        with urllib.request.urlopen(req, timeout=300) as r, open(zpath + '.part', 'wb') as f:
+            while True:
+                b = r.read(1 << 20)
+                if not b: break
+                f.write(b)
+        os.replace(zpath + '.part', zpath)
+    games, fronts = {}, collections.defaultdict(list)
+    with zipfile.ZipFile(zpath) as z, z.open('Metadata.xml') as fh:
+        for _, el in ET.iterparse(fh):
+            tag = el.tag.rsplit('}', 1)[-1]
+            if tag == 'Game':
+                if (el.findtext('Platform') or '').strip().lower() in ('sony playstation 4', 'playstation 4'):
+                    games[el.findtext('DatabaseID')] = el.findtext('Name') or ''
+                el.clear()
+            elif tag == 'GameImage':
+                if (el.findtext('Type') or '').strip() == 'Box - Front':
+                    fronts[el.findtext('DatabaseID')].append({'file': el.findtext('FileName'), 'region': el.findtext('Region') or ''})
+                el.clear()
+            elif tag in ('GameAlternateName', 'Emulator', 'EmulatorPlatform', 'PlatformAlternateName', 'File'):
+                el.clear()
+    out = [{'id': i, 'name': n, 'fronts': fronts[i]} for i, n in games.items() if fronts.get(i)]
+    json.dump({'about': 'PS4 games with Box - Front images from the LaunchBox Games Database export (derived; gitignored).',
+               'source': LB_META, 'builtAt': NOW, 'games': out}, open(idx_path, 'w', encoding='utf-8'), ensure_ascii=False)
+    return out
+
+
+def launchbox_lookup(R, names, index):
+    out = []
+    for g in index:
+        n = R.norm(g['name']); m = None
+        for w in names:
+            if n == w or n == 'the ' + w or 'the ' + n == w: m = 'exact'; break
+            if n.startswith(w + ' ') and set(n[len(w) + 1:].split()) <= R.EDITION_WORDS: m = m or 'edition_variant'
+        if m: out.append((g, m))
+    return out
+
+
 def title_variants(title, R):
     """Shorter forms PriceCharting may list a PS4 game under. Only (a) the edition phrase removed, (b) the part before
     ' - ', (c) the part before ':' when it has at least two words and does not end in a number-less series stem.
@@ -366,6 +418,7 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
     pcs = [r for r in targets if any(x in r['retrySources'] and (r['id'], x) not in done for x in sources)][:limit]
     est_idx = R.estarland_index() if 'estarland' in sources else None
     ra_cat = redart_catalog(R) if 'redart' in sources else None
+    lb_idx = launchbox_index(R) if 'launchbox' in sources else None
     moby = None
     if 'mobygames' in sources:
         if not moby_key(): sys.exit(f'mobygames: no API key. Set MOBYGAMES_API_KEY or put the key in {MOBY_KEY_FILE} (outside the repository).')
@@ -457,6 +510,14 @@ def research_round(n, limit=None, steps=('RETRY_RETAINED',), sources=('pricechar
                     offer('mobygames', img, {'match': m, 'sourcePage': (g.get('moby_url') or '').replace('http://', 'https://', 1).rstrip('/') + '/covers/', 'region': country, 'note': g['title']},
                           ([] if country.startswith('United States') or country.startswith('Canada') else [f'Scan of the {country} release.']) + ([note] if note else []))
             except Exception as e: add({**t, 'source': 'mobygames', 'result': 'error', 'final': False, 'detail': str(e)[:200]})
+        if lb_idx is not None and 'launchbox' in r['retrySources'] and (r['id'], 'launchbox') not in done:
+            hits = launchbox_lookup(R, names, lb_idx)
+            if not hits: add({**t, 'source': 'launchbox', 'result': 'no_match', 'final': True, 'detail': 'no PS4 game with this title and a Box - Front image in the LaunchBox export'})
+            for g, m in hits:
+                for fr in sorted(g['fronts'], key=lambda x: (x['region'] not in ('North America', ''), x['region'], x['file'])):
+                    time.sleep(1.0)
+                    offer('launchbox', LB_IMG + fr['file'], {'match': m, 'sourcePage': f"https://gamesdb.launchbox-app.com/games/details/{g['id']}", 'region': fr['region'] or 'unspecified', 'note': g['name']},
+                          [] if fr['region'] in ('North America', '') else [f"LaunchBox lists this front for region: {fr['region']}."])
         if est_idx is not None and 'estarland' in r['retrySources'] and (r['id'], 'estarland') not in done:
             hits = R.estarland_matches(names, est_idx)
             if not hits: add({**t, 'source': 'estarland', 'result': 'no_match', 'final': True, 'detail': 'no PS4 sitemap product matches the title'})

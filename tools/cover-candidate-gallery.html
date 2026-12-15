@@ -21,8 +21,11 @@
     Suggest URL   paste an image URL you found; the next research pass fingerprints and screens it
   Filters: Status (Passing candidate / Flagged only / Unresolved) and Priority, combinable; also in the URL,
   e.g. #batch=replace-001&status=passing&priority=1. 'Hide flagged images' shows only screen-passing images.
-  Progress stays in this browser (localStorage key shelfcheck-perfect-shelf-candidates-v1:<batch>). Export the
-  decisions and record them with: node tools/perfect-shelf-recovery-accept.mjs <export.json>
+  Progress stays in this browser (localStorage key shelfcheck-perfect-shelf-candidates-v1:<batch>) and, when the page is
+  served by tools/perfect-shelf-review-server.py (tools/open-cover-review.cmd starts it), also on disk in
+  audit-out/perfect-shelf/work/review-progress/<batch>.json. The two are merged per identity on load and whenever the tab
+  regains focus; the newest change wins. Export the decisions and record them with:
+  node tools/perfect-shelf-recovery-accept.mjs <export.json>
   Nothing here changes production artwork.
 -->
 <style>
@@ -77,8 +80,23 @@
   const KEY=`${STORE}:${batch}`;
   addEventListener('hashchange',()=>location.reload());
   let store;try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch{store={}}
-  store.decisions??={};store.probe??={};
-  const save=()=>localStorage.setItem(KEY,JSON.stringify(store));
+  store.decisions??={};store.probe??={};store.stamps??={};
+  // Disk copy (tools/perfect-shelf-review-server.py), so progress survives a closed tab, a restart or cleared browser data.
+  // stamps[id] = when that identity's decision last changed (kept after an undo), so merging never revives a cleared one.
+  const DISK=`/__review-progress/${batch}`;let disk='connecting',pushTimer;
+  const merge=o=>{if(!o||typeof o.decisions!=='object')return false;let ch=false;const os=o.stamps||{};
+    for(const id of new Set([...Object.keys(o.decisions),...Object.keys(os)])){const a=store.stamps[id]||'',b=os[id]||'';
+      if(b>a||(!a&&!b&&o.decisions[id]&&!store.decisions[id])){if(o.decisions[id])store.decisions[id]=o.decisions[id];else delete store.decisions[id];if(b)store.stamps[id]=b;ch=true}}
+    for(const [k,v] of Object.entries(o.probe||{}))if(v&&store.probe[k]!==v&&store.probe[k]!=='ok'){store.probe[k]=v;ch=true}
+    return ch};
+  const showDisk=()=>{const e=document.getElementById('disk');if(!e)return;e.textContent={saved:'Saved to disk ✓',connecting:'Connecting to disk…',saving:'Saving…',offline:'⚠ Saved in this browser only: open with tools/open-cover-review.cmd to also save to disk',error:'⚠ Disk save failed: progress is in this browser only'}[disk];e.style.color=/^(offline|error)$/.test(disk)?'var(--warn)':'var(--muted)'};
+  const push=()=>{if(disk==='offline')return;disk='saving';showDisk();fetch(DISK,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(store)})
+    .then(r=>{disk=r.ok?'saved':'error';showDisk()}).catch(()=>{disk='error';showDisk()})};
+  // Decisions go to disk at once; image-load bookkeeping is batched.
+  const save=(now)=>{localStorage.setItem(KEY,JSON.stringify(store));clearTimeout(pushTimer);if(now===true)push();else pushTimer=setTimeout(push,800)};
+  const stamp=id=>{store.stamps[id]=new Date().toISOString()};
+  const pull=()=>fetch(DISK,{cache:'no-store'}).then(r=>{if(!r.ok||!/json/.test(r.headers.get('content-type')||''))throw new Error(r.status);return r.json()});
+  addEventListener('visibilitychange',()=>{if(document.hidden||!T||disk==='offline')return;pull().then(o=>{if(merge(o)){save();render()}}).catch(()=>{})});
   const status=document.getElementById('status'),out=document.getElementById('out');
   // Filters live in the URL (#batch=replace-001&status=passing&priority=1) so a view can be bookmarked.
   const STATUS={candidate_ready:'Passing candidate',flagged_only:'Flagged only',no_candidate:'Unresolved'};
@@ -88,7 +106,8 @@
   // A stored decision only counts while what it refers to is still offered (same sha for ACCEPT).
   const decisionFor=t=>{const d=store.decisions[t.id];if(!d)return null;if(d.decision==='ACCEPT'&&!t.candidates.some(c=>c.sha256===d.sha256))return null;return d};
 
-  fetch(url,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{C=j;T=j.units;status.remove();build()})
+  const fromDisk=pull().then(o=>{merge(o);disk='saved'},()=>{disk='offline'});
+  fetch(url,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>fromDisk.then(()=>{C=j;T=j.units;status.remove();build();if(disk!=='offline')save(true);showDisk()}))
     .catch(e=>{status.textContent=`Could not load ${url} (${e.message}). Run tools/perfect-shelf-tweak.py / tools/perfect-shelf-recovery.py and serve the repo root.`});
 
   function build(){
@@ -98,13 +117,13 @@
     const bar=document.createElement('div');bar.className='bar';
     bar.innerHTML=`<span id="chips"></span><input type="search" id="q" placeholder="Filter by title or ID"><label><input type="checkbox" id="hide"> Hide decided</label><label title="Show only screen-passing images inside each card"><input type="checkbox" id="hidef"${view.hideFlagged?' checked':''}> Hide flagged images</label>
       <button id="exp">Export decisions</button><label class="btn"><input type="file" id="imp" accept="application/json" hidden>Import</label>
-      <button id="reset">Reset</button><span id="prog" class="meta"></span><div class="progress" id="pbar"></div>`;
+      <button id="reset">Reset</button><span id="prog" class="meta"></span><span id="disk" class="meta"></span><div class="progress" id="pbar"></div>`;
     out.before(bar);
     bar.querySelector('#q').oninput=e=>{view.q=e.target.value.trim().toLowerCase();view.page=0;render()};
     bar.querySelector('#hide').onchange=e=>{view.hide=e.target.checked;view.page=0;render()};
     bar.querySelector('#hidef').onchange=e=>{view.hideFlagged=e.target.checked;syncHash();render()};
     bar.querySelector('#exp').onclick=exportDecisions;bar.querySelector('#imp').onchange=importDecisions;
-    bar.querySelector('#reset').onclick=()=>{if(confirm('Forget every candidate decision stored in this browser? Export first if you need them.')){store={decisions:{},probe:{}};save();render()}};
+    bar.querySelector('#reset').onclick=()=>{if(confirm('Forget every candidate decision stored in this browser? Export first if you need them.')){for(const id of Object.keys(store.decisions))stamp(id);store.decisions={};save(true);render()}};
     render();
   }
   const filtered=()=>T.filter(t=>(!view.p||String(t.priority)===view.p)&&(!view.s||t.status===view.s)&&(!view.hide||!decisionFor(t))&&(!view.q||t.title.toLowerCase().includes(view.q)||String(t.id)===view.q));
@@ -132,7 +151,8 @@
     f.innerHTML=src?`<a class="art" href="${esc(src)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(src)}" alt=""></a><figcaption>${cap}</figcaption>`
       :`<a class="art"><span class="placeholder">NO ART SHOWN</span></a><figcaption>${cap}</figcaption>`;
     // A host that refuses to embed an image gets a labelled placeholder instead of a broken image icon.
-    const im=f.querySelector('img');if(im)im.addEventListener('error',()=>{const a=im.parentElement;im.remove();a.insertAdjacentHTML('afterbegin','<span class="placeholder">IMAGE HOST BLOCKS EMBEDDING<br>open the link to view</span>')});
+    // Some hosts (e.g. cdn.thegamesdb.net) refuse requests that carry no referrer at all: retry once with the page origin only.
+    const im=f.querySelector('img');if(im)im.addEventListener('error',()=>{if(!im.dataset.retried&&/^https?:/.test(im.src)){im.dataset.retried=1;im.referrerPolicy='strict-origin-when-cross-origin';im.src=im.src;return}const a=im.parentElement;im.remove();a.insertAdjacentHTML('afterbegin','<span class="placeholder">IMAGE HOST BLOCKS EMBEDDING<br>open the link to view</span>')});
     return f;
   }
   function card(t){
@@ -161,7 +181,7 @@
       <input type="url" placeholder="Found a better front? Paste its image URL" value="${esc(d?.decision==='SUGGEST'?d.suggestedUrl:'')}"><button data-a="SUGGEST">Suggest URL</button>
       <input type="text" placeholder="Note (optional)" value="${esc(d?.note||'')}">`;
     const [urlIn,noteIn]=acts.querySelectorAll('input');
-    noteIn.onchange=()=>{if(store.decisions[t.id]){store.decisions[t.id].note=noteIn.value.trim()||null;save()}};
+    noteIn.onchange=()=>{if(store.decisions[t.id]){store.decisions[t.id].note=noteIn.value.trim()||null;stamp(t.id);save(true)}};
     acts.querySelectorAll('button[data-a]').forEach(b=>b.onclick=()=>{
       const a=b.dataset.a;
       if(a==='SUGGEST'){const u=urlIn.value.trim();if(!/^https:\/\//.test(u))return alert('Paste a full https:// image URL.');return decide(t,{decision:'SUGGEST',suggestedUrl:u})}
@@ -173,8 +193,8 @@
     return sec;
   }
   function decide(t,d){
-    if(d){d.note=store.decisions[t.id]?.note||null;store.decisions[t.id]={id:t.id,title:t.title,...d,decidedAt:new Date().toISOString().slice(0,10)}}else delete store.decisions[t.id];
-    save();render();
+    if(d){d.note=store.decisions[t.id]?.note||null;store.decisions[t.id]={id:t.id,title:t.title,...d,decidedAt:new Date().toISOString().slice(0,10)};if(d.sha256)store.probe[d.sha256]='ok'}else delete store.decisions[t.id];
+    stamp(t.id);save(true);render();
   }
   function exportDecisions(){
     const decisions=T.map(t=>decisionFor(t)).filter(Boolean);
@@ -186,8 +206,8 @@
     const f=e.target.files[0];if(!f)return;f.text().then(s=>{const j=JSON.parse(s);let n=0,skipped=0;
       for(const d of j.decisions||[]){const t=T.find(x=>x.id===d.id);
         if(!t||d.decision==='ACCEPT'&&!(t.candidates.some(c=>c.sha256===d.sha256)&&(j.browserProbe||{})[d.sha256]==='ok')){skipped++;continue}
-        store.decisions[d.id]=d;if(d.sha256)store.probe[d.sha256]='ok';n++}
-      save();render();alert(`Imported ${n} decisions.`+(skipped?` Skipped ${skipped} no longer offered or never loaded.`:''))}).catch(err=>alert('Import failed: '+err.message));
+        store.decisions[d.id]=d;stamp(d.id);if(d.sha256)store.probe[d.sha256]='ok';n++}
+      save(true);render();alert(`Imported ${n} decisions.`+(skipped?` Skipped ${skipped} no longer offered or never loaded.`:''))}).catch(err=>alert('Import failed: '+err.message));
     e.target.value='';
   }
 })();

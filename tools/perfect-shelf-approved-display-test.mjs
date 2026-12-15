@@ -33,7 +33,10 @@ mark(runtime.watch, 'cover-runtime-qa.json watch'); mark(runtime.review, 'cover-
 mark(manual.eligibility, 'cover-manual-qa.json eligibility'); mark(manual.confirmed_bad, 'cover-manual-qa.json confirmed_bad');
 const census = await loadRuntimeCensus();
 const byId = new Map(census.items.map((x) => [x.id, x]));
-const titleCount = new Map(); for (const x of census.items) titleCount.set(norm(x.title), (titleCount.get(norm(x.title)) || 0) + 1);
+// Same rule as tools/perfect-shelf-promote.mjs: the title-keyed layer needs a title unique among INCLUDED identities.
+// An EXCLUDED identity with the same title (e.g. 1269 beside 1268 The Legend of Heroes: Trails of Cold Steel IV) then
+// shows the same approved front, which never changes what an INCLUDED identity displays.
+const titleCount = new Map(); for (const x of census.items.filter((y) => y.set === 'INCLUDED')) titleCount.set(norm(x.title), (titleCount.get(norm(x.title)) || 0) + 1);
 // The app also loads the GameEye retail layer (production pins it; same source as tools/cover-source-audit.mjs).
 let gameye = {};
 {

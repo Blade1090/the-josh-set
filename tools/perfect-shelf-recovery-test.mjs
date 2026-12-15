@@ -314,13 +314,16 @@ const PRECEDENCE_FILE = 'audit-out/perfect-shelf/recovery/owner-precedence.json'
 const PRECEDENCE = fs.existsSync(PRECEDENCE_FILE) ? JSON.parse(fs.readFileSync(PRECEDENCE_FILE, 'utf8')).entries : [];
 const OVERRULED = new Set(PRECEDENCE.map((r) => `${r.notPromoted.batch}:${r.id}`));
 const ACCEPTS = [...new Map(DECISION_BATCHES.filter((b) => PROMOTED.has(b.batch)).flatMap((b) => b.entries.filter((d) => d.decision === 'ACCEPT' && !OVERRULED.has(`${b.batch}:${d.id}`)).map((d) => [d.id, { ...d, batch: b.batch }]))).values()];
-// Campaign 003: a card offered because the image detectors flagged the art shown (bucket "newly flagged by the detectors")
-// may carry the first owner decision on an identity (no earlier ledger decision). Read from the batch file itself.
+// A card offered because the art shown is detector-flagged (bucket "newly flagged by the detectors"), missing, synthetic,
+// or failed the overnight visual inspection may carry the first owner decision on an identity (no earlier ledger
+// decision); same rule as tools/perfect-shelf-recovery-accept.mjs. Read from the batch file itself.
+const FIRST_DECISION_BUCKETS = ['missing artwork', 'synthetic recreation / hidden key art',
+  'detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)', 'overnight'];
 const FLAGGED_FIRST = new Set();
 for (const f of fs.readdirSync('audit-out/perfect-shelf/recovery').filter((x) => /^(replace|rectify)-\d+-candidates\.json$/.test(x))) {
   const b = f.replace('-candidates.json', '');
   for (const u of JSON.parse(fs.readFileSync(`audit-out/perfect-shelf/recovery/${f}`, 'utf8')).units || [])
-    if (u.bucket === 'newly flagged by the detectors' && (u.current?.detectorFlags || []).length) FLAGGED_FIRST.add(`${b}:${u.id}`);
+    if (u.bucket === 'newly flagged by the detectors' && (u.current?.detectorFlags || []).length || FIRST_DECISION_BUCKETS.includes(u.bucket)) FLAGGED_FIRST.add(`${b}:${u.id}`);
 }
 await test('promotion: owner precedence rulings name real decisions, and only the named decision is promoted', () => {
   for (const r of PRECEDENCE) {
@@ -345,7 +348,9 @@ await test('promotion: stored derived images (crops and perspective corrections)
     assert.equal(m.url, src[id].file || `covers/ps4/${id}.jpg`); assert.equal(sha256(fs.readFileSync(m.url)), m.sha256, `${id} bytes`);
     if (src[id].file) { // a correction of a curated original is stored beside it; the original is kept byte-for-byte
       assert.equal(src[id].file, `covers/ps4/${id}-perfect-shelf.jpg`); assert.equal(src[id].keptOriginal, `covers/ps4/${id}.jpg`);
-      assert.equal(sha256(fs.readFileSync(src[id].keptOriginal)), src[id].originalSha256, `${id} curated original kept unchanged`);
+      // The kept file is the correction's source, or (keptOriginalSource) an unrelated earlier curated cover whose bytes
+      // are pinned as keptOriginalSha256; either way it is never overwritten.
+      assert.equal(sha256(fs.readFileSync(src[id].keptOriginal)), src[id].keptOriginalSource ? src[id].keptOriginalSha256 : src[id].originalSha256, `${id} curated original kept unchanged`);
     }
     assert.equal(src[id].sha256, m.sha256); assert.equal(src[id].originalSha256, m.derivedFrom.sha256);
     if (m.derivedFrom.quad) assert.deepEqual(src[id].quad, m.derivedFrom.quad); else assert.deepEqual(src[id].cropBox, m.derivedFrom.box);
@@ -425,7 +430,11 @@ await test('promotion: shared artwork only within one verified physical package'
   const { loadRuntimeCensus } = await import('./lib/runtime-census.mjs');
   const census = await loadRuntimeCensus({ repo: process.cwd() });
   assert.ok(shared.some((ids) => JSON.stringify(ids) === '[2105,2106,2107]'), 'the Spyro Reignited Trilogy front is shared');
-  for (const ids of shared) assert.ok(census.DATA.p.some((p) => ids.every((id) => (p[2] || []).includes(id))), `${ids} share art without one physical package containing them all`);
+  // A census product containing them all, or one PriceCharting physical product recorded as every identity's census
+  // audit source (a compilation the product map does not list, e.g. Shadowrun Trilogy).
+  const src = (id) => census.byId.get(id)?.auditSource || '';
+  const samePhysical = (ids) => /^PriceCharting product \d+ · Playstation 4 · /.test(src(ids[0])) && ids.every((id) => src(id) === src(ids[0]));
+  for (const ids of shared) assert.ok(census.DATA.p.some((p) => ids.every((id) => (p[2] || []).includes(id))) || samePhysical(ids), `${ids} share art without one physical package containing them all`);
 });
 
 // ---- correction pilot (python tools/perfect-shelf-tweak.py 001 --rectify ...) ---------------------------
@@ -591,10 +600,14 @@ await test('campaign: no gallery offers an image that a campaign log excluded af
   const logs = fs.existsSync('audit-out/perfect-shelf/campaign') ? fs.readdirSync('audit-out/perfect-shelf/campaign').filter((f) => /^research-log-\d+\.json$/.test(f)) : [];
   const bad = new Set(logs.flatMap((f) => JSON.parse(fs.readFileSync(`audit-out/perfect-shelf/campaign/${f}`, 'utf8')).entries)
     .filter((e) => e.result === 'excluded_after_visual_review' && !/^corrected /.test(e.detail || '')).flatMap((e) => [...(e.detail || '').matchAll(/\(([0-9a-f]{12})\)/g)].map((m) => `${e.id}:${m[1]}`)));
+  // Salvage campaign (owner request 2026-12-14): an image excluded only by Claude's visual QC may be re-offered once the
+  // log records why (result 'reoffered_on_owner_request', naming the gallery). Owner decisions are never re-offered (test above).
+  const reoffered = new Set(logs.flatMap((f) => JSON.parse(fs.readFileSync(`audit-out/perfect-shelf/campaign/${f}`, 'utf8')).entries)
+    .filter((e) => e.result === 'reoffered_on_owner_request').flatMap((e) => [...(e.detail || '').matchAll(/\(([0-9a-f]{12})\)/g)].map((m) => `${e.gallery}:${e.id}:${m[1]}`)));
   const dir = 'audit-out/perfect-shelf/recovery';
   for (const f of fs.readdirSync(dir).filter((f) => /^(replace|rectify)-\d+-candidates\.json$/.test(f)))
     for (const u of JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8')).units) for (const c of u.candidates)
-      assert.ok(!bad.has(`${u.id}:${c.sha256.slice(0, 12)}`), `${f} offers ${u.id} ${c.sha256.slice(0, 12)}, excluded after visual review`);
+      assert.ok(!bad.has(`${u.id}:${c.sha256.slice(0, 12)}`) || reoffered.has(`${f.replace('-candidates.json', '')}:${u.id}:${c.sha256.slice(0, 12)}`), `${f} offers ${u.id} ${c.sha256.slice(0, 12)}, excluded after visual review`);
 });
 
 // ---- promotion engine end to end: sequential campaigns on a temp copy of the real census ----------------

@@ -1,4 +1,4 @@
-import colorsys, hashlib, io, json, os, re, unicodedata, urllib.request
+import colorsys, hashlib, io, json, os, re, unicodedata, urllib.request, urllib.error, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from PIL import Image, ImageChops
 import sys
@@ -63,8 +63,18 @@ def fetch(url):
         with open(url.split('?')[0],'rb') as f: raw=f.read(8_000_000)
     else:
         req=urllib.request.Request(url,headers={'User-Agent':'ShelfCheck-ArtAudit/1.8'})
-        with urllib.request.urlopen(req,timeout=12) as r:
-            raw=r.read(8_000_000)
+        # Transient network errors (TLS handshake timeouts, resets, 429/5xx) are retried with backoff: one blip must
+        # not mark an image unfetched, which would put an owner-approved cover on WATCH and hide it.
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req,timeout=12) as r:
+                    raw=r.read(8_000_000)
+                break
+            except urllib.error.HTTPError as e:
+                if attempt==3 or not (e.code==429 or e.code>=500): raise
+            except (urllib.error.URLError,TimeoutError,ConnectionError,OSError):
+                if attempt==3: raise
+            time.sleep(2*(attempt+1))
     im=Image.open(io.BytesIO(raw)).convert('RGB')
     FINGERPRINTS[url]={'sha256':hashlib.sha256(raw).hexdigest(),'dhash':dhash(im),'width':im.size[0],'height':im.size[1],'bytes':len(raw),**framing(im)}
     try:
@@ -183,6 +193,14 @@ with ThreadPoolExecutor(max_workers=workers) as pool:
             rows[idx]={**r,'verdict':'WATCH','qualityState':'WATCH','reason':'image_fetch_failed','reasonCode':'image_fetch_failed','physicalSanity':'VERIFY','manualStatus':None,'manualReason':None,'bannerColumnSpan':None,'bannerPixelRatio':None,'error':str(e)[:200]}
         done+=1
         if done%100==0 or done==len(source_rows): print(f'audited {done}/{len(source_rows)} with {workers} workers')
+# Some hosts stall TLS handshakes under concurrent load even though one request at a time succeeds at once
+# (vgcollect.com, 2026-12-15). Re-audit unfetched rows one by one, so a busy host never downgrades an image.
+retry=[i for i,r in enumerate(rows) if r.get('reasonCode')=='image_fetch_failed' and re.match(r'https?://',r.get('url') or '')]
+for i in retry:
+    time.sleep(0.5)
+    try: rows[i]=audit_row(source_rows[i])
+    except Exception: pass
+if retry: print(f'sequential re-audit of {len(retry)} unfetched rows: {sum(rows[i].get("reasonCode")!="image_fetch_failed" for i in retry)} recovered')
 
 review=[r for r in rows if r['qualityState']=='REVIEW']
 fallback=[r for r in rows if r['qualityState']=='FALLBACK']
