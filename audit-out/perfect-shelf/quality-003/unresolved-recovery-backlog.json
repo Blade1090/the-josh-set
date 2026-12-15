@@ -1,11 +1,12 @@
 {
- "generatedAt": "2026-12-15T00:20:21+00:00",
+ "generatedAt": "2026-12-15T00:32:37+00:00",
  "about": "Every INCLUDED identity without owner-approved or detector-verified art (issue #147). Detector-flagged and synthetic art stays displayed (owner, 2026-12-14: display gate unchanged) but remains here. An identity leaves this backlog only through an owner approval recorded in the ledger, or a FLAT_FRONT verification of the art it displays; exhausting automated sources never completes it.",
  "total": 472,
  "byStatus": {
   "OWNER_DEFERRED": 26,
-  "MANUAL_INTERVENTION": 366,
-  "IN_REVIEW": 80
+  "MANUAL_INTERVENTION": 343,
+  "IN_REVIEW:replace-021": 101,
+  "IN_REVIEW:rectify-025": 2
  },
  "byGroup": {
   "REPLACE backlog (owner rejected the image shown)": 147,
@@ -915,7 +916,7 @@
     "no_ps4_banner",
     "aspect_off"
    ],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:rectify-025",
    "alsoOpenInEarlierGallery": true,
    "complete": false
   },
@@ -1844,7 +1845,7 @@
     "square_or_promo",
     "padded"
    ],
-   "status": "IN_REVIEW:replace-021",
+   "status": "MANUAL_INTERVENTION",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -2972,7 +2973,7 @@
    "ownerLedger": null,
    "currentSource": "MISSING",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:rectify-025",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -2998,7 +2999,7 @@
    "ownerLedger": null,
    "currentSource": "MISSING",
    "currentFlags": [],
-   "status": "IN_REVIEW:replace-021",
+   "status": "MANUAL_INTERVENTION",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -3011,7 +3012,7 @@
    "ownerLedger": null,
    "currentSource": "MISSING",
    "currentFlags": [],
-   "status": "IN_REVIEW:replace-021",
+   "status": "MANUAL_INTERVENTION",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -3895,7 +3896,7 @@
    "currentFlags": [
     "aspect_off"
    ],
-   "status": "IN_REVIEW:replace-021",
+   "status": "MANUAL_INTERVENTION",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -4162,7 +4163,7 @@
     "aspect_off"
    ],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": true,
+   "alsoOpenInEarlierGallery": false,
    "complete": false
   },
   {
@@ -4493,7 +4494,7 @@
    "currentFlags": [
     "padded"
    ],
-   "status": "IN_REVIEW:replace-021",
+   "status": "MANUAL_INTERVENTION",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -4746,7 +4747,7 @@
    "currentFlags": [
     "padded"
    ],
-   "status": "IN_REVIEW:replace-021",
+   "status": "MANUAL_INTERVENTION",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5056,7 +5057,7 @@
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5081,7 +5082,7 @@
    "ownerLedger": null,
    "currentSource": "GAMEYE",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5250,7 +5251,7 @@
    "ownerLedger": null,
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5329,7 +5330,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5341,7 +5342,7 @@
    "ownerLedger": null,
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5394,7 +5395,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5419,7 +5420,7 @@
    "ownerLedger": null,
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5446,7 +5447,7 @@
    "currentSource": "GAMEYE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5484,7 +5485,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5511,7 +5512,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5523,7 +5524,7 @@
    "ownerLedger": null,
    "currentSource": "GAMEYE",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5537,7 +5538,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5563,7 +5564,7 @@
    "currentSource": "GAMEYE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5588,7 +5589,7 @@
    "ownerLedger": null,
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5602,7 +5603,7 @@
    "currentSource": "GAMEYE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5615,7 +5616,7 @@
    "currentSource": "GAMEYE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5641,7 +5642,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5680,7 +5681,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5692,7 +5693,7 @@
    "ownerLedger": null,
    "currentSource": "GAMEYE",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5784,7 +5785,7 @@
    "currentSource": "PRODUCT_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5810,7 +5811,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5823,7 +5824,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5862,7 +5863,7 @@
    "currentSource": "GAMEYE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5888,7 +5889,7 @@
    "currentSource": "CURATED_TITLE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5914,7 +5915,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5927,7 +5928,7 @@
    "currentSource": "CURATED_TITLE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -5952,7 +5953,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5965,7 +5966,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -5992,7 +5993,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6018,7 +6019,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6095,7 +6096,7 @@
    "ownerLedger": null,
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6109,7 +6110,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6135,7 +6136,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6147,7 +6148,7 @@
    "ownerLedger": null,
    "currentSource": "GAMEYE",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6160,7 +6161,7 @@
    "ownerLedger": null,
    "currentSource": "GAMEYE",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6173,7 +6174,7 @@
    "ownerLedger": null,
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6225,7 +6226,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6290,7 +6291,7 @@
    "ownerLedger": null,
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6316,7 +6317,7 @@
    "ownerLedger": null,
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6329,7 +6330,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6356,7 +6357,7 @@
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6407,7 +6408,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6421,7 +6422,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6472,7 +6473,7 @@
    "ownerLedger": null,
    "currentSource": "CURATED_TITLE",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6499,7 +6500,7 @@
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6511,7 +6512,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6525,7 +6526,7 @@
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6538,7 +6539,7 @@
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6577,7 +6578,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6590,7 +6591,7 @@
    "currentSource": "CURATED_TITLE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6668,7 +6669,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6680,7 +6681,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6706,8 +6707,8 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": true,
+   "status": "IN_REVIEW:replace-021",
+   "alsoOpenInEarlierGallery": false,
    "complete": false
   },
   {
@@ -6733,7 +6734,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6758,7 +6759,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6811,7 +6812,7 @@
    "currentSource": "CURATED_TITLE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6863,7 +6864,7 @@
    "currentSource": "CURATED_TITLE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6875,7 +6876,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6889,7 +6890,7 @@
    "currentSource": "PRODUCT_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6915,7 +6916,7 @@
    "currentSource": "CURATED_TITLE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6927,7 +6928,7 @@
    "ownerLedger": null,
    "currentSource": "LAUNCHBOX_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },
@@ -6954,7 +6955,7 @@
    "currentSource": "GAMEYE",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -6980,7 +6981,7 @@
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
    "status": "MANUAL_INTERVENTION",
-   "alsoOpenInEarlierGallery": false,
+   "alsoOpenInEarlierGallery": true,
    "complete": false
   },
   {
@@ -7018,7 +7019,7 @@
    "ownerLedger": null,
    "currentSource": "PRICECHARTING_BOX_FRONT",
    "currentFlags": [],
-   "status": "MANUAL_INTERVENTION",
+   "status": "IN_REVIEW:replace-021",
    "alsoOpenInEarlierGallery": false,
    "complete": false
   },

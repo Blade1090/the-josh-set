@@ -2,7 +2,7 @@
  "about": "Operation Perfect Shelf overnight campaign 2026-12-14 (issue #147). Persistent progress ledger: rebuilt from the campaign files at each checkpoint. Candidates here are discoveries, not owner approvals.",
  "branch": "claude/perfect-shelf-overnight-2026-12-14",
  "base": "main 9da078d (production v242)",
- "updatedAt": "2026-12-15T00:23:24+00:00",
+ "updatedAt": "2026-12-15T00:42:15+00:00",
  "protected": {
   "ownerApproved": 782,
   "rule": "never targeted; exact images, hashes, mappings and visibility unchanged (checked by perfect-shelf-approved-display-test)"
@@ -133,6 +133,49 @@
   "method": "Each sheet rendered and examined by eye (tiles 244x306); suspicious tiles cropped at full size. OCR (Windows.Media.Ocr) pass over every image for small provisional or watermark text.",
   "record": "audit-out/perfect-shelf/overnight-2026-12-14/phase2-inspection-verified.json"
  },
- "galleries": [],
- "resumePoint": "Gallery replace-021 READY (74 identities, 100 candidates; includes round 022 LaunchBox). Rounds 023 (free sources) and 024 (PriceCharting) over phase-2 flags running; when done: quality-candidates 023 then 024 with --also-ids, visual QC, next gallery."
+ "galleries": [
+  {
+   "gallery": "replace-021",
+   "kind": "replacement",
+   "identities": 101,
+   "candidates": 151,
+   "sources": {
+    "launchbox": 76,
+    "pricecharting": 55,
+    "estarland": 19,
+    "weekend-cover-remediation": 1
+   },
+   "byGroup": {
+    "1": 10,
+    "2": 16,
+    "4": 15,
+    "5": 60
+   },
+   "imagesVerifiedLoading": 243,
+   "consolidates": [
+    "replace-021",
+    "replace-022",
+    "replace-023",
+    "replace-024"
+   ],
+   "status": "READY_FOR_OWNER_REVIEW",
+   "open": "tools\\open-cover-review.cmd replace 021"
+  },
+  {
+   "gallery": "rectify-025",
+   "kind": "rectification",
+   "identities": 2,
+   "candidates": 2,
+   "status": "READY_FOR_OWNER_REVIEW",
+   "open": "tools\\open-cover-review.cmd rectify 025",
+   "note": "images local in gitignored work/rectify-025 (as earlier rectify batches)"
+  }
+ ],
+ "resumePoint": "Campaign night complete. Galleries READY: replace-021 (101 ids, 151 cands; consolidates 021-024) and rectify-025 (2). 343 MANUAL_INTERVENTION remain after free sources; next: owner review, then MobyGames/IGDB credentials or manual eStarland lookups. See MORNING-REPORT.md.",
+ "blockers": [
+  "MobyGames: no API key on this machine",
+  "IGDB: needs Twitch credentials",
+  "eStarland: bot-challenged product pages (372 lookups need the owner)",
+  "GameFAQs: not used"
+ ]
 }
