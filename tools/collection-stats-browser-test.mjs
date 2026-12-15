@@ -27,7 +27,7 @@ try{
  await page.waitForTimeout(1500);
  const personal=()=>{const s=JSON.parse(localStorage.getItem('joshSetState')||'{}');return JSON.stringify(Object.fromEntries(['owned','excludedOwned','products','wishlist','rejected','played','beaten','ownershipAudit'].map(k=>[k,s[k]])))};
  const before=await page.evaluate(personal);
- await page.getByRole('button',{name:'COLLECTION STATS',exact:true}).click();
+ await page.getByRole('button',{name:'📊 COLLECTION STATS',exact:true}).click();
  await page.getByRole('heading',{name:'Collection Stats',exact:true}).waitFor();
  await page.getByRole('heading',{name:'Collection records · PS4 playtime',exact:true}).waitFor();
  await page.locator('.scstats-tile').filter({hasText:'Longest game'}).waitFor();
@@ -51,7 +51,7 @@ try{
  assert.equal(await page.evaluate(personal),before,'Stats import must not change ownership state');
  await page.reload({waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});
- await page.getByRole('button',{name:'COLLECTION STATS',exact:true}).click();
+ await page.getByRole('button',{name:'📊 COLLECTION STATS',exact:true}).click();
  await page.locator('.scstats-tile').filter({hasText:'Estimated value'}).getByText('$50.00',{exact:true}).waitFor();
  // Confirm the local app can precache and enter the stats page while offline.
  await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:90000});
@@ -60,7 +60,7 @@ try{
  await ctx.setOffline(true);
  await page.reload({waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});
- await page.getByRole('button',{name:'COLLECTION STATS',exact:true}).click();
+ await page.getByRole('button',{name:'📊 COLLECTION STATS',exact:true}).click();
  await page.locator('.scstats-tile').filter({hasText:'Estimated value'}).getByText('$50.00',{exact:true}).waitFor();
  console.log('PASS: actual app mobile viewport, stats-only CSV, annual view, scope, persistence, personal state isolation, offline stats.');
 }finally{await browser?.close();server.close()}
