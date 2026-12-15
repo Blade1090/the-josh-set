@@ -38,9 +38,15 @@ try{
  await page.locator('.scstats-tile').filter({hasText:'Most valuable'}).getByText('$30.00',{exact:true}).waitFor();
  await page.locator('.scstats-tile').filter({hasText:'Least valuable'}).getByText('$20.00',{exact:true}).waitFor();
  await page.locator('.scstats-tile').filter({hasText:'Average game value'}).getByText('$25.00',{exact:true}).waitFor();
- await page.locator('.scstats-tile').filter({hasText:'Least expensive purchase'}).getByText('$10.00',{exact:true}).waitFor();
+ assert.equal(await page.getByRole('heading',{name:'Purchase records · actual amounts entered',exact:true}).count(),0,'Single price must not show extrema');
+ assert.equal(await page.getByRole('heading',{name:'Critical acclaim',exact:true}).count(),0,'No empty score cards');
  await page.locator('.scstats-tile').filter({hasText:'Estimated value'}).getByText('$50.00',{exact:true}).waitFor();
  await page.locator('.scstats-tile').filter({hasText:'Recorded in 2026'}).getByText('1',{exact:true}).waitFor();
+ const ratedCsv=csv.split('\r\n').map((l,i)=>l+(i===0?',metacritic':i===1?',97':i===2?',33':',Missing Field')).join('\r\n');
+ await page.locator('#scstatsFile').setInputFiles({name:'2026_12_14_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(ratedCsv)});
+ await page.getByRole('heading',{name:'Critical acclaim',exact:true}).waitFor();
+ await page.locator('.scstats-tile').filter({hasText:'Highest rated'}).getByText('97/100',{exact:true}).waitFor();
+ await page.locator('.scstats-tile').filter({hasText:'Lowest rated'}).getByText('33/100',{exact:true}).waitFor();
  await page.getByRole('button',{name:'2026 Wrapped'}).click();
  await page.getByText('1 games recorded',{exact:true}).waitFor();
  assert.equal(await page.locator('.scstats-wall,.scstats-game').count(),0,'Wrapped must not render a full game gallery');
@@ -56,7 +62,7 @@ try{
  // Confirm the local app can precache and enter the stats page while offline.
  await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:90000});
  const build=await page.evaluate(()=>window.SHELFCHECK_UPDATE.workerBuild());
- assert.equal(build,'shelfcheck-v245');
+ assert.equal(build,'shelfcheck-v246');
  await ctx.setOffline(true);
  await page.reload({waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});
