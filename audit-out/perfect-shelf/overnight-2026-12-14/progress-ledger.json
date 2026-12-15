@@ -2,7 +2,7 @@
  "about": "Operation Perfect Shelf overnight campaign 2026-12-14 (issue #147). Persistent progress ledger: rebuilt from the campaign files at each checkpoint. Candidates here are discoveries, not owner approvals.",
  "branch": "claude/perfect-shelf-overnight-2026-12-14",
  "base": "main 9da078d (production v242)",
- "updatedAt": "2026-12-14T23:26:18+00:00",
+ "updatedAt": "2026-12-15T00:23:24+00:00",
  "protected": {
   "ownerApproved": 782,
   "rule": "never targeted; exact images, hashes, mappings and visibility unchanged (checked by perfect-shelf-approved-display-test)"
@@ -15,9 +15,36 @@
    "021": {
     "sources": "pricecharting,pricecharting_variant,limitedrun,estarland,stores,redart,wikipedia",
     "log": "audit-out/perfect-shelf/campaign/research-log-021.json",
-    "logWritten": false,
-    "entries": 0,
-    "bySourceResult": {}
+    "logWritten": true,
+    "entries": 1795,
+    "bySourceResult": {
+     "estarland:candidate_flagged": 3,
+     "estarland:candidate_pass": 14,
+     "estarland:excluded_after_visual_review": 5,
+     "estarland:image_unavailable": 16,
+     "estarland:no_match": 134,
+     "estarland:owner_lookup_needed": 182,
+     "limitedrun:candidate_flagged": 55,
+     "limitedrun:candidate_pass": 1,
+     "limitedrun:no_match": 114,
+     "pricecharting:already_offered_or_shown": 26,
+     "pricecharting:candidate_flagged": 27,
+     "pricecharting:candidate_pass": 23,
+     "pricecharting:excluded_after_visual_review": 6,
+     "pricecharting:no_match": 33,
+     "pricecharting_variant:no_match": 34,
+     "pricecharting_variant:no_variant": 193,
+     "redart:already_offered_or_shown": 16,
+     "redart:candidate_flagged": 279,
+     "redart:image_unavailable": 1,
+     "redart:no_match": 163,
+     "stores:candidate_flagged": 22,
+     "stores:no_match": 218,
+     "wikipedia:already_offered_or_shown": 1,
+     "wikipedia:candidate_flagged": 70,
+     "wikipedia:no_infobox_image": 2,
+     "wikipedia:no_match": 157
+    }
    }
   },
   "blockers": [
@@ -107,5 +134,5 @@
   "record": "audit-out/perfect-shelf/overnight-2026-12-14/phase2-inspection-verified.json"
  },
  "galleries": [],
- "resumePoint": "Phase 2 complete. Round 022 (launchbox) done and visually QC'd (81 of 123 kept, pending detector screening). Round 021 running (resume: rerun same command). Round 023 (non-PriceCharting sources over phase-2 flags) running. Next: PriceCharting round for phase-2 flags, then quality-candidates screening with --also-ids, consolidation into galleries."
+ "resumePoint": "Gallery replace-021 READY (74 identities, 100 candidates; includes round 022 LaunchBox). Rounds 023 (free sources) and 024 (PriceCharting) over phase-2 flags running; when done: quality-candidates 023 then 024 with --also-ids, visual QC, next gallery."
 }
