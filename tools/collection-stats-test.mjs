@@ -21,3 +21,8 @@ assert.equal(state.inventories.length,2);assert.equal(state.history.length,2);as
 state=s.addInventory(state,i);assert.equal(state.history.length,2);assert.equal(state.inventories.length,2);
 assert.equal(store.size,0,'pure stats calculations must not mutate storage');
 console.log('collection stats: parsing, scope, date, price, history and no-write assertions passed');
+
+const records=s.collectionRecords(s.parse(header+',metacritic,Developer,ReleaseType\nPS4,Games,Owned,A,2026-01-01,20,10,US,P,Action,90,D,Official\nPS4,Games,Owned,B,2026-01-02,4,?,US,P,Action,33,D,Official\nPS4,Games,Owned,C,2026-01-03,0,0,US,P,Action,Missing Field,D,Official\nPS4,Games,Owned,D,2026-01-05,?,0,US,P,Action,101,D,Official','records','2026-12-15').rows);
+assert.equal(records.mean,12);assert.equal(records.median,12);assert.equal(records.longest,3);assert.equal(records.rated.length,2);assert.equal(records.meanRating,61.5);assert.equal(records.paid.length,1);assert.equal(records.valued[0].title,'B');assert.equal(records.valued.at(-1).title,'A');assert.equal(records.bands.reduce((n,b)=>n+b[1],0),2);assert.equal(records.bargains.length,1);assert.equal(records.days,4);
+const play=s.playtimeRecords([{title:'Long',h:50},{title:'Short',h:3},{title:'Unknown',h:null},{title:'Zero',h:0}],x=>x.h);assert.equal(play.known.length,2);assert.equal(play.long.x.title,'Long');assert.equal(play.short.x.title,'Short');assert.equal(play.total,53);assert.equal(play.mean,26.5);assert.equal(s.collectionRecords([]).median,null);assert.equal(s.playtimeRecords([],()=>null).long,null);
+console.log('collection records: price/paid separation, score coverage, streak, bands, HLTB extrema and empty data passed');
