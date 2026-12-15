@@ -258,7 +258,8 @@ def cmd_audit():
 
 def cmd_backlog():
     """Refresh the unresolved recovery backlog after owner decisions. An identity leaves it only when the census
-    audit shows owner-approved or detector-verified art; every other identity stays, complete=false, whatever the
+    audit shows owner-approved or detector-verified art (owner-approved only, for art that failed the owner standard
+    on visual inspection); every other identity stays, complete=false, whatever the
     gallery outcome (an owner DEFER or NONE_SUITABLE never completes it)."""
     import glob
     path = f'{OUT}/unresolved-recovery-backlog.json'
@@ -274,14 +275,16 @@ def cmd_backlog():
     kept, resolved = [], []
     for b in prev['identities']:
         r = rows[b['id']]
-        if r['state'] in ('OWNER_APPROVED', 'AUTO_VERIFIED'):
+        # An image that failed the owner standard on visual inspection stays unresolved even when the detectors verify
+        # it (the overnight 2026-12-14 group): only an owner approval completes that identity.
+        if r['state'] == 'OWNER_APPROVED' or (r['state'] == 'AUTO_VERIFIED' and not b.get('group', '').startswith('detector-verified but below the owner standard')):
             resolved.append({'id': b['id'], 'title': b['title'], 'state': r['state'], 'previousStatus': b['status'],
                              'via': next((d['batch'] for d in reversed(latest.get(b['id'], [])) if d['decision'] == 'ACCEPT'), None)})
             continue
         decs = latest.get(b['id'], [])
         last = decs[-1] if decs else None
         status = b['status']
-        if last and status.startswith('IN_REVIEW'):
+        if last and (status.startswith('IN_REVIEW') or status == f"OWNER_DEFERRED_RECONSIDER:{last['batch']}"):
             status = {'DEFER': 'OWNER_DEFERRED', 'NONE_SUITABLE': 'MANUAL_INTERVENTION', 'SUGGEST': 'OWNER_SUGGESTED_SOURCE'}.get(last['decision'], status)
         kept.append({**b, 'state': r['state'], 'displayedNow': r['displayTier'], 'ownerLedger': r['ledger'], 'currentSource': r['source'],
                      'currentFlags': r.get('flags') or [], 'status': status, 'galleryDecisions': decs, 'complete': False})

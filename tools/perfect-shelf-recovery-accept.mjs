@@ -57,6 +57,12 @@ const fromGallery = exp.tool === 'tools/cover-candidate-gallery.html';
 const RECONSIDER_FILE = 'audit-out/perfect-shelf/recovery/owner-reconsiderations.json';
 const RECONSIDER = fs.existsSync(RECONSIDER_FILE) ? JSON.parse(fs.readFileSync(RECONSIDER_FILE, 'utf8')).entries : [];
 const ledgerById = new Map(ledger.entries.map((e) => [e.id, e]));
+const FIRST_DECISION_BUCKETS = ['newly flagged by the detectors', 'missing artwork', 'synthetic recreation / hidden key art',
+  'detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)', 'overnight'];
+function firstDecisionUnit(t) {
+  if (!FIRST_DECISION_BUCKETS.includes(t.bucket)) return false;
+  return t.bucket !== 'newly flagged by the detectors' || (t.current?.detectorFlags || []).length > 0;
+}
 const targetById = new Map(cand.units.map((u) => [u.id, u]));
 const ok = [], rejected = [];
 for (const d of exp.decisions || []) {
@@ -80,14 +86,20 @@ for (const d of exp.decisions || []) {
   const correctsShown = pick?.source === 'corrected_current' && !!t.current?.sha256 && pick.derivedFrom?.sha256 === t.current.sha256;
   const auditOk = correctsShown && (!led?.decision || (led.decision === 'APPROVE' && led.sha256 === pick.derivedFrom.sha256));
   // An earlier owner DEFER is superseded only by an explicit owner reconsideration that names this identity, the
-  // deferred image, this batch and exactly this accepted image (recovery/owner-reconsiderations.json).
+  // deferred image, this batch and exactly this accepted image (recovery/owner-reconsiderations.json). The DEFER is
+  // either the identity's ledger decision, or (supersedes.batch set) a DEFER recorded in that gallery's owner decisions.
   const recon = RECONSIDER.find((r) => r.id === d.id && r.authorizes === 'supersede' && r.batch === exp.batch);
-  const reconsidered = !!recon && !!pick && led?.decision === recon.supersedes?.decision && led.sha256 === recon.supersedes?.sha256 && pick.sha256 === recon.acceptSha256;
-  // Campaign 003 (measured quality): a unit offered because the image detectors flagged the art shown now
-  // (bucket "newly flagged by the detectors", detector flags recorded on unit.current). The owner's decision may
-  // be the first owner decision on that identity; an existing ledger decision (APPROVE, DEFER, ...) is never
-  // overridden here. Every image check below still applies.
-  const flaggedFirst = t.bucket === 'newly flagged by the detectors' && (t.current?.detectorFlags || []).length > 0 && !led?.decision;
+  const galleryDefer = (s) => !!s?.batch && fs.existsSync(`${REC}/${s.batch}-owner-decisions.json`)
+    && read(`${REC}/${s.batch}-owner-decisions.json`).entries.some((e) => e.id === d.id && e.decision === 'DEFER' && e.decidedAt === s.decidedAt);
+  const deferMatches = recon?.supersedes?.decision === 'DEFER' && (recon.supersedes.batch ? galleryDefer(recon.supersedes)
+    : led?.decision === 'DEFER' && (led.sha256 || null) === (recon.supersedes.sha256 || null) && led.decidedAt === recon.supersedes.decidedAt);
+  const reconsidered = !!recon && !!pick && deferMatches && pick.sha256 === recon.acceptSha256;
+  // First owner decision (campaign 003 and later): a unit offered because the art shown now is detector-flagged
+  // (bucket "newly flagged by the detectors" with detector flags recorded on unit.current), missing, a synthetic
+  // recreation, or failed the owner standard on the overnight visual inspection. The owner's decision may be the
+  // first owner decision on that identity; an existing ledger decision (APPROVE, DEFER, ...) is never overridden
+  // here. Every image check below still applies.
+  const flaggedFirst = firstDecisionUnit(t) && !led?.decision;
   if (!auditOk && !reconsidered && !flaggedFirst && (!led || !(['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'].includes(led.decision) || refines))) { bad(`ledger decision is ${led?.decision || 'none'}, not a REPLACE-type decision${t.refinesApproved ? ' (or not the approved image this unit refines)' : ''}`); continue; }
   const entry = { id: d.id, title: t.title, decision: d.decision, note: d.note || null, decidedAt: d.decidedAt || exp.exportedAt?.slice(0, 10), decidedBy: 'owner', export: file.split(/[\\/]/).pop(), coverInputsHash: liveHash, ...(moved ? { batchCoverInputsHash: cand.coverInputsHash } : {}) };
   if (reconsidered) entry.supersedes = { ...recon.supersedes, authorizedBy: recon.authorizedBy, authorizedAt: recon.authorizedAt, record: RECONSIDER_FILE };

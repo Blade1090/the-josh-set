@@ -1,5 +1,5 @@
 {
- "about": "Explicit owner reconsiderations of earlier owner decisions. A gallery may only re-offer an identity the owner DEFERRED when it is listed here for that batch (tools/perfect-shelf-tweak.py, tools/perfect-shelf-recovery-test.mjs). An ACCEPT may only supersede an earlier owner DEFER when an entry with authorizes=supersede matches the identity, the deferred image sha256, the batch and the exact accepted image (tools/perfect-shelf-recovery-accept.mjs). The superseded decision stays in the ledger history.",
+ "about": "Explicit owner reconsiderations of earlier owner decisions. A gallery may only re-offer an identity the owner DEFERRED when it is listed here for that batch (tools/perfect-shelf-tweak.py, tools/perfect-shelf-recovery-test.mjs). An ACCEPT may only supersede an earlier owner DEFER when an entry with authorizes=supersede matches the identity, the deferred decision (the ledger DEFER and its image sha256, or a DEFER recorded in the named gallery's owner decisions), the batch and the exact accepted image (tools/perfect-shelf-recovery-accept.mjs). The superseded decision stays in the ledger history.",
  "entries": [
   {
    "id": 201,
@@ -275,6 +275,434 @@
    "authorizedAt": "2026-12-14",
    "statement": "Keep the 26 previously deferred identities in a separate reconsideration gallery if you find genuinely improved alternatives. I authorize reconsidering them, but not recycling unchanged rejected artwork.",
    "scope": "Re-offer changed images only (corrections or new sources); any ACCEPT that supersedes the DEFER still needs its own supersede entry."
+  },
+  {
+   "id": 2521,
+   "title": "Bite the Bullet",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "99bbb574f38c2b5b13c459793241874bd65f9d0600d3dcc42760f19cd7490579",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1582,
+   "title": "Breach & Clear: Deadline",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "173fa34e0cf6f8a50cd1517b2ce53dbd2634ad84bcacd5b96058d7e623e0dc1f",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 2842,
+   "title": "Cabela's African Adventures",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "f6d5bd997a85ec0b4e6c8a7e380de85979e45ab051de4aed4d1416d742311c73",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 2094,
+   "title": "Chained Echoes",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "c044712cf9e0b3234318b2d1679ea1161ad3d96d8bfff7d4c47dff4c55c18020",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 2299,
+   "title": "Contra: Operation Galuga",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "8b6658b9c91a5d876e0736b6687d34484382c7224e93b9c8ee8cc469cbce1226",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 275,
+   "title": "Crawl",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "11bd332e7edb0d94dd4db335c2866dad7bba396fbab852991da1411732152fa0",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 470,
+   "title": "Fatal Fury: Battle Archives Volume 2",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "15f50ace9fbbef0b1605af8ec8bcaaa2535a7a8e81887b56e536b61dbbe21107",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 3164,
+   "title": "Graven",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "c6ebf28e96bf0843f5cfde282a9b5bd1ca4eea7a4ecd1db0196365334af4e6b0",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1662,
+   "title": "Lone Survivor: The Director's Cut",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "304f45b16277bd5614fe336a995c01095f5e9b85c814088fe6e34676276c66a3",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 3111,
+   "title": "Tiny Troopers: Global Ops",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-001",
+    "decidedAt": "2026-12-11",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-001-owner-decisions.json"
+   },
+   "acceptSha256": "4f82f61b40a1ec1c2583f73948931325eb6bee60ac7df335b4707d15b896a76f",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 14,
+   "title": "8-Bit Adventure Anthology: Volume One",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "sha256": null,
+    "decidedAt": "2026-12-11",
+    "record": "audit-out/cover-approval-ledger.json"
+   },
+   "acceptSha256": "c508f7e8ac2d7fdaa733d0b0443f70ff10e8b7cd61940406117881b63c8a3da8",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1615,
+   "title": "Fallen Legion: Sins of an Empire",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "sha256": "7a6f8e51d498a6d7dcace96a5ea03be62eeadcf34e06bc73632fb1e0be6b84b7",
+    "decidedAt": "2026-12-11",
+    "record": "audit-out/cover-approval-ledger.json"
+   },
+   "acceptSha256": "77316a5e3fd71c4dfbcbd52f88d0ac26228a0b2dfaec84047521a79a6b98d938",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 2422,
+   "title": "Indiecalypse",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "sha256": "bbcf59490ae4dd851847de3b39f142acbc95576e0a0b43140dcbaee3b881c889",
+    "decidedAt": "2026-12-11",
+    "record": "audit-out/cover-approval-ledger.json"
+   },
+   "acceptSha256": "77a5103586e261e3a40e21dd35e221e8ddf65a5e30d9d2c6db7d82845fcbfcf9",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1000,
+   "title": "Risk of Rain 2",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "9c6ed0774f557bed1afd948e0a06b901585c3b926476aba944a6d271e856858a",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1104,
+   "title": "Song of Memories",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "576bca9287f449135afa31f5ab708907d5b2ba5ccce3f83187a634657a30cce5",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1167,
+   "title": "Subnautica",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "5274af3b578b96cb19851a38a6033ed3abc976accf5a4d4c07efc294353bde1b",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1334,
+   "title": "Tokyo Ghoul: re Call to Exist",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "08118db46574a67540aedbc5d76fee91384e9c861b78cd2561b1cca4cf248c2d",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1371,
+   "title": "Trover Saves the Universe",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "3220a8a8bc233800ef0e23b79196b71fcfacb8c10dbd5c59785ff753088e040c",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1378,
+   "title": "Unbox: Newbie's Adventure",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "b256dd5dbbea7980db3295b624604211b706b0e8d6a6b0ed093ed36d180dd79c",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 2747,
+   "title": "Under the Waves",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "sha256": "c9964679ef13f667dfe2b7ff03976e105c5c8f196203eee55c06aaa3eff09cca",
+    "decidedAt": "2026-12-11",
+    "record": "audit-out/cover-approval-ledger.json"
+   },
+   "acceptSha256": "5ec88cb0b909a354fa4d12d68315c79e095d9cc6ad947acd9ee25f0369278b7f",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 2977,
+   "title": "V-Rally 4",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "692b1aadb13a7629f3ba22802f8ce66f5a49f9ec4092092305ab90e941a51d20",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 2753,
+   "title": "Vampire: The Masquerade Swansong",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "a6e0412120dc1b5bd8eab85c160cfd918e6dd69c39d1dc9a17494cf9640d7269",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 1790,
+   "title": "Worms Battlegrounds",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "b1e83c1e34d42cf82af61142f0cdc425f482f9dc651e26963eb1227f49915af9",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
+  },
+  {
+   "id": 2780,
+   "title": "Zorro the Chronicles",
+   "batch": "replace-033",
+   "authorizes": "supersede",
+   "supersedes": {
+    "decision": "DEFER",
+    "batch": "replace-020",
+    "decidedAt": "2026-12-14",
+    "sha256": null,
+    "record": "audit-out/perfect-shelf/recovery/replace-020-owner-decisions.json"
+   },
+   "acceptSha256": "239a807e841e12ce75532965eca313f04f59a288f5537c560eebbf9d7fd82dca",
+   "authorizedBy": "owner",
+   "authorizedAt": "2026-12-15",
+   "statement": "Verify every accepted image against its recorded SHA-256, preserve the exact selected artwork, and properly record the 24 approvals from the deferred reconsideration gallery as owner-authorized supersessions.",
+   "evidence": "audit-out/perfect-shelf/decisions/2026-12-15-candidates-replace-033.json (owner gallery export, ACCEPT of exactly acceptSha256)"
   }
  ]
 }

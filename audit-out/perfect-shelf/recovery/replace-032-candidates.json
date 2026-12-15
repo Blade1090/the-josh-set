@@ -10979,7 +10979,14 @@
     "auto": "GOOD",
     "autoReason": "launchbox_box_front",
     "width": 281,
-    "height": 281
+    "height": 281,
+    "detectorFlags": [
+     "angled_case",
+     "no_ps4_banner",
+     "square_or_promo",
+     "padded"
+    ],
+    "detectorFlagsFrom": "cover-visual-audit 2026-12-15 (same url and sha256); omitted by perfect-shelf-salvage.py build"
    },
    "packages": [],
    "ownerLookup": [],
