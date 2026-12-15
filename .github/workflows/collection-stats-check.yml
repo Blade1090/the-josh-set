@@ -1,0 +1,36 @@
+name: ShelfCheck collection stats checks
+on:
+  pull_request:
+    paths:
+      - 'collection-stats-v001.js'
+      - 'tools/collection-stats-test.mjs'
+      - 'tools/collection-stats-browser-test.mjs'
+      - 'index.html'
+      - 'sw.js'
+      - 'app-update-v001.js'
+      - '.github/workflows/collection-stats-check.yml'
+  push:
+    branches:
+      - 'feature/collection-stats-wrapped'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Unit and PWA regression checks
+        run: |
+          node tools/collection-stats-test.mjs
+          node tools/pwa-precache-consistency-test.mjs
+          node tools/pwa-update-test.mjs
+      - name: Install browser test dependency
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+      - name: Browser smoke test
+        run: node tools/collection-stats-browser-test.mjs

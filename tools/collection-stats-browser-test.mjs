@@ -1,0 +1,57 @@
+// Smoke test the actual app and stats on a local origin, with no personal inventory.
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+import http from 'node:http';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.txt':'text/plain','.svg':'image/svg+xml','.webmanifest':'application/manifest+json','.jpg':'image/jpeg','.png':'image/png','.webp':'image/webp'};
+const server=http.createServer(async(req,res)=>{
+ try{const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(p!==root&&!p.startsWith(root+path.sep))throw Error('path');
+ const f=p===root?path.join(root,'index.html'):p;
+ const bytes=await fs.readFile(f);res.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream'});res.end(bytes);
+ }catch{if(!res.headersSent)res.writeHead(404);res.end()}
+});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+let browser;
+try{
+ browser=await chromium.launch({headless:true});
+ const ctx=await browser.newContext({viewport:{width:390,height:844}});
+ const page=await ctx.newPage();
+ // External artwork/price hosts are not necessary for local stats calculations.
+ const base='http://127.0.0.1:'+server.address().port;
+ await ctx.route('**/*',route=>route.request().url().startsWith(base)?route.continue():route.abort());
+ await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});
+ await page.waitForTimeout(1500);
+ const personal=()=>{const s=JSON.parse(localStorage.getItem('joshSetState')||'{}');return JSON.stringify(Object.fromEntries(['owned','excludedOwned','products','wishlist','rejected','played','beaten','ownershipAudit'].map(k=>[k,s[k]])))};
+ const before=await page.evaluate(personal);
+ await page.getByRole('button',{name:'COLLECTION STATS · WRAPPED'}).click();
+ await page.getByRole('heading',{name:'Collection Stats',exact:true}).waitFor();
+ await page.locator('#scstatsYear').selectOption('2026');
+ const csv=['Platform,Category,UserRecordType,Title,Country,Publisher,Genre,CreatedAt,Ownership,YourPrice,PricePaid','Sony PlayStation 4,Games,Owned,Game A,USA,Publisher,Action,"Jun 3, 2026",CIB,20,10','Sony PlayStation 4,Games,Owned,Game B,USA,Publisher,Action,"Nov 3, 2025",New,30,0','Nintendo Switch,Games,Owned,Game C,USA,Publisher,RPG,"Jun 4, 2026",CIB,40,?','Sony PlayStation 4,Games,Wishlist,Wish,USA,Publisher,Action,"Jun 3, 2026",CIB,50,?'].join('\r\n');
+ await page.locator('#scstatsFile').setInputFiles({name:'2026_12_14_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(csv)});
+ await page.getByText('Stats inventory saved locally.').waitFor();
+ await page.locator('.scstats-tile').filter({hasText:'Estimated value'}).getByText('$50.00',{exact:true}).waitFor();
+ await page.locator('.scstats-tile').filter({hasText:'Recorded in 2026'}).getByText('1',{exact:true}).waitFor();
+ await page.getByRole('button',{name:'2026 Wrapped'}).click();
+ await page.getByText('1 games recorded',{exact:true}).waitFor();
+ await page.locator('#scstatsScope').selectOption('all');
+ await page.getByText('2 games recorded',{exact:true}).waitFor();
+ assert.equal(await page.evaluate(personal),before,'Stats import must not change ownership state');
+ await page.reload({waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});
+ await page.getByRole('button',{name:'COLLECTION STATS · WRAPPED'}).click();
+ await page.locator('.scstats-tile').filter({hasText:'Estimated value'}).getByText('$50.00',{exact:true}).waitFor();
+ // Confirm the local app can precache and enter the stats page while offline.
+ await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:90000});
+ const build=await page.evaluate(()=>window.SHELFCHECK_UPDATE.workerBuild());
+ assert.equal(build,'shelfcheck-v244');
+ await ctx.setOffline(true);
+ await page.reload({waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});
+ await page.getByRole('button',{name:'COLLECTION STATS · WRAPPED'}).click();
+ await page.locator('.scstats-tile').filter({hasText:'Estimated value'}).getByText('$50.00',{exact:true}).waitFor();
+ console.log('PASS: actual app mobile viewport, stats-only CSV, annual view, scope, persistence, personal state isolation, offline stats.');
+}finally{await browser?.close();server.close()}
