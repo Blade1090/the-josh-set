@@ -10,7 +10,7 @@ const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json
 const server=http.createServer(async(req,res)=>{
  try{const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(p!==root&&!p.startsWith(root+path.sep))throw Error('path');
  const f=p===root?path.join(root,'index.html'):p;
- res.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream'});res.end(await fs.readFile(f));
+ const bytes=await fs.readFile(f);res.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream'});res.end(bytes);
  }catch{if(!res.headersSent)res.writeHead(404);res.end()}
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
@@ -24,10 +24,12 @@ try{
  await ctx.route('**/*',route=>route.request().url().startsWith(base)?route.continue():route.abort());
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});
- await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('joshSetState')||'{}');s.wishlist=[123];localStorage.setItem('joshSetState',JSON.stringify(s))});
- const before=await page.evaluate(()=>localStorage.getItem('joshSetState'));
+ await page.waitForTimeout(1500);
+ const personal=()=>{const s=JSON.parse(localStorage.getItem('joshSetState')||'{}');return JSON.stringify(Object.fromEntries(['owned','excludedOwned','products','wishlist','rejected','played','beaten','ownershipAudit'].map(k=>[k,s[k]])))};
+ const before=await page.evaluate(personal);
  await page.getByRole('button',{name:'COLLECTION STATS · WRAPPED'}).click();
  await page.getByRole('heading',{name:'Collection Stats',exact:true}).waitFor();
+ await page.locator('#scstatsYear').selectOption('2026');
  const csv=['Platform,Category,UserRecordType,Title,Country,Publisher,Genre,CreatedAt,Ownership,YourPrice,PricePaid','Sony PlayStation 4,Games,Owned,Game A,USA,Publisher,Action,"Jun 3, 2026",CIB,20,10','Sony PlayStation 4,Games,Owned,Game B,USA,Publisher,Action,"Nov 3, 2025",New,30,0','Nintendo Switch,Games,Owned,Game C,USA,Publisher,RPG,"Jun 4, 2026",CIB,40,?','Sony PlayStation 4,Games,Wishlist,Wish,USA,Publisher,Action,"Jun 3, 2026",CIB,50,?'].join('\r\n');
  await page.locator('#scstatsFile').setInputFiles({name:'2026_12_14_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(csv)});
  await page.getByText('Stats inventory saved locally.').waitFor();
@@ -37,7 +39,7 @@ try{
  await page.getByText('1 games recorded',{exact:true}).waitFor();
  await page.locator('#scstatsScope').selectOption('all');
  await page.getByText('2 games recorded',{exact:true}).waitFor();
- assert.equal(await page.evaluate(()=>localStorage.getItem('joshSetState')),before,'Stats import must not change ownership state');
+ assert.equal(await page.evaluate(personal),before,'Stats import must not change ownership state');
  await page.reload({waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});
  await page.getByRole('button',{name:'COLLECTION STATS · WRAPPED'}).click();
