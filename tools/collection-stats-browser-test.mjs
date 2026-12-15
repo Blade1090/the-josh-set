@@ -51,9 +51,9 @@ try{
  const owned=await page.evaluate(()=>items.filter(x=>x.set==='INCLUDED'&&effectiveStatus(x)==='OWNED'&&!window.SHELFCHECK_ROULETTE.isPlayed(x)&&!window.SHELFCHECK_ROULETTE.isBeaten(x)&&!(productMap.get(norm(x.title))?.ids?.length>1)).slice(0,4).map(x=>({id:x.id,title:x.title})));
  assert.ok(owned.length>=3,'test needs at least 3 baseline owned games');
  const quote=v=>'"'+String(v).replaceAll('"','""')+'"';
- const rouletteCsv=['Platform,Category,UserRecordType,Title,CreatedAt,YourPrice,PricePaid,metacritic',...owned.map((x,i)=>['PS4','Games','Owned',quote(x.title),'2026-01-01',i===0?5:15,'?',i===0?33:i===1?97:i===2?85:'?'].join(','))].join('\r\n');
- await page.locator('#scstatsFile').setInputFiles({name:'2026_12_15_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(rouletteCsv)});
- await page.locator('.scstats-tile').filter({hasText:'Highest rated'}).getByText('97/100',{exact:true}).waitFor();
+ const rouletteCsv=['Platform,Category,UserRecordType,Title,CreatedAt,YourPrice,PricePaid,metacritic',...owned.map((x,i)=>['PS4','Games','Owned',quote(x.title),'2026-01-01',i===0?5:15,'?',i===0?33:i===1?97:i===2?85:'?'].join(',')),'Nintendo Switch,Games,Owned,Game C,2026-06-04,40,?,?'].join('\r\n');
+ await page.locator('#scstatsFile').setInputFiles({name:'2026_12_14_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(rouletteCsv)});
+ await page.locator('.scstats-tile').filter({hasText:'Highest rated'}).getByText(owned[1].title,{exact:true}).waitFor();
  await page.evaluate(()=>dlg.close());
  await page.locator('#shelfRouletteBtn').click();
  assert.equal(await page.locator('.roulette-mode-grid button').count(),10);
@@ -66,8 +66,8 @@ try{
  assert.equal(await page.locator('[data-mode="classic"]').getAttribute('aria-pressed'),'true');
  await page.evaluate(()=>dlg.close());
  await page.getByRole('button',{name:'📊 COLLECTION STATS',exact:true}).click();
- await page.locator('#scstatsFile').setInputFiles({name:'2026_12_15_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(ratedCsv)});
- await page.locator('.scstats-tile').filter({hasText:'Lowest rated'}).getByText('33/100',{exact:true}).waitFor();
+ await page.locator('#scstatsFile').setInputFiles({name:'2026_12_14_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(ratedCsv)});
+ await page.locator('.scstats-tile').filter({hasText:'Lowest rated'}).getByText('Game B',{exact:true}).waitFor();
 
  await page.getByRole('button',{name:'2026 Wrapped'}).click();
  await page.getByText('1 games recorded',{exact:true}).waitFor();
