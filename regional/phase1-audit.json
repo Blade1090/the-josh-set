@@ -15,25 +15,27 @@
  },
  "summary": {
   "includedIdentities": 2908,
-  "confirmedUS": 2308,
+  "northAmericanAvailable": 2308,
+  "usVerified": 1424,
+  "northAmericanListingOnly": 884,
   "confirmedInternational": 1795,
-  "confirmedUSAndInternational": 1236,
-  "confirmedInternationalOnlyUSUnknown": 559,
-  "confirmedUSOnlyInternationalUnknown": 1072,
+  "northAmericanAndInternational": 1236,
+  "internationalOnlyUSUnverified": 559,
+  "northAmericanOnlyInternationalUnknown": 1072,
   "unresolvedNoRegionalEvidence": 41,
-  "usUnknown": 600,
   "byRegionConfirmed": {
-   "US": 2308,
+   "US": 1424,
+   "NA": 2220,
    "CA": 0,
    "EU": 1598,
    "JP": 318,
    "ASIA": 94,
    "OTHER": 0
   },
-  "englishOnConfirmedNonUS": {
-   "asianEnglish": 94,
-   "palOnlyLikely": 427,
-   "jpOnlyUnknown": 76
+  "englishOnInternationalOnly": {
+   "asianEnglish": 56,
+   "palLikely": 427,
+   "jpUnknown": 76
   },
   "excludedIdentitiesWithEvidence": 100
  },
@@ -62,7 +64,7 @@
   {
    "id": 420,
    "title": "Dying Light",
-   "region": "US",
+   "region": "NA",
    "product": "Dying Light The Following Enhanced Edition"
   },
   {
@@ -86,26 +88,26 @@
   {
    "id": 1231,
    "title": "The Crew",
-   "region": "US",
+   "region": "NA",
    "product": "The Crew Wild Run Edition"
   },
   {
    "id": 1482,
    "title": "Ys: Memories of Celceta",
-   "region": "US",
+   "region": "NA",
    "product": "Ys: Memories of Celceta"
   },
   {
    "id": 1556,
    "title": "Dark Pictures Anthology: Man of Medan",
    "region": "US",
-   "product": "Dark Pictures Anthology: Man of Medan"
+   "product": "Dark Pictures: Man of Medan"
   },
   {
    "id": 1556,
    "title": "Dark Pictures Anthology: Man of Medan",
-   "region": "US",
-   "product": "Dark Pictures: Man of Medan"
+   "region": "NA",
+   "product": "Dark Pictures Anthology: Man of Medan"
   },
   {
    "id": 1710,
@@ -128,7 +130,7 @@
   {
    "id": 1992,
    "title": "Another World",
-   "region": "US",
+   "region": "NA",
    "product": "Another World"
   }
  ],
@@ -422,7 +424,7 @@
    "Pinstripe"
   ]
  ],
- "internationalOnlyUSUnknown": [
+ "internationalOnlyUSUnverified": [
   [
    4,
    "11-11: Memories Retold",

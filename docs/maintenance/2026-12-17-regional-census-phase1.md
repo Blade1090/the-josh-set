@@ -13,30 +13,38 @@ No census, ownership, dossier, price, HLTB or artwork file was modified. The fin
 
 ## Results (2,908 INCLUDED identities)
 
+North American listings are kept separate from releases verified specifically in the US. PriceCharting's `Playstation 4` market is NTSC-U/C, which is a **North American listing** (`NA`). `US` is set only from a US-specific source (here, the GameStop US catalog).
+
 | Measure | Count |
 |---|---:|
-| **Confirmed US physical release** | **2,308** |
+| **North American physical release (US verified or NA listing)** | **2,308** |
+| ↳ US release specifically verified | 1,424 |
+| ↳ North American listing only (US not separately verified) | 884 |
 | **Confirmed international physical release** (EU/JP/Asia) | **1,795** |
-| Confirmed in both US and international | 1,236 |
-| Confirmed US only (international unknown) | 1,072 |
-| Confirmed international only (**US unknown, not "import-only"**) | 559 |
-| No regional evidence yet (unresolved) | 41 |
-| US status unknown, total | 600 |
+| North American and international | 1,236 |
+| North American only (international unknown) | 1,072 |
+| International only, **US unverified (not "import-only")**: research queue | 559 |
+| No regional evidence yet: research queue | 41 |
 
-By region confirmed: US 2,308 · EU/PAL 1,598 · JP 318 · Asia (English) 94 · Canada 0 · Other 0.
+By region confirmed: US 1,424 · NA 2,220 · EU/PAL 1,598 · JP 318 · Asia (English) 94 · Canada 0 · Other 0.
 
-International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2.
+International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2. English: Asian English 56 (yes), PAL 427 (likely; PAL can be single-language), JP 76 (unknown, verify per game).
 
-English on non-US-only identities: Asian English 94 (yes), PAL-only 427 (likely; PAL can be single-language), JP-only 76 (unknown, verify per game).
+Canada is 0 because no existing source separates Canadian SKUs. Neither Canada nor the US is inferred from a North American listing; records with only an NA listing carry a note saying so.
 
-Canada is 0 because no existing source separates Canadian SKUs. It is **not** inferred from US records. US-confirmed records carry a note that North American SKUs usually ship in both countries.
+## Research queues (for external research)
+
+- `regional/research-queue-unresolved-041.{csv,json}`: the 41 identities with no regional evidence.
+- `regional/research-queue-us-unverified-559.{csv,json}`: the 559 identities confirmed internationally with no US or NA evidence.
+
+Each row keeps the existing evidence (region, source, URL, product, PriceCharting id, UPC), plus aliases and the compilations containing the game. The CSV has blank result columns. Result codes: `us_verified`, `na_listing`, `intl_confirmed`, `package_only`, `not_found`. `not_found` is explicitly **not** an import-only finding.
 
 ## Evidence reused
 
 | Source | Evidence rows | Notes |
 |---|---:|---|
 | PriceCharting refresh scan (pricing campaign, 2026-09-23, untracked in the main checkout) | 4,077 | Verified selections bound only when the product title agrees with the identity. Other listed results only when the title resolves back to the same identity. |
-| GameStop US PS4 pre-owned catalog | 1,493 | US retail. 467 listings matched no census identity (sports, excluded titles, unrelated names). |
+| GameStop US PS4 pre-owned catalog | 1,493 | The only US-specific source (sets `US`). 467 listings matched no census identity (sports, excluded titles, unrelated names). |
 | PriceCharting price records (`price-*.js`) | 644 | Census title → product and console it was priced from. |
 | Research ledgers (data batches, handoffs, Batch 06, completed batches) | 638 | Census id and PriceCharting URL in one record, with a title sanity check. |
 | PriceCharting census sweeps v052–v059 | 437 | Explicit `[id, title, pcid, console, product]`. |
@@ -54,7 +62,7 @@ Inspected but not used: `price-online-v041.js` (labels every snapshot entry `Pla
 
 ## Next (Phase 2)
 
-1. Research only the 41 unresolved identities, then the 559 international-only identities for a US release, using targeted product lookups. No whole-census re-research.
+1. External research on the two queues (41 unresolved, 559 US-unverified). No whole-census re-research.
 2. Curator pass over the tie-break queue.
 3. Add Canada and other-territory sources if the public census needs them.
 4. Build the compact runtime bitmask and `collection-scope-v001.js` with `world` as the default, and prove every number is unchanged before exposing the US toggle.

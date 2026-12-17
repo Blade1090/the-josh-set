@@ -17,7 +17,7 @@ ShelfCheck answers two questions that must stay separate:
 
 ## Region statuses
 
-Per identity and region (`US`, `CA`, `EU`, `JP`, `ASIA`, `OTHER`):
+Per identity and region (`US` = specifically verified US release, `NA` = North American NTSC-U/C listing, `CA`, `EU`, `JP`, `ASIA`, `OTHER`):
 
 - `confirmed`: matched to a physical product record for that region (PriceCharting product, retailer listing, research ledger), with evidence kept in the layer.
 - `unknown`: no matched record yet. This is **not** evidence of non-release, and nothing treats it as "import-only".
@@ -30,7 +30,7 @@ English availability is recorded per confirmed market with its basis: US and Asi
 | Mode | In scope | Notes |
 |---|---|---|
 | `world` (default) | every identity in the curation profile | Same as today's denominator. Shipping the toggle with this default changes no number. |
-| `us` | profile identities where `US` is `confirmed` | `unknown` identities stay **outside** the US denominator but are counted and listed as "US release unverified". They are never silently dropped. |
+| `us` | profile identities where `US` or `NA` is `confirmed` | `unknown` identities stay **outside** the US denominator but are counted and listed as "US release unverified". They are never silently dropped. |
 
 `CA` can later join `us` as a `na` mode. Phase 1 has no Canada-specific evidence, and Canada is not assumed from US records.
 

@@ -32,16 +32,19 @@ const census = await loadRuntimeCensus({ repo: REPO });
 // ---------- regions ----------
 // PriceCharting console -> market. "Playstation 4" is PriceCharting's NTSC-U/C (North American) PS4 market.
 const MARKET = {
-  'playstation-4': { region: 'US', market: 'NTSC-U', console: 'Playstation 4' },
+  // PriceCharting's 'Playstation 4' market is NTSC-U/C: a North American listing, not proof of a US-specific SKU.
+  'playstation-4': { region: 'NA', market: 'NTSC-U/C', console: 'Playstation 4' },
   'pal-playstation-4': { region: 'EU', market: 'PAL', console: 'PAL Playstation 4' },
   'jp-playstation-4': { region: 'JP', market: 'NTSC-J', console: 'JP Playstation 4' },
   'asian-english-playstation-4': { region: 'ASIA', market: 'Asian English', console: 'Asian English Playstation 4' },
 };
 const CONSOLE_TO_SLUG = Object.fromEntries(Object.entries(MARKET).map(([k, v]) => [v.console.toLowerCase(), k]));
-const REGIONS = ['US', 'CA', 'EU', 'JP', 'ASIA', 'OTHER'];
+// US = specifically verified US release (US retailer catalog). NA = North American (NTSC-U/C) listing.
+const REGIONS = ['US', 'NA', 'CA', 'EU', 'JP', 'ASIA', 'OTHER'];
 // English availability per confirmed market: a stated basis, never a guess about a specific game.
 const ENGLISH = {
-  US: { english: 'yes', basis: 'North American retail release' },
+  US: { english: 'yes', basis: 'US retail release' },
+  NA: { english: 'yes', basis: 'North American (NTSC-U/C) release' },
   ASIA: { english: 'yes', basis: 'Asian English edition' },
   EU: { english: 'likely', basis: 'PAL release; some PAL SKUs are single-language (e.g. DE/FR/IT/ES only)' },
   JP: { english: 'unknown', basis: 'Japanese release; English support must be verified per game' },
@@ -274,7 +277,8 @@ const recordFor = (x) => {
       ? { status: 'confirmed', ...(ENGLISH[R] || {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
       : { status: 'unknown' };
   }
-  if (regions.CA.status === 'unknown' && regions.US.status === 'confirmed') regions.CA.note = 'North American SKUs usually ship in both US and Canada; not confirmed separately.';
+  if (regions.US.status === 'unknown' && regions.NA.status === 'confirmed') regions.US.note = 'North American listing only; US-specific release not separately verified.';
+  if (regions.CA.status === 'unknown' && regions.NA.status === 'confirmed') regions.CA.note = 'North American listing only; Canada not separately verified.';
   return { id: x.id, title: x.title, josh: x.set, regions };
 };
 const identities = all.filter((x) => included.has(x.id) || layer.has(x.id)).sort((a, b) => a.id - b.id).map(recordFor);
@@ -282,22 +286,24 @@ const identities = all.filter((x) => included.has(x.id) || layer.has(x.id)).sort
 // ---------- audit counts ----------
 const inc = identities.filter((r) => r.josh === 'INCLUDED');
 const conf = (r, R) => r.regions[R].status === 'confirmed';
+const na = (r) => conf(r, 'US') || conf(r, 'NA');
 const intl = (r) => ['EU', 'JP', 'ASIA', 'OTHER'].some((R) => conf(r, R));
 const count = (f) => inc.filter(f).length;
 const summary = {
   includedIdentities: inc.length,
-  confirmedUS: count((r) => conf(r, 'US')),
+  northAmericanAvailable: count(na),
+  usVerified: count((r) => conf(r, 'US')),
+  northAmericanListingOnly: count((r) => !conf(r, 'US') && conf(r, 'NA')),
   confirmedInternational: count(intl),
-  confirmedUSAndInternational: count((r) => conf(r, 'US') && intl(r)),
-  confirmedInternationalOnlyUSUnknown: count((r) => !conf(r, 'US') && intl(r)),
-  confirmedUSOnlyInternationalUnknown: count((r) => conf(r, 'US') && !intl(r)),
+  northAmericanAndInternational: count((r) => na(r) && intl(r)),
+  internationalOnlyUSUnverified: count((r) => !na(r) && intl(r)),
+  northAmericanOnlyInternationalUnknown: count((r) => na(r) && !intl(r)),
   unresolvedNoRegionalEvidence: count((r) => !REGIONS.some((R) => conf(r, R))),
-  usUnknown: count((r) => !conf(r, 'US')),
   byRegionConfirmed: Object.fromEntries(REGIONS.map((R) => [R, count((r) => conf(r, R))])),
-  englishOnConfirmedNonUS: {
-    asianEnglish: count((r) => conf(r, 'ASIA')),
-    palOnlyLikely: count((r) => !conf(r, 'US') && !conf(r, 'ASIA') && conf(r, 'EU')),
-    jpOnlyUnknown: count((r) => !conf(r, 'US') && !conf(r, 'ASIA') && !conf(r, 'EU') && conf(r, 'JP')),
+  englishOnInternationalOnly: {
+    asianEnglish: count((r) => !na(r) && conf(r, 'ASIA')),
+    palLikely: count((r) => !na(r) && !conf(r, 'ASIA') && conf(r, 'EU')),
+    jpUnknown: count((r) => !na(r) && !conf(r, 'ASIA') && !conf(r, 'EU') && conf(r, 'JP')),
   },
   excludedIdentitiesWithEvidence: identities.length - inc.length,
 };
@@ -324,7 +330,7 @@ const audit = {
     pricechartingUrlSample: [...unmatched.urls.entries()].slice(0, 40).map(([u, f]) => ({ url: u, file: f })),
   },
   unresolvedIncluded: inc.filter((r) => !REGIONS.some((R) => conf(r, R))).map((r) => [r.id, r.title]),
-  internationalOnlyUSUnknown: inc.filter((r) => !conf(r, 'US') && intl(r)).map((r) => [r.id, r.title, ['EU', 'JP', 'ASIA', 'OTHER'].filter((R) => conf(r, R)).join('+')]),
+  internationalOnlyUSUnverified: inc.filter((r) => !na(r) && intl(r)).map((r) => [r.id, r.title, ['EU', 'JP', 'ASIA', 'OTHER'].filter((R) => conf(r, R)).join('+')]),
 };
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
@@ -335,7 +341,7 @@ const layerDoc = {
   generated: audit.generated,
   censusBuild: audit.censusBuild,
   builder: 'tools/regional-availability-build.mjs',
-  regions: { US: 'United States (NTSC-U)', CA: 'Canada', EU: 'Europe / PAL territories', JP: 'Japan (NTSC-J)', ASIA: 'Asia (incl. Asian English editions)', OTHER: 'Other territories' },
+  regions: { US: 'United States - specifically verified US release (US retailer catalog)', NA: 'North America - NTSC-U/C listing (PriceCharting "Playstation 4"); not proof of a US-specific SKU', CA: 'Canada', EU: 'Europe / PAL territories', JP: 'Japan (NTSC-J)', ASIA: 'Asia (incl. Asian English editions)', OTHER: 'Other territories' },
   statuses: { confirmed: 'matched to a physical product record for that region', unknown: 'no matched record yet - NOT evidence of non-release' },
   identities,
 };
@@ -343,4 +349,52 @@ const layerDoc = {
 const body = JSON.stringify({ ...layerDoc, identities: [] }, null, 1).replace(/"identities": \[\]\n\}$/, '"identities": [\n' + identities.map((r) => JSON.stringify(r)).join(',\n') + '\n]\n}\n');
 fs.writeFileSync(path.join(OUT_DIR, 'availability-v001.json'), body);
 fs.writeFileSync(path.join(OUT_DIR, 'phase1-audit.json'), JSON.stringify(audit, null, 1) + '\n');
+// ---------- research queues (for external research; never classify import-only from absence) ----------
+const pkgsOf = new Map();
+for (const p of packages.values()) if (p.ids.length > 1) for (const id of p.ids) { if (!pkgsOf.has(id)) pkgsOf.set(id, []); pkgsOf.get(id).push(p.title); }
+const flatEvidence = (r) => Object.entries(r.regions).flatMap(([R, v]) => (v.evidence || []).map((e) => ({ region: R, ...e })));
+const queueRow = (r, ask) => ({
+  id: r.id, title: r.title,
+  aliases: census.aliasesById.get(r.id) || [],
+  packages: [...new Set(pkgsOf.get(r.id) || [])],
+  current: Object.fromEntries(Object.entries(r.regions).map(([R, v]) => [R, v.status])),
+  evidence: flatEvidence(r),
+  ask,
+});
+const RESULT_CODES = {
+  us_verified: 'US-specific physical release found (US retailer listing, US SKU/UPC, US publisher page). Cite URL.',
+  na_listing: 'North American (NTSC-U/C) physical listing found but US-specific release not verified. Cite URL.',
+  intl_confirmed: 'Physical release confirmed in another region (give region: EU/JP/ASIA/OTHER, English yes/no/unknown). Cite URL.',
+  package_only: 'Playable physically only inside a compilation/bundle (name the package and its regions).',
+  not_found: 'No physical record found after searching. This is NOT a finding of import-only or non-release.',
+};
+const queueDoc = (name, rows, about) => ({
+  queue: name, generated: audit.generated, censusBuild: audit.censusBuild, count: rows.length, about,
+  rules: [
+    'Research only the identities listed here.',
+    'Keep every existing evidence row; add new evidence with source URLs and product identifiers (PriceCharting id, UPC/EAN/JAN, retailer SKU).',
+    'Distinguish a North American (NTSC-U/C) listing from a specifically verified US release.',
+    'Never classify a game as import-only because a US match is missing; record not_found instead.',
+    'Do not change Josh Set INCLUDED/EXCLUDED; regional availability is separate from curation.',
+  ],
+  resultCodes: RESULT_CODES,
+  identities: rows,
+});
+const qUnresolved = inc.filter((r) => !REGIONS.some((R) => conf(r, R))).map((r) => queueRow(r, 'Find any physical PS4 release in any region (check compilations/bundles first).'));
+const qUS = inc.filter((r) => !na(r) && intl(r)).map((r) => queueRow(r, 'Confirmed outside North America; determine whether a US or North American physical release exists.'));
+const csvCell = (v) => { const t = String(v ?? ''); return /[",\n]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
+function writeQueue(file, doc) {
+  fs.writeFileSync(path.join(OUT_DIR, file + '.json'), JSON.stringify(doc, null, 1) + '\n');
+  const head = ['id', 'title', 'aliases', 'packages', 'confirmed_regions', 'existing_evidence', 'ask', 'result_code', 'result_region', 'english', 'evidence_url', 'product_identifier', 'notes'];
+  const lines = [head.join(',')].concat(doc.identities.map((r) => [
+    r.id, r.title, r.aliases.join(' | '), r.packages.join(' | '),
+    Object.entries(r.current).filter(([, v]) => v === 'confirmed').map(([k]) => k).join('+'),
+    r.evidence.map((e) => `${e.region}:${e.source}:${e.url || e.product || ''}${e.pcid ? ' pcid=' + e.pcid : ''}${e.upc ? ' upc=' + e.upc : ''}`).join(' | '),
+    r.ask, '', '', '', '', '', '',
+  ].map(csvCell).join(',')));
+  fs.writeFileSync(path.join(OUT_DIR, file + '.csv'), '\uFEFF' + lines.join('\r\n') + '\r\n');
+}
+writeQueue(`research-queue-unresolved-${String(qUnresolved.length).padStart(3, '0')}`, queueDoc('unresolved-no-regional-evidence', qUnresolved, 'INCLUDED identities with no regional evidence in any existing repository source.'));
+writeQueue(`research-queue-us-unverified-${String(qUS.length).padStart(3, '0')}`, queueDoc('international-confirmed-us-unverified', qUS, 'INCLUDED identities confirmed physically outside North America with no US or North American evidence yet. US status is UNVERIFIED, not import-only.'));
+
 console.log(JSON.stringify({ summary, evidenceBySource: stats.sources, evidenceByMatch: stats.matches, ambiguous: ambiguous.size, unmatched: { urls: unmatched.urls.size, priceTuples: unmatched.priceTuples, gamestop: unmatched.gamestop } }, null, 1));
