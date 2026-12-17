@@ -246,9 +246,14 @@ if (fs.existsSync(REFRESH)) {
 //    every identity of that existing package; English is kept only for the named identity.
 const verifiedFiles = fs.readdirSync(path.join(REPO, 'regional')).filter((f) => /^research-results-.*-verified\.json$/.test(f)).sort();
 const verifiedUsed = [];
+const priorLeads = new Map(); // id -> rejected/deferred verified-research findings (kept separate from evidence)
 for (const vf of verifiedFiles) {
   const doc = JSON.parse(fs.readFileSync(path.join(REPO, 'regional', vf), 'utf8'));
   verifiedUsed.push({ file: 'regional/' + vf, verifiedAt: doc.verifiedAt, counts: doc.counts });
+  for (const f of doc.findings || []) if (f.decision !== 'accepted' && byId.has(f.id)) {
+    if (!priorLeads.has(f.id)) priorLeads.set(f.id, []);
+    priorLeads.get(f.id).push({ finding: f.n, decision: f.decision, proposedRegion: f.proposed?.region || null, region: f.region, url: f.url, corroborating: f.corroborating, identifiers: f.identifiers, reason: f.reason, file: 'regional/' + vf });
+  }
   const accepted = (doc.findings || []).filter((f) => f.decision === 'accepted' && REGIONS.includes(f.region) && byId.has(f.id));
   const evOf = (f) => ({ source: 'verified-research', market: f.market, url: f.url, product: f.package || f.title, identifiers: f.identifiers || undefined, verified: doc.verifiedAt, finding: f.n, files: ['regional/' + vf] });
   // Direct findings first, so an identity's own verified row (with its English) wins over a sibling's propagation.
@@ -379,6 +384,7 @@ const queueRow = (r, ask) => ({
   packages: [...new Set(pkgsOf.get(r.id) || [])],
   current: Object.fromEntries(Object.entries(r.regions).map(([R, v]) => [R, v.status])),
   evidence: flatEvidence(r),
+  priorLeads: priorLeads.get(r.id) || [],
   ask,
 });
 const RESULT_CODES = {
@@ -394,6 +400,7 @@ const queueDoc = (name, rows, about) => ({
     'Research only the identities listed here.',
     'Keep every existing evidence row; add new evidence with source URLs and product identifiers (PriceCharting id, UPC/EAN/JAN, retailer SKU).',
     'Distinguish a North American (NTSC-U/C) listing from a specifically verified US release.',
+    'priorLeads are earlier findings that were REJECTED or DEFERRED on independent verification (reason given). They are not evidence; resolve the stated gap or find a different source.',
     'Never classify a game as import-only because a US match is missing; record not_found instead.',
     'Do not change Josh Set INCLUDED/EXCLUDED; regional availability is separate from curation.',
   ],
@@ -406,11 +413,12 @@ const csvCell = (v) => { const t = String(v ?? ''); return /[",\n]/.test(t) ? '"
 for (const f of fs.readdirSync(OUT_DIR)) if (/^research-queue-(unresolved|us-unverified)-\d{3}\.(csv|json)$/.test(f)) fs.unlinkSync(path.join(OUT_DIR, f));
 function writeQueue(file, doc) {
   fs.writeFileSync(path.join(OUT_DIR, file + '.json'), JSON.stringify(doc, null, 1) + '\n');
-  const head = ['id', 'title', 'aliases', 'packages', 'confirmed_regions', 'existing_evidence', 'ask', 'result_code', 'result_region', 'english', 'evidence_url', 'product_identifier', 'notes'];
+  const head = ['id', 'title', 'aliases', 'packages', 'confirmed_regions', 'existing_evidence', 'prior_unverified_leads', 'ask', 'result_code', 'result_region', 'english', 'evidence_url', 'product_identifier', 'notes'];
   const lines = [head.join(',')].concat(doc.identities.map((r) => [
     r.id, r.title, r.aliases.join(' | '), r.packages.join(' | '),
     Object.entries(r.current).filter(([, v]) => v === 'confirmed').map(([k]) => k).join('+'),
     r.evidence.map((e) => `${e.region}:${e.source}:${e.url || e.product || ''}${e.pcid ? ' pcid=' + e.pcid : ''}${e.upc ? ' upc=' + e.upc : ''}`).join(' | '),
+    r.priorLeads.map((l) => `${l.finding} ${l.decision.toUpperCase()} ${l.region || '?'}: ${l.url} -- ${l.reason}`).join(' | '),
     r.ask, '', '', '', '', '', '',
   ].map(csvCell).join(',')));
   fs.writeFileSync(path.join(OUT_DIR, file + '.csv'), '\uFEFF' + lines.join('\r\n') + '\r\n');
