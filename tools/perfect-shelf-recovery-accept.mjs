@@ -107,11 +107,11 @@ for (const d of exp.decisions || []) {
     const c = t.candidates.find((x) => x.sha256 === d.sha256);
     if (!c || c.imageUrl !== d.imageUrl) { bad('image was not offered for this identity with that fingerprint'); continue; }
     if (!fromGallery || (exp.browserProbe || {})[d.sha256] !== 'ok') { bad('image never loaded in the owner\'s browser'); continue; }
-    const f = await fetchFingerprint(c.imageUrl);
+    const f = await fetchFingerprint(c.imageUrl, undefined, { expect: c.sha256 });
     if (f.error) { bad(`image cannot be downloaded now (${f.error})`); continue; }
     if (f.sha256 !== c.sha256) { bad('image bytes changed since screening'); continue; }
     if (c.recipe) {
-      const s = await fetchFingerprint(c.recipe.sourceUrl);
+      const s = await fetchFingerprint(c.recipe.sourceUrl, undefined, { expect: c.recipe.sourceSha256 });
       if (s.error || s.sha256 !== c.recipe.sourceSha256) { bad(`tweak source image changed or unavailable (${s.error || 'different bytes'})`); continue; }
       entry.recipe = c.recipe;
     }
