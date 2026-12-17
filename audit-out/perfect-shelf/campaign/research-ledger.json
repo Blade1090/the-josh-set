@@ -1,6 +1,6 @@
 {
  "about": "Cumulative Perfect Shelf research ledger. A (identity, source) pair with a final outcome is not searched again; an offered sha256 is not offered again. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-17T18:22:06+00:00",
+ "generatedAt": "2026-12-17T19:01:35+00:00",
  "logs": [
   "audit-out/perfect-shelf/recovery/research-log.json",
   "audit-out/perfect-shelf/campaign\\research-log-002.json",
@@ -32,7 +32,9 @@
   "audit-out/perfect-shelf/campaign\\research-log-034-intake.json",
   "audit-out/perfect-shelf/campaign\\research-log-034.json",
   "audit-out/perfect-shelf/campaign\\research-log-035-leads.json",
-  "audit-out/perfect-shelf/campaign\\research-log-035.json"
+  "audit-out/perfect-shelf/campaign\\research-log-035.json",
+  "audit-out/perfect-shelf/campaign\\research-log-036-handoff.json",
+  "audit-out/perfect-shelf/campaign\\research-log-036.json"
  ],
  "identities": {
   "7": {
@@ -110205,7 +110207,7 @@
      "source": "corrected_owner_leads:Konsolinet",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3315-88445ad95440-perspective.jpg",
      "derivedFromSha256": "45531add66e24ed9b4e1664561da6e0400c9477066b7f200e55748e40f4013fe",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -110213,10 +110215,16 @@
      "source": "corrected_owner_leads:Konsolinet",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3315-7bd2e25d23db-perspective_trim.jpg",
      "derivedFromSha256": "45531add66e24ed9b4e1664561da6e0400c9477066b7f200e55748e40f4013fe",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3316": {
    "research": [
@@ -110550,7 +110558,7 @@
      "source": "owner_leads:PriceCharting",
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/5de2ece7965e1d3501a2e265e64cf9b3b1062e28d1fa22b86bc4e2a03ab162b5/1600.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-035",
@@ -110558,7 +110566,7 @@
      "source": "corrected_owner_leads:PriceCharting",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3318-fec97c0fcf40-trim.jpg",
      "derivedFromSha256": "0da1880f707323fb1ee01a6a8ee0916df7e3ec0796d140d29ac1f73392befb1c",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -110566,10 +110574,16 @@
      "source": "corrected_owner_leads:Videodis",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3318-25172f096309-perspective_trim.jpg",
      "derivedFromSha256": "3c6eb0cfb84ef18fbe8ca0595a01605119c368ac6a303006d8aadf5289a336a4",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3319": {
    "research": [
@@ -110926,9 +110940,82 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://www.wog.ch/nas/cover_large/p4/ps4_willyjetmanastromonkeysrevengese.jpg (1944c48ea9cf): photo of the Sweeper Edition outer collector box (top flaps, clipped PS4 banner), not the PS4 case front",
      "final": true
+    },
+    {
+     "source": "owner_handoff:es.wallapop.com",
+     "campaign": "036",
+     "at": "2026-12-17T18:58:25+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.wallapop.com/images/10420/kt/20/__/c10420p1258126956/i6467942699.jpg?pictureSize=W640",
+     "final": true
+    },
+    {
+     "source": "owner_handoff:es.wallapop.com",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.wallapop.com/images/10420/kt/20/__/c10420p1258126956/i6467942699.jpg?pictureSize=W640 (7e789c1dd1f2): raw angled product shot (shown only through its perspective correction)",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Playasia",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://s.pacn.ws/1/p/mpi_willy_jetman_astromonkeys_revenge_sweeper_edition_638269_27093.361.jpg?v=s93h7a (e74f0bb17c16): different edition packaging: Sweeper Edition outer collector box, not the PS4 case front (excluded in round 035)",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Playasia",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://s.pacn.ws/1/p/mpi_willy_jetman_astromonkeys_revenge_sweeper_edition_638269_27093.361.jpg?v=s93h7a (e74f0bb17c16): different edition packaging: Sweeper Edition outer collector box, not the PS4 case front (excluded in round 035)",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_handoff:es.wallapop.com",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://cdn.wallapop.com/images/10420/kt/20/__/c10420p1258126956/i6467942699.jpg?pictureSize=W640 (7e789c1dd1f2): raw angled product shot (shown only through its perspective correction); the rim trim alone leaves it angled",
+     "final": true
+    },
+    {
+     "source": "corrected_intake_verification",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.wog.ch/nas/cover_large/p4/ps4_willyjetmanastromonkeysrevengese.jpg (1944c48ea9cf): different edition packaging: Sweeper Edition outer collector box, not the PS4 case front (excluded in round 035)",
+     "final": true
+    },
+    {
+     "source": "corrected_intake_verification",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.wog.ch/nas/cover_large/p4/ps4_willyjetmanastromonkeysrevengese.jpg (1944c48ea9cf): different edition packaging: Sweeper Edition outer collector box, not the PS4 case front (excluded in round 035)",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-036",
+     "sha256": "ab1a19ec620a48ea93c33ff297b79937f9fd7630ad98cd1d443c8d438f1e37b1",
+     "source": "corrected_owner_handoff:es.wallapop.com",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3321-ab1a19ec620a-perspective-manual.jpg",
+     "derivedFromSha256": "7e789c1dd1f23240b5360f8854e37da7fc057bacfcfbc4f8d556d0b452455c71",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-036",
+     "sha256": "1a7b222921ab6cd38bda8109232e64a9ec1e8f61c3849da1c8efc227a3ef5c34",
+     "source": "corrected_owner_handoff:es.wallapop.com",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3321-1a7b222921ab-perspective_trim-manual.jpg",
+     "derivedFromSha256": "7e789c1dd1f23240b5360f8854e37da7fc057bacfcfbc4f8d556d0b452455c71",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3322": {
@@ -111247,10 +111334,16 @@
      "source": "corrected_owner_leads:Shopville",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3326-006674970729-perspective_trim.jpg",
      "derivedFromSha256": "358cc1f120dbe0b960de7b3c1abce638387b4e2b5f457c0903966a23c0b82d6e",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3327": {
    "research": [
@@ -111434,9 +111527,34 @@
      "result": "candidate_flagged",
      "detail": "https://st.cdjapan.co.jp/pictures/l/02/23/PLJM-17415.jpg?v=1",
      "final": true
+    },
+    {
+     "source": "owner_handoff:jp.mercari.com",
+     "campaign": "036",
+     "at": "2026-12-17T18:58:25+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://assets.mercari-shops-static.com/-/large/plain/2JVuU6rdH4BAvQfyCGeQm4.webp@jpg",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-036",
+     "sha256": "10e9c4c5b57a476dcf4df475a8bd38f571e4769f363c5203dffe7c1129f180bb",
+     "source": "owner_handoff:jp.mercari.com",
+     "imageUrl": "https://assets.mercari-shops-static.com/-/large/plain/2JVuU6rdH4BAvQfyCGeQm4.webp@jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-036",
+     "sha256": "b14187392568e85d135a65501e53741f22d03973a71d72515d068014e29b90f4",
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3328-b14187392568-trim.jpg",
+     "derivedFromSha256": "10e9c4c5b57a476dcf4df475a8bd38f571e4769f363c5203dffe7c1129f180bb",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3329": {
@@ -111521,7 +111639,7 @@
      "source": "owner_leads:Rakuten Books",
      "imageUrl": "https://shop.r10s.jp/book/cabinet/0470/4589794580470.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -111529,10 +111647,16 @@
      "source": "corrected_owner_leads:Rakuten Books",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3329-c55183431d21-trim.jpg",
      "derivedFromSha256": "45b72063f4735a52204034bb3497bbe78b1ccc4192afb43d3743540fd78f2697",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3330": {
    "research": [
@@ -111624,7 +111748,7 @@
      "source": "owner_leads:CDJapan",
      "imageUrl": "http://st.cdjapan.co.jp/pictures/l/02/14/PLJM-17310.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -111632,7 +111756,7 @@
      "source": "corrected_owner_leads:PLAYISM official store",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-4e693bd3e58e-crop.jpg",
      "derivedFromSha256": "d380ae9b9532aac65407ca6cfc28b2e6752f9a619ed206bf579e131d7b809e17",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -111640,7 +111764,7 @@
      "source": "corrected_owner_leads:PLAYISM official store",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-13877339f737-crop_trim.jpg",
      "derivedFromSha256": "d380ae9b9532aac65407ca6cfc28b2e6752f9a619ed206bf579e131d7b809e17",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-035",
@@ -111648,7 +111772,7 @@
      "source": "corrected_owner_leads:CDJapan",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-ef05ca7b14ee-crop.jpg",
      "derivedFromSha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -111656,10 +111780,16 @@
      "source": "corrected_owner_leads:CDJapan",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-805faf0c6444-crop_trim.jpg",
      "derivedFromSha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3331": {
    "research": [
@@ -111726,9 +111856,50 @@
      "result": "candidate_flagged",
      "detail": "https://eccdn.geo-online.co.jp/ec_media_images/5133314-01.jpg",
      "final": true
+    },
+    {
+     "source": "owner_handoff:jp.mercari.com",
+     "campaign": "036",
+     "at": "2026-12-17T18:58:25+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://static.mercdn.net/item/detail/orig/photos/m54401704332_1.jpg?1723330805",
+     "final": true
+    },
+    {
+     "source": "owner_handoff:jp.mercari.com",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://static.mercdn.net/item/detail/orig/photos/m54401704332_1.jpg?1723330805 (4fe43467e7e9): raw angled product shot (shown only through its perspective correction)",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://static.mercdn.net/item/detail/orig/photos/m54401704332_1.jpg?1723330805 (4fe43467e7e9): automatic perspective boundary cuts off the PS4 banner (manual-boundary correction offered instead)",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-036",
+     "sha256": "1661fcc8a2fa3fdd4dd26b20ed60616dbd4528ef130151257f52c60460e8cd4f",
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3331-1661fcc8a2fa-perspective-manual.jpg",
+     "derivedFromSha256": "4fe43467e7e9ecbc1b3486b3c8af9c6d5ba5caeb94e7378eeaec7cf6c3501bff",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-036",
+     "sha256": "ae7f51fa3a381c1c1a6638f7ecfe93fa34e6f03ff15de5e04859d41ca70b7582",
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3331-ae7f51fa3a38-perspective_trim-manual.jpg",
+     "derivedFromSha256": "4fe43467e7e9ecbc1b3486b3c8af9c6d5ba5caeb94e7378eeaec7cf6c3501bff",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3332": {
@@ -112047,7 +112218,7 @@
      "source": "owner_leads:Collector Vault Store",
      "imageUrl": "https://collectorvaultstore.be/cdn/shop/files/PS4_Tartarus-Key_gamecase_ea4ea2e1-f6d3-47c3-a8e9-a0f802ef813a_1_713x.png?v=1736416947",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -112055,7 +112226,7 @@
      "source": "owner_leads:PriceCharting",
      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/60f860fc85f48fc25e419d854cc97e96f37781a731c62ad10adb3012cd2ee16d/1600.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -112063,7 +112234,7 @@
      "source": "corrected_owner_leads:Collector Vault Store",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-87218cb7541b-crop.jpg",
      "derivedFromSha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -112071,7 +112242,7 @@
      "source": "corrected_owner_leads:Collector Vault Store",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-88d18df1465c-crop_trim.jpg",
      "derivedFromSha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-035",
@@ -112079,7 +112250,7 @@
      "source": "corrected_owner_leads:PriceCharting",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-a2124f48e74a-crop.jpg",
      "derivedFromSha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -112087,10 +112258,16 @@
      "source": "corrected_owner_leads:PriceCharting",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-08cf43495e48-crop_trim.jpg",
      "derivedFromSha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3335": {
    "research": [
@@ -113062,7 +113239,7 @@
      "source": "owner_leads:eBay (standard Japanese PS4 case)",
      "imageUrl": "https://i.ebayimg.com/images/g/6v8AAOSwOtZnTsc9/s-l1200.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-035",
@@ -113070,7 +113247,7 @@
      "source": "owner_leads:4Gamer",
      "imageUrl": "https://www.4gamer.net/games/516/G051625/20200625088/SS/010.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -113078,7 +113255,7 @@
      "source": "corrected_owner_leads:4Gamer",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3344-3b0ab83f23f7-trim.jpg",
      "derivedFromSha256": "7a54e583c5c9d92eee62b28bcc6758e3d1fddae6ed706f29633a8c7445cf95a2",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -113086,10 +113263,16 @@
      "source": "corrected_owner_leads:eBay (standard Japanese PS4 case)",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3344-acb187922cd2-trim.jpg",
      "derivedFromSha256": "71beeca92a3ee97bd479d45138ee629835eb8a1ae83abce84e5889860d952e88",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3345": {
    "research": [
@@ -113843,7 +114026,7 @@
      "source": "corrected_owner_leads:Elgiganten",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-0bfea901f160-perspective.jpg",
      "derivedFromSha256": "5df6c973b772f64ef89312d73f3e0e65d336db280cbcbe417259adff2faede25",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -113851,7 +114034,7 @@
      "source": "corrected_owner_leads:Elgiganten",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-7374ca9d63f9-perspective_trim.jpg",
      "derivedFromSha256": "5df6c973b772f64ef89312d73f3e0e65d336db280cbcbe417259adff2faede25",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-035",
@@ -113859,7 +114042,7 @@
      "source": "corrected_owner_leads:Aerosoft official",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-8955e8683856-perspective.jpg",
      "derivedFromSha256": "721b78f82f894d1ec3b3c833af2b3e37e3d22c90cbfc6c2c453907d28eafd571",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -113867,10 +114050,16 @@
      "source": "corrected_owner_leads:Aerosoft official",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-6b64e7dca2de-perspective_trim.jpg",
      "derivedFromSha256": "721b78f82f894d1ec3b3c833af2b3e37e3d22c90cbfc6c2c453907d28eafd571",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3355": {
    "research": [
@@ -114110,9 +114299,50 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://cdn.originalky.cz/images/0/62034820e426007f/25/morbid-the-seven-acolytes-ps4.jpg?hash=470443226 (798214e3ca0f): no PEGI rating on the front: pre-rating render, not the shipped front",
      "final": true
+    },
+    {
+     "source": "owner_handoff:www.olx.pl",
+     "campaign": "036",
+     "at": "2026-12-17T18:58:25+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://ireland.apollo.olxcdn.com/v1/files/acbq3fv56btt2-PL/image;s=765x1020",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Originalky",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://cdn.originalky.cz/images/0/62034820e426007f/25/morbid-the-seven-acolytes-ps4.jpg?hash=470443226 (798214e3ca0f): pre-rating mock-up render: no PEGI rating on the front, not the shipped case (excluded in round 035)",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Originalky",
+     "campaign": "036",
+     "at": "2026-12-17T19:01:22+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://cdn.originalky.cz/images/0/62034820e426007f/25/morbid-the-seven-acolytes-ps4.jpg?hash=470443226 (798214e3ca0f): pre-rating mock-up render: no PEGI rating on the front, not the shipped case (excluded in round 035)",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-036",
+     "sha256": "afa8cee4c4c00063452ec0f7a609998b2879879f3c13b55fbcd549a4d6aee48b",
+     "source": "corrected_owner_handoff:www.olx.pl",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3356-afa8cee4c4c0-perspective-manual.jpg",
+     "derivedFromSha256": "16ac39ad40e57e208b1f14d28d7e4ef689b380a53a2b8104df03ef21e660978c",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-036",
+     "sha256": "336ca9e8eea2fd61548e0988a2d2e9430680f6aadb0c0f8b7d4f878e9515e1fe",
+     "source": "corrected_owner_handoff:www.olx.pl",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3356-336ca9e8eea2-perspective_trim-manual.jpg",
+     "derivedFromSha256": "16ac39ad40e57e208b1f14d28d7e4ef689b380a53a2b8104df03ef21e660978c",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3357": {
@@ -114532,7 +114762,7 @@
      "source": "owner_leads:Rakuten Books",
      "imageUrl": "https://shop.r10s.jp/book/cabinet/0421/4589871980421.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -114540,7 +114770,7 @@
      "source": "owner_leads:CDJapan",
      "imageUrl": "http://st.cdjapan.co.jp/pictures/l/02/20/PLJM-17252.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-035",
@@ -114548,7 +114778,7 @@
      "source": "corrected_owner_leads:Rakuten Books",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3360-b0365e52deb3-trim.jpg",
      "derivedFromSha256": "fe8bf331fb6d15de335a533ebe95cec8bbc73546e3a32a912cf10f40197e3dd8",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -114556,10 +114786,16 @@
      "source": "corrected_owner_leads:CDJapan",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3360-62726f36106a-trim.jpg",
      "derivedFromSha256": "f201f3e9ca71396df02c54d7a02a92056751c8d0860d2d874398e2f62ee94b5a",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3361": {
    "research": [
@@ -114808,7 +115044,7 @@
      "source": "corrected_owner_leads:Tokyo Game Story",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3362-7308dab833a3-perspective.jpg",
      "derivedFromSha256": "e6134e53b3b18dbf00eeedb281dad05a5fa233fe9bdaa838eef8e5e83bcb402e",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-035",
@@ -114816,10 +115052,16 @@
      "source": "corrected_owner_leads:Tokyo Game Story",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3362-c6d07a940025-perspective_trim.jpg",
      "derivedFromSha256": "e6134e53b3b18dbf00eeedb281dad05a5fa233fe9bdaa838eef8e5e83bcb402e",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-035",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3363": {
    "research": [
@@ -114886,9 +115128,34 @@
      "result": "candidate_flagged",
      "detail": "https://img.hmv.co.jp/image/jacket/800/0000146/3/8/187.jpg",
      "final": true
+    },
+    {
+     "source": "owner_handoff:jp.mercari.com",
+     "campaign": "036",
+     "at": "2026-12-17T18:58:25+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://static.mercdn.net/item/detail/orig/photos/m99175118338_1.jpg?1718147902",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-036",
+     "sha256": "02af8b967fc967066078d51676a149c542ec3c5e97fd0b76be374aa2870811f5",
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3363-02af8b967fc9-perspective-manual.jpg",
+     "derivedFromSha256": "f814ad8ee71731629e312c1b4fac5e4da86b69021f82a1f5d90cd25c046fad2b",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-036",
+     "sha256": "d6bb84a08260ece8a9f43e46250f9e2155f0f45a0e5fda377e47e20aee1ef687",
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3363-d6bb84a08260-perspective_trim-manual.jpg",
+     "derivedFromSha256": "f814ad8ee71731629e312c1b4fac5e4da86b69021f82a1f5d90cd25c046fad2b",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   }
  }

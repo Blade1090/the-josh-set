@@ -123,3 +123,47 @@ Cross Tails, Emergency Call – The Attack Squad, ENCODYA, Front Mission 2: Rema
   - HLTB 0 unexplained; dossiers 2,908 good;
   - real app (mobile): all 10 covers display and load.
 - **Remaining without a cover (5):** Night Slashers: Remake, Mushoku Tensei, Tokyo Psychodemic, Morbid, Willy Jetman.
+
+## Round 036: final-five source handoff (2026-12-17, candidate-only, uncommitted until owner review)
+- **Input:** `perfect-shelf-final-five-2026-12-17.zip` (ChatGPT research handoff, not owner-approved): 5 locally downloaded originals plus a manifest.
+  - Extracted to an empty folder; all 5 SHA-256 values match the manifest. Census IDs and titles match the live branch.
+  - Copies kept in the gitignored `work/local-sources-036/` (images are never tracked under `audit-out/perfect-shelf`); the ZIP remains the archival copy.
+  - Registered in `campaign/research-log-036-handoff.json`: source page, source image URL, handoff file and SHA, and edition notes.
+- **Source of record:**
+  - Four CDN URLs serve byte-identical bytes to the handoff files: Mercari ×3 and OLX.
+  - Wallapop serves Willy Jetman as a stable JPEG to non-browser clients, the same 640×853 photo as the handoff WebP (mean pixel difference 2.8/255). The URL plus that JPEG's SHA is the recipe source, so promotion can re-verify it.
+- **Build:** `perfect-shelf-salvage.py build 036` on the live baseline (962f986…).
+  - The automatic corrections failed for 4 of the 5: Tokyo (case is only part of the photo), Mushoku (boundary cut off the PS4 banner), Morbid (glare) and Willy (only a trim).
+  - Manual front-face boundaries were recorded by eye (corner zooms) and rendered with the existing `render_rectified` (recipe `boundary: manual`, quad in source pixels).
+  - All 8 manual corrections were re-rendered from their recipes byte-identically.
+- **Visual QC:** 10 excluded, logged in `campaign/research-log-036.json`:
+  - raw angled photos (Willy, Mushoku);
+  - the Willy rim trim, which is still angled;
+  - the automatic Mushoku perspective (banner lost);
+  - the round 035 Morbid render and Willy outer-box images, re-offered by the pool. They're now worded to match the build's deny pattern ("mock-up", "different edition") so future builds drop them.
+- **Gallery `replace-036`:** 5 identities, 10 candidates (8 pass the screen), standard "missing artwork" bucket, `coverInputsHash` = live. Open with `tools\open-cover-review.cmd replace 036`.
+  - Night Slashers: Remake: flat front, original and rim trim.
+  - Mushoku Tensei: manual perspective, with and without trim.
+  - Tokyo Psychodemic: manual perspective of the right-hand PS4 case only (soundtrack CD excluded).
+  - Willy Jetman: manual perspective of the inner PS4 case, PEGI 7.
+  - Morbid: manual perspective of the sealed PEGI 16 retail case. Flagged `weak_ps4_banner` because shrink-wrap haze greys the banner; nothing was retouched, so the owner decides whether the haze is acceptable.
+- Checks: recovery 56, integrity 31, approved-display 1,138/1,138 (originals 112/112); all 10 gallery images load. Nothing promoted; approvals, layer and ledger unchanged.
+
+## Round 036: owner review and promotion (2026-12-17)
+- **Export:** Josh ACCEPTed 5 of 5: `decisions/2026-12-17-candidates-replace-036.json`. All five chosen candidates are rim-trimmed: 4 manual-boundary perspective corrections, plus the Night Slashers flat-front trim.
+- **Revalidated before promotion:**
+  - each decision is the offered candidate, with the browser probe ok and the stored sha256 matching;
+  - each recipe source re-fetched with its recorded sha256;
+  - all 5 recipes reproduce the accepted bytes exactly. The manual quads were re-rendered with `render_rectified`; the trim went through `variants_for`.
+- **Import and promotion:**
+  - recovery-accept: 5 applied, 0 rejected;
+  - promote 036: 5 new, 1,138 carried forward, 0 superseded; layer 1,143 (`cover-perfect-shelf.js?v=8`, `maint-menu-v001.js?v=16`); 5 stored files in `covers/ps4/`.
+- **Ledger:** +5 APPROVE (1,255); all 1,274 earlier entries preserved; check: 0 problems.
+- **Pin and audit:** approved-display pin 1,143. Only the 5 promoted rows were merged into the production audit (no other row changed); summary good 2,882, review 22, owner-approved 1,143. Regression gate: SUBSET_OK.
+- **Checks:**
+  - all 22 `tools/*-test.mjs` pass, including Playwright and census determinism (2,908 INCLUDED);
+  - approved-display 1,143/1,143, originals 112/112, offline and `--fetch`;
+  - HLTB 0 unexplained; dossiers 2,908.
+  - Real app (mobile): all 51 Data batch 020-037 games (3313-3363) display loading artwork, and all 1,143 pinned approvals display their pinned image.
+- **All 51 new games now have real covers:** 45 owner-approved and 6 with a strong PS4 header.
+- **Remaining cover review rows outside this campaign:** Sparkster #3146 (missing cover) and TramSim #3311 (missing PS4 banner).
