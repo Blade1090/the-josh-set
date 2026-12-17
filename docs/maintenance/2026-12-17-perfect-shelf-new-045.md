@@ -63,3 +63,63 @@ Cross Tails, Emergency Call – The Attack Squad, ENCODYA, Front Mission 2: Rema
 - **Node tests:** all 22 `tools/*-test.mjs` pass, including Playwright `collection-stats-browser-test`, census determinism (INCLUDED 2,908 ×20), PWA update and precache consistency, Perfect Shelf integrity (31) and recovery (56). HLTB gate: 0 unexplained.
 - **Approved display:** 1,128/1,128 with originals 112/112, offline and with `--fetch`. One `--fetch` run reported a single transient remote mismatch and passed on rerun; the drift retry fix is PR #161 on main, not in this branch.
 - **Real app** (Playwright, throwaway profile, mobile viewport): all 30 identities show their promoted cover URL through the app's cover policy, and every image loads.
+
+## Round 035: the 15 outstanding games (2026-12-17, candidate-only)
+- **Input:** an independent research handoff with 39 source leads (leads only, not approvals). Recorded in `campaign/research-log-035-leads.json` with each lead's page.
+  - 31 leads gave an image URL: 30 as given, plus og:image from 7 pages.
+  - 8 page-only leads refused automated access, so they have no image: eBay ×2, Suruga-ya, Nojima, AmiAmi, Fnac and Hobby Genki (403), and Super Rare Games (429). Rakuten (3344) and PriceCharting (3356) pages had no og:image.
+- **Unavailable images:**
+  - 403: GameFAQs (3315), Japanzon (3328), GEO Online (3331);
+  - VGCollect 404s for five earlier items.
+- **Build:** a fresh baseline for the live cover inputs, then `perfect-shelf-salvage.py build 035` with one fetch at a time. It pools every recorded image for the 15, plus non-generative corrections.
+- **Visual QC** (every candidate on contact sheets): 21 excluded, logged in `campaign/research-log-035.json`:
+  - raw angled shots;
+  - spine strips left by perspective correction (ENCODYA, Front Mission 2);
+  - a black-padded raw image (Gnosia);
+  - Magicians Dead key art and five back-cover photos;
+  - Morbid (Originalky): no PEGI rating on the front, so a pre-rating render;
+  - Willy Jetman: all four images show the Sweeper Edition outer box, with a clipped banner.
+- **Gallery `replace-035`:** 10 identities, 33 candidates (29 pass the automated screen).
+  - All units use the standard bucket "missing artwork", so the importer will accept a first decision on them.
+  - `coverInputsHash` equals the live inputs (5113d5c…).
+  - Open with `tools\open-cover-review.cmd replace 035`.
+- **Review notes:**
+  - **Pinstripe:** the candidate is the Neversong & Pinstripe 2-in-1 package front. Approving it changes nothing for existing identity 2330.
+  - **Tartarus Key:** fronts with the Armor Games Studios logo and with the Vertical Reach logo were both found.
+  - **Magicians Dead:** the fronts are perspective corrections of a shrink-wrapped retail photo.
+- **Still without a candidate (5):**
+  - **Night Slashers: Remake:** CDJapan is landscape key art, Japanzon 403.
+  - **Mushoku Tensei:** GEO 403, no other source.
+  - **Tokyo Psychodemic:** HMV is landscape key art.
+  - **Morbid:** pre-rating render; eBay, Fnac and PriceCharting are unreachable.
+  - **Willy Jetman:** outer collector box only; Play-Asia and Simon Charles show the same box.
+- Nothing promoted. All 1,128 approved covers and the approval ledger are unchanged. Checks: recovery 56 passed, integrity 31 passed, approved-display 1,128/1,128 (originals 112/112). All 33 gallery images load.
+
+## Round 035: owner review and promotion (2026-12-17)
+- **Export:** Josh ACCEPTed 10 of 10: `decisions/2026-12-17-candidates-replace-035.json`.
+- **Revalidated before promotion:**
+  - each decision is the offered candidate, with the browser probe ok;
+  - the 3 remote images re-fetched with the reviewed sha256;
+  - the 7 stored corrections match their sha256;
+  - every recipe source still matches, and all 7 recipes reproduce the accepted bytes exactly.
+- **Import and promotion:**
+  - recovery-accept: 10 applied, 0 rejected;
+  - `perfect-shelf-promote.mjs 035`: 10 new, 1,128 carried forward, 0 superseded; layer 1,138 (`cover-perfect-shelf.js?v=7`, `maint-menu-v001.js?v=15`);
+  - 7 stored files in `covers/ps4/`, 3 remote;
+  - Neversong #2330's cover is unchanged, and Pinstripe has its own entry with the package front.
+- **Cross Tails URL scheme:** the approved CDJapan URL came from the page's og:image as `http://`. `perfect-shelf-recovery-test` requires HTTPS for remote approved covers, and the app is served over HTTPS (mixed content).
+  - The HTTPS address serves byte-identical content (sha256 f201f3e9…, the reviewed bytes).
+  - The layer, the ledger APPROVE, the promotion approvals file and the approved-display pin now use the `https://` URL.
+  - The owner export and decision files keep the original URL as the record.
+- **Ledger:** +10 APPROVE (1,250); all 1,264 earlier entries preserved; check: 0 problems, 0 changed since decision.
+- **Production cover audit:**
+  - only the 10 promoted rows were merged (then the Cross Tails https row), with summaries recomputed by the tool's code: good 2,877, review 27, blank 7, owner-approved 1,138;
+  - one unrelated LaunchBox cover (#779, GOOD) served new bytes in the fresh audit; its committed row was kept, not changed;
+  - regression gate: SUBSET_OK.
+- **Approved-display pin:** 1,138.
+- **Checks:**
+  - all 22 `tools/*-test.mjs` pass, including Playwright, census determinism 2,908, PWA update and precache, Perfect Shelf integrity 31 and recovery 56;
+  - approved-display 1,138/1,138 with originals 112/112, offline and with `--fetch` (one transient remote mismatch on the first `--fetch` run, clean on rerun);
+  - HLTB 0 unexplained; dossiers 2,908 good;
+  - real app (mobile): all 10 covers display and load.
+- **Remaining without a cover (5):** Night Slashers: Remake, Mushoku Tensei, Tokyo Psychodemic, Morbid, Willy Jetman.

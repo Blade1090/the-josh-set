@@ -1,6 +1,6 @@
 {
  "about": "Cumulative Perfect Shelf research ledger. A (identity, source) pair with a final outcome is not searched again; an offered sha256 is not offered again. Rebuilt by tools/perfect-shelf-campaign.py ledger.",
- "generatedAt": "2026-12-17T17:36:50+00:00",
+ "generatedAt": "2026-12-17T18:22:06+00:00",
  "logs": [
   "audit-out/perfect-shelf/recovery/research-log.json",
   "audit-out/perfect-shelf/campaign\\research-log-002.json",
@@ -30,7 +30,9 @@
   "audit-out/perfect-shelf/campaign\\research-log-028.json",
   "audit-out/perfect-shelf/campaign\\research-log-029.json",
   "audit-out/perfect-shelf/campaign\\research-log-034-intake.json",
-  "audit-out/perfect-shelf/campaign\\research-log-034.json"
+  "audit-out/perfect-shelf/campaign\\research-log-034.json",
+  "audit-out/perfect-shelf/campaign\\research-log-035-leads.json",
+  "audit-out/perfect-shelf/campaign\\research-log-035.json"
  ],
  "identities": {
   "7": {
@@ -109985,7 +109987,7 @@
      "source": "intake_verification",
      "imageUrl": "https://www.wog.ch/nas/cover_large/p4/ps4_fishingnorthatlanticcompletee.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -109993,7 +109995,7 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3313-f43abad4f667-perspective.jpg",
      "derivedFromSha256": "ed578d3b01bf756c01ac91d0a07cac923f48548f8abb23e8a9e6831208b91fae",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -110001,10 +110003,16 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3313-5aa161059455-perspective_trim.jpg",
      "derivedFromSha256": "ed578d3b01bf756c01ac91d0a07cac923f48548f8abb23e8a9e6831208b91fae",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3314": {
    "research": [
@@ -110080,7 +110088,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3314-727c91605b35-perspective.jpg",
      "derivedFromSha256": "33009aaccdbc922cca0613107adb926c3006104aa4d9b6618c9b7eb7b44add4e",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110088,10 +110096,16 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3314-abe71208f6ae-perspective_trim.jpg",
      "derivedFromSha256": "33009aaccdbc922cca0613107adb926c3006104aa4d9b6618c9b7eb7b44add4e",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3315": {
    "research": [
@@ -110150,9 +110164,58 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:GameFAQs",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://gamefaqs.gamespot.com/a/box/0/7/5/806075_front.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Konsolinet",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.konsolinet.fi/tuotekuvat/900x600/red-wings-aces-of-sky-jpg-width-580.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Igabiba",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://igabiba.com/cdn/shop/products/red-wings-aces-of-the-sky-ps4-8437020062343-30450880544947_800x.jpg?v=1640183026",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Konsolinet",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://www.konsolinet.fi/tuotekuvat/900x600/red-wings-aces-of-sky-jpg-width-580.jpg (45531add66e2): raw angled product shot (shown only through its perspective correction, if any)",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "88445ad954400d0b58a60bb75513cfef515c4421bbaa93f834617455c6104f6f",
+     "source": "corrected_owner_leads:Konsolinet",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3315-88445ad95440-perspective.jpg",
+     "derivedFromSha256": "45531add66e24ed9b4e1664561da6e0400c9477066b7f200e55748e40f4013fe",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "7bd2e25d23dbbf1a856a36dc5605adcbd1e758f463a07a0840405880507520cf",
+     "source": "corrected_owner_leads:Konsolinet",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3315-7bd2e25d23db-perspective_trim.jpg",
+     "derivedFromSha256": "45531add66e24ed9b4e1664561da6e0400c9477066b7f200e55748e40f4013fe",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3316": {
@@ -110229,7 +110292,7 @@
      "source": "launchbox",
      "imageUrl": "https://images.launchbox-app.com/r2_cb223103-8b59-499b-b6a7-b893f5a95701.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110237,7 +110300,7 @@
      "source": "corrected_launchbox",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3316-769bb7e943d1-trim.jpg",
      "derivedFromSha256": "6a3a99044e43e252913e45b0e14ae8801087048493b4b7dc67fb3b962d6c2063",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110245,7 +110308,7 @@
      "source": "intake_verification",
      "imageUrl": "https://www.wog.ch/nas/cover_large/p4/ps4_expeditionsamudrunnergamee.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110253,7 +110316,7 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/288235.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -110261,7 +110324,7 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3316-05f2315fca39-perspective.jpg",
      "derivedFromSha256": "f33fea78c12c96fe61d381a2f5221c68d39466f6fcd91d871ac6e12b4230abf5",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110269,7 +110332,7 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3316-2058d04d12e7-perspective_trim.jpg",
      "derivedFromSha256": "f33fea78c12c96fe61d381a2f5221c68d39466f6fcd91d871ac6e12b4230abf5",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110277,10 +110340,16 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3316-6edecadda87e-trim.jpg",
      "derivedFromSha256": "89bc96b4b0d41e6c626e4552d7dcfc1c613b6bca228fa50bd1eb1dcb10b37bc5",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3317": {
    "research": [
@@ -110364,7 +110433,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3317-ba2fe8421e9a-perspective_trim.jpg",
      "derivedFromSha256": "87330c8fcd7765c35e4d1ef1407f1bbe54a580ec5d595d048262d35169b7703d",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -110372,10 +110441,16 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/253335.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3318": {
    "research": [
@@ -110434,9 +110509,66 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:PriceCharting",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/5de2ece7965e1d3501a2e265e64cf9b3b1062e28d1fa22b86bc4e2a03ab162b5/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Videodis",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://videodis.es/50687-thickbox_default/encodya-neon-edition-ps4.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Videodis",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://videodis.es/50687-thickbox_default/encodya-neon-edition-ps4.jpg (3c6eb0cfb84e): raw angled product shot (shown only through its perspective correction, if any)",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Videodis",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://videodis.es/50687-thickbox_default/encodya-neon-edition-ps4.jpg (3c6eb0cfb84e): perspective correction leaves a spine strip at the left edge",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "0da1880f707323fb1ee01a6a8ee0916df7e3ec0796d140d29ac1f73392befb1c",
+     "source": "owner_leads:PriceCharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/5de2ece7965e1d3501a2e265e64cf9b3b1062e28d1fa22b86bc4e2a03ab162b5/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "fec97c0fcf40ebc95cb5d7316e0f95d8b3bb0769cddaccfc114b9b3806508963",
+     "source": "corrected_owner_leads:PriceCharting",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3318-fec97c0fcf40-trim.jpg",
+     "derivedFromSha256": "0da1880f707323fb1ee01a6a8ee0916df7e3ec0796d140d29ac1f73392befb1c",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "25172f096309ef62f91a905a14c940ca9be1aa1d12732b191a8ce2592a24ca4a",
+     "source": "corrected_owner_leads:Videodis",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3318-25172f096309-perspective_trim.jpg",
+     "derivedFromSha256": "3c6eb0cfb84ef18fbe8ca0595a01605119c368ac6a303006d8aadf5289a336a4",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3319": {
@@ -110537,7 +110669,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3319-2d46c2b63366-perspective.jpg",
      "derivedFromSha256": "82b1275cf489ea6e7465d2e1065c69e196ac05d64234bfe379b947aa8ecc3749",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110545,7 +110677,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3319-bb6e5037486e-perspective_trim.jpg",
      "derivedFromSha256": "82b1275cf489ea6e7465d2e1065c69e196ac05d64234bfe379b947aa8ecc3749",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -110553,10 +110685,16 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/231830.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3320": {
    "research": [
@@ -110624,7 +110762,7 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/282139.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110632,7 +110770,7 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3320-f4ebf834c20d-crop.jpg",
      "derivedFromSha256": "ee00a40f137ffb18dd9d1f6a5a3673f95926f2bccc3072c9948d7c74b04ab382",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -110640,10 +110778,16 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3320-07962569c4a8-crop_trim.jpg",
      "derivedFromSha256": "ee00a40f137ffb18dd9d1f6a5a3673f95926f2bccc3072c9948d7c74b04ab382",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3321": {
    "research": [
@@ -110726,6 +110870,62 @@
      "result": "excluded_after_visual_review",
      "detail": "corrected https://www.wog.ch/nas/cover_large/p4/ps4_willyjetmanastromonkeysrevengese.jpg (1944c48ea9cf): photo of the Sweeper Edition outer box with top flaps, not a flat front",
      "final": true
+    },
+    {
+     "source": "owner_leads:Simon Charles Auctioneers",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.simoncharles.com/thumbnails/bfec31be-a9c5-4fd5-bc60-629f7322fe4a-546.webp",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Simon Charles Auctioneers",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.simoncharles.com/thumbnails/bfec31be-a9c5-4fd5-bc60-629f7322fe4a-546.webp",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Playasia",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://s.pacn.ws/1/p/mpi_willy_jetman_astromonkeys_revenge_sweeper_edition_638269_27093.361.jpg?v=s93h7a",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Playasia",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://s.pacn.ws/1/p/mpi_willy_jetman_astromonkeys_revenge_sweeper_edition_638269_27093.361.jpg?v=s93h7a (e74f0bb17c16): photo of the Sweeper Edition outer collector box (top flaps, clipped PS4 banner), not the PS4 case front",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Playasia",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://s.pacn.ws/1/p/mpi_willy_jetman_astromonkeys_revenge_sweeper_edition_638269_27093.361.jpg?v=s93h7a (e74f0bb17c16): photo of the Sweeper Edition outer collector box (top flaps, clipped PS4 banner), not the PS4 case front",
+     "final": true
+    },
+    {
+     "source": "corrected_intake_verification",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.wog.ch/nas/cover_large/p4/ps4_willyjetmanastromonkeysrevengese.jpg (1944c48ea9cf): photo of the Sweeper Edition outer collector box (top flaps, clipped PS4 banner), not the PS4 case front",
+     "final": true
+    },
+    {
+     "source": "corrected_intake_verification",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://www.wog.ch/nas/cover_large/p4/ps4_willyjetmanastromonkeysrevengese.jpg (1944c48ea9cf): photo of the Sweeper Edition outer collector box (top flaps, clipped PS4 banner), not the PS4 case front",
+     "final": true
     }
    ],
    "offered": [],
@@ -110805,7 +111005,7 @@
      "source": "www.videogamesplus.ca",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0557/5868/4333/files/FormulaRetroRacing_PS4_EFrontCoverSpecialEdition.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110813,7 +111013,7 @@
      "source": "www.thegamecollection.net",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0925/3791/3668/files/BC_Upload_7c62e090-cdc3-47b9-b25f-ac48bc1d20a6.png",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110821,7 +111021,7 @@
      "source": "corrected_www.videogamesplus.ca",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3322-8918fbd98cbd-trim.jpg",
      "derivedFromSha256": "f6a17f221ee5e1e74a31e397233a6c7cb4ccb08d9df3a3e022dbbe32321363cf",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -110829,10 +111029,16 @@
      "source": "corrected_www.thegamecollection.net",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3322-b413daaf9da5-trim.jpg",
      "derivedFromSha256": "5acc530d2fa909e643e4a4ca63c2e8c48090e82668baf50232151271f9a8c728",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3324": {
    "research": [
@@ -110924,7 +111130,7 @@
      "source": "www.thegamecollection.net",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0925/3791/3668/files/BC_Upload_f7f3f901-8e66-41ce-a4bb-ca17bf068249.png",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -110932,10 +111138,16 @@
      "source": "corrected_www.thegamecollection.net",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3324-c9273dfb2746-trim.jpg",
      "derivedFromSha256": "3721cf594c9aa3a5cbda5b5265119d07b9649c645668290c579067cbf34fb85d",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3326": {
    "research": [
@@ -110994,9 +111206,50 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:Shopville",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.shopify.com/s/files/1/1288/8361/files/Front-Mission-2-Remake-Limited-Run-573-Playstation-4-Cover.jpg?v=1777276496",
+     "final": true
+    },
+    {
+     "source": "owner_leads:eBay",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page fetch failed: HTTP Error 403: Forbidden (https://www.ebay.ca/itm/327450241278)",
+     "final": false
+    },
+    {
+     "source": "corrected_owner_leads:Shopville",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://cdn.shopify.com/s/files/1/1288/8361/files/Front-Mission-2-Remake-Limited-Run-573-Playstation-4-Cover.jpg?v=1777276496 (358cc1f120db): perspective correction leaves the spine strip at the left edge",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Shopville",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://cdn.shopify.com/s/files/1/1288/8361/files/Front-Mission-2-Remake-Limited-Run-573-Playstation-4-Cover.jpg?v=1777276496 (358cc1f120db): raw angled product shot (shown only through its perspective correction, if any)",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "006674970729c5ab2e045c08f0e7349675c8eddf49a32c4e46a155c26adb8965",
+     "source": "corrected_owner_leads:Shopville",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3326-006674970729-perspective_trim.jpg",
+     "derivedFromSha256": "358cc1f120dbe0b960de7b3c1abce638387b4e2b5f457c0903966a23c0b82d6e",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3327": {
@@ -111073,7 +111326,7 @@
      "source": "intake_verification",
      "imageUrl": "https://st.cdjapan.co.jp/pictures/l/02/32/PLJM-17464.jpg?v=1",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -111081,10 +111334,16 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3327-458b2b61af69-trim.jpg",
      "derivedFromSha256": "a7d27864baa1933b5fc475f40693ecc857b77a4d26acb060c7ebbd141cc8ca7c",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3328": {
    "research": [
@@ -111151,6 +111410,30 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:Japanzon",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.japanzon.com/195872-product_hd/rainy-frog-night-slashers-remake-playstation-4.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Suruga-ya",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page fetch failed: HTTP Error 403: Forbidden (https://www.suruga-ya.jp/product/detail/107007482)",
+     "final": false
+    },
+    {
+     "source": "owner_leads:CDJapan",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://st.cdjapan.co.jp/pictures/l/02/23/PLJM-17415.jpg?v=1",
+     "final": true
     }
    ],
    "offered": [],
@@ -111213,9 +111496,42 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:Rakuten Books",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://shop.r10s.jp/book/cabinet/0470/4589794580470.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Nojima",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page fetch failed: HTTP Error 403: Forbidden (https://online.nojima.co.jp/commodity/1/4589794580470/)",
+     "final": false
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "45b72063f4735a52204034bb3497bbe78b1ccc4192afb43d3743540fd78f2697",
+     "source": "owner_leads:Rakuten Books",
+     "imageUrl": "https://shop.r10s.jp/book/cabinet/0470/4589794580470.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "c55183431d219add4a23509f90ce47521eee2f9712ab8d89e4dd8b1688a8feb9",
+     "source": "corrected_owner_leads:Rakuten Books",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3329-c55183431d21-trim.jpg",
+     "derivedFromSha256": "45b72063f4735a52204034bb3497bbe78b1ccc4192afb43d3743540fd78f2697",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3330": {
@@ -111275,9 +111591,74 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:PLAYISM official store",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://official-store.playism.com/cdn/shop/files/gnosia_ps4_fc58c396-c8ff-4798-a13d-861c27f795b3.png?v=1719198101&width=2048",
+     "final": true
+    },
+    {
+     "source": "owner_leads:CDJapan",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "http://st.cdjapan.co.jp/pictures/l/02/14/PLJM-17310.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:PLAYISM official store",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://official-store.playism.com/cdn/shop/files/gnosia_ps4_fc58c396-c8ff-4798-a13d-861c27f795b3.png?v=1719198101&width=2048 (d380ae9b9532): raw image padded with black bars (crop corrections offered instead)",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
+     "source": "owner_leads:CDJapan",
+     "imageUrl": "http://st.cdjapan.co.jp/pictures/l/02/14/PLJM-17310.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "4e693bd3e58e4fd552db5e294238b8a25d4d85edd9a2defa71a6d29eef9d4059",
+     "source": "corrected_owner_leads:PLAYISM official store",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-4e693bd3e58e-crop.jpg",
+     "derivedFromSha256": "d380ae9b9532aac65407ca6cfc28b2e6752f9a619ed206bf579e131d7b809e17",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "13877339f737799f73619be21695ccaf31d5d59fdd254fd6118541550bb7b867",
+     "source": "corrected_owner_leads:PLAYISM official store",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-13877339f737-crop_trim.jpg",
+     "derivedFromSha256": "d380ae9b9532aac65407ca6cfc28b2e6752f9a619ed206bf579e131d7b809e17",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "ef05ca7b14eebab4c5003ea81cf0793122d26cdbcd0103227cf922f78aaf9849",
+     "source": "corrected_owner_leads:CDJapan",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-ef05ca7b14ee-crop.jpg",
+     "derivedFromSha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "805faf0c6444f87fbb93ba329c89a541ab377b2ce10bcaad48112d275e798ab7",
+     "source": "corrected_owner_leads:CDJapan",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-805faf0c6444-crop_trim.jpg",
+     "derivedFromSha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3331": {
@@ -111336,6 +111717,14 @@
      "at": "2026-12-17T17:29:19+00:00",
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
+     "final": true
+    },
+    {
+     "source": "owner_leads:GEO Online",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://eccdn.geo-online.co.jp/ec_media_images/5133314-01.jpg",
      "final": true
     }
    ],
@@ -111432,7 +111821,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3332-25ee99a6cad4-perspective.jpg",
      "derivedFromSha256": "a31090dba6767ec1268533ff24e96867a82d4e306f88717eea2d71186eca23e8",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -111440,7 +111829,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3332-869a9f4e5675-perspective_trim.jpg",
      "derivedFromSha256": "a31090dba6767ec1268533ff24e96867a82d4e306f88717eea2d71186eca23e8",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -111448,7 +111837,7 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/215104.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -111456,10 +111845,16 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3332-1e7308542032-trim.jpg",
      "derivedFromSha256": "53777da5f5def770d6de13af8a975ee4737b77d98057bf745cd2309862689410",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3333": {
    "research": [
@@ -111527,7 +111922,7 @@
      "source": "launchbox",
      "imageUrl": "https://images.launchbox-app.com/920fb822-a656-405b-b1ab-c475298b1144.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -111535,7 +111930,7 @@
      "source": "corrected_launchbox",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3333-db765e9ac06f-trim.jpg",
      "derivedFromSha256": "a55097c28a6fa63839155326c8788c1d146512771649e1a19138af163132e3e9",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -111543,7 +111938,7 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/239631.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -111551,10 +111946,16 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3333-ec319e37c1d3-trim.jpg",
      "derivedFromSha256": "20d382e8ed9a0431d1784ef9f25c9b171b9b7c0a4eb2863b158cd7be56b4174b",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3334": {
    "research": [
@@ -111613,9 +112014,82 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:PriceCharting",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://storage.googleapis.com/images.pricecharting.com/60f860fc85f48fc25e419d854cc97e96f37781a731c62ad10adb3012cd2ee16d/1600.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Collector Vault Store",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://collectorvaultstore.be/cdn/shop/files/PS4_Tartarus-Key_gamecase_ea4ea2e1-f6d3-47c3-a8e9-a0f802ef813a_1_713x.png?v=1736416947",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Super Rare Games official",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page fetch failed: HTTP Error 429: Too Many Requests (https://superraregames.com/products/ps4-4-the-tartarus-key-ps4)",
+     "final": false
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
+     "source": "owner_leads:Collector Vault Store",
+     "imageUrl": "https://collectorvaultstore.be/cdn/shop/files/PS4_Tartarus-Key_gamecase_ea4ea2e1-f6d3-47c3-a8e9-a0f802ef813a_1_713x.png?v=1736416947",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
+     "source": "owner_leads:PriceCharting",
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/60f860fc85f48fc25e419d854cc97e96f37781a731c62ad10adb3012cd2ee16d/1600.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "87218cb7541bc67082c3c9ed1485c8435559049e417cff7becd63181139b1ef2",
+     "source": "corrected_owner_leads:Collector Vault Store",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-87218cb7541b-crop.jpg",
+     "derivedFromSha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "88d18df1465c0ac9433ea3deeecf1b51ad66181fdd6888ea6fd52ce49c9c9cbc",
+     "source": "corrected_owner_leads:Collector Vault Store",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-88d18df1465c-crop_trim.jpg",
+     "derivedFromSha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "a2124f48e74a56a4f96b5fcbbde27b0cb434e3ffe1defc8ffc1949be3306b3d5",
+     "source": "corrected_owner_leads:PriceCharting",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-a2124f48e74a-crop.jpg",
+     "derivedFromSha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "08cf43495e48dcb02766ae39f4be64530f08ab6cc768f6937d9bf79ee46d45d7",
+     "source": "corrected_owner_leads:PriceCharting",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-08cf43495e48-crop_trim.jpg",
+     "derivedFromSha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3335": {
@@ -111692,7 +112166,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3335-a01735db59a3-perspective.jpg",
      "derivedFromSha256": "793ecd41c85801e0aa1a171de6eea8a79e59591311df40a69793393da3fe4c58",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -111700,7 +112174,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3335-0cfffb22739c-perspective_trim.jpg",
      "derivedFromSha256": "793ecd41c85801e0aa1a171de6eea8a79e59591311df40a69793393da3fe4c58",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -111708,10 +112182,16 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/286493.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3336": {
    "research": [
@@ -111787,7 +112267,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3336-f0d5e57c4a3c-perspective.jpg",
      "derivedFromSha256": "066606e5aac7b587b5edb53e61cdd22a6c1231fa06c53af78e3c274d5fdd21ed",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -111795,7 +112275,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3336-d7c489af37fd-perspective_trim.jpg",
      "derivedFromSha256": "066606e5aac7b587b5edb53e61cdd22a6c1231fa06c53af78e3c274d5fdd21ed",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -111803,10 +112283,16 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/260162.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3338": {
    "research": [
@@ -111890,7 +112376,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3338-c060472fae13-perspective.jpg",
      "derivedFromSha256": "45dfa0825fa30357bb3603d745434b9cd0f0fc4f545d7b4be9815b9dce5302d1",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -111898,10 +112384,16 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3338-466f4ac784b0-perspective_trim.jpg",
      "derivedFromSha256": "45dfa0825fa30357bb3603d745434b9cd0f0fc4f545d7b4be9815b9dce5302d1",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3339": {
    "research": [
@@ -111985,7 +112477,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3339-7bc62801e0a9-perspective.jpg",
      "derivedFromSha256": "2b6205f7cebd7360f44df7f9f807a93dda5b7b47bccdbca94fd075c3000220cc",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -111993,7 +112485,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3339-5d41ee62664b-perspective_trim.jpg",
      "derivedFromSha256": "2b6205f7cebd7360f44df7f9f807a93dda5b7b47bccdbca94fd075c3000220cc",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -112001,10 +112493,16 @@
      "source": "intake_verification",
      "imageUrl": "https://vgcollect.com/images/front-box-art/263522.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3340": {
    "research": [
@@ -112088,7 +112586,7 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3340-3d3a0007a797-perspective.jpg",
      "derivedFromSha256": "07778856af76166bcaad271de24cc168a7c7daf00b988844f5309763b433770c",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -112096,10 +112594,16 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3340-6303295e3cbd-perspective_trim.jpg",
      "derivedFromSha256": "07778856af76166bcaad271de24cc168a7c7daf00b988844f5309763b433770c",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3341": {
    "research": [
@@ -112183,10 +112687,16 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/270088.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3342": {
    "research": [
@@ -112278,7 +112788,7 @@
      "source": "www.thegamecollection.net",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0925/3791/3668/files/BC_Upload_c6423506-4a2f-4ef9-bd5c-33a3eed39bac.png",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112286,7 +112796,7 @@
      "source": "corrected_www.shop-justforgames.com",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3342-55208148a8d0-perspective.jpg",
      "derivedFromSha256": "bb2bc20c3f779ce949da19dd6813baff4902580e21397db80bb36b993c304359",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112294,7 +112804,7 @@
      "source": "www.shop-justforgames.com",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0753/9458/0813/files/VED_PS4_cov_PEGI.png",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112302,7 +112812,7 @@
      "source": "intake_verification",
      "imageUrl": "https://www.wog.ch/nas/cover_large/p4/ps4_ved.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112310,7 +112820,7 @@
      "source": "corrected_www.thegamecollection.net",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3342-c66ead255276-trim.jpg",
      "derivedFromSha256": "b9120d9b7726199f18f56d804638894c6c5ad1831591aa80c158d8ba69a7ad71",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -112318,7 +112828,7 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3342-6652b9128ea1-perspective.jpg",
      "derivedFromSha256": "23c72d34b14494d02f73090519757860d4e9b9f55ff6f11aacc91b5056a3c336",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112326,10 +112836,16 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3342-de1861be24bb-perspective_trim.jpg",
      "derivedFromSha256": "23c72d34b14494d02f73090519757860d4e9b9f55ff6f11aacc91b5056a3c336",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3343": {
    "research": [
@@ -112405,7 +112921,7 @@
      "source": "www.shop-justforgames.com",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0753/9458/0813/files/koa-and-the-five-pirates-of-mara-ps4-tesura-655854.png",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112413,7 +112929,7 @@
      "source": "corrected_www.shop-justforgames.com",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3343-c965d9f4eb92-crop.jpg",
      "derivedFromSha256": "799ece2c423d92e9a5666284ce718723d711ddd879150ffa091e9f62d7852ce9",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112421,7 +112937,7 @@
      "source": "corrected_www.shop-justforgames.com",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3343-8c36a7997da0-crop_trim.jpg",
      "derivedFromSha256": "799ece2c423d92e9a5666284ce718723d711ddd879150ffa091e9f62d7852ce9",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -112429,7 +112945,7 @@
      "source": "intake_verification",
      "imageUrl": "https://vgcollect.com/images/front-box-art/291588.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112437,10 +112953,16 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3343-98a9e9944f5c-trim.jpg",
      "derivedFromSha256": "4bb183fe4c09f59720b5503606420778c036258e978b21f97d09d29e4962c186",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3344": {
    "research": [
@@ -112499,9 +113021,74 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:eBay (standard Japanese PS4 case)",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://i.ebayimg.com/images/g/6v8AAOSwOtZnTsc9/s-l1200.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Rakuten Books",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page has no og:image (https://books.rakuten.co.jp/rb/16376498/?l-id=search-c-item-img-03)",
+     "final": false
+    },
+    {
+     "source": "owner_leads:4Gamer",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.4gamer.net/games/516/G051625/20200625088/SS/010.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:AmiAmi",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page fetch failed: HTTP Error 403: Forbidden (https://www.amiami.jp/top/detail/review?page=&scode=GAME-0023718)",
+     "final": false
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "71beeca92a3ee97bd479d45138ee629835eb8a1ae83abce84e5889860d952e88",
+     "source": "owner_leads:eBay (standard Japanese PS4 case)",
+     "imageUrl": "https://i.ebayimg.com/images/g/6v8AAOSwOtZnTsc9/s-l1200.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "7a54e583c5c9d92eee62b28bcc6758e3d1fddae6ed706f29633a8c7445cf95a2",
+     "source": "owner_leads:4Gamer",
+     "imageUrl": "https://www.4gamer.net/games/516/G051625/20200625088/SS/010.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "3b0ab83f23f774f02c854a076be3fc90e9f39beff5eefd8c52f17cfe262255f4",
+     "source": "corrected_owner_leads:4Gamer",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3344-3b0ab83f23f7-trim.jpg",
+     "derivedFromSha256": "7a54e583c5c9d92eee62b28bcc6758e3d1fddae6ed706f29633a8c7445cf95a2",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "acb187922cd27e8e722d7600ad9f6b5bcc5fa630cb2db4bddf8b0d20d9843995",
+     "source": "corrected_owner_leads:eBay (standard Japanese PS4 case)",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3344-acb187922cd2-trim.jpg",
+     "derivedFromSha256": "71beeca92a3ee97bd479d45138ee629835eb8a1ae83abce84e5889860d952e88",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3345": {
@@ -112586,7 +113173,7 @@
      "source": "intake_verification",
      "imageUrl": "https://www.wog.ch/nas/cover_large/p4/ps4_bridgeconstructorcompilatione.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -112594,10 +113181,16 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3345-9d89d6b031ef-perspective.jpg",
      "derivedFromSha256": "a3e3ef51bf3313a5a4f511a9f2619157c3bc7e20c7ede3e21b0a8161bfe1d9e2",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3347": {
    "research": [
@@ -112673,7 +113266,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3347-8f894c1c8edf-perspective.jpg",
      "derivedFromSha256": "ff5d33404b046742594f56c52b5eff0020788ffd8194c2d516350653f284ffbb",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112681,7 +113274,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3347-58649b1dad24-perspective_trim.jpg",
      "derivedFromSha256": "ff5d33404b046742594f56c52b5eff0020788ffd8194c2d516350653f284ffbb",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -112689,10 +113282,16 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/271823.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3349": {
    "research": [
@@ -112800,7 +113399,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3349-32045115c951-perspective.jpg",
      "derivedFromSha256": "8fe87fea39aac464b86b2f4522f64a059c0b49a971131051d5f6e3eb0045497e",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112808,7 +113407,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3349-af4f67e0a4bb-perspective_trim.jpg",
      "derivedFromSha256": "8fe87fea39aac464b86b2f4522f64a059c0b49a971131051d5f6e3eb0045497e",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -112816,10 +113415,16 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/279344.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3350": {
    "research": [
@@ -112895,7 +113500,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3350-27096b51b8a5-perspective.jpg",
      "derivedFromSha256": "eff243c7edbdb8482e2aa6632ac33cbff572e45e4aca0a1f92d14c45a18e1c27",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112903,7 +113508,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3350-9d5822f3df9b-perspective_trim.jpg",
      "derivedFromSha256": "eff243c7edbdb8482e2aa6632ac33cbff572e45e4aca0a1f92d14c45a18e1c27",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -112911,10 +113516,16 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/243122.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3351": {
    "research": [
@@ -112990,7 +113601,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3351-040c3d528ba2-perspective.jpg",
      "derivedFromSha256": "94467569dccb0b37108f6429d4727d722f128ce0da3846b1f265a616e088d4fa",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -112998,7 +113609,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3351-43fbc605944f-perspective_trim.jpg",
      "derivedFromSha256": "94467569dccb0b37108f6429d4727d722f128ce0da3846b1f265a616e088d4fa",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -113006,7 +113617,7 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/207549.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -113014,10 +113625,16 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3351-e2f131fef391-trim.jpg",
      "derivedFromSha256": "ee95868d0b1ba2bc83f504d1aa95ec2bdca2b3e12bd9549a5feb0ebaf738cf8d",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3352": {
    "research": [
@@ -113101,7 +113718,7 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/172161.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -113109,7 +113726,7 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3352-816d997f811a-perspective.jpg",
      "derivedFromSha256": "ab33f23c9f2f8e08d671af85d705d44455b3327eedc3cae5e5ec5ee35e513167",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -113117,10 +113734,16 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3352-476bd016fb27-perspective_trim.jpg",
      "derivedFromSha256": "ab33f23c9f2f8e08d671af85d705d44455b3327eedc3cae5e5ec5ee35e513167",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3354": {
    "research": [
@@ -113179,9 +113802,74 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:Elgiganten",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://next-media.elkjop.com/image/dv_web_D18000133829042/786403/emergency-call-the-attack-squad-playstation-4.jpg?q=75&w=640",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Aerosoft official",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://www.aerosoft.com/media/image/cd/6f/c6/Emergency-Call-The-Attack-Squad-PS4.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Elgiganten",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://next-media.elkjop.com/image/dv_web_D18000133829042/786403/emergency-call-the-attack-squad-playstation-4.jpg?q=75&w=640 (5df6c973b772): raw angled product shot (shown only through its perspective correction, if any)",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Aerosoft official",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://www.aerosoft.com/media/image/cd/6f/c6/Emergency-Call-The-Attack-Squad-PS4.jpg (721b78f82f89): raw angled product shot (shown only through its perspective correction, if any)",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "0bfea901f1608ada996381a3e3198685dbbb3e57b7b43553a3aee8c7043b4227",
+     "source": "corrected_owner_leads:Elgiganten",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-0bfea901f160-perspective.jpg",
+     "derivedFromSha256": "5df6c973b772f64ef89312d73f3e0e65d336db280cbcbe417259adff2faede25",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "7374ca9d63f904c937b889a8cd79dff730fcfb403c1121ad774046bf61c31c65",
+     "source": "corrected_owner_leads:Elgiganten",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-7374ca9d63f9-perspective_trim.jpg",
+     "derivedFromSha256": "5df6c973b772f64ef89312d73f3e0e65d336db280cbcbe417259adff2faede25",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "8955e8683856e56f4e94d77b9a0e50cc695b273cb8a9378035aed830bd5b0b5d",
+     "source": "corrected_owner_leads:Aerosoft official",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-8955e8683856-perspective.jpg",
+     "derivedFromSha256": "721b78f82f894d1ec3b3c833af2b3e37e3d22c90cbfc6c2c453907d28eafd571",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "6b64e7dca2def2b11ae09dc29b749632998c21c104a23978b8676f7d1fe8d359",
+     "source": "corrected_owner_leads:Aerosoft official",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-6b64e7dca2de-perspective_trim.jpg",
+     "derivedFromSha256": "721b78f82f894d1ec3b3c833af2b3e37e3d22c90cbfc6c2c453907d28eafd571",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3355": {
@@ -113266,7 +113954,7 @@
      "source": "intake_verification",
      "imageUrl": "https://www.wog.ch/nas/cover_large/p4/ps4_jaggedalliance3.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -113274,7 +113962,7 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3355-84ff067de246-perspective.jpg",
      "derivedFromSha256": "9ad25ea47b2359fb04c1c5a2939588e6c5e05faf7a04687d42d145cafc41a597",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -113282,10 +113970,16 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3355-7d869d58e414-perspective_trim.jpg",
      "derivedFromSha256": "9ad25ea47b2359fb04c1c5a2939588e6c5e05faf7a04687d42d145cafc41a597",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3356": {
    "research": [
@@ -113367,6 +114061,54 @@
      "at": "2026-12-17T17:34:35+00:00",
      "result": "excluded_after_visual_review",
      "detail": "corrected https://vgcollect.com/images/front-box-art/205959.jpg (f9ac00206d07): pre-release mock-up: PEGI PROVISIONAL label, 200 px",
+     "final": true
+    },
+    {
+     "source": "owner_leads:eBay (physical copy)",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page fetch failed: HTTP Error 403: Forbidden (https://www.ebay.com/itm/396273792840)",
+     "final": false
+    },
+    {
+     "source": "owner_leads:Originalky",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://cdn.originalky.cz/images/0/62034820e426007f/25/morbid-the-seven-acolytes-ps4.jpg?hash=470443226",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Fnac",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page fetch failed: HTTP Error 403: Forbidden (https://www.fnac.com/a15106262/Morbid-The-Seven-Acolytes-PS4-Jeu-video-PlayStation-4)",
+     "final": false
+    },
+    {
+     "source": "owner_leads:PriceCharting",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page has no og:image (https://www.pricecharting.com/game/pal-playstation-4/morbid-the-seven-acolytes)",
+     "final": false
+    },
+    {
+     "source": "corrected_owner_leads:Originalky",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://cdn.originalky.cz/images/0/62034820e426007f/25/morbid-the-seven-acolytes-ps4.jpg?hash=470443226 (798214e3ca0f): no PEGI rating on the front: pre-rating render, not the shipped front",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Originalky",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://cdn.originalky.cz/images/0/62034820e426007f/25/morbid-the-seven-acolytes-ps4.jpg?hash=470443226 (798214e3ca0f): no PEGI rating on the front: pre-rating render, not the shipped front",
      "final": true
     }
    ],
@@ -113455,7 +114197,7 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3357-792a339308d2-perspective.jpg",
      "derivedFromSha256": "c3e5a08314bbfb0ce1f08b9cf615c0ffa50b5409a70605f279db17e896576679",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -113463,10 +114205,16 @@
      "source": "corrected_limitedrun",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3357-4f5f0fb62cf2-perspective_trim.jpg",
      "derivedFromSha256": "c3e5a08314bbfb0ce1f08b9cf615c0ffa50b5409a70605f279db17e896576679",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3358": {
    "research": [
@@ -113590,7 +114338,7 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/294489.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -113598,10 +114346,16 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3358-571b78ce4471-trim.jpg",
      "derivedFromSha256": "b2b2b59b0ee17326ba53456593478ad763cfd209b9ad70aee1acd3dfca233980",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3359": {
    "research": [
@@ -113677,7 +114431,7 @@
      "source": "intake_verification",
      "imageUrl": "https://st.cdjapan.co.jp/pictures/l/02/17/PLJM-17305.jpg?v=1",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     },
     {
      "batch": "replace-034",
@@ -113685,10 +114439,16 @@
      "source": "corrected_intake_verification",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3359-64bab7fa18f5-trim.jpg",
      "derivedFromSha256": "987f42473c542d8b9f480ae09920cc142fba7cbd2d430b879f9d42b4bea30713",
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3360": {
    "research": [
@@ -113747,9 +114507,58 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:Rakuten Books",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://shop.r10s.jp/book/cabinet/0421/4589871980421.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:CDJapan",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "http://st.cdjapan.co.jp/pictures/l/02/20/PLJM-17252.jpg",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "fe8bf331fb6d15de335a533ebe95cec8bbc73546e3a32a912cf10f40197e3dd8",
+     "source": "owner_leads:Rakuten Books",
+     "imageUrl": "https://shop.r10s.jp/book/cabinet/0421/4589871980421.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "f201f3e9ca71396df02c54d7a02a92056751c8d0860d2d874398e2f62ee94b5a",
+     "source": "owner_leads:CDJapan",
+     "imageUrl": "http://st.cdjapan.co.jp/pictures/l/02/20/PLJM-17252.jpg",
+     "derivedFromSha256": null,
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "b0365e52deb3c643d93a36b66b45d0a229e3b8c5ef63fdaf5243b70ef9e9b3ff",
+     "source": "corrected_owner_leads:Rakuten Books",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3360-b0365e52deb3-trim.jpg",
+     "derivedFromSha256": "fe8bf331fb6d15de335a533ebe95cec8bbc73546e3a32a912cf10f40197e3dd8",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "62726f36106a62b40aeb2f472c165b7e91afdb8b5ccb106e8ad93ca560e3ac4f",
+     "source": "corrected_owner_leads:CDJapan",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3360-62726f36106a-trim.jpg",
+     "derivedFromSha256": "f201f3e9ca71396df02c54d7a02a92056751c8d0860d2d874398e2f62ee94b5a",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3361": {
@@ -113818,7 +114627,7 @@
      "source": "vgcollect",
      "imageUrl": "https://vgcollect.com/images/front-box-art/288217.jpg",
      "derivedFromSha256": null,
-     "verdict": "awaiting review"
+     "verdict": "accepted"
     },
     {
      "batch": "replace-034",
@@ -113826,10 +114635,16 @@
      "source": "corrected_vgcollect",
      "imageUrl": "audit-out/perfect-shelf/work/salvage/3361-30bb4098f0c4-trim.jpg",
      "derivedFromSha256": "139058fede8b12d11d357883bb30623ebed6c184b7695b30adaebadb772e0c04",
-     "verdict": "awaiting review"
+     "verdict": "not chosen (another accepted)"
     }
    ],
-   "decisions": []
+   "decisions": [
+    {
+     "batch": "replace-034",
+     "decision": "ACCEPT",
+     "note": null
+    }
+   ]
   },
   "3362": {
    "research": [
@@ -113888,9 +114703,122 @@
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
      "final": true
+    },
+    {
+     "source": "owner_leads:Tokyo Game Story",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://tokyogamestory.com/99180-large_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Tokyo Game Story photo 2",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://tokyogamestory.com/99182-home_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Tokyo Game Story photo 3",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://tokyogamestory.com/99181-home_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Hobby Genki",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "error_retained",
+     "detail": "no image: page fetch failed: HTTP Error 403: Forbidden (https://hobby-genki.com/en/video-games/28202-playstation-4-game-magicians-dead-force-of-the-soul-multi-language-4571331333410.html)",
+     "final": false
+    },
+    {
+     "source": "owner_leads:CDJapan",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "http://st.cdjapan.co.jp/pictures/l/02/18/PLJM-17218.jpg",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Tokyo Game Story",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://tokyogamestory.com/99180-large_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg (e6134e53b3b1): raw angled product shot (shown only through its perspective correction, if any)",
+     "final": true
+    },
+    {
+     "source": "owner_leads:CDJapan",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "http://st.cdjapan.co.jp/pictures/l/02/18/PLJM-17218.jpg (08c0d7d560ac): key art without the PS4 banner",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Tokyo Game Story photo 3",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://tokyogamestory.com/99181-home_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg (74be7508d588): back cover photo",
+     "final": true
+    },
+    {
+     "source": "owner_leads:Tokyo Game Story photo 2",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "https://tokyogamestory.com/99182-home_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg (02a6bf2b0c56): back cover photo",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Tokyo Game Story photo 2",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://tokyogamestory.com/99182-home_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg (02a6bf2b0c56): back cover photo",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Tokyo Game Story photo 3",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://tokyogamestory.com/99181-home_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg (74be7508d588): back cover photo",
+     "final": true
+    },
+    {
+     "source": "corrected_owner_leads:Tokyo Game Story photo 2",
+     "campaign": "035",
+     "at": "2026-12-17T18:13:44+00:00",
+     "result": "excluded_after_visual_review",
+     "detail": "corrected https://tokyogamestory.com/99182-home_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg (02a6bf2b0c56): back cover photo",
+     "final": true
     }
    ],
-   "offered": [],
+   "offered": [
+    {
+     "batch": "replace-035",
+     "sha256": "7308dab833a304aa722c791c14813bd3dd2800b7d0d628634f0a1709aa5a1cce",
+     "source": "corrected_owner_leads:Tokyo Game Story",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3362-7308dab833a3-perspective.jpg",
+     "derivedFromSha256": "e6134e53b3b18dbf00eeedb281dad05a5fa233fe9bdaa838eef8e5e83bcb402e",
+     "verdict": "awaiting review"
+    },
+    {
+     "batch": "replace-035",
+     "sha256": "c6d07a9400256dee25e559751997abfd1525e4b925bd569a4d2fe530a4938f4c",
+     "source": "corrected_owner_leads:Tokyo Game Story",
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3362-c6d07a940025-perspective_trim.jpg",
+     "derivedFromSha256": "e6134e53b3b18dbf00eeedb281dad05a5fa233fe9bdaa838eef8e5e83bcb402e",
+     "verdict": "awaiting review"
+    }
+   ],
    "decisions": []
   },
   "3363": {
@@ -113949,6 +114877,14 @@
      "at": "2026-12-17T17:29:19+00:00",
      "result": "no_match",
      "detail": "no PS4 game by name, alternate name or shorter title form with a Box - Front image",
+     "final": true
+    },
+    {
+     "source": "owner_leads:HMV Japan",
+     "campaign": "035",
+     "at": "2026-12-17T18:10:42+00:00",
+     "result": "candidate_flagged",
+     "detail": "https://img.hmv.co.jp/image/jacket/800/0000146/3/8/187.jpg",
      "final": true
     }
    ],

@@ -1,0 +1,1516 @@
+{
+ "summary": {
+  "campaign": "replace-035",
+  "generatedAt": "2026-12-17T18:19:59+00:00",
+  "round": "Remaining 15 new games: owner research leads (2026-12-17) + every recorded image, with corrections",
+  "reconsideration": false,
+  "targets": 10,
+  "units": 10,
+  "candidates": 33,
+  "pass": 29,
+  "originals": 9,
+  "corrected": 24,
+  "byPriority": {
+   "missing artwork": 10
+  },
+  "visualReview": {
+   "at": "2026-12-17T18:13:44+00:00",
+   "by": "Claude (contact sheets, every candidate)",
+   "excludedCandidates": 21,
+   "unitsEmptied": [
+    3356,
+    3321
+   ],
+   "kept": 10
+  }
+ },
+ "coverInputsHash": "5113d5c03fbe927af8315d022f1f4cf28be136b21dd45d8b972f72d0ee8aed55",
+ "standard": "Salvage gallery: every authentic package image found for the identity and non-generative corrections of it (perspective correction, cropping, rim trimming). Detector checks are shown as notes, not used to discard. Nothing generated or reconstructed. Screening is not approval.",
+ "units": [
+  {
+   "unit": "replace:3360",
+   "identities": [
+    {
+     "id": 3360,
+     "title": "Cross Tails"
+    }
+   ],
+   "id": 3360,
+   "title": "Cross Tails",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "owner_leads:Rakuten Books",
+     "match": null,
+     "sourcePage": "https://books.rakuten.co.jp/rb/17484838/",
+     "region": null,
+     "imageUrl": "https://shop.r10s.jp/book/cabinet/0421/4589871980421.jpg",
+     "url": "https://shop.r10s.jp/book/cabinet/0421/4589871980421.jpg",
+     "sha256": "fe8bf331fb6d15de335a533ebe95cec8bbc73546e3a32a912cf10f40197e3dd8",
+     "width": 958,
+     "height": 1200,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5212,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_leads:Rakuten Books.",
+     "upgradeNotes": [],
+     "kind": "original",
+     "lead": "Rakuten Books"
+    },
+    {
+     "source": "owner_leads:CDJapan",
+     "match": null,
+     "sourcePage": "https://www.cdjapan.co.jp/product/PLJM-17252",
+     "region": null,
+     "imageUrl": "http://st.cdjapan.co.jp/pictures/l/02/20/PLJM-17252.jpg",
+     "url": "http://st.cdjapan.co.jp/pictures/l/02/20/PLJM-17252.jpg",
+     "sha256": "f201f3e9ca71396df02c54d7a02a92056751c8d0860d2d874398e2f62ee94b5a",
+     "width": 500,
+     "height": 627,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5176,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_leads:CDJapan.",
+     "upgradeNotes": [],
+     "kind": "original",
+     "lead": "CDJapan"
+    },
+    {
+     "source": "corrected_owner_leads:Rakuten Books",
+     "match": null,
+     "sourcePage": "https://books.rakuten.co.jp/rb/17484838/",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3360-b0365e52deb3-trim.jpg",
+     "sha256": "b0365e52deb3c643d93a36b66b45d0a229e3b8c5ef63fdaf5243b70ef9e9b3ff",
+     "width": 910,
+     "height": 1140,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4184,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "2.5% trimmed per side (case rim), same pixels of the never offered owner_leads:Rakuten Books image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://shop.r10s.jp/book/cabinet/0421/4589871980421.jpg",
+      "sha256": "fe8bf331fb6d15de335a533ebe95cec8bbc73546e3a32a912cf10f40197e3dd8",
+      "source": "owner_leads:Rakuten Books",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "inset",
+      "inset": 0.025,
+      "sourceUrl": "https://shop.r10s.jp/book/cabinet/0421/4589871980421.jpg",
+      "sourceSha256": "fe8bf331fb6d15de335a533ebe95cec8bbc73546e3a32a912cf10f40197e3dd8",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "trim",
+     "lead": "Rakuten Books"
+    },
+    {
+     "source": "corrected_owner_leads:CDJapan",
+     "match": null,
+     "sourcePage": "https://www.cdjapan.co.jp/product/PLJM-17252",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3360-62726f36106a-trim.jpg",
+     "sha256": "62726f36106a62b40aeb2f472c165b7e91afdb8b5ccb106e8ad93ca560e3ac4f",
+     "width": 476,
+     "height": 595,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4124,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "2.5% trimmed per side (case rim), same pixels of the never offered owner_leads:CDJapan image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "http://st.cdjapan.co.jp/pictures/l/02/20/PLJM-17252.jpg",
+      "sha256": "f201f3e9ca71396df02c54d7a02a92056751c8d0860d2d874398e2f62ee94b5a",
+      "source": "owner_leads:CDJapan",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "inset",
+      "inset": 0.025,
+      "sourceUrl": "http://st.cdjapan.co.jp/pictures/l/02/20/PLJM-17252.jpg",
+      "sourceSha256": "f201f3e9ca71396df02c54d7a02a92056751c8d0860d2d874398e2f62ee94b5a",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "trim",
+     "lead": "CDJapan"
+    }
+   ],
+   "seq": 1,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads"
+  },
+  {
+   "unit": "replace:3354",
+   "identities": [
+    {
+     "id": 3354,
+     "title": "Emergency Call - The Attack Squad"
+    }
+   ],
+   "id": 3354,
+   "title": "Emergency Call - The Attack Squad",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "corrected_owner_leads:Elgiganten",
+     "match": null,
+     "sourcePage": "https://www.elgiganten.se/product/gaming/spel/emergency-call-the-attack-squad-playstation-4/786403",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-0bfea901f160-perspective.jpg",
+     "sha256": "0bfea901f1608ada996381a3e3198685dbbb3e57b7b43553a3aee8c7043b4227",
+     "width": 578,
+     "height": 728,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6434,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected front face of the never offered owner_leads:Elgiganten image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://next-media.elkjop.com/image/dv_web_D18000133829042/786403/emergency-call-the-attack-squad-playstation-4.jpg?q=75&w=640",
+      "sha256": "5df6c973b772f64ef89312d73f3e0e65d336db280cbcbe417259adff2faede25",
+      "source": "owner_leads:Elgiganten",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective",
+      "quad": [
+       [
+        81,
+        34.29
+       ],
+       [
+        591.01,
+        19.51
+       ],
+       [
+        587.21,
+        711.46
+       ],
+       [
+        79,
+        762.19
+       ]
+      ],
+      "sourceUrl": "https://next-media.elkjop.com/image/dv_web_D18000133829042/786403/emergency-call-the-attack-squad-playstation-4.jpg?q=75&w=640",
+      "sourceSha256": "5df6c973b772f64ef89312d73f3e0e65d336db280cbcbe417259adff2faede25",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective",
+     "lead": "Elgiganten"
+    },
+    {
+     "source": "corrected_owner_leads:Elgiganten",
+     "match": null,
+     "sourcePage": "https://www.elgiganten.se/product/gaming/spel/emergency-call-the-attack-squad-playstation-4/786403",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-7374ca9d63f9-perspective_trim.jpg",
+     "sha256": "7374ca9d63f904c937b889a8cd79dff730fcfb403c1121ad774046bf61c31c65",
+     "width": 550,
+     "height": 692,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5652,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected, then 2.5% trimmed per side (case rim) of the never offered owner_leads:Elgiganten image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://next-media.elkjop.com/image/dv_web_D18000133829042/786403/emergency-call-the-attack-squad-playstation-4.jpg?q=75&w=640",
+      "sha256": "5df6c973b772f64ef89312d73f3e0e65d336db280cbcbe417259adff2faede25",
+      "source": "owner_leads:Elgiganten",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        81,
+        34.29
+       ],
+       [
+        591.01,
+        19.51
+       ],
+       [
+        587.21,
+        711.46
+       ],
+       [
+        79,
+        762.19
+       ]
+      ],
+      "inset": 0.025,
+      "sourceUrl": "https://next-media.elkjop.com/image/dv_web_D18000133829042/786403/emergency-call-the-attack-squad-playstation-4.jpg?q=75&w=640",
+      "sourceSha256": "5df6c973b772f64ef89312d73f3e0e65d336db280cbcbe417259adff2faede25",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "lead": "Elgiganten"
+    },
+    {
+     "source": "corrected_owner_leads:Aerosoft official",
+     "match": null,
+     "sourcePage": "https://www.aerosoft.com/en/shop/move/emergency/4212/emergency-call-the-attack-squad-ps4",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-8955e8683856-perspective.jpg",
+     "sha256": "8955e8683856e56f4e94d77b9a0e50cc695b273cb8a9378035aed830bd5b0b5d",
+     "width": 405,
+     "height": 510,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6145,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected front face of the never offered owner_leads:Aerosoft official image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.aerosoft.com/media/image/cd/6f/c6/Emergency-Call-The-Attack-Squad-PS4.jpg",
+      "sha256": "721b78f82f894d1ec3b3c833af2b3e37e3d22c90cbfc6c2c453907d28eafd571",
+      "source": "owner_leads:Aerosoft official",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective",
+      "quad": [
+       [
+        52,
+        24.45
+       ],
+       [
+        415.35,
+        13.92
+       ],
+       [
+        412.58,
+        499.77
+       ],
+       [
+        61,
+        534.76
+       ]
+      ],
+      "sourceUrl": "https://www.aerosoft.com/media/image/cd/6f/c6/Emergency-Call-The-Attack-Squad-PS4.jpg",
+      "sourceSha256": "721b78f82f894d1ec3b3c833af2b3e37e3d22c90cbfc6c2c453907d28eafd571",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective",
+     "lead": "Aerosoft official"
+    },
+    {
+     "source": "corrected_owner_leads:Aerosoft official",
+     "match": null,
+     "sourcePage": "https://www.aerosoft.com/en/shop/move/emergency/4212/emergency-call-the-attack-squad-ps4",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3354-6b64e7dca2de-perspective_trim.jpg",
+     "sha256": "6b64e7dca2def2b11ae09dc29b749632998c21c104a23978b8676f7d1fe8d359",
+     "width": 385,
+     "height": 484,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5378,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected, then 2.5% trimmed per side (case rim) of the never offered owner_leads:Aerosoft official image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.aerosoft.com/media/image/cd/6f/c6/Emergency-Call-The-Attack-Squad-PS4.jpg",
+      "sha256": "721b78f82f894d1ec3b3c833af2b3e37e3d22c90cbfc6c2c453907d28eafd571",
+      "source": "owner_leads:Aerosoft official",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        52,
+        24.45
+       ],
+       [
+        415.35,
+        13.92
+       ],
+       [
+        412.58,
+        499.77
+       ],
+       [
+        61,
+        534.76
+       ]
+      ],
+      "inset": 0.025,
+      "sourceUrl": "https://www.aerosoft.com/media/image/cd/6f/c6/Emergency-Call-The-Attack-Squad-PS4.jpg",
+      "sourceSha256": "721b78f82f894d1ec3b3c833af2b3e37e3d22c90cbfc6c2c453907d28eafd571",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "lead": "Aerosoft official"
+    }
+   ],
+   "seq": 2,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads"
+  },
+  {
+   "unit": "replace:3318",
+   "identities": [
+    {
+     "id": 3318,
+     "title": "ENCODYA"
+    }
+   ],
+   "id": 3318,
+   "title": "ENCODYA",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "owner_leads:PriceCharting",
+     "match": null,
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/encodya-neon-edition",
+     "region": null,
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/5de2ece7965e1d3501a2e265e64cf9b3b1062e28d1fa22b86bc4e2a03ab162b5/1600.jpg",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/5de2ece7965e1d3501a2e265e64cf9b3b1062e28d1fa22b86bc4e2a03ab162b5/1600.jpg",
+     "sha256": "0da1880f707323fb1ee01a6a8ee0916df7e3ec0796d140d29ac1f73392befb1c",
+     "width": 640,
+     "height": 800,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4268,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_leads:PriceCharting.",
+     "upgradeNotes": [],
+     "kind": "original",
+     "lead": "PriceCharting"
+    },
+    {
+     "source": "corrected_owner_leads:PriceCharting",
+     "match": null,
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/encodya-neon-edition",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3318-fec97c0fcf40-trim.jpg",
+     "sha256": "fec97c0fcf40ebc95cb5d7316e0f95d8b3bb0769cddaccfc114b9b3806508963",
+     "width": 608,
+     "height": 760,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.3166,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "2.5% trimmed per side (case rim), same pixels of the never offered owner_leads:PriceCharting image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/5de2ece7965e1d3501a2e265e64cf9b3b1062e28d1fa22b86bc4e2a03ab162b5/1600.jpg",
+      "sha256": "0da1880f707323fb1ee01a6a8ee0916df7e3ec0796d140d29ac1f73392befb1c",
+      "source": "owner_leads:PriceCharting",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "inset",
+      "inset": 0.025,
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/5de2ece7965e1d3501a2e265e64cf9b3b1062e28d1fa22b86bc4e2a03ab162b5/1600.jpg",
+      "sourceSha256": "0da1880f707323fb1ee01a6a8ee0916df7e3ec0796d140d29ac1f73392befb1c",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "trim",
+     "lead": "PriceCharting"
+    },
+    {
+     "source": "corrected_owner_leads:Videodis",
+     "match": null,
+     "sourcePage": "https://videodis.es/juegos/32724-encodya-neon-edition-ps4.html",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3318-25172f096309-perspective_trim.jpg",
+     "sha256": "25172f096309ef62f91a905a14c940ca9be1aa1d12732b191a8ce2592a24ca4a",
+     "width": 1033,
+     "height": 1301,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.3088,
+     "screen": "FLAG",
+     "screenFlags": [
+      "detector_checks_failed"
+     ],
+     "note": "Perspective-corrected, then 2.5% trimmed per side (case rim) of the never offered owner_leads:Videodis image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any).",
+      "Detector notes (not used to discard): a mark on the background touches the case front (1153 px): refused, never removed"
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://videodis.es/50687-thickbox_default/encodya-neon-edition-ps4.jpg",
+      "sha256": "3c6eb0cfb84ef18fbe8ca0595a01605119c368ac6a303006d8aadf5289a336a4",
+      "source": "owner_leads:Videodis",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        31,
+        43.04
+       ],
+       [
+        1075.24,
+        30.56
+       ],
+       [
+        1064.87,
+        1312.75
+       ],
+       [
+        88,
+        1410.84
+       ]
+      ],
+      "inset": 0.025,
+      "sourceUrl": "https://videodis.es/50687-thickbox_default/encodya-neon-edition-ps4.jpg",
+      "sourceSha256": "3c6eb0cfb84ef18fbe8ca0595a01605119c368ac6a303006d8aadf5289a336a4",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "lead": "Videodis"
+    }
+   ],
+   "seq": 3,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads"
+  },
+  {
+   "unit": "replace:3326",
+   "identities": [
+    {
+     "id": 3326,
+     "title": "Front Mission 2: Remake"
+    }
+   ],
+   "id": 3326,
+   "title": "Front Mission 2: Remake",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "corrected_owner_leads:Shopville",
+     "match": null,
+     "sourcePage": "https://shop.app/products/7365633867861/front-mission-2-remake-limited-run-573-playstation-4",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3326-006674970729-perspective_trim.jpg",
+     "sha256": "006674970729c5ab2e045c08f0e7349675c8eddf49a32c4e46a155c26adb8965",
+     "width": 1055,
+     "height": 1329,
+     "bannerColumnSpan": 0.9917,
+     "bannerPixelRatio": 0.4919,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected, then 2.5% trimmed per side (case rim) of the never offered owner_leads:Shopville image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1288/8361/files/Front-Mission-2-Remake-Limited-Run-573-Playstation-4-Cover.jpg?v=1777276496",
+      "sha256": "358cc1f120dbe0b960de7b3c1abce638387b4e2b5f457c0903966a23c0b82d6e",
+      "source": "owner_leads:Shopville",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        340,
+        65.08
+       ],
+       [
+        1195.67,
+        118.37
+       ],
+       [
+        1196.86,
+        1329.01
+       ],
+       [
+        332,
+        1464.45
+       ]
+      ],
+      "inset": 0.025,
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/1288/8361/files/Front-Mission-2-Remake-Limited-Run-573-Playstation-4-Cover.jpg?v=1777276496",
+      "sourceSha256": "358cc1f120dbe0b960de7b3c1abce638387b4e2b5f457c0903966a23c0b82d6e",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "lead": "Shopville"
+    }
+   ],
+   "seq": 4,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads"
+  },
+  {
+   "unit": "replace:3330",
+   "identities": [
+    {
+     "id": 3330,
+     "title": "Gnosia"
+    }
+   ],
+   "id": 3330,
+   "title": "Gnosia",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "owner_leads:CDJapan",
+     "match": null,
+     "sourcePage": "https://www.cdjapan.co.jp/product/PLJM-17310",
+     "region": null,
+     "imageUrl": "http://st.cdjapan.co.jp/pictures/l/02/14/PLJM-17310.jpg",
+     "url": "http://st.cdjapan.co.jp/pictures/l/02/14/PLJM-17310.jpg",
+     "sha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
+     "width": 500,
+     "height": 639,
+     "bannerColumnSpan": 0.9944,
+     "bannerPixelRatio": 0.6304,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_leads:CDJapan.",
+     "upgradeNotes": [],
+     "kind": "original",
+     "lead": "CDJapan"
+    },
+    {
+     "source": "corrected_owner_leads:PLAYISM official store",
+     "match": null,
+     "sourcePage": "https://official-store.playism.com/products/gnosia-ps4",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-4e693bd3e58e-crop.jpg",
+     "sha256": "4e693bd3e58e4fd552db5e294238b8a25d4d85edd9a2defa71a6d29eef9d4059",
+     "width": 539,
+     "height": 690,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6328,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Cropped to the front (padding/case edges cut, same pixels) of the never offered owner_leads:PLAYISM official store image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw image padded with black bars (crop corrections offered instead)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://official-store.playism.com/cdn/shop/files/gnosia_ps4_fc58c396-c8ff-4798-a13d-861c27f795b3.png?v=1719198101&width=2048",
+      "sha256": "d380ae9b9532aac65407ca6cfc28b2e6752f9a619ed206bf579e131d7b809e17",
+      "source": "owner_leads:PLAYISM official store",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "crop",
+      "box": [
+       76,
+       1,
+       615,
+       691
+      ],
+      "sourceUrl": "https://official-store.playism.com/cdn/shop/files/gnosia_ps4_fc58c396-c8ff-4798-a13d-861c27f795b3.png?v=1719198101&width=2048",
+      "sourceSha256": "d380ae9b9532aac65407ca6cfc28b2e6752f9a619ed206bf579e131d7b809e17",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "crop",
+     "lead": "PLAYISM official store"
+    },
+    {
+     "source": "corrected_owner_leads:PLAYISM official store",
+     "match": null,
+     "sourcePage": "https://official-store.playism.com/products/gnosia-ps4",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-13877339f737-crop_trim.jpg",
+     "sha256": "13877339f737799f73619be21695ccaf31d5d59fdd254fd6118541550bb7b867",
+     "width": 513,
+     "height": 656,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5335,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Cropped, then 2.5% trimmed per side (case rim) of the never offered owner_leads:PLAYISM official store image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw image padded with black bars (crop corrections offered instead)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://official-store.playism.com/cdn/shop/files/gnosia_ps4_fc58c396-c8ff-4798-a13d-861c27f795b3.png?v=1719198101&width=2048",
+      "sha256": "d380ae9b9532aac65407ca6cfc28b2e6752f9a619ed206bf579e131d7b809e17",
+      "source": "owner_leads:PLAYISM official store",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "crop+inset",
+      "box": [
+       76,
+       1,
+       615,
+       691
+      ],
+      "inset": 0.025,
+      "sourceUrl": "https://official-store.playism.com/cdn/shop/files/gnosia_ps4_fc58c396-c8ff-4798-a13d-861c27f795b3.png?v=1719198101&width=2048",
+      "sourceSha256": "d380ae9b9532aac65407ca6cfc28b2e6752f9a619ed206bf579e131d7b809e17",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "crop_trim",
+     "lead": "PLAYISM official store"
+    },
+    {
+     "source": "corrected_owner_leads:CDJapan",
+     "match": null,
+     "sourcePage": "https://www.cdjapan.co.jp/product/PLJM-17310",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-ef05ca7b14ee-crop.jpg",
+     "sha256": "ef05ca7b14eebab4c5003ea81cf0793122d26cdbcd0103227cf922f78aaf9849",
+     "width": 498,
+     "height": 638,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6334,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Cropped to the front (padding/case edges cut, same pixels) of the never offered owner_leads:CDJapan image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "http://st.cdjapan.co.jp/pictures/l/02/14/PLJM-17310.jpg",
+      "sha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
+      "source": "owner_leads:CDJapan",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "crop",
+      "box": [
+       1,
+       1,
+       499,
+       639
+      ],
+      "sourceUrl": "http://st.cdjapan.co.jp/pictures/l/02/14/PLJM-17310.jpg",
+      "sourceSha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "crop",
+     "lead": "CDJapan"
+    },
+    {
+     "source": "corrected_owner_leads:CDJapan",
+     "match": null,
+     "sourcePage": "https://www.cdjapan.co.jp/product/PLJM-17310",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3330-805faf0c6444-crop_trim.jpg",
+     "sha256": "805faf0c6444f87fbb93ba329c89a541ab377b2ce10bcaad48112d275e798ab7",
+     "width": 474,
+     "height": 606,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5289,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Cropped, then 2.5% trimmed per side (case rim) of the never offered owner_leads:CDJapan image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "http://st.cdjapan.co.jp/pictures/l/02/14/PLJM-17310.jpg",
+      "sha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
+      "source": "owner_leads:CDJapan",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "crop+inset",
+      "box": [
+       1,
+       1,
+       499,
+       639
+      ],
+      "inset": 0.025,
+      "sourceUrl": "http://st.cdjapan.co.jp/pictures/l/02/14/PLJM-17310.jpg",
+      "sourceSha256": "c189669173d035e21196788ba3cd33b775303359542f03096e4db8f18582cebe",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "crop_trim",
+     "lead": "CDJapan"
+    }
+   ],
+   "seq": 5,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads"
+  },
+  {
+   "unit": "replace:3329",
+   "identities": [
+    {
+     "id": 3329,
+     "title": "Ib"
+    }
+   ],
+   "id": 3329,
+   "title": "Ib",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "owner_leads:Rakuten Books",
+     "match": null,
+     "sourcePage": "https://books.rakuten.co.jp/rb/17629391/",
+     "region": null,
+     "imageUrl": "https://shop.r10s.jp/book/cabinet/0470/4589794580470.jpg",
+     "url": "https://shop.r10s.jp/book/cabinet/0470/4589794580470.jpg",
+     "sha256": "45b72063f4735a52204034bb3497bbe78b1ccc4192afb43d3743540fd78f2697",
+     "width": 625,
+     "height": 800,
+     "bannerColumnSpan": 0.9972,
+     "bannerPixelRatio": 0.6323,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_leads:Rakuten Books.",
+     "upgradeNotes": [],
+     "kind": "original",
+     "lead": "Rakuten Books"
+    },
+    {
+     "source": "corrected_owner_leads:Rakuten Books",
+     "match": null,
+     "sourcePage": "https://books.rakuten.co.jp/rb/17629391/",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3329-c55183431d21-trim.jpg",
+     "sha256": "c55183431d219add4a23509f90ce47521eee2f9712ab8d89e4dd8b1688a8feb9",
+     "width": 593,
+     "height": 760,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5459,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "2.5% trimmed per side (case rim), same pixels of the never offered owner_leads:Rakuten Books image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://shop.r10s.jp/book/cabinet/0470/4589794580470.jpg",
+      "sha256": "45b72063f4735a52204034bb3497bbe78b1ccc4192afb43d3743540fd78f2697",
+      "source": "owner_leads:Rakuten Books",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "inset",
+      "inset": 0.025,
+      "sourceUrl": "https://shop.r10s.jp/book/cabinet/0470/4589794580470.jpg",
+      "sourceSha256": "45b72063f4735a52204034bb3497bbe78b1ccc4192afb43d3743540fd78f2697",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "trim",
+     "lead": "Rakuten Books"
+    }
+   ],
+   "seq": 6,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads"
+  },
+  {
+   "unit": "replace:3362",
+   "identities": [
+    {
+     "id": 3362,
+     "title": "Magicians Dead: Force of the Soul"
+    }
+   ],
+   "id": 3362,
+   "title": "Magicians Dead: Force of the Soul",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "flagged_only",
+   "candidates": [
+    {
+     "source": "corrected_owner_leads:Tokyo Game Story",
+     "match": null,
+     "sourcePage": "https://tokyogamestory.com/en/playstation-4-ps4-all/8662-magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action-4571331333410.html",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3362-7308dab833a3-perspective.jpg",
+     "sha256": "7308dab833a304aa722c791c14813bd3dd2800b7d0d628634f0a1709aa5a1cce",
+     "width": 610,
+     "height": 768,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.6692,
+     "screen": "FLAG",
+     "screenFlags": [
+      "detector_checks_failed"
+     ],
+     "note": "Perspective-corrected front face of the never offered owner_leads:Tokyo Game Story image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any).",
+      "Detector notes (not used to discard): outline is not a clean case edge (only 68% of an edge is straight): collector box, watermark or overlapping object; outline is not a clean case edge (residual 6.4px > 4.7px): collector box, watermark or overlapping object"
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://tokyogamestory.com/99180-large_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg",
+      "sha256": "e6134e53b3b18dbf00eeedb281dad05a5fa233fe9bdaa838eef8e5e83bcb402e",
+      "source": "owner_leads:Tokyo Game Story",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective",
+      "quad": [
+       [
+        65,
+        44.34
+       ],
+       [
+        617.56,
+        10.84
+       ],
+       [
+        748.26,
+        720.57
+       ],
+       [
+        273,
+        784.13
+       ]
+      ],
+      "sourceUrl": "https://tokyogamestory.com/99180-large_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg",
+      "sourceSha256": "e6134e53b3b18dbf00eeedb281dad05a5fa233fe9bdaa838eef8e5e83bcb402e",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective",
+     "lead": "Tokyo Game Story"
+    },
+    {
+     "source": "corrected_owner_leads:Tokyo Game Story",
+     "match": null,
+     "sourcePage": "https://tokyogamestory.com/en/playstation-4-ps4-all/8662-magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action-4571331333410.html",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3362-c6d07a940025-perspective_trim.jpg",
+     "sha256": "c6d07a9400256dee25e559751997abfd1525e4b925bd569a4d2fe530a4938f4c",
+     "width": 580,
+     "height": 730,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5812,
+     "screen": "FLAG",
+     "screenFlags": [
+      "detector_checks_failed"
+     ],
+     "note": "Perspective-corrected, then 2.5% trimmed per side (case rim) of the never offered owner_leads:Tokyo Game Story image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any).",
+      "Detector notes (not used to discard): outline is not a clean case edge (only 68% of an edge is straight): collector box, watermark or overlapping object; outline is not a clean case edge (residual 6.4px > 4.7px): collector box, watermark or overlapping object"
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://tokyogamestory.com/99180-large_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg",
+      "sha256": "e6134e53b3b18dbf00eeedb281dad05a5fa233fe9bdaa838eef8e5e83bcb402e",
+      "source": "owner_leads:Tokyo Game Story",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        65,
+        44.34
+       ],
+       [
+        617.56,
+        10.84
+       ],
+       [
+        748.26,
+        720.57
+       ],
+       [
+        273,
+        784.13
+       ]
+      ],
+      "inset": 0.025,
+      "sourceUrl": "https://tokyogamestory.com/99180-large_default/magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action.jpg",
+      "sourceSha256": "e6134e53b3b18dbf00eeedb281dad05a5fa233fe9bdaa838eef8e5e83bcb402e",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "lead": "Tokyo Game Story"
+    }
+   ],
+   "seq": 7,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads",
+   "reviewNote": "Fronts are perspective corrections of a shrink-wrapped retail photo (Tokyo Game Story)."
+  },
+  {
+   "unit": "replace:3344",
+   "identities": [
+    {
+     "id": 3344,
+     "title": "Pinstripe"
+    }
+   ],
+   "id": 3344,
+   "title": "Pinstripe",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "owner_leads:eBay (standard Japanese PS4 case)",
+     "match": null,
+     "sourcePage": "https://www.ebay.com/itm/135418091906",
+     "region": null,
+     "imageUrl": "https://i.ebayimg.com/images/g/6v8AAOSwOtZnTsc9/s-l1200.jpg",
+     "url": "https://i.ebayimg.com/images/g/6v8AAOSwOtZnTsc9/s-l1200.jpg",
+     "sha256": "71beeca92a3ee97bd479d45138ee629835eb8a1ae83abce84e5889860d952e88",
+     "width": 945,
+     "height": 1200,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5895,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_leads:eBay (standard Japanese PS4 case).",
+     "upgradeNotes": [],
+     "kind": "original",
+     "lead": "eBay (standard Japanese PS4 case)"
+    },
+    {
+     "source": "owner_leads:4Gamer",
+     "match": null,
+     "sourcePage": "https://www.4gamer.net/games/516/G051625/20200625088/screenshot.html",
+     "region": null,
+     "imageUrl": "https://www.4gamer.net/games/516/G051625/20200625088/SS/010.jpg",
+     "url": "https://www.4gamer.net/games/516/G051625/20200625088/SS/010.jpg",
+     "sha256": "7a54e583c5c9d92eee62b28bcc6758e3d1fddae6ed706f29633a8c7445cf95a2",
+     "width": 758,
+     "height": 972,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4837,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_leads:4Gamer.",
+     "upgradeNotes": [],
+     "kind": "original",
+     "lead": "4Gamer"
+    },
+    {
+     "source": "corrected_owner_leads:4Gamer",
+     "match": null,
+     "sourcePage": "https://www.4gamer.net/games/516/G051625/20200625088/screenshot.html",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3344-3b0ab83f23f7-trim.jpg",
+     "sha256": "3b0ab83f23f774f02c854a076be3fc90e9f39beff5eefd8c52f17cfe262255f4",
+     "width": 720,
+     "height": 924,
+     "bannerColumnSpan": 0.875,
+     "bannerPixelRatio": 0.375,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "2.5% trimmed per side (case rim), same pixels of the never offered owner_leads:4Gamer image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://www.4gamer.net/games/516/G051625/20200625088/SS/010.jpg",
+      "sha256": "7a54e583c5c9d92eee62b28bcc6758e3d1fddae6ed706f29633a8c7445cf95a2",
+      "source": "owner_leads:4Gamer",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "inset",
+      "inset": 0.025,
+      "sourceUrl": "https://www.4gamer.net/games/516/G051625/20200625088/SS/010.jpg",
+      "sourceSha256": "7a54e583c5c9d92eee62b28bcc6758e3d1fddae6ed706f29633a8c7445cf95a2",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "trim",
+     "lead": "4Gamer"
+    },
+    {
+     "source": "corrected_owner_leads:eBay (standard Japanese PS4 case)",
+     "match": null,
+     "sourcePage": "https://www.ebay.com/itm/135418091906",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3344-acb187922cd2-trim.jpg",
+     "sha256": "acb187922cd27e8e722d7600ad9f6b5bcc5fa630cb2db4bddf8b0d20d9843995",
+     "width": 897,
+     "height": 1140,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4856,
+     "screen": "FLAG",
+     "screenFlags": [
+      "detector_checks_failed"
+     ],
+     "note": "2.5% trimmed per side (case rim), same pixels of the never offered owner_leads:eBay (standard Japanese PS4 case) image.",
+     "upgradeNotes": [
+      "Detector notes (not used to discard): content is not a flat rectangle (fill 0.963, edge tilt 0.040): render, angled or photographed case"
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://i.ebayimg.com/images/g/6v8AAOSwOtZnTsc9/s-l1200.jpg",
+      "sha256": "71beeca92a3ee97bd479d45138ee629835eb8a1ae83abce84e5889860d952e88",
+      "source": "owner_leads:eBay (standard Japanese PS4 case)",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "inset",
+      "inset": 0.025,
+      "sourceUrl": "https://i.ebayimg.com/images/g/6v8AAOSwOtZnTsc9/s-l1200.jpg",
+      "sourceSha256": "71beeca92a3ee97bd479d45138ee629835eb8a1ae83abce84e5889860d952e88",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "trim",
+     "lead": "eBay (standard Japanese PS4 case)"
+    }
+   ],
+   "seq": 8,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads",
+   "reviewNote": "Shared package art: this is the Neversong & Pinstripe 2-in-1 front (PLJM-16674). Approving it gives Pinstripe the package front; existing identity 2330 Neversong is not changed by this gallery."
+  },
+  {
+   "unit": "replace:3315",
+   "identities": [
+    {
+     "id": 3315,
+     "title": "Red Wings: Aces of the Sky"
+    }
+   ],
+   "id": 3315,
+   "title": "Red Wings: Aces of the Sky",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "corrected_owner_leads:Konsolinet",
+     "match": null,
+     "sourcePage": "https://www.konsolinet.fi/product/27188/red-wings-aces-of-the-sky---baron-edition-ps4",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3315-88445ad95440-perspective.jpg",
+     "sha256": "88445ad954400d0b58a60bb75513cfef515c4421bbaa93f834617455c6104f6f",
+     "width": 449,
+     "height": 566,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.573,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected front face of the never offered owner_leads:Konsolinet image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.konsolinet.fi/tuotekuvat/900x600/red-wings-aces-of-sky-jpg-width-580.jpg",
+      "sha256": "45531add66e24ed9b4e1664561da6e0400c9477066b7f200e55748e40f4013fe",
+      "source": "owner_leads:Konsolinet",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective",
+      "quad": [
+       [
+        94,
+        12.42
+       ],
+       [
+        499.53,
+        0.27
+       ],
+       [
+        501.37,
+        537.43
+       ],
+       [
+        101,
+        578.43
+       ]
+      ],
+      "sourceUrl": "https://www.konsolinet.fi/tuotekuvat/900x600/red-wings-aces-of-sky-jpg-width-580.jpg",
+      "sourceSha256": "45531add66e24ed9b4e1664561da6e0400c9477066b7f200e55748e40f4013fe",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective",
+     "lead": "Konsolinet"
+    },
+    {
+     "source": "corrected_owner_leads:Konsolinet",
+     "match": null,
+     "sourcePage": "https://www.konsolinet.fi/product/27188/red-wings-aces-of-the-sky---baron-edition-ps4",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3315-7bd2e25d23db-perspective_trim.jpg",
+     "sha256": "7bd2e25d23dbbf1a856a36dc5605adcbd1e758f463a07a0840405880507520cf",
+     "width": 427,
+     "height": 538,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4907,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected, then 2.5% trimmed per side (case rim) of the never offered owner_leads:Konsolinet image.",
+     "upgradeNotes": [
+      "Earlier visual note: raw angled product shot (shown only through its perspective correction, if any)."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://www.konsolinet.fi/tuotekuvat/900x600/red-wings-aces-of-sky-jpg-width-580.jpg",
+      "sha256": "45531add66e24ed9b4e1664561da6e0400c9477066b7f200e55748e40f4013fe",
+      "source": "owner_leads:Konsolinet",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        94,
+        12.42
+       ],
+       [
+        499.53,
+        0.27
+       ],
+       [
+        501.37,
+        537.43
+       ],
+       [
+        101,
+        578.43
+       ]
+      ],
+      "inset": 0.025,
+      "sourceUrl": "https://www.konsolinet.fi/tuotekuvat/900x600/red-wings-aces-of-sky-jpg-width-580.jpg",
+      "sourceSha256": "45531add66e24ed9b4e1664561da6e0400c9477066b7f200e55748e40f4013fe",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "lead": "Konsolinet"
+    }
+   ],
+   "seq": 9,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads"
+  },
+  {
+   "unit": "replace:3334",
+   "identities": [
+    {
+     "id": 3334,
+     "title": "The Tartarus Key"
+    }
+   ],
+   "id": 3334,
+   "title": "The Tartarus Key",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "owner_leads:Collector Vault Store",
+     "match": null,
+     "sourcePage": "https://collectorvaultstore.be/products/the-tartarus-key-super-rare-games-ps4-1000-copies",
+     "region": null,
+     "imageUrl": "https://collectorvaultstore.be/cdn/shop/files/PS4_Tartarus-Key_gamecase_ea4ea2e1-f6d3-47c3-a8e9-a0f802ef813a_1_713x.png?v=1736416947",
+     "url": "https://collectorvaultstore.be/cdn/shop/files/PS4_Tartarus-Key_gamecase_ea4ea2e1-f6d3-47c3-a8e9-a0f802ef813a_1_713x.png?v=1736416947",
+     "sha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
+     "width": 713,
+     "height": 911,
+     "bannerColumnSpan": 0.9917,
+     "bannerPixelRatio": 0.6186,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_leads:Collector Vault Store.",
+     "upgradeNotes": [],
+     "kind": "original",
+     "lead": "Collector Vault Store"
+    },
+    {
+     "source": "owner_leads:PriceCharting",
+     "match": null,
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/the-tartarus-key",
+     "region": null,
+     "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/60f860fc85f48fc25e419d854cc97e96f37781a731c62ad10adb3012cd2ee16d/1600.jpg",
+     "url": "https://storage.googleapis.com/images.pricecharting.com/60f860fc85f48fc25e419d854cc97e96f37781a731c62ad10adb3012cd2ee16d/1600.jpg",
+     "sha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
+     "width": 600,
+     "height": 766,
+     "bannerColumnSpan": 0.9806,
+     "bannerPixelRatio": 0.6107,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_leads:PriceCharting.",
+     "upgradeNotes": [],
+     "kind": "original",
+     "lead": "PriceCharting"
+    },
+    {
+     "source": "corrected_owner_leads:Collector Vault Store",
+     "match": null,
+     "sourcePage": "https://collectorvaultstore.be/products/the-tartarus-key-super-rare-games-ps4-1000-copies",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-87218cb7541b-crop.jpg",
+     "sha256": "87218cb7541bc67082c3c9ed1485c8435559049e417cff7becd63181139b1ef2",
+     "width": 702,
+     "height": 902,
+     "bannerColumnSpan": 0.9972,
+     "bannerPixelRatio": 0.6156,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Cropped to the front (padding/case edges cut, same pixels) of the never offered owner_leads:Collector Vault Store image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://collectorvaultstore.be/cdn/shop/files/PS4_Tartarus-Key_gamecase_ea4ea2e1-f6d3-47c3-a8e9-a0f802ef813a_1_713x.png?v=1736416947",
+      "sha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
+      "source": "owner_leads:Collector Vault Store",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "crop",
+      "box": [
+       5,
+       3,
+       707,
+       905
+      ],
+      "sourceUrl": "https://collectorvaultstore.be/cdn/shop/files/PS4_Tartarus-Key_gamecase_ea4ea2e1-f6d3-47c3-a8e9-a0f802ef813a_1_713x.png?v=1736416947",
+      "sourceSha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "crop",
+     "lead": "Collector Vault Store"
+    },
+    {
+     "source": "corrected_owner_leads:Collector Vault Store",
+     "match": null,
+     "sourcePage": "https://collectorvaultstore.be/products/the-tartarus-key-super-rare-games-ps4-1000-copies",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-88d18df1465c-crop_trim.jpg",
+     "sha256": "88d18df1465c0ac9433ea3deeecf1b51ad66181fdd6888ea6fd52ce49c9c9cbc",
+     "width": 666,
+     "height": 856,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5193,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Cropped, then 2.5% trimmed per side (case rim) of the never offered owner_leads:Collector Vault Store image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://collectorvaultstore.be/cdn/shop/files/PS4_Tartarus-Key_gamecase_ea4ea2e1-f6d3-47c3-a8e9-a0f802ef813a_1_713x.png?v=1736416947",
+      "sha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
+      "source": "owner_leads:Collector Vault Store",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "crop+inset",
+      "box": [
+       5,
+       3,
+       707,
+       905
+      ],
+      "inset": 0.025,
+      "sourceUrl": "https://collectorvaultstore.be/cdn/shop/files/PS4_Tartarus-Key_gamecase_ea4ea2e1-f6d3-47c3-a8e9-a0f802ef813a_1_713x.png?v=1736416947",
+      "sourceSha256": "aae6beeaa8eeb51f159b29d6678d5fa4d72b98738f4d7a0811bd03360d1e6d2e",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "crop_trim",
+     "lead": "Collector Vault Store"
+    },
+    {
+     "source": "corrected_owner_leads:PriceCharting",
+     "match": null,
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/the-tartarus-key",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-a2124f48e74a-crop.jpg",
+     "sha256": "a2124f48e74a56a4f96b5fcbbde27b0cb434e3ffe1defc8ffc1949be3306b3d5",
+     "width": 591,
+     "height": 759,
+     "bannerColumnSpan": 0.9972,
+     "bannerPixelRatio": 0.6344,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Cropped to the front (padding/case edges cut, same pixels) of the never offered owner_leads:PriceCharting image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/60f860fc85f48fc25e419d854cc97e96f37781a731c62ad10adb3012cd2ee16d/1600.jpg",
+      "sha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
+      "source": "owner_leads:PriceCharting",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "crop",
+      "box": [
+       4,
+       2,
+       595,
+       761
+      ],
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/60f860fc85f48fc25e419d854cc97e96f37781a731c62ad10adb3012cd2ee16d/1600.jpg",
+      "sourceSha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "crop",
+     "lead": "PriceCharting"
+    },
+    {
+     "source": "corrected_owner_leads:PriceCharting",
+     "match": null,
+     "sourcePage": "https://www.pricecharting.com/game/pal-playstation-4/the-tartarus-key",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3334-08cf43495e48-crop_trim.jpg",
+     "sha256": "08cf43495e48dcb02766ae39f4be64530f08ab6cc768f6937d9bf79ee46d45d7",
+     "width": 561,
+     "height": 721,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.542,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Cropped, then 2.5% trimmed per side (case rim) of the never offered owner_leads:PriceCharting image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/60f860fc85f48fc25e419d854cc97e96f37781a731c62ad10adb3012cd2ee16d/1600.jpg",
+      "sha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
+      "source": "owner_leads:PriceCharting",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "crop+inset",
+      "box": [
+       4,
+       2,
+       595,
+       761
+      ],
+      "inset": 0.025,
+      "sourceUrl": "https://storage.googleapis.com/images.pricecharting.com/60f860fc85f48fc25e419d854cc97e96f37781a731c62ad10adb3012cd2ee16d/1600.jpg",
+      "sourceSha256": "fcf81714cc9e60311959709333e54ad2314ed005937fd38a673206072a7d4820",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "crop_trim",
+     "lead": "PriceCharting"
+    }
+   ],
+   "seq": 10,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 035 owner research leads",
+   "reviewNote": "Two front variants were found: Armor Games Studios logo and Vertical Reach logo, both with the Super Rare badge. Pick the one matching Super Rare PS4 #4."
+  }
+ ]
+}
