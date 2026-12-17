@@ -1,0 +1,346 @@
+// ShelfCheck regional census — Phase 1 regional availability layer builder.
+//
+// Bulk-matches evidence ALREADY in the repository (no network) to the finalized runtime census
+// and writes a regional availability layer keyed by stable census id, plus an audit summary.
+//
+// Evidence sources (all pre-existing):
+//   1. PriceCharting product tuples in the v052-v059 census sweeps  [id,title,pcid,console,pcTitle]
+//   2. PriceCharting price tuples in price-*.js                      [censusTitle,cib,pcTitle,console]
+//   3. PriceCharting product URLs anywhere in tracked text files (scripts, ledgers, research logs,
+//      cover recovery records). Region is read from the URL console slug.
+//   4. JSON ledgers/research records that bind a census id to a PriceCharting URL in one record.
+//   5. GameStop US PS4 pre-owned catalog (audit-out/gamestop-ps4-preowned-catalog*.csv).
+//
+// Rules:
+//   - A region is CONFIRMED only by a matched physical product record. Absence of a match is
+//     UNKNOWN, never "not released" / "import-only".
+//   - Regional availability is independent of Josh Set curation: the layer never changes
+//     INCLUDED/EXCLUDED, ownership, prices, dossiers, HLTB or artwork. It is not loaded by the app.
+//   - Ambiguous matches (one product key -> several identities that are not one compilation) are
+//     not applied; they go to the curator queue.
+//
+// Usage: node tools/regional-availability-build.mjs        (repo root = cwd)
+import fs from 'node:fs';
+import path from 'node:path';
+import { execSync } from 'node:child_process';
+import { loadRuntimeCensus, norm } from './lib/runtime-census.mjs';
+
+const REPO = process.cwd();
+const OUT_DIR = path.join(REPO, 'regional');
+const census = await loadRuntimeCensus({ repo: REPO });
+
+// ---------- regions ----------
+// PriceCharting console -> market. "Playstation 4" is PriceCharting's NTSC-U/C (North American) PS4 market.
+const MARKET = {
+  'playstation-4': { region: 'US', market: 'NTSC-U', console: 'Playstation 4' },
+  'pal-playstation-4': { region: 'EU', market: 'PAL', console: 'PAL Playstation 4' },
+  'jp-playstation-4': { region: 'JP', market: 'NTSC-J', console: 'JP Playstation 4' },
+  'asian-english-playstation-4': { region: 'ASIA', market: 'Asian English', console: 'Asian English Playstation 4' },
+};
+const CONSOLE_TO_SLUG = Object.fromEntries(Object.entries(MARKET).map(([k, v]) => [v.console.toLowerCase(), k]));
+const REGIONS = ['US', 'CA', 'EU', 'JP', 'ASIA', 'OTHER'];
+// English availability per confirmed market: a stated basis, never a guess about a specific game.
+const ENGLISH = {
+  US: { english: 'yes', basis: 'North American retail release' },
+  ASIA: { english: 'yes', basis: 'Asian English edition' },
+  EU: { english: 'likely', basis: 'PAL release; some PAL SKUs are single-language (e.g. DE/FR/IT/ES only)' },
+  JP: { english: 'unknown', basis: 'Japanese release; English support must be verified per game' },
+};
+
+// ---------- name index ----------
+const EDITION_RE = /\s+(?:(?:game of the year|goty|complete|definitive|deluxe|ultimate|limited|collectors?|collector s|day one|day 1|special|launch|standard|gold|premium|signature|anniversary|enhanced|digital deluxe|steelbook|launch day)\s+edition|edition|game of the year|goty|playstation hits|greatest hits|ps hits|import)$/;
+function stripEdition(n) {
+  let prev; let s = n;
+  do { prev = s; s = s.replace(EDITION_RE, ''); } while (s !== prev && s);
+  return s || n;
+}
+const dropThe = (n) => (n.startsWith('the ') ? n.slice(4) : n);
+const keys = (title) => {
+  const n = norm(title); if (!n) return [];
+  return [...new Set([n, dropThe(n), stripEdition(n), dropThe(stripEdition(n))])];
+};
+
+const all = census.items; // every census identity (INCLUDED and EXCLUDED)
+const exact = new Map(); // norm key -> Set(id)   (title + aliases, exact)
+const loose = new Map(); // edition/the-stripped key -> Set(id)
+const add = (m, k, id) => { if (!k) return; if (!m.has(k)) m.set(k, new Set()); m.get(k).add(id); };
+for (const x of all) {
+  const names = [x.title, ...(census.aliasesById.get(x.id) || [])];
+  for (const nm of names) {
+    const n = norm(nm); add(exact, n, x.id); add(exact, dropThe(n), x.id);
+    for (const k of keys(nm)) add(loose, k, x.id);
+  }
+}
+// Physical packages (compilations / multi-identity products) from census DATA.p + runtime productMap.
+const packages = new Map(); // norm key -> { title, ids }
+for (const [k, title, ids] of census.DATA.p || []) packages.set(k, { title, ids: [...ids] });
+const pm = census.ctx.productMap;
+if (pm && typeof pm.forEach === 'function') pm.forEach((v, k) => {
+  const ids = Array.isArray(v) ? v : (v && (v.ids || v.identities)) || null;
+  if (Array.isArray(ids) && ids.length && !packages.has(k)) packages.set(k, { title: (v && v.title) || k, ids: [...ids] });
+});
+// Multi-identity packages match only on their exact name; edition-stripped keys are used only for
+// single-identity packages, so a base title can never be attributed to every game in a compilation.
+const pkgKey = new Map();
+for (const [k, p] of packages) {
+  const n = norm(p.title); const ks = p.ids.length > 1 ? [k, n, dropThe(n)] : [k, ...keys(p.title)];
+  for (const kk of ks) if (kk && !pkgKey.has(kk)) pkgKey.set(kk, k);
+}
+
+const byId = new Map(all.map((x) => [x.id, x]));
+const SIG = (s) => new Set(norm(s).split(' ').filter((w) => w.length > 2 && !['the', 'and', 'edition', 'for', 'ps4', 'playstation'].includes(w)));
+function looseAgree(a, b) { // token overlap sanity check for explicitly bound records
+  const A = SIG(a); const B = SIG(b); if (!A.size || !B.size) return false;
+  let hit = 0; for (const w of A) if (B.has(w)) hit++;
+  return hit / Math.min(A.size, B.size) >= 0.6;
+}
+
+// Resolve a product title to identities. Returns { ids, match, pkg } or { ambiguous } or null.
+// Several identities on one key: when exactly one is INCLUDED (the rest being excluded edition
+// duplicates folded by census dedupe rules) attribute to it; otherwise leave for curator review.
+function pick(ids, key) {
+  const inc = ids.filter((i) => byId.get(i)?.set === 'INCLUDED');
+  return inc.length === 1 ? { ids: inc, match: 'exact-included' } : { ambiguous: ids, key };
+}
+function resolve(title) {
+  const n = norm(title);
+  // A named multi-game package is the physical product: it satisfies every identity it contains
+  // (some compilations also exist as EXCLUDED product-identities, which must not absorb the match).
+  for (const k of [n, dropThe(n)]) {
+    const pk = pkgKey.get(k);
+    if (pk && packages.get(pk).ids.length > 1) return { ids: packages.get(pk).ids, match: 'package', pkg: pk };
+  }
+  for (const k of [n, dropThe(n)]) {
+    const s = exact.get(k);
+    if (s && s.size === 1) return { ids: [...s], match: 'exact' };
+    if (s && s.size > 1) return pick([...s], k);
+  }
+  for (const k of keys(title)) {
+    const pk = pkgKey.get(k);
+    if (pk) return { ids: packages.get(pk).ids, match: 'package', pkg: pk };
+  }
+  for (const k of keys(title)) {
+    const s = loose.get(k);
+    if (s && s.size === 1) return { ids: [...s], match: 'edition' };
+    if (s && s.size > 1) { const r = pick([...s], k); if (r.ids) r.match = 'edition'; return r; }
+  }
+  return null;
+}
+
+// ---------- evidence collection ----------
+const layer = new Map(); // id -> { regions: { R: [evidence] } }
+const ambiguous = new Map();
+const stats = { sources: {}, matches: {} };
+const bump = (o, k) => { o[k] = (o[k] || 0) + 1; };
+function addEvidence(id, region, ev) {
+  if (!byId.has(id)) return;
+  if (!layer.has(id)) layer.set(id, {});
+  const r = layer.get(id); if (!r[region]) r[region] = [];
+  const dupKey = ev.url || `${ev.source}|${ev.pcid || ''}|${ev.product || ''}|${ev.retailerId || ''}`;
+  const hit = r[region].find((e) => (e.url || `${e.source}|${e.pcid || ''}|${e.product || ''}|${e.retailerId || ''}`) === dupKey);
+  if (hit) { hit.files = [...new Set([...(hit.files || []), ...(ev.files || [])])]; for (const k of ['pcid', 'upc']) if (!hit[k] && ev[k]) hit[k] = ev[k]; return; }
+  r[region].push(ev); bump(stats.sources, ev.source); bump(stats.matches, ev.match);
+}
+function noteAmbiguous(res, ev) {
+  const k = `${res.key}|${ev.region}`;
+  if (!ambiguous.has(k)) ambiguous.set(k, { key: res.key, region: ev.region, ids: res.ambiguous, titles: res.ambiguous.map((i) => byId.get(i)?.title), evidence: [] });
+  const a = ambiguous.get(k); if (a.evidence.length < 3) a.evidence.push({ source: ev.source, url: ev.url, product: ev.product, file: ev.files?.[0] });
+}
+function apply(res, region, ev) {
+  if (!res) return false;
+  if (res.ambiguous) { noteAmbiguous(res, { ...ev, region }); return false; }
+  for (const id of res.ids) addEvidence(id, region, { ...ev, match: res.match, ...(res.pkg ? { package: res.pkg } : {}) });
+  return true;
+}
+const unmatched = { urls: new Map(), priceTuples: 0, gamestop: 0 };
+
+const tracked = execSync('git ls-files', { cwd: REPO, encoding: 'utf8', maxBuffer: 64 << 20 }).split('\n')
+  .filter((f) => f && !f.startsWith('covers/') && !f.startsWith('regional/') && /\.(js|mjs|json|csv|md|py)$/i.test(f) && !/^data\d/.test(f));
+
+const URL_RE = /https?:\/\/(?:www\.)?pricecharting\.com\/game\/(playstation-4|pal-playstation-4|jp-playstation-4|asian-english-playstation-4)\/([A-Za-z0-9%\-._~'!*()+]+)/g;
+const SWEEP_RE = /\[(\d+),"((?:\\.|[^"\\])*)",(\d+),"((?:PAL |JP |Asian English )?Playstation 4)","((?:\\.|[^"\\])*)"\]/g;
+const PRICE_RE = /\[\s*(['"])((?:\\.|(?!\1)[^\\])*)\1\s*,\s*[\d.]+\s*,\s*(['"])((?:\\.|(?!\3)[^\\])*)\3\s*,\s*(['"])((?:PAL |JP |Asian English )?Playstation 4)\5\s*\]/gi;
+const unesc = (s) => s.replace(/\\(.)/g, '$1');
+const slugTitle = (slug) => { let s = slug; try { s = decodeURIComponent(slug); } catch {} return s.replace(/[-_]+/g, ' '); };
+
+for (const f of tracked) {
+  let text; try { text = fs.readFileSync(path.join(REPO, f), 'utf8'); } catch { continue; }
+  if (!/pricecharting|Playstation 4/i.test(text)) continue;
+
+  // 1. census sweep tuples: explicit id binding with PriceCharting product id
+  for (const m of text.matchAll(SWEEP_RE)) {
+    const id = +m[1]; const mk = MARKET[CONSOLE_TO_SLUG[m[4].toLowerCase()]];
+    if (!byId.has(id) || !mk) continue;
+    addEvidence(id, mk.region, { source: 'pricecharting-census-sweep', market: mk.market, pcid: m[3], product: unesc(m[5]), match: 'bound', files: [f] });
+  }
+  // 2. price tuples: census title -> PriceCharting product it was priced from
+  if (f.startsWith('price-')) for (const m of text.matchAll(PRICE_RE)) {
+    const mk = MARKET[CONSOLE_TO_SLUG[m[6].toLowerCase()]]; if (!mk) continue;
+    const ct = unesc(m[2]); const res = resolve(ct);
+    const ev = { source: 'pricecharting-price-record', market: mk.market, product: unesc(m[4]), files: [f] };
+    if (res && !res.ambiguous) apply({ ...res, match: res.match === 'exact' ? 'bound' : res.match }, mk.region, ev);
+    else if (res) apply(res, mk.region, ev); else unmatched.priceTuples++;
+  }
+  // 3. JSON records binding a census id to PriceCharting URLs in the same object
+  const boundUrls = new Set();
+  if (f.endsWith('.json')) {
+    let j = null; try { j = JSON.parse(text); } catch {}
+    const walk = (o, depth) => {
+      if (!o || typeof o !== 'object' || depth > 12) return;
+      if (Array.isArray(o)) { for (const v of o) walk(v, depth + 1); return; }
+      const idv = o.census_id ?? o.censusId ?? o.id;
+      const id = typeof idv === 'number' ? idv : (/^\d+$/.test(String(idv ?? '')) ? +idv : null);
+      if (id && byId.has(id)) {
+        const s = JSON.stringify(o);
+        if (s.length < 20000) for (const m of s.matchAll(URL_RE)) {
+          const mk = MARKET[m[1]]; const st = slugTitle(m[2]);
+          if (!looseAgree(st, byId.get(id).title) && !(census.aliasesById.get(id) || []).some((a) => looseAgree(st, a))) continue;
+          const pc = o.pricecharting && typeof o.pricecharting === 'object' ? o.pricecharting : {};
+          addEvidence(id, mk.region, { source: 'research-ledger', market: mk.market, url: m[0], pcid: pc.pcid || o.pcid || undefined, upc: pc.upc || o.upc || undefined, match: 'bound', files: [f] });
+          boundUrls.add(m[0]);
+        }
+      }
+      for (const v of Object.values(o)) walk(v, depth + 1);
+    };
+    walk(j, 0);
+  }
+  // 4. any PriceCharting product URL: match by product slug title
+  for (const m of text.matchAll(URL_RE)) {
+    if (boundUrls.has(m[0])) continue;
+    const mk = MARKET[m[1]]; const st = slugTitle(m[2]);
+    const ok = apply(resolve(st), mk.region, { source: 'pricecharting-url', market: mk.market, url: m[0], files: [f] });
+    if (!ok && !unmatched.urls.has(m[0])) unmatched.urls.set(m[0], f);
+  }
+}
+
+// 6. Pricing-campaign PriceCharting refresh scan (optional, untracked output of the pricing campaign).
+//    Verified selections are bound evidence when the product title agrees with the identity; other
+//    listed search results count only when their title resolves back to the same identity.
+const REFRESH = process.env.REGIONAL_PRICE_REFRESH || path.join(REPO, '..', 'the-josh-set', 'audit-out', 'price-refresh-report.json');
+const RMAP = { US: 'playstation-4', PAL: 'pal-playstation-4', JP: 'jp-playstation-4', 'Asian English': 'asian-english-playstation-4' };
+let refreshUsed = null;
+if (fs.existsSync(REFRESH)) {
+  const j = JSON.parse(fs.readFileSync(REFRESH, 'utf8'));
+  refreshUsed = { file: REFRESH.replace(/\\/g, '/'), generatedAt: j.summary?.generatedAt, scanned: j.summary?.scanned };
+  const tag = 'pricing-refresh-scan ' + (j.summary?.generatedAt || '').slice(0, 10);
+  const VERIFIED = new Set(['SAFE_UPDATE', 'UNCHANGED', 'REVIEW_LARGE_MOVE']);
+  for (const x of j.results || []) {
+    if (!byId.has(x.id)) continue;
+    const names = [byId.get(x.id).title, ...(census.aliasesById.get(x.id) || [])];
+    const sel = x.candidate;
+    for (const c of [...(sel ? [sel] : []), ...(x.candidates || [])]) {
+      const mk = MARKET[RMAP[c.region]]; if (!mk || !c.url) continue;
+      const ev = { source: 'pricecharting-refresh-scan', market: mk.market, url: c.url, product: c.title, files: [tag] };
+      if (c === sel && VERIFIED.has(x.status) && names.some((nm) => looseAgree(c.title, nm))) { addEvidence(x.id, mk.region, { ...ev, match: 'bound' }); continue; }
+      const res = resolve(c.title);
+      if (res && res.ids && res.ids.includes(x.id)) addEvidence(x.id, mk.region, { ...ev, match: res.match });
+    }
+  }
+}
+
+// 5. GameStop US catalog
+function parseCsv(t) {
+  const rows = []; let row = []; let cell = ''; let q = false;
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (q) { if (c === '"' && t[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') q = false; else cell += c; }
+    else if (c === '"') q = true; else if (c === ',') { row.push(cell); cell = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+    else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+const gsSeen = new Set();
+for (const f of tracked.filter((x) => /gamestop-ps4-preowned-catalog.*\.csv$/.test(x))) {
+  const rows = parseCsv(fs.readFileSync(path.join(REPO, f), 'utf8').replace(/^\uFEFF/, ''));
+  const h = rows.shift(); const ix = (n) => h.indexOf(n);
+  for (const r of rows) {
+    const gid = r[ix('gamestop_product_id')]; if (!gid || gsSeen.has(gid)) continue; gsSeen.add(gid);
+    const t = (r[ix('title')] || '').replace(/\s*-\s*PlayStation 4\s*$/i, '');
+    const ok = apply(resolve(t), 'US', { source: 'gamestop-us-catalog', market: 'US retail', product: t, retailerId: gid, url: r[ix('product_url')], files: [f] });
+    if (!ok) unmatched.gamestop++;
+  }
+}
+
+// ---------- assemble layer ----------
+const included = new Set(census.included.map((x) => x.id));
+const recordFor = (x) => {
+  const ev = layer.get(x.id) || {};
+  const regions = {};
+  for (const R of REGIONS) {
+    const list = ev[R] || [];
+    regions[R] = list.length
+      ? { status: 'confirmed', ...(ENGLISH[R] || {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
+      : { status: 'unknown' };
+  }
+  if (regions.CA.status === 'unknown' && regions.US.status === 'confirmed') regions.CA.note = 'North American SKUs usually ship in both US and Canada; not confirmed separately.';
+  return { id: x.id, title: x.title, josh: x.set, regions };
+};
+const identities = all.filter((x) => included.has(x.id) || layer.has(x.id)).sort((a, b) => a.id - b.id).map(recordFor);
+
+// ---------- audit counts ----------
+const inc = identities.filter((r) => r.josh === 'INCLUDED');
+const conf = (r, R) => r.regions[R].status === 'confirmed';
+const intl = (r) => ['EU', 'JP', 'ASIA', 'OTHER'].some((R) => conf(r, R));
+const count = (f) => inc.filter(f).length;
+const summary = {
+  includedIdentities: inc.length,
+  confirmedUS: count((r) => conf(r, 'US')),
+  confirmedInternational: count(intl),
+  confirmedUSAndInternational: count((r) => conf(r, 'US') && intl(r)),
+  confirmedInternationalOnlyUSUnknown: count((r) => !conf(r, 'US') && intl(r)),
+  confirmedUSOnlyInternationalUnknown: count((r) => conf(r, 'US') && !intl(r)),
+  unresolvedNoRegionalEvidence: count((r) => !REGIONS.some((R) => conf(r, R))),
+  usUnknown: count((r) => !conf(r, 'US')),
+  byRegionConfirmed: Object.fromEntries(REGIONS.map((R) => [R, count((r) => conf(r, R))])),
+  englishOnConfirmedNonUS: {
+    asianEnglish: count((r) => conf(r, 'ASIA')),
+    palOnlyLikely: count((r) => !conf(r, 'US') && !conf(r, 'ASIA') && conf(r, 'EU')),
+    jpOnlyUnknown: count((r) => !conf(r, 'US') && !conf(r, 'ASIA') && !conf(r, 'EU') && conf(r, 'JP')),
+  },
+  excludedIdentitiesWithEvidence: identities.length - inc.length,
+};
+const audit = {
+  generated: new Date().toISOString().slice(0, 10),
+  censusBuild: JSON.parse(fs.readFileSync(path.join(REPO, 'version.json'), 'utf8')).build,
+  censusIncluded: census.included.length,
+  pricingRefreshScan: refreshUsed,
+  sourcesInspectedNotUsed: {
+    'price-online-v041.js': 'labels every snapshot entry "Playstation 4" by default; not product-level regional evidence',
+    'tools/gameeye-2026-08-30-ps4.json / gameye-hltb.json': 'titles and HLTB only; no region or product identifiers',
+    'GameEye ownership export Country column': 'ownership lives in browser storage, not the repository; candidate Phase 2 source',
+    Redump: 'no Redump records exist in the repository or working folders',
+  },
+  summary,
+  evidenceBySource: stats.sources,
+  evidenceByMatch: stats.matches,
+  curatorQueueIncludedTiebreak: identities.flatMap((r) => Object.entries(r.regions).flatMap(([R, v]) => (v.evidence || []).filter((e) => e.match === 'exact-included').map((e) => ({ id: r.id, title: r.title, region: R, product: e.product || e.url })))),
+  curatorQueueAmbiguous: [...ambiguous.values()].sort((a, b) => a.key.localeCompare(b.key)),
+  unmatched: {
+    pricechartingUrls: unmatched.urls.size,
+    priceTuples: unmatched.priceTuples,
+    gamestopListings: unmatched.gamestop,
+    pricechartingUrlSample: [...unmatched.urls.entries()].slice(0, 40).map(([u, f]) => ({ url: u, file: f })),
+  },
+  unresolvedIncluded: inc.filter((r) => !REGIONS.some((R) => conf(r, R))).map((r) => [r.id, r.title]),
+  internationalOnlyUSUnknown: inc.filter((r) => !conf(r, 'US') && intl(r)).map((r) => [r.id, r.title, ['EU', 'JP', 'ASIA', 'OTHER'].filter((R) => conf(r, R)).join('+')]),
+};
+
+fs.mkdirSync(OUT_DIR, { recursive: true });
+const layerDoc = {
+  schema: 1,
+  name: 'ShelfCheck regional availability layer',
+  status: 'STAGED - not loaded by the app; does not change the collection denominator',
+  generated: audit.generated,
+  censusBuild: audit.censusBuild,
+  builder: 'tools/regional-availability-build.mjs',
+  regions: { US: 'United States (NTSC-U)', CA: 'Canada', EU: 'Europe / PAL territories', JP: 'Japan (NTSC-J)', ASIA: 'Asia (incl. Asian English editions)', OTHER: 'Other territories' },
+  statuses: { confirmed: 'matched to a physical product record for that region', unknown: 'no matched record yet - NOT evidence of non-release' },
+  identities,
+};
+// One identity per line: reviewable diffs without a multi-megabyte pretty print.
+const body = JSON.stringify({ ...layerDoc, identities: [] }, null, 1).replace(/"identities": \[\]\n\}$/, '"identities": [\n' + identities.map((r) => JSON.stringify(r)).join(',\n') + '\n]\n}\n');
+fs.writeFileSync(path.join(OUT_DIR, 'availability-v001.json'), body);
+fs.writeFileSync(path.join(OUT_DIR, 'phase1-audit.json'), JSON.stringify(audit, null, 1) + '\n');
+console.log(JSON.stringify({ summary, evidenceBySource: stats.sources, evidenceByMatch: stats.matches, ambiguous: ambiguous.size, unmatched: { urls: unmatched.urls.size, priceTuples: unmatched.priceTuples, gamestop: unmatched.gamestop } }, null, 1));
