@@ -39,7 +39,7 @@
     if(!document.querySelector('script[data-shelfcheck-pricecharting-covers]')){
       const s=document.createElement('script');
       s.async=false;
-      s.src='cover-pricecharting-retail.js?v=5';
+      s.src='cover-pricecharting-retail.js?v=6';
       s.dataset.shelfcheckPricechartingCovers='1';
       s.onerror=()=>console.warn('ShelfCheck: PriceCharting cover recovery layer unavailable.');
       document.body.appendChild(s);

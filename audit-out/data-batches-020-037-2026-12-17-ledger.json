@@ -1,0 +1,3844 @@
+{
+ "batch": "Data batches 020-037",
+ "date": "2026-12-17",
+ "package": "shelf-check-batches-020-037-2026-12-17.zip",
+ "sources": [
+  "shelf-check-batch-020-2026-12-14.csv",
+  "shelf-check-batch-021-2026-12-14.csv",
+  "shelf-check-batch-022-2026-12-14.csv",
+  "shelf-check-batch-023-2026-12-14.csv",
+  "shelf-check-batch-024-2026-12-15.csv",
+  "shelf-check-batch-025-2026-12-15.csv",
+  "shelf-check-batch-026-2026-12-15.csv",
+  "shelf-check-batch-027-2026-12-15.csv",
+  "shelf-check-batch-028-2026-12-15.csv",
+  "shelf-check-batch-029-2026-12-15.csv",
+  "shelf-check-batch-030-2026-12-16.csv",
+  "shelf-check-batch-031-2026-12-16.csv",
+  "shelf-check-batch-032-2026-12-16.csv",
+  "shelf-check-batch-033-2026-12-16.csv",
+  "shelf-check-batch-034-2026-12-16.csv",
+  "shelf-check-batch-035-2026-12-16.csv",
+  "shelf-check-batch-036-2026-12-17.csv",
+  "shelf-check-batch-037-2026-12-17.csv"
+ ],
+ "baseMain": {
+  "commit": "2246fd7",
+  "build": "shelfcheck-v247",
+  "note": "Brief named v243/96215f0; main had advanced to v247 with app-only changes (collection stats, roulette); no census file changed between them."
+ },
+ "idRange": [
+  3313,
+  3356
+ ],
+ "totals": {
+  "csvRows": 51,
+  "added": 44,
+  "held": 7,
+  "rejected": 0,
+  "duplicates": 0,
+  "aliasOnly": 0,
+  "packages": 44,
+  "censusIncludedBefore": 2857,
+  "censusIncludedAfter": 2901,
+  "directPrices": 18,
+  "modelAPackagePriced": 1,
+  "pricePending": 25,
+  "retailCoversMapped": 18
+ },
+ "existingRelationships": {
+  "Neversong & Pinstripe": "maps to existing Neversong (2330) plus Pinstripe (3344)",
+  "Bridge Constructor Compilation": "maps to existing Bridge Constructor (203) and Bridge Constructor Portal (204) plus Bridge Constructor Stunts (3345); Model A price reuses the compilation CIB already on file (price-nrd-cleanup-v091.js, $10.86)"
+ },
+ "holdsUnchanged": [
+  "Fuga: Melodies of Steel 1-3 (3208-3210) HOLD",
+  "Dark Ties (Yakuza Kiwami 3 & Dark Ties) HOLD"
+ ],
+ "method": "Runtime census reconciliation (tools/lib/runtime-census.mjs: titles, aliases, INCLUDED/EXCLUDED/REVIEW, DATA.p products) plus repository-wide title search; independent web verification of every row by four research passes, each instructed not to rely on the scout. howlongtobeat.com not fetched; PriceCharting not fetched by Claude (Cloudflare challenge).",
+ "decisions": [
+  {
+   "source_id": "sc-ps4-game-fishing-north-atlantic",
+   "package_id": "sc-ps4-case-eu-fishing-north-atlantic-complete-edition",
+   "batch": "020",
+   "source": "shelf-check-batch-020-2026-12-14.csv",
+   "title": "Fishing: North Atlantic",
+   "package": "Fishing: North Atlantic – Complete Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "5060760887629",
+    "serial": null,
+    "other": null,
+    "date": "2022-08-12"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "wog.ch lists the PS4 Complete Edition as a Blu-ray with EAN 5060760887629, release 12 Aug 2022 and English game text; Proshop DK/SE give the same EAN. It is a commercial fishing sim, not an annual or competitive sports title.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/206321-Fishing-North-Atlantic-Complete-Edition",
+      "https://www.proshop.dk/Spil/Fishing-North-Atlantic-Complete-Edition-Sony-PlayStation-4-Simulator/3096585"
+     ],
+     "note": "wog.ch: medium Blu-ray Disc, Complete Edition = base game + Scallop DLC, shown as in stock. Some Complete Edition listings (JB Hi-Fi, Sanity) are PS5 SKUs, so check the platform."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/206321-Fishing-North-Atlantic-Complete-Edition"
+     ],
+     "note": "Game texts DE/EN/FR/IT; packaging English."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "5060760887629",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2022-08-12",
+      "source": "wog.ch"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Not annual or serialized sports. The Scallop DLC is included, not a separate identity. wog.ch credits publisher Misc Games; the scout's U&I Entertainment distribution credit was not independently checked."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3313,
+   "censusTitle": "Fishing: North Atlantic",
+   "aliases": [
+    "Fishing: North Atlantic Complete Edition"
+   ],
+   "productMapping": {
+    "package": "Fishing: North Atlantic – Complete Edition",
+    "ids": [
+     3313
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://www.wog.ch/nas/cover_large/p4/ps4_fishingnorthatlanticcompletee.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-save-me-mr-tako",
+   "package_id": "sc-ps4-case-na-save-me-mr-tako-definitive-edition",
+   "batch": "020",
+   "source": "shelf-check-batch-020-2026-12-14.csv",
+   "title": "Save Me Mr. Tako",
+   "package": "Save Me Mr. Tako: Definitive Edition",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810148574178",
+    "serial": null,
+    "other": "Limited Run PS4 #559",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #559 PS4 disc (Definitive Edition) shown In-hand on LRG; PriceCharting has matching UPC and multiple sealed sales 2025-2026; LRG lists English.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://limitedrungames.com/products/limited-run-559-save-me-mr-tako-definitive-edition-ps4",
+      "https://www.pricecharting.com/game/playstation-4/save-me-mr-tako-definitive-edition"
+     ],
+     "note": "LRG page (via search snippet; direct fetch was rate-limited) says region-free PS4 disc, status In-hand; earlier preorders closed June 2, 2024. PriceCharting sealed sales from 2025-03 onward."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://limitedrungames.com/products/limited-run-559-save-me-mr-tako-definitive-edition-ps4"
+     ],
+     "note": "LRG lists Supported Languages: English (only). PS Store digital lists English, French, Japanese."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810148574178",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "559",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "PriceCharting shows May 3, 2024, but Gematsu gives May 3, 2024 as the digital PS4 launch; physical ship date not established."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Definitive Edition is the same game identity as Save Me Mr. Tako; not a separate game."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3314,
+   "censusTitle": "Save Me Mr. Tako",
+   "aliases": [
+    "Save Me Mr. Tako: Definitive Edition"
+   ],
+   "productMapping": {
+    "package": "Save Me Mr. Tako: Definitive Edition",
+    "ids": [
+     3314
+    ]
+   },
+   "price": {
+    "cib": 23.04,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/save-me-mr-tako-definitive-edition"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/m3tk4eiv4l6ilvmm/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-red-wings-aces-of-the-sky",
+   "package_id": "sc-ps4-case-eu-red-wings-aces-of-the-sky-baron-edition",
+   "batch": "021",
+   "source": "shelf-check-batch-021-2026-12-14.csv",
+   "title": "Red Wings: Aces of the Sky",
+   "package": "Red Wings: Aces of the Sky – Baron Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "8437020062343",
+    "serial": "CUSA-20079",
+    "other": null,
+    "date": "2021-07-02"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Meridiem's boxed Baron Edition reached European stores on 2 July 2021 (Capsule Computers report). EAN 8437020062343 is tied to the Meridiem PS4 SKU at Galaxus (EN/FR/IT) and Datablitz. EU PS Store CUSA20079 matches.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.capsulecomputers.com.au/?p=315098",
+      "https://www.galaxus.de/en/s1/product/meridiem-games-raudona-wings-aces-of-the-sky-ps4-en-fr-it-video-games-21036907",
+      "https://ecommerce.datablitz.com.ph/products/ps4-red-wings-aces-of-the-sky-baron-edition-reg-2",
+      "https://bleedingcool.com/games/red-wings-will-be-getting-a-special-boxed-edition"
+     ],
+     "note": "Baron Edition adds a slipcase, an artbook and a poster."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.galaxus.de/en/s1/product/meridiem-games-raudona-wings-aces-of-the-sky-ps4-en-fr-it-video-games-21036907"
+     ],
+     "note": "Galaxus lists the PS4 SKU as EN/FR/IT."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "8437020062343",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-20079",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2021-07-02",
+      "source": "Capsule Computers report of Meridiem announcement"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Baron extras are not separate games. The CUSA is confirmed from the EU PS Store product ID (EP5761-CUSA20079), not from a disc scan."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3315,
+   "censusTitle": "Red Wings: Aces of the Sky",
+   "aliases": [
+    "Red Wings: Aces of the Sky Baron Edition"
+   ],
+   "productMapping": {
+    "package": "Red Wings: Aces of the Sky – Baron Edition",
+    "ids": [
+     3315
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/red-wings-aces-of-the-sky-baron-edition",
+     "cib": null,
+     "seen": null
+    },
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-expeditions-a-mudrunner-game",
+   "package_id": "sc-ps4-case-eu-expeditions-a-mudrunner-game",
+   "batch": "022",
+   "source": "shelf-check-batch-022-2026-12-14.csv",
+   "title": "Expeditions: A MudRunner Game",
+   "package": "Expeditions: A MudRunner Game",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "4020628584719",
+    "serial": "CUSA-44233",
+    "other": null,
+    "date": "2024-03-05"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "wog.ch lists a PS4 Blu-ray with EAN 4020628584719, released 5 Mar 2024, with English text and audio.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/210271-Expeditions-A-MudRunner-Game"
+     ],
+     "note": "wog.ch: platform PS4, medium Blu-ray Disc, packaging English. A separate PS5 SKU also exists."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/210271-Expeditions-A-MudRunner-Game"
+     ],
+     "note": "Texts and audio DE/EN/FR/IT."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4020628584719",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-44233",
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2024-03-05",
+      "source": "wog.ch"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. It is a standalone game, not MudRunner/SnowRunner DLC."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3316,
+   "censusTitle": "Expeditions: A MudRunner Game",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://www.wog.ch/nas/cover_large/p4/ps4_expeditionsamudrunnergamee.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-shady-part-of-me",
+   "package_id": "sc-ps4-case-na-shady-part-of-me",
+   "batch": "022",
+   "source": "shelf-check-batch-022-2026-12-14.csv",
+   "title": "Shady Part of Me",
+   "package": "Shady Part of Me",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810105672749",
+    "serial": null,
+    "other": null,
+    "date": "2025-04-09"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG-distributed (unnumbered, for Focus Home) region-free PS4 disc; UPC 810105672749 on PriceCharting and eBay with completed sales. Scout's 2025-04-09 date is unsupported.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/shady-part-of-me",
+      "https://www.ebay.com/itm/376861459814"
+     ],
+     "note": "LRG product page snippet: region-free PS4 disc, not a numbered release, distributed on behalf of Focus Home Interactive. Sold listings describe 'U.S. ESRB VERSION'."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/concept/10001058"
+     ],
+     "note": "US ESRB pressing; English available."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810105672749",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": null,
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "Not found. Scout's 2025-04-09 matches a PriceCharting sold-listing date, not a release date; PriceCharting's 2020-12-10 is the digital date."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Physical date unknown."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3317,
+   "censusTitle": "Shady Part of Me",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/playstation-4/shady-part-of-me",
+     "cib": 49.99,
+     "seen": "2026-12-17"
+    },
+    "note": "Observed value looks like a listing price (x.99); not used."
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/ce69d49305a257b3ec4680870c2ce7b24913818f81ef2dce276290f91b3e61fc/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-encodya",
+   "package_id": "sc-ps4-case-eu-encodya-neon-edition",
+   "batch": "023",
+   "source": "shelf-check-batch-023-2026-12-14.csv",
+   "title": "ENCODYA",
+   "package": "ENCODYA: Neon Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "8437024411093",
+    "serial": null,
+    "other": null,
+    "date": "2022-10-21"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Meridiem announced a limited boxed PS4/Switch Neon Edition for European specialist stores. Digitec lists the Meridiem PS4 Neon Edition (EN/IT, PEGI 12), and an eBay.es listing shows EAN 8437024411093. The physical date is uncertain (Digitec says 28 Oct 2022, the scout says 21 Oct).",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.digitec.ch/en/s1/product/meridiem-games-encodya-neon-edition-ps4-en-it-video-games-22763532",
+      "https://gamesunit.de/artikel/meridiem-games-announces-special-boxed-edition-of-dystopian-point-and-click-game-encodya-for-playstation-169161.html",
+      "https://www.ebay.de/itm/127461560143",
+      "https://www.pricecharting.com/game/5642519"
+     ],
+     "note": "The PriceCharting PAL PS4 entry (Neon Edition) lists 1 disc. Plat Prices also lists an Assemble Entertainment PS4 disc dated Nov 2021, which may be a different physical SKU; curator may wish to check."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.digitec.ch/en/s1/product/meridiem-games-encodya-neon-edition-ps4-en-it-video-games-22763532"
+     ],
+     "note": "Listed as EN/IT."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "8437024411093",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "Conflict: Digitec 2022-10-28 vs scout 2022-10-21; not resolved"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Art cards and other extras are not identities."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3318,
+   "censusTitle": "ENCODYA",
+   "aliases": [
+    "ENCODYA: Neon Edition"
+   ],
+   "productMapping": {
+    "package": "ENCODYA: Neon Edition",
+    "ids": [
+     3318
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/5642519",
+     "cib": null,
+     "seen": "2026-12-17"
+    },
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-plumbers-dont-wear-ties",
+   "package_id": "sc-ps4-case-na-plumbers-dont-wear-ties-definitive-edition",
+   "batch": "023",
+   "source": "shelf-check-batch-023-2026-12-14.csv",
+   "title": "Plumbers Don't Wear Ties",
+   "package": "Plumbers Don't Wear Ties: Definitive Edition",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810105679557",
+    "serial": null,
+    "other": "LRG PS4 #527",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #527 PS4 Definitive Edition: PriceCharting has matching UPC and sealed/in-hand sales from Jan 2024; PS Store lists Limited Run Games as PS4 publisher (CUSA44677). Curator may still weigh FMV/adult content fit.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/plumbers-don%27t-wear-ties-definitive-edition",
+      "https://www.bestbuy.ca/en-ca/product/plumbers-dont-wear-ties-definitive-edition-ce-ps4/19609152"
+     ],
+     "note": "PriceCharting sold listings include 'LRG #527 New Sealed IN HAND' (2024-01-29) and a Collector's Edition exists. LRG product page could not be fetched (HTTP 429)."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/product/UP6893-CUSA44677_00-0208109882183060"
+     ],
+     "note": "English-language FMV game from a US developer; no language list was directly read from the LRG page."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810105679557",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA44677 (US digital product ID; disc serial not verified)",
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "527",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "PriceCharting shows January 1, 2024 (likely placeholder); store dates conflict."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Short, notorious 1993 FMV cult title with adult humor; legitimate commercial game, not shovelware, but curator fit is a judgement call. Collector's Edition does not add a game."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "HELD",
+   "census_id": null,
+   "holdReason": "Curator fit: shipped LRG PS4 #527 (UPC 810105679557) with English is independently corroborated, but this notorious 1993 FMV title with adult humour is a curator-fit decision the handoff explicitly flagged (Night Trap: 25th Anniversary Edition, #844, is existing FMV precedent)."
+  },
+  {
+   "source_id": "sc-ps4-game-river-city-girls-zero",
+   "package_id": "sc-ps4-case-na-river-city-girls-zero",
+   "batch": "023",
+   "source": "shelf-check-batch-023-2026-12-14.csv",
+   "title": "River City Girls Zero",
+   "package": "River City Girls Zero",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "819976028860",
+    "serial": null,
+    "other": "LRG PS4 #444",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #444 PS4 disc: PriceCharting matching UPC with loose/CIB/new sales; Best Buy CA and Coolshop list the PS4 physical; game is the English localization.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/river-city-girls-zero",
+      "https://coolshop.co.uk/product/23E9VB",
+      "https://www.bestbuy.ca/en-ca/product/river-city-girls-zero-classic-edition-limited-run-games-ps4/17980082",
+      "https://gematsu.com/2022/01/river-city-girls-zero-physical-edition-pre-orders-open-january-28"
+     ],
+     "note": "PriceCharting sold listings include loose and complete copies 'Limited Run #444 w/ Cards & Manual (Works)'. Preorders opened Jan 28, 2022. A separate PriceCharting 'Classic Edition' PS4 entry exists (packaging tier, same game)."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://coolshop.co.uk/product/23E9VB"
+     ],
+     "note": "The release is the first official English translation of the Super Famicom game."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "819976028860",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "444",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "PriceCharting shows November 21, 2022 (same date it shows for other LRG titles; not independently confirmed)."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Distinct game from River City Girls / River City Girls 2. Classic and Ultimate editions are packaging tiers, not extra games. One PriceCharting entry associates the Classic Edition with '#139' (that is the Switch VHS number) - do not reuse."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3319,
+   "censusTitle": "River City Girls Zero",
+   "aliases": [
+    "Shin Nekketsu Koha: Kunio-tachi no Banka"
+   ],
+   "productMapping": null,
+   "price": {
+    "cib": 26.09,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/river-city-girls-zero"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/3dac9b257f1a109b58886514a4dec9fa5f68cebb2cb498f2add9fc52dbc38978/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-terminal-velocity-boosted-edition",
+   "package_id": "sc-ps4-case-na-terminal-velocity-boosted-edition",
+   "batch": "023",
+   "source": "shelf-check-batch-023-2026-12-14.csv",
+   "title": "Terminal Velocity: Boosted Edition",
+   "package": "Terminal Velocity: Boosted Edition",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810148579623",
+    "serial": null,
+    "other": "LRG PS4 #581",
+    "date": "2025-06"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Ziggurat announced LRG #581 physical PS4 (preorders to Feb 9, 2025); LRG page shows sold out/In-hand; PriceCharting matching UPC with sealed sales and a used copy.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://ziggurat.games/news/high-octane-flight-sim-terminal-velocity-tm-boosted-edition-getting-physical-ps4-release",
+      "https://www.pricecharting.com/game/playstation-4/terminal-velocity-boosted-edition",
+      "https://videogamesplus.ca/products/terminal-velocity-boosted-edition-limited-run-games-581-playstation-4"
+     ],
+     "note": "Ziggurat URL was a scout URL; PriceCharting and retailer are independent. PriceCharting sales include 'with Cracked Case' (used) and multiple '#581' new sales."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/concept/10006151"
+     ],
+     "note": "US-developed English game; LRG language list not directly read (HTTP 429)."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810148579623",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "581",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2025-06",
+      "source": "PriceCharting lists June 1, 2025 (day likely placeholder); consistent with scout's 2025-06."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Remaster of a single game."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3320,
+   "censusTitle": "Terminal Velocity: Boosted Edition",
+   "aliases": [
+    "Terminal Velocity"
+   ],
+   "productMapping": null,
+   "price": {
+    "cib": 56.3,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/terminal-velocity-boosted-edition"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/6g2vavbvaa3cxsxi/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-willy-jetman-astromonkeys-revenge",
+   "package_id": "sc-ps4-case-eu-willy-jetman-astromonkeys-revenge-sweepers-edition",
+   "batch": "023",
+   "source": "shelf-check-batch-023-2026-12-14.csv",
+   "title": "Willy Jetman: Astromonkey's Revenge",
+   "package": "Willy Jetman: Astromonkey's Revenge – Sweeper's Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "8436566142113",
+    "serial": "CUSA-18260",
+    "other": null,
+    "date": "2020-09-10"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "wog.ch lists the PS4 Sweeper's Edition as a Blu-ray with EAN 8436566142113 and English text, released 10 Sep 2020 by Badland. eBay listings show sealed PAL copies.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/104445-Willy-Jetman-Astromonkeys-Revenge-Sweepers-Edition",
+      "https://www.ebay.de/itm/265357142749",
+      "https://retrocharting.com/games/willy-jetman-astromonkeys-revenge-playstation-price-guide-values"
+     ],
+     "note": "Sweeper's Edition adds a USB light figurine, a bag, an artbook and a pin."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/104445-Willy-Jetman-Astromonkeys-Revenge-Sweepers-Edition"
+     ],
+     "note": "Texts DE/EN/FR."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "8436566142113",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-18260",
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2020-09-10",
+      "source": "wog.ch"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3321,
+   "censusTitle": "Willy Jetman: Astromonkey's Revenge",
+   "aliases": [
+    "Willy Jetman: Astromonkey's Revenge Sweeper's Edition"
+   ],
+   "productMapping": {
+    "package": "Willy Jetman: Astromonkey's Revenge – Sweeper's Edition",
+    "ids": [
+     3321
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://www.wog.ch/nas/cover_large/p4/ps4_willyjetmanastromonkeysrevengese.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-formula-retro-racing-world-tour",
+   "package_id": "sc-ps4-case-eu-formula-retro-racing-world-tour-special-edition",
+   "batch": "024",
+   "source": "shelf-check-batch-024-2026-12-15.csv",
+   "title": "Formula Retro Racing: World Tour",
+   "package": "Formula Retro Racing: World Tour – Special Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "5060997480860",
+    "serial": "CUSA-44035",
+    "other": "Redump 138742",
+    "date": "2023-10-27"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Redump dumps EU PS4 Special Edition disc CUSA-44035, barcode 5060997480860; Numskull retail release (EU 2023-10-27).",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://redump.info/disc/138742/",
+      "https://www.bol.com/nl/nl/p/formula-retro-racing-world-tour-special-edition/9300000159130893/",
+      "https://traxion.gg/formula-retro-racing-world-tour-gets-special-edition-boxed-release-includes-more-content/"
+     ],
+     "note": "Redump (scout-cited) confirms a dumped disc; independent press and retailers corroborate the boxed PS4 release."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://redump.info/disc/138742/"
+     ],
+     "note": "UK developer/publisher; Redump page does not list languages."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "5060997480860",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-44035",
+      "status": "confirmed"
+     },
+     "lrgNumber": {
+      "value": "Redump 138742",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2023-10-27",
+      "source": "Retailer listing in search results (EU street date 27/10/2023); NA physical 2023-12-12 per GoNintendo"
+     }
+    },
+    "curation": {
+     "psvr": "optional",
+     "concerns": "Fictional arcade racer, not an annual licensed sports title. Game has an optional VR mode (cockpit cam previously VR-only); fully playable flat. NA package is the same identity."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3322,
+   "censusTitle": "Formula Retro Racing: World Tour",
+   "aliases": [
+    "Formula Retro Racing: World Tour Special Edition"
+   ],
+   "productMapping": {
+    "package": "Formula Retro Racing: World Tour – Special Edition",
+    "ids": [
+     3322
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-fury-of-dracula-digital-edition",
+   "package_id": "sc-ps4-case-eu-fury-of-dracula-digital-edition",
+   "batch": "024",
+   "source": "shelf-check-batch-024-2026-12-15.csv",
+   "title": "Fury of Dracula: Digital Edition",
+   "package": "Fury of Dracula: Digital Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "5055957705978",
+    "serial": null,
+    "other": null,
+    "date": "2024-09-06"
+   },
+   "verification": {
+    "verdict": "HOLD",
+    "reason": "Retailers (Argos, Enarxis, Digitec) list EAN 5055957705978 as a PS4 game disc, but Alza lists the box with a 'Key for PS Store' note; no Redump/in-hand evidence of a disc, and release dates conflict.",
+    "physical": {
+     "confirmed": false,
+     "shipped": null,
+     "evidence": [
+      "https://www.argos.co.uk/product/7413834",
+      "https://b2b.enarxis.eu/ps4-fury-of-dracula-digital-edition",
+      "https://www.digitec.ch/en/s1/product/nomad-games-fury-of-dracula-digital-edition-ps4-video-games-47919332",
+      "https://m.alza.at/gaming/fury-of-dracula-digital-edition-ps4-d12438586.htm"
+     ],
+     "note": "Enarxis (scout-cited) spec: Game Disc yes, Blu-ray. Argos snippet: 'Game disc', release 6 Sep 2024 (another Argos listing says 1 May 2025). Digitec: 31 Oct 2024. Alza: 'PS4 - box', licence type Box, 'Key for PS Store' (could be template text, but unresolved). Need disc photo or Redump entry before accepting."
+    },
+    "english": {
+     "onDisc": null,
+     "requiresPatch": null,
+     "evidence": [],
+     "note": "English game, but disc contents unconfirmed."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "5055957705978",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": null,
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "Conflicting: 2024-09-06 (Argos/Enarxis), 2024-10-31 (Digitec), Aug 2024 (Alza), 2025-05-01 (second Argos)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Need to rule out code-in-box. Digital adaptation of a board game; online play needs PS Plus."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "HELD",
+   "census_id": null,
+   "holdReason": "Physical format unresolved: Argos, Enarxis and Digitec list EAN 5055957705978 as a PS4 disc, but Alza describes the same box as a PS Store key; no Redump entry or in-hand photo, and release dates conflict (Aug/Sep/Oct 2024, May 2025)."
+  },
+  {
+   "source_id": "sc-ps4-game-knights-of-pen-and-paper-plus-1-deluxier-edition",
+   "package_id": "sc-ps4-case-eu-knights-of-pen-and-paper-plus-1-deluxier-edition",
+   "batch": "024",
+   "source": "shelf-check-batch-024-2026-12-15.csv",
+   "title": "Knights of Pen & Paper +1 Deluxier Edition",
+   "package": "Knights of Pen & Paper +1 Deluxier Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "4260558695615",
+    "serial": "CUSA-11548",
+    "other": "Strictly Limited #7",
+    "date": "2019-11-26"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Strictly Limited Games #7 is PS4-only (SLG release page), physical 2018-05-27; EAN 4260558695615 on PriceCharting PAL with sales. Scout's 2019-11-26 date is wrong.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.strictlylimitedgames.com/releases/knights-of-pen-and-paper/",
+      "https://vgcollect.com/item/145433",
+      "https://www.mobygames.com/game/108537/knights-of-pen-paper-1-deluxier-edition/releases/playstation-4/",
+      "https://www.pricecharting.com/game/pal-playstation-4/knights-of-pen-&-paper-+1-deluxier-edition"
+     ],
+     "note": "SLG release page lists PlayStation 4 as the only platform for #7; VGCollect: 1,600 numbered copies worldwide (copy count not stated by SLG). Not a Switch/Vita release."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-il/product/EP1302-CUSA11548_00-KNIGHTSPENPAPER1"
+     ],
+     "note": "Game ships in English on the EU PS Store product the disc corresponds to; disc language list not directly seen."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4260558695615",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-11548",
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "Strictly Limited #7",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2018-05-27",
+      "source": "Strictly Limited Games release page (VGCollect gives 2018-05-29)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "CUSA11548 confirmed only as the EU PS Store title ID (EP1302-CUSA11548), not seen on case. Scout date 2019-11-26 is a PriceCharting sale date. Sequel (Deluxiest Edition) is separate and not on this disc."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3323,
+   "censusTitle": "Knights of Pen & Paper +1 Deluxier Edition",
+   "aliases": [
+    "Knights of Pen and Paper +1"
+   ],
+   "productMapping": null,
+   "price": {
+    "cib": 35.17,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/knights-of-pen-&-paper-+1-deluxier-edition"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/cd6fa715b4408111d046bdfa13f5aaad692ec6963edef8a590b660ffaea6d125/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-phantom-brave-the-lost-hero",
+   "package_id": "sc-ps4-case-na-phantom-brave-the-lost-hero-deluxe-edition",
+   "batch": "025",
+   "source": "shelf-check-batch-025-2026-12-15.csv",
+   "title": "Phantom Brave: The Lost Hero",
+   "package": "Phantom Brave: The Lost Hero – Deluxe Edition",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810100864743",
+    "serial": null,
+    "other": null,
+    "date": "2025-01-30"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "PS4 physical Deluxe Edition listed by Target (UPC 810100864743, street 2025-01-30, 'Physical'), GameStop (new and pre-owned) and Best Buy; NISA launched PS5/PS4/Switch Jan 30 2025.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.target.com/p/-/A-92606431",
+      "https://www.gamestop.com/video-games/playstation-4/products/phantom-brave-the-lost-hero---deluxe-edition---playstation-4/20014071-670822cd.html",
+      "https://www.bestbuy.com/site/6587962.p",
+      "https://gematsu.com/2024/09/phantom-brave-the-lost-hero-launches-january-30-2025-for-ps5-ps4-and-switch-worldwide-in-spring-2025-for-pc"
+     ],
+     "note": "GameStop offers pre-owned PS4 copies (implies shipped). Target is scout-cited; GameStop/Best Buy/Gematsu are independent. Rarewaves lists a different PS4 Deluxe barcode 0810100864750 (possibly another region/SKU)."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/concept/10009628"
+     ],
+     "note": "PS Store: voice English/Japanese, text English/French. Physical disc language list not read directly but NA NISA release."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810100864743",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": null,
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2025-01-30",
+      "source": "Target street date; Gematsu/NISA announcement"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Deluxe Edition adds a digital soundtrack code and art book; game is on disc. GameStop names Koei Tecmo as brand (likely distributor data); publisher is NIS America."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3324,
+   "censusTitle": "Phantom Brave: The Lost Hero",
+   "aliases": [
+    "Phantom Brave: The Lost Hero Deluxe Edition"
+   ],
+   "productMapping": {
+    "package": "Phantom Brave: The Lost Hero – Deluxe Edition",
+    "ids": [
+     3324
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-shantae-advance-risky-revolution",
+   "package_id": "sc-ps4-case-na-shantae-advance-risky-revolution",
+   "batch": "025",
+   "source": "shelf-check-batch-025-2026-12-15.csv",
+   "title": "Shantae Advance: Risky Revolution",
+   "package": "Shantae Advance: Risky Revolution",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "840486503974",
+    "serial": null,
+    "other": "Limited Run PS4 #588",
+    "date": "2026-01-15"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #588 PS4 disc: PriceCharting matching UPC with a used/tested loose sale (2026-01-15) and many sealed sales from Oct 2025; WayForward confirms physical console editions.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/shantae-advance-risky-revolution",
+      "https://wayforward.com/news/shantae-advance-risky-revolution-physical-version-preorders-now-live",
+      "https://videogamesplus.ca/products/shantae-advance-risky-revolution-limited-run-games-588-playstation-4"
+     ],
+     "note": "Physical preorders ran Aug 8 - Sep 7, 2025. Costumes from the digital Deluxe Edition are on the disc."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/concept/10014676"
+     ],
+     "note": "English-developed WayForward game."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "840486503974",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "588",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "Scout's 2026-01-15 is only the first located resale (the loose sale date), not a release date; PriceCharting's April 21, 2025 predates preorders and is wrong."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Distinct game from Shantae: Risky's Revenge. PS5 is #157 - one PriceCharting PS4 sale is mislabeled #157."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3325,
+   "censusTitle": "Shantae Advance: Risky Revolution",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 48.45,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/shantae-advance-risky-revolution"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/7rfcoy3p65lkq2nd/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-front-mission-1st-remake",
+   "package_id": "sc-ps4-case-jp-front-mission-1st-remake",
+   "batch": "026",
+   "source": "shelf-check-batch-026-2026-12-15.csv",
+   "title": "Front Mission 1st: Remake",
+   "package": "Front Mission 1st: Remake",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4580650750150",
+    "serial": null,
+    "other": "PLJM-17305",
+    "date": "2023-12-14"
+   },
+   "verification": {
+    "verdict": "HOLD",
+    "reason": "The Japanese PS4 disc exists and shipped (Rainy Frog, 2023-12-14, PLJM-17305, JAN 4580650750150). No source specific to the Japanese PS4 disc confirms English. The Japanese PS Store lists English for the PS4 digital build, and Rainy Frog's sibling discs (FM3rd, Night Slashers) are multi-language, so English is very likely but unconfirmed. Check the back of the box or a Play-Asia listing of the Japanese PS4 version.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://rainyfrog.com/en/game/front_mission_1st",
+      "https://www.4gamer.net/games/711/G071155/20231214002/",
+      "https://www.cdjapan.co.jp/product/PLJM-17305"
+     ],
+     "note": "4Gamer reported Rainy Frog started selling the PS4/PS5 package on 2023-12-14 at 4,950 yen with the original manual booklet. CDJapan lists the PS4 version as PLJM-17305 / JAN 4580650750150. The PS4 package is the full game; Rainy Frog is the publisher of the Japanese physical edition."
+    },
+    "english": {
+     "onDisc": null,
+     "requiresPatch": null,
+     "evidence": [
+      "https://www.playstation.com/ja-jp/games/front-mission-1st-remake/"
+     ],
+     "note": "The Japanese PS Store (Forever Entertainment's digital release) lists English among the PS4 display languages. Rainy Frog's page, CDJapan and 4Gamer do not state the disc's languages. No Play-Asia listing for the Japanese PS4 version was found; the only one found is the European Limited Edition. The scout's claim that Play-Asia lists English for the exact Japanese PS4 SKU could not be confirmed."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4580650750150",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "PLJM-17305",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2023-12-14",
+      "source": "Rainy Frog product page; 4Gamer 2023-12-14 article; CDJapan"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None beyond the unconfirmed disc English. The Western physical editions (Microids) are PS5/Switch/Xbox; the only PS4 disc found is the Japanese one."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "HELD",
+   "census_id": null,
+   "holdReason": "English on the disc unconfirmed: the Rainy Frog Japanese PS4 package (PLJM-17305, JAN 4580650750150, 2023-12-14) is confirmed shipped, but only the Japanese PS Store digital build lists English; no disc language listing found."
+  },
+  {
+   "source_id": "sc-ps4-game-front-mission-2-remake",
+   "package_id": "sc-ps4-case-na-front-mission-2-remake",
+   "batch": "026",
+   "source": "shelf-check-batch-026-2026-12-15.csv",
+   "title": "Front Mission 2: Remake",
+   "package": "Front Mission 2: Remake",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810148577278",
+    "serial": null,
+    "other": "Limited Run PS4 #573",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #573 PS4 listed by Best Buy CA with UPC 810148577278; multiple live brand-new '#573 PS4' resale listings (RetroCharting) and an in-stock sealed copy; English listed.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.bestbuy.ca/en-ca/product/front-mission-2-remake-limited-run-573-playstation-4/19867740",
+      "https://retrocharting.com/games/front-mission-2-remake-playstation-4-price-guide-values",
+      "https://tokyogamestory.com/en/playstation-4-ps4-all/14076-front-mission-2-remake-ps4-us-limited-run-games-multilingualstrategy-jrpg-new-810148577278.html"
+     ],
+     "note": "Preorders Jan 17 - Feb 16, 2025. No sold-price history found (PriceCharting PS4 page blocked/not located), but several resellers have sealed #573 copies in hand. Tokyogamestory is a scout URL."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://tokyogamestory.com/en/playstation-4-ps4-all/14076-front-mission-2-remake-ps4-us-limited-run-games-multilingualstrategy-jrpg-new-810148577278.html",
+      "https://store.playstation.com/en-us/concept/10010191"
+     ],
+     "note": "Retailer lists English plus DE/ES/IT/FR/PT/ZH/JA for the US LRG disc (scout URL); the remake's Western release is in English."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810148577278",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "573",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "No source states the physical ship date."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Collector's Edition does not add a game. RetroCharting credits publisher 'Rainy Frog' (that is likely another region's physical) - not this SKU."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3326,
+   "censusTitle": "Front Mission 2: Remake",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-front-mission-3-remake",
+   "package_id": "sc-ps4-case-jp-front-mission-3-remake",
+   "batch": "026",
+   "source": "shelf-check-batch-026-2026-12-15.csv",
+   "title": "Front Mission 3: Remake",
+   "package": "Front Mission 3rd: Remake",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4580650750372",
+    "serial": null,
+    "other": "PLJM-17464",
+    "date": "2026-04-23"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Japanese PS4 package (Rainy Frog, PLJM-17464, JAN 4580650750372) released 2026-04-23. Play-Asia's Japan-version PS4 listing shows English subtitles.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.cdjapan.co.jp/product/PLJM-17464",
+      "https://www.rpgsite.net/news/19361-front-mission-3-remake-will-have-physical-playstation-5-4-releases-in-japan-on-april-23",
+      "https://www.gamer.ne.jp/news/202604230064/",
+      "https://www.rainyfrog.com/en/game/front_mission_3rd"
+     ],
+     "note": "CDJapan: PS4, 2026-04-23, PLJM-17464, JAN 4580650750372, region free. Gamer.ne.jp (2026-04-23, seen in search snippet only; page returned 403) reported that sales of the PS5/PS4 package had started. Rainy Frog's own page lists dates for Switch and PS5 only, not PS4, but it links PS4 retailers and shows a PS4 package image."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.play-asia.com/en/front-mission-3-remake-multi-language/13/70jijt"
+     ],
+     "note": "Play-Asia's listing (PS4, version Japan, brand Rainy Frog) shows subtitles in Japanese, English, French, Italian, German, Spanish, Portuguese and Traditional Chinese."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4580650750372",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "PLJM-17464",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2026-04-23",
+      "source": "CDJapan; RPG Site; Gamer.ne.jp"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Do not confuse it with the PS5 package (JAN 4580650750389 is linked on Rainy Frog's page; PS5 role not independently confirmed). Census title 'Front Mission 3: Remake' vs Japanese package spelling 'Front Mission 3rd: Remake'. Amazon.co.jp had an exclusive cover design (variant, same identity)."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3327,
+   "censusTitle": "Front Mission 3: Remake",
+   "aliases": [
+    "Front Mission 3rd: Remake"
+   ],
+   "productMapping": {
+    "package": "Front Mission 3rd: Remake",
+    "ids": [
+     3327
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://st.cdjapan.co.jp/pictures/l/02/32/PLJM-17464.jpg?v=1",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-night-slashers-remake",
+   "package_id": "sc-ps4-case-jp-night-slashers-remake",
+   "batch": "026",
+   "source": "shelf-check-batch-026-2026-12-15.csv",
+   "title": "Night Slashers: Remake",
+   "package": "Night Slashers: Remake",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4580650750273",
+    "serial": null,
+    "other": "PLJM-17415",
+    "date": "2025-02-20"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Japanese PS4 package (Rainy Frog, PLJM-17415, JAN 4580650750273) released 2025-02-20. COGconnected says the Japan-only physical release for PS4/PS5/Switch has full English support.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.rainyfrog.com/en/game/night-slashers-remake",
+      "https://www.cdjapan.co.jp/product/PLJM-17415",
+      "https://joshinweb.jp/toy/27072/4580650750273.html"
+     ],
+     "note": "Rainy Frog lists the release as 02-20-2025 at 3,850 yen. CDJapan: PS4, PLJM-17415, JAN 4580650750273. Japan-based eBay listings show the same MPN and UPC as a multi-language edition (search snippets only)."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://cogconnected.com/2024/12/night-slashers-remake-is-getting-a-physical-release-next-year-for-switch-ps4-and-ps5/"
+     ],
+     "note": "COGconnected: the physical release for PS4, PS5 and Switch 'includes full English language support', with distribution handled by Rainy Frog. An eBay listing snippet shows a language list that includes English."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4580650750273",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "PLJM-17415",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2025-02-20",
+      "source": "Rainy Frog; CDJapan; COGconnected"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. The PS5 version (ELJM-30606) is a separate SKU."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3328,
+   "censusTitle": "Night Slashers: Remake",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://st.cdjapan.co.jp/pictures/l/02/23/PLJM-17415.jpg?v=1",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-cross-tails",
+   "package_id": "sc-ps4-case-jp-cross-tails",
+   "batch": "027",
+   "source": "shelf-check-batch-027-2026-12-15.csv",
+   "title": "Cross Tails",
+   "package": "Cross Tails",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4589871980421",
+    "serial": null,
+    "other": "PLJM-17252",
+    "date": "2023-07-20"
+   },
+   "verification": {
+    "verdict": "HOLD",
+    "reason": "KEMCO confirms a Japanese PS4 package (2023-07-20, 3,600 yen). No independent source confirms English on that disc, nor the JAN or serial. The scout's Play-Asia claim could not be found.",
+    "physical": {
+     "confirmed": true,
+     "shipped": null,
+     "evidence": [
+      "https://www.kemco.jp/infopage/information20230414.html"
+     ],
+     "note": "KEMCO's April 2023 press release lists a PS4 package version (3,600 yen) for 2023-07-20, marked 'scheduled' (予定), alongside the download version. No retailer or used-stock page was reachable to confirm it shipped (Suruga-ya returns 403)."
+    },
+    "english": {
+     "onDisc": null,
+     "requiresPatch": null,
+     "evidence": [
+      "https://store.playstation.com/en-id/concept/10006996"
+     ],
+     "note": "The Asian PS Store lists 'Cross Tails (English, Japanese)', dated 2023-07-20. KEMCO's Japanese page does not state the package languages. No Play-Asia or retailer page confirming English on PLJM-17252 was found."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4589871980421",
+      "status": "unverified"
+     },
+     "serial": {
+      "value": "PLJM-17252",
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2023-07-20",
+      "source": "KEMCO press release (scheduled date)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None on content. The game needs confirmation of English on the disc and of the identifiers."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "HELD",
+   "census_id": null,
+   "holdReason": "English on the disc unconfirmed: KEMCO confirms a Japanese PS4 package (2023-07-20) but gives no languages; JAN and serial not independently confirmed."
+  },
+  {
+   "source_id": "sc-ps4-game-ib",
+   "package_id": "sc-ps4-case-jp-ib",
+   "batch": "027",
+   "source": "shelf-check-batch-027-2026-12-15.csv",
+   "title": "Ib",
+   "package": "Ib",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4589794580470",
+    "serial": null,
+    "other": "PLJM-17324",
+    "date": "2024-03-14"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "PLAYISM released a PS4/PS5 package on 2024-03-14. PLAYISM's announcement lists 11 languages including English. The JAN and serial were not independently confirmed.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://playism.com/news/2024/0314/1556",
+      "https://game.watch.impress.co.jp/docs/news/1575162.html",
+      "https://www.pricecharting.com/game/12966848"
+     ],
+     "note": "PLAYISM's launch announcement: PS4/PS5 released 2024-03-14. Standard package 4,400 yen with an A5 art book permanently included; limited package 5,500 yen adds the 'Milk Puzzle'. PriceCharting has an 'Ib [Deluxe Edition] JP Playstation 4' entry (search snippet only)."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://playism.com/news/2024/0314/1556"
+     ],
+     "note": "PLAYISM lists supported languages as Japanese, English, Traditional Chinese, Simplified Chinese, Korean, French, Spanish, German, Italian, Thai and Portuguese. Languages were supported at launch, with no later patch involved."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4589794580470",
+      "status": "unverified"
+     },
+     "serial": {
+      "value": "PLJM-17324",
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2024-03-14",
+      "source": "PLAYISM news 2024-03-14"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "The Deluxe/limited package (Milk Puzzle) is the same identity. The PLAYISM store pages returned 429, so the JAN and PLJM could not be checked."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3329,
+   "censusTitle": "Ib",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/12966848",
+     "cib": "$23.92 (Ib [Deluxe Edition], not the standard edition)",
+     "seen": "2026-12-17 (search snippet)"
+    },
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-melon-journey-bittersweet-memories",
+   "package_id": "sc-ps4-case-jp-melon-journey-bittersweet-memories",
+   "batch": "027",
+   "source": "shelf-check-batch-027-2026-12-15.csv",
+   "title": "Melon Journey: Bittersweet Memories",
+   "package": "Melon Journey: Bittersweet Memories",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4580695760473",
+    "serial": null,
+    "other": "PLJM-17165",
+    "date": "2023-03-09"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Beep Japan released a PS4 package on 2023-03-09 (3,828 yen). Beep Japan's own Japanese PS Store listing shows English as a display language. Japan-seller listings carry PLJM-17165 / JAN 4580695760473.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.4gamer.net/games/658/G065887/",
+      "https://www.gamer.ne.jp/news/202303090021/",
+      "https://www.ebay.de/itm/176552530018"
+     ],
+     "note": "4Gamer's PS4 page: Beep Japan, 2023-03-09, package 3,828 yen. Gamer.ne.jp reported the PS5/PS4/Switch release that day. An eBay listing (snippet only) shows a PS4 copy with MPN PLJM-17165 / UPC 4580695760473, region free."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.playstation.com/ja-jp/games/melon-journey-bittersweet-memories/",
+      "https://www.play-asia.com/melon-journey-bittersweet-memories-english/13/70fo67"
+     ],
+     "note": "The Japanese PS Store page (publisher Beep Japan, dated 2023-03-08) lists display languages Simplified/Traditional Chinese, Japanese, English and Korean. The list is not split by platform. Play-Asia's Japan-version listing of the Beep Japan package is the Switch version and lists Japanese and English. No Play-Asia PS4 listing was found, so the scout's claim that Play-Asia confirms English on PLJM-17165 could not be confirmed. English on the PS4 disc is inferred from the same publisher's build; an exact PS4 disc check would make it certain."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4580695760473",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "PLJM-17165",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2023-03-09",
+      "source": "4Gamer; Gamer.ne.jp"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Western releases (XSEED digital) are a separate edition of the same identity. Game*Spark reported crash reports at the Japanese launch."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "HELD",
+   "census_id": null,
+   "holdReason": "English on the disc unconfirmed: Beep Japan PS4 package (2023-03-09, PLJM-17165) confirmed, but English rests on the platform-agnostic Japanese PS Store language list; the Play-Asia listing is the Switch version."
+  },
+  {
+   "source_id": "sc-ps4-game-gnosia",
+   "package_id": "sc-ps4-case-jp-gnosia",
+   "batch": "028",
+   "source": "shelf-check-batch-028-2026-12-15.csv",
+   "title": "Gnosia",
+   "package": "Gnosia",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4589794580456",
+    "serial": null,
+    "other": "PLJM-17310",
+    "date": "2023-12-14"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "PLAYISM released the PS4 package alongside the digital version on 2023-12-14 (5,280 yen). Famitsu lists the supported languages as Japanese, English and Simplified Chinese.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.famitsu.com/news/202312/14327866.html",
+      "https://www.gamespark.jp/article/2023/12/14/136825.html",
+      "https://www.ebay.com/itm/404680180844"
+     ],
+     "note": "Famitsu: PS4 package released 2023-12-14 at 5,280 yen. First-print bonuses were two reversible jackets and Jonas's dog tag; a store-exclusive deluxe edition (9,900 yen) adds the 'Silver Key'. An eBay listing (snippet only) shows MPN PLJM-17310, PLAYISM, NTSC-J, multi-language."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.famitsu.com/news/202312/14327866.html",
+      "https://store.playstation.com/en-id/product/UP0969-CUSA42998_00-0000000000GNOSIA"
+     ],
+     "note": "Famitsu: '対応言語：日本語・英語・中国語（簡体字）' for the release. The PS Store lists PS4 screen languages as Simplified Chinese, English and Japanese."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4589794580456",
+      "status": "unverified"
+     },
+     "serial": {
+      "value": "PLJM-17310",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2023-12-14",
+      "source": "Famitsu; Game*Spark"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "First-print and deluxe extras do not create another identity. The JAN appears only on the scout's Tokyo Game Story URL."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3330,
+   "censusTitle": "Gnosia",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-mushoku-tensei-jobless-reincarnation-quest-of-memories",
+   "package_id": "sc-ps4-case-jp-mushoku-tensei-jobless-reincarnation-quest-of-memories",
+   "batch": "028",
+   "source": "shelf-check-batch-028-2026-12-15.csv",
+   "title": "Mushoku Tensei: Jobless Reincarnation – Quest of Memories",
+   "package": "Mushoku Tensei: Jobless Reincarnation – Quest of Memories",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4573592701878",
+    "serial": null,
+    "other": "PLJM-17354",
+    "date": "2024-06-20"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Bushiroad released standard and first-run-limited PS4 packages on 2024-06-20. Dengeki Online lists the languages as Japanese, English and Traditional Chinese. The JAN and serial were not independently confirmed.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://dengekionline.com/article/202404/2529"
+     ],
+     "note": "Dengeki: standard PS5/PS4/Switch package 6,380 yen, first-run limited package 9,680 yen, worldwide simultaneous release 2024-06-20. The official site (mushokutensei-qom.bushiroad.com) returned 404."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://dengekionline.com/article/202404/2529",
+      "https://store.playstation.com/en-th/product/HP6931-CUSA48149_00-0544296804683053"
+     ],
+     "note": "Dengeki lists supported languages as Japanese, English and Traditional Chinese for the release. The PS Store lists English, Japanese and Traditional Chinese screen languages with Japanese voice only."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4573592701878",
+      "status": "unverified"
+     },
+     "serial": {
+      "value": "PLJM-17354",
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2024-06-20",
+      "source": "Dengeki Online"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Licensed anime tie-in, but a full-price RPG, so it is not shovelware. The limited box is the same identity. Japanese voice only."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3331,
+   "censusTitle": "Mushoku Tensei: Jobless Reincarnation – Quest of Memories",
+   "aliases": [
+    "Mushoku Tensei: Jobless Reincarnation Quest of Memories",
+    "Mushoku Tensei Quest of Memories"
+   ],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-magicians-dead-force-of-the-soul",
+   "package_id": "sc-ps4-case-jp-magicians-dead-force-of-the-soul",
+   "batch": "028",
+   "source": "shelf-check-batch-028-2026-12-15.csv",
+   "title": "Magicians Dead: Force of the Soul",
+   "package": "Magicians Dead: Force of the Soul",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4571331333410",
+    "serial": null,
+    "other": "PLJM-17218",
+    "date": "2023-12-28"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "PS4-only Japanese release by Oizumi Amuzio and Byking on 2023-12-28 (standard package 7,480 yen). Post-launch reports say it includes English text. Curator note: the game is built around team PvP.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.gematsu.com/2023/09/magicians-dead-force-of-the-soul-launches-december-28-in-japan",
+      "https://www.gamespark.jp/article/2023/12/28/137209.html",
+      "https://www.value-press.com/pressrelease/330221"
+     ],
+     "note": "Gematsu confirms a December 28 PS4 launch in Japan with a physical release. Game*Spark (2023-12-28) reported the release. Pricing: download 6,800 yen, standard package 7,480 yen, limited 9,900 yen. PLJM-17218 / UPC 4571331333410 appear together only in an eBay listing snippet."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.neogaf.com/threads/magicians-dead-force-of-the-soul-ps4-is-out-now-in-japan-and-it-has-english-language-support-text-only.1665164/",
+      "https://tokyogamestory.com/en/playstation-4-ps4-all/8662-magicians-dead-force-of-the-soul-ps4-japan-game-in-english-new-action-4571331333410.html"
+     ],
+     "note": "The NeoGAF thread title says the game was out in Japan with English text support (text only); the thread itself returned 403. Tokyo Game Story (a scout URL) lists the game language as Japanese and English for the exact JAN. Evidence is moderate: no publisher statement on languages was found because the official site returned 404."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4571331333410",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "PLJM-17218",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2023-12-28",
+      "source": "Gematsu; Game*Spark; value-press release"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Primarily an online 3v3 team battle game; offline value rests on its story and other modes. The current status of online play was not checked. English is text only, with Japanese voices. Limited Edition extras are the same identity."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "HELD",
+   "census_id": null,
+   "holdReason": "English and offline value unconfirmed: the Japanese PS4 package (2023-12-28, PLJM-17218) is confirmed, but English text rests on a forum thread title plus the scout's retailer URL, and the game centres on online 3v3 battles whose current status was not checked."
+  },
+  {
+   "source_id": "sc-ps4-game-phantom-breaker-omnia",
+   "package_id": "sc-ps4-case-na-phantom-breaker-omnia",
+   "batch": "029",
+   "source": "shelf-check-batch-029-2026-12-15.csv",
+   "title": "Phantom Breaker: Omnia",
+   "package": "Phantom Breaker: Omnia",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "819976029416",
+    "serial": null,
+    "other": "Limited Run PS4 #452",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #452 PS4 standard marked Manufacturing Complete/Sold Out; PriceCharting matching UPC with CIB sales since 2023; LRG lists English text and voice per scout and region-free disc.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://limitedrungames.com/products/limited-run-452-phantom-breaker-omnia-ps4",
+      "https://www.pricecharting.com/game/playstation-4/phantom-breaker-omnia",
+      "https://videogamesplus.ca/products/phantom-breaker-omnia-limited-run-games-452-ps4"
+     ],
+     "note": "PriceCharting CIB sales from 2023-04-13 onward."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/concept/10000338"
+     ],
+     "note": "Western release by Rocket Panda Games with English; LRG language field not directly read (429)."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "819976029416",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "452",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "PriceCharting shows November 21, 2022 (not independently confirmed); digital launch March 15, 2022."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Collector's Edition (same #452) adds no game; Switch is #135."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3332,
+   "censusTitle": "Phantom Breaker: Omnia",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 53.37,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/phantom-breaker-omnia"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/38f4f8e296a41e83a38f087cefc240904da7733776daaa53718b3195a259080b/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-unmetal",
+   "package_id": "sc-ps4-case-eu-unmetal",
+   "batch": "030",
+   "source": "shelf-check-batch-030-2026-12-16.csv",
+   "title": "UnMetal",
+   "package": "UnMetal",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "8436016711968",
+    "serial": null,
+    "other": null,
+    "date": "2023-06-30"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Tesura's page lists Standard and Collector's physical editions dated 30/06/2023 with English text. VGNYsoft ties EAN 8436016711968 to Tesura's PS4 standard edition. PriceCharting shows PAL PS4 standard and CE entries, with CE eBay sales in Sept 2024 and Apr 2025.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://en.tesuragames.com/games/unmetal/",
+      "https://www.vgnysoft.com/product-page/unmetal-playstation-4",
+      "https://www.pricecharting.com/game/5428534",
+      "https://www.pricecharting.com/game/5693176",
+      "https://ecommerce.datablitz.com.ph/products/ps4-unmetal-collectors-edition-reg-2-eng-eu"
+     ],
+     "note": "The PriceCharting PAL standard entry lists 1 disc. Kotaku lists a Versus Evil-credited CE on 1 Aug 2023, so dates differ by source."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://en.tesuragames.com/games/unmetal/"
+     ],
+     "note": "Voice ES/EN; text includes English."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "8436016711968",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2023-06-30",
+      "source": "Tesura Games product page (other retailer listings say Q3 2023 / 1 Aug 2023)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. The CE extras are not a separate game."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3333,
+   "censusTitle": "UnMetal",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 41.27,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/5428534"
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-the-tartarus-key",
+   "package_id": "sc-ps4-case-eu-the-tartarus-key",
+   "batch": "030",
+   "source": "shelf-check-batch-030-2026-12-16.csv",
+   "title": "The Tartarus Key",
+   "package": "The Tartarus Key",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "640516582968",
+    "serial": null,
+    "other": "Super Rare PS4 #4",
+    "date": "2023-10-12"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Super Rare Games PS4 #4 (1,000 copies, sold out, PS4 disc included); museum catalogue lists Blu-ray with EAN 0640516582968.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://superraregames.com/products/ps4-4-the-tartarus-key-ps4",
+      "https://thegamesdb.net/game.php?id=126797",
+      "https://www.computinghistory.org.uk/det/72089/The-Tartarus-Key/"
+     ],
+     "note": "Museum holding a physical copy (scout-cited) plus independent SRG store page and TheGamesDB."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-gb/concept/10004403"
+     ],
+     "note": "English-language game; SRG release."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "640516582968",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "Super Rare PS4 #4",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2023-10-12",
+      "source": "Centre for Computing History; TheGamesDB says copies 'made available' Oct 12 2023 (SRG on-sale date; ship date may be later)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3334,
+   "censusTitle": "The Tartarus Key",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-steel-assault",
+   "package_id": "sc-ps4-case-na-steel-assault",
+   "batch": "030",
+   "source": "shelf-check-batch-030-2026-12-16.csv",
+   "title": "Steel Assault",
+   "package": "Steel Assault",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": null,
+    "serial": null,
+    "other": "Limited Run PS4 #585",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #585 PS4 exists; PriceCharting shows ~27 sales from Sept 2025 including used 'Very Good' copy; eBay.de sealed ESRB copy. UPC still unknown.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://limitedrungames.com/products/limited-run-585-steel-assault-ps4",
+      "https://www.pricecharting.com/game/playstation-4/steel-assault",
+      "https://www.ebay.de/itm/306494423194"
+     ],
+     "note": "PriceCharting release date October 31, 2025; earliest listed sale 2025-09-24."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-id/concept/10006284"
+     ],
+     "note": "PS Store lists English (with Simplified Chinese, Japanese); LRG PS4 page has no language field in snippets."
+    },
+    "identifiers": {
+     "ean": {
+      "value": null,
+      "status": "unverified"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "585",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2025-10-31",
+      "source": "PriceCharting (approximate; one sale predates it)."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Switch #179 is a different SKU."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3335,
+   "censusTitle": "Steel Assault",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 43,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/steel-assault"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/jazivqwoezqmdfwz/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-sword-of-elpisia",
+   "package_id": "sc-ps4-case-na-sword-of-elpisia",
+   "batch": "030",
+   "source": "shelf-check-batch-030-2026-12-16.csv",
+   "title": "Sword of Elpisia",
+   "package": "Sword of Elpisia",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810105677195",
+    "serial": null,
+    "other": "Limited Run PS4 #514",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "KEMCO press release announced LRG physical PS4; LRG #514 sold out; PriceCharting matching UPC, 1,000-copy run, 27 sales incl. loose disc since Oct 2023.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://kemco-games.com/global/pr/swel_ps5_ps4_lrg.html",
+      "https://www.pricecharting.com/game/playstation-4/sword-of-elpisia",
+      "https://www.bestbuy.ca/en-ca/product/sword-of-elpisia-limited-run-games-ps4/19284377"
+     ],
+     "note": "Physical announced May 12, 2023; preorders closed June 11, 2023. First PriceCharting sale 2023-10-17."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.kemco.jp/game/elpisia/en"
+     ],
+     "note": "KEMCO English-localized RPG; LRG language field not read directly."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810105677195",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "514",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "PriceCharting's May 12, 2023 is the announcement date, not ship date."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Low-budget KEMCO/Exe-Create RPG; ESRB notes in-game purchases. Not shovelware by usual standard. Some resale titles mislabel it #519."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3336,
+   "censusTitle": "Sword of Elpisia",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 27.84,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/sword-of-elpisia"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/a139e3ff6543c30cd1b87411083770a3a03c770b250f375195d6df6174199f58/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-skinny-and-franko-fists-of-violence",
+   "package_id": "sc-ps4-case-na-skinny-and-franko-fists-of-violence",
+   "batch": "030",
+   "source": "shelf-check-batch-030-2026-12-16.csv",
+   "title": "Skinny & Franko: Fists of Violence",
+   "package": "Skinny & Franko: Fists of Violence",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": null,
+    "serial": null,
+    "other": null,
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Limited Legacy Games PS4 disc (1,000 units) with UPC 197644870134; PriceCharting shows CIB and new sales from Aug 2025; multiple retailers.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/skinny-and-franko-fists-of-violence",
+      "https://www.vgnysoft.com/product-page/skinny-and-franko-fist-of-violence-playstation-4",
+      "https://videogamesplus.ca/products/skinny-and-franko-fist-of-violence-physical-standard-version-playstation-4"
+     ],
+     "note": "Limited Legacy product page would not render. A rare variant (Noir) cover also exists - same game."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.xbox.com/en-US/games/store/_/9P5MLK30LTL7"
+     ],
+     "note": "English store listings and US physical release; disc language list not directly seen (inferred)."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "197644870134",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": null,
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "PriceCharting April 28, 2024 likely conflates the April 28, 2023 digital date; not confirmed."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Noir/variant cover is not a separate identity."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3337,
+   "censusTitle": "Skinny & Franko: Fists of Violence",
+   "aliases": [
+    "Skinny and Franko: Fist of Violence"
+   ],
+   "productMapping": null,
+   "price": {
+    "cib": 41,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/skinny-and-franko-fists-of-violence"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/mhj2mw3o4xbqmqyo/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-trip-world-dx",
+   "package_id": "sc-ps4-case-na-trip-world-dx",
+   "batch": "031",
+   "source": "shelf-check-batch-031-2026-12-16.csv",
+   "title": "Trip World DX",
+   "package": "Trip World DX",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810105676907",
+    "serial": null,
+    "other": "LRG PS4 #512",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #512 PS4 disc: PriceCharting matching UPC with CIB and sealed sales since May 2024; MobyGames lists PS4 mail-order release Feb 15, 2024.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/trip-world-dx",
+      "https://mobygames.com/game/217966/trip-world-dx/releases",
+      "https://www.ebay.com/itm/156717622318"
+     ],
+     "note": "eBay listing gives catalog MRLR-0512-CVR."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/concept/10008072"
+     ],
+     "note": "Largely wordless platformer; English menus/museum. LRG language field not read directly."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810105676907",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "MRLR-0512-CVR (catalog number per eBay)",
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "512",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2024-02-15",
+      "source": "MobyGames (mail-order release, distributed by Limited Run Games); PriceCharting says Feb 23, 2024."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Collector's edition adds no game."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3338,
+   "censusTitle": "Trip World DX",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 16.6,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/trip-world-dx"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/ef158c2987a0a40f93cfee95803a8d32634927789697d65906b5ca9d419e0cce/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-the-sorrowvirus-a-faceless-short-story",
+   "package_id": "sc-ps4-case-na-the-sorrowvirus-a-faceless-short-story",
+   "batch": "031",
+   "source": "shelf-check-batch-031-2026-12-16.csv",
+   "title": "The Sorrowvirus: A Faceless Short Story",
+   "package": "The Sorrowvirus: A Faceless Short Story",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": null,
+    "serial": null,
+    "other": "LRG PS4 #510",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #510 PS4 page exists with English voice/text and region-free disc; VGCollect NA PS4 entry (UPC 810105674651, March 2024); eBay listings for LRG #510 PS4.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://limitedrungames.com/products/limited-run-510-the-sorrowvirus-a-faceless-short-story-ps4",
+      "https://vgcollect.com/item/263522",
+      "https://www.ebay.de/itm/376345302035"
+     ],
+     "note": "No sold-price history seen; shipment inferred from VGCollect catalog entry and multiple resale listings of the PS4 #510."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://limitedrungames.com/products/limited-run-510-the-sorrowvirus-a-faceless-short-story-ps4"
+     ],
+     "note": "LRG: Voice English; text English, French, Russian, Spanish, Turkish."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810105674651",
+      "status": "unverified"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "510",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2024-03",
+      "source": "VGCollect (month only)."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Very short game (roughly 30-45 minutes first run). Scout left EAN blank; VGCollect gives 810105674651 (single source). PS5 version is #54."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3339,
+   "censusTitle": "The Sorrowvirus: A Faceless Short Story",
+   "aliases": [
+    "The Sorrowvirus"
+   ],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://vgcollect.com/images/front-box-art/263522.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-stonefly",
+   "package_id": "sc-ps4-case-eu-stonefly-collectors-edition",
+   "batch": "031",
+   "source": "shelf-check-batch-031-2026-12-16.csv",
+   "title": "Stonefly",
+   "package": "Stonefly Collector’s Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "8436016712163",
+    "serial": null,
+    "other": null,
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "wog.ch lists the PS4 Collector's Edition (Tesura, developer Flight School Studio) as a Blu-ray with EAN 8436016712163, released 13 Mar 2024, with English text. Proshop and bigshopper corroborate the EAN.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/184666-Stonefly-Collectors-Edition",
+      "https://bigshopper.ie/product/stonefly-playstation-4-collectors-edition-2106496248.htm",
+      "https://www.proshop.dk/Spil/Stonefly-Collectors-Edition-Sony-PlayStation-4-Eventyr/3174560"
+     ],
+     "note": "Standard PS4 EAN 8436016712149 appears at Datablitz. CE contents: artbook (168 pp per wog.ch, 200 pp per other retailers), art print, enamel pin, washi tape, box."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/184666-Stonefly-Collectors-Edition"
+     ],
+     "note": "Texts DE/EN/FR/JA."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "8436016712163",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2024-03-13",
+      "source": "wog.ch"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3340,
+   "censusTitle": "Stonefly",
+   "aliases": [
+    "Stonefly Collector's Edition"
+   ],
+   "productMapping": {
+    "package": "Stonefly Collector's Edition",
+    "ids": [
+     3340
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://www.wog.ch/nas/cover_large/p4/ps4_stoneflyce.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-chronicles-of-2-heroes-amaterasus-wrath",
+   "package_id": "sc-ps4-case-eu-chronicles-of-2-heroes-amaterasus-wrath",
+   "batch": "031",
+   "source": "shelf-check-batch-031-2026-12-16.csv",
+   "title": "Chronicles of 2 Heroes: Amaterasu’s Wrath",
+   "package": "Chronicles of 2 Heroes: Amaterasu’s Wrath",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "8436016711685",
+    "serial": null,
+    "other": null,
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Tesura's page lists physical copies for NSW/PS4/PS5 dated 31/07/2023 with English text. EAN 8436016711685 is tied to the PS4 SKU by Best Buy Canada, Datablitz and Rarewaves.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://en.tesuragames.com/games/chronicles-of-2-heroes-amaterasus-wrath/",
+      "https://www.bestbuy.ca/en-ca/product/chronicles-of-2-heroes-amaterasu-s-wrath-playstation-4/19477183",
+      "https://ecommerce.datablitz.com.ph/products/ps4-chronicles-of-2-heroes-amaterasus-wrath-reg-2",
+      "https://www.rarewaves.com/products/8436016711685-ps4-chronicles-of-2-heroes-amaterasus-wrath.oembed"
+     ],
+     "note": "Shipment is inferred from multiple retailer SKUs; no completed-sale record was checked directly."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://en.tesuragames.com/games/chronicles-of-2-heroes-amaterasus-wrath/"
+     ],
+     "note": "Multi-language including English."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "8436016711685",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2023-07-31",
+      "source": "Tesura Games product page"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3341,
+   "censusTitle": "Chronicles of 2 Heroes: Amaterasu's Wrath",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/chronicles-of-2-heroes-amaterasu%27s-wrath",
+     "cib": null,
+     "seen": null
+    },
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-ved",
+   "package_id": "sc-ps4-case-eu-ved",
+   "batch": "031",
+   "source": "shelf-check-batch-031-2026-12-16.csv",
+   "title": "VED",
+   "package": "VED",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "5055957703127",
+    "serial": "CUSA-31593",
+    "other": null,
+    "date": "2024-12-13"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Scout EAN 5055957703127 is listed as the Fulqrum PS4 copy by car.gr, godpris.no and nabava.net. wog.ch lists a PS4 Blu-ray with English text/audio but a different EAN (5055957705046) and a 10 Dec 2024 date.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.wog.ch/de/index.cfm/details/product/205928-VED",
+      "https://www.car.gr/43521050",
+      "https://godpris.no/produkt/2068722",
+      "https://www.nabava.net/video-igre/ved-playstation-4-5055957703127-5055957703127-col-16752-cijena-662353841",
+      "https://ecommerce.datablitz.com.ph/products/ps4-ved"
+     ],
+     "note": "Two PS4 EANs are in circulation (5055957703127 and wog.ch's 5055957705046, German packaging). Same game; possibly different regional packaging. A PS4 disc in a PS5 unlocks the free PS5 digital version."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.wog.ch/de/index.cfm/details/product/205928-VED"
+     ],
+     "note": "wog.ch: texts EN, audio EN."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "5055957703127",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-31593",
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "Conflict: wog.ch 2024-12-10 vs scout 2024-12-13; PS Store digital 2024-11-14"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Alternate PS4 EAN 5055957705046 (wog.ch) should be recorded as the same identity, not a new one."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3342,
+   "censusTitle": "VED",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/ved",
+     "cib": null,
+     "seen": null
+    },
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://www.wog.ch/nas/cover_large/p4/ps4_ved.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-koa-and-the-five-pirates-of-mara",
+   "package_id": "sc-ps4-case-eu-koa-and-the-five-pirates-of-mara-collectors-edition",
+   "batch": "032",
+   "source": "shelf-check-batch-032-2026-12-16.csv",
+   "title": "Koa and the Five Pirates of Mara",
+   "package": "Koa and the Five Pirates of Mara Collector’s Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "8436016712026",
+    "serial": null,
+    "other": null,
+    "date": "2023-10"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "VGCollect lists the PS4 [EU] Collector's Edition with barcode 8436016712026, CUSA-39400 and Tesura as publisher. BudgetGaming.nl gives the same EAN. Tesura press confirms PS4 Standard and Collector's editions.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://dev2.vgcollect.com/item/291588",
+      "https://www.budgetgaming.nl/ps4/koa+and+the+five+pirates+of+mara+-+collector04896s+edition.html",
+      "https://gamespress.com/Koa-and-The-Five-Pirates-of-Mara-physical-edition-by-Chibig-Studio-is-"
+     ],
+     "note": "CE contents: game, artbook, soundtrack CD, Koa keychain, pins, postcard set, collector's box."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-au/product/EP3721-CUSA39400_00-1951700463900563"
+     ],
+     "note": "The EU PS Store CUSA39400 product lists English. No physical listing I read stated languages explicitly."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "8436016712026",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-39400",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "Conflict: VGCollect 2023-10-27, BudgetGaming 2023-11-30, scout 2023-10"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Distinct from Summer in Mara; the CE is not a separate identity."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3343,
+   "censusTitle": "Koa and the Five Pirates of Mara",
+   "aliases": [
+    "Koa and the Five Pirates of Mara Collector's Edition"
+   ],
+   "productMapping": {
+    "package": "Koa and the Five Pirates of Mara Collector's Edition",
+    "ids": [
+     3343
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/koa-and-the-five-pirates-of-mara-collector%27s-edition",
+     "cib": null,
+     "seen": null
+    },
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://vgcollect.com/images/front-box-art/291588.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-pinstripe",
+   "package_id": "sc-ps4-case-jp-neversong-and-pinstripe",
+   "batch": "032",
+   "source": "shelf-check-batch-032-2026-12-16.csv",
+   "title": "Pinstripe",
+   "package": "Neversong & Pinstripe",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4580695760084",
+    "serial": null,
+    "other": "PLJM-16674",
+    "date": "2020-10-22"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Beep Japan's 'Neversong & Pinstripe' PS4 compilation contains both full games on one disc, with multi-language support including English. PriceCharting lists PLJM-16674 with one game disc.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.gematsu.com/2020/10/this-weeks-japanese-game-releases-cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda-neversong-pinstripe-more",
+      "https://play.asia/blog/?p=78260",
+      "https://www.4gamer.net/games/511/G051105/20200924013/",
+      "https://www.gamepitt.co.uk/neversong-ps4-review/",
+      "https://www.pricecharting.com/game/2285001"
+     ],
+     "note": "Gematsu's release-week list (week of 2020-10-18) includes the physical Neversong & Pinstripe from Beep Japan on PS4 and Switch. 4Gamer gives the package price as 3,980 yen and Neversong's release as 2020-10-22, with the package planned for the same time. The Play-Asia blog calls it a compilation of the two Atmos Games titles. GamePitt describes it as both games on the same disc or cartridge. PriceCharting (snippet) gives PLJM-16674, Beep Japan, CERO B, one game disc. Japan-Figure lists the PS4 copy under JAN 4580695760084."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://play.asia/blog/?p=78260",
+      "https://www.gamepitt.co.uk/neversong-ps4-review/"
+     ],
+     "note": "Play-Asia's blog says the pack supports multiple languages, 'Japanese, English, French, Italian, German, and more'. GamePitt lists 11 languages including English."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4580695760084",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "PLJM-16674",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2020-10-22",
+      "source": "4Gamer gives 2020-10-22 for Neversong, with the bundle planned for simultaneous release. Gematsu lists the bundle in the week of 2020-10-18. Treat it as the likely package date."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "A compilation: only Pinstripe is a new identity, since Neversong is already counted. Pre-order extras (posters, coasters, soundtrack download, sheet music) are not game entitlements. Pinstripe is a full game on the disc, not a code (per GamePitt's same-disc description)."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3344,
+   "censusTitle": "Pinstripe",
+   "aliases": [],
+   "productMapping": {
+    "package": "Neversong & Pinstripe",
+    "ids": [
+     2330,
+     3344
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/neversong-&-pinstripe",
+     "cib": "$27.69",
+     "seen": "2026-12-17 (search snippet for pricecharting.com/game/2285001; last sale shown 2025-01-05)"
+    },
+    "note": "Package-only member; product-level price only."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-bridge-constructor-stunts",
+   "package_id": "sc-ps4-case-eu-bridge-constructor-compilation",
+   "batch": "033",
+   "source": "shelf-check-batch-033-2026-12-16.csv",
+   "title": "Bridge Constructor Stunts",
+   "package": "Bridge Constructor Compilation",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "4020628756499",
+    "serial": null,
+    "other": null,
+    "date": "2018-10-12"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "wog.ch lists Bridge Constructor Compilation (Headup, EAN 4020628756499) as a PS4 Blu-ray released 12 Oct 2018 with English text, containing Bridge Constructor, Bridge Constructor Stunts and Bridge Constructor Portal. Launch press and a retail reviewer confirm all three are in one box and on one disc.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/161460-Bridge-Constructor-Compilation-EN",
+      "https://www.familyfriendlygaming.com/News/2018/Bridge%20Constructor%20Compilation%20Now%20Available%20On%20PS4.html",
+      "https://www.bol.com/nl/nl/p/bridge-constructor-compilation-ps4/9200000109191439/"
+     ],
+     "note": "No source mentions download codes; wog.ch medium is Blu-ray Disc. A Best Buy user review describes '3 games on one disk'. No source explicitly describes how the disc installs the three games."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/161460-Bridge-Constructor-Compilation-EN"
+     ],
+     "note": "Texts DE/EN/FR/IT; English packaging."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4020628756499",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2018-10-12",
+      "source": "wog.ch; Koch Media/Headup announcement"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Counts Stunts only; Bridge Constructor and Portal are already identities. No wrapper identity."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3345,
+   "censusTitle": "Bridge Constructor Stunts",
+   "aliases": [],
+   "productMapping": {
+    "package": "Bridge Constructor Compilation",
+    "ids": [
+     203,
+     3345,
+     204
+    ]
+   },
+   "price": {
+    "modelA": {
+     "product": "Bridge Constructor Compilation",
+     "cib": 10.86,
+     "source": "price-nrd-cleanup-v091.js (existing repo value)"
+    }
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://www.wog.ch/nas/cover_large/p4/ps4_bridgeconstructorcompilatione.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-going-under",
+   "package_id": "sc-ps4-case-na-going-under",
+   "batch": "034",
+   "source": "shelf-check-batch-034-2026-12-16.csv",
+   "title": "Going Under",
+   "package": "Going Under",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": null,
+    "serial": null,
+    "other": null,
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG-distributed (unnumbered) PS4 disc for Team17; PriceCharting UPC 819976026460 with 9 CIB and 28 new sales since April 2023; Target lists it.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/going-under",
+      "https://limitedgamenews.com/2021/07/19/going-under-playstation-4-nintendo-switch",
+      "https://www.target.com/p/limited-run-games-going-under-playstation-4/-/A-1003463970"
+     ],
+     "note": "Distributed by Limited Run Games for Team17 in North America; not part of the numbered LRG line. Preorders July 20 - Aug 22, 2021."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/product/UP4064-CUSA19106_00-GOINGUNDER000000/"
+     ],
+     "note": "English-language game from a US developer."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "819976026460",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA19106 (US digital product ID; disc serial not verified)",
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": null,
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "PriceCharting's Sept 24, 2020 is the digital launch; physical ship date not established."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Unnumbered LRG distribution release - no LRG number exists."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3346,
+   "censusTitle": "Going Under",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 30.67,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/going-under"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/0f94a47c87e05121aeadf140010cac96e3af03f5f8a0a43f52dee0008dd06274/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-midnight-fight-express",
+   "package_id": "sc-ps4-case-na-midnight-fight-express",
+   "batch": "034",
+   "source": "shelf-check-batch-034-2026-12-16.csv",
+   "title": "Midnight Fight Express",
+   "package": "Midnight Fight Express",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810148573690",
+    "serial": null,
+    "other": "LRG PS4 #553",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #553 PS4 region-free disc, sold out; PriceCharting shows UPC 810148573690 with completed CIB and new sales of #553 copies.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/midnight-fight-express",
+      "https://www.bestbuy.ca/en-ca/product/midnight-fight-express-limited-run-553-playstation-4/19477062",
+      "https://www.ebay.de/itm/226720994019"
+     ],
+     "note": "LRG product page (search snippet) says region-free physical PS4 disc; preorders closed 2024-04-21. PriceCharting lists release 2024-08-01 and resale sales. LRG site itself returned HTTP 429 to direct fetch."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-hk/concept/10005006"
+     ],
+     "note": "North American ESRB release; PS Store lists English. No patch requirement found."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810148573690",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "LRG PS4 #553",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2024-08-01",
+      "source": "PriceCharting release date field (likely ship/street date; not publisher-stated)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. Standalone game."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3347,
+   "censusTitle": "Midnight Fight Express",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 44.51,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/midnight-fight-express"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/e858bfc09719fbf4e0a85b7c8226fce2b678bb75f3757028b22bef72901cf6a5/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-nightmare-reaper",
+   "package_id": "sc-ps4-case-na-nightmare-reaper",
+   "batch": "034",
+   "source": "shelf-check-batch-034-2026-12-16.csv",
+   "title": "Nightmare Reaper",
+   "package": "Nightmare Reaper",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": null,
+    "serial": null,
+    "other": "LRG PS4 #552",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "PriceCharting PS4 page (Limited Run Games) has multiple sold listings titled 'PS4 ... Limited Run #552'; separate from the PS5 #98 release.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/nightmare-reaper"
+     ],
+     "note": "Web search mostly surfaces the PS5 LRG #98 edition, but PriceCharting's PS4 entry (ID 6778776) shows sold copies e.g. 'NIGHTMARE REAPER Brand New PLAYSTATION 4 Game PS4 ESRB Limited Run #552 LRG' (2026-08-14) and 'PS4 Nightmare Reaper - Limited Run Games #552 LRG' (2026-04-27). LRG page not fetchable (HTTP 429). PriceCharting is a scout-cited URL."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/product/UP3528-CUSA42738_00-0308078840227016"
+     ],
+     "note": "ESRB (North American) LRG edition; English game. No patch requirement found."
+    },
+    "identifiers": {
+     "ean": {
+      "value": null,
+      "status": "unverified"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "LRG PS4 #552",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": null,
+      "source": "PriceCharting's 2023-05-18 is the digital release date, not the disc date"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Do not conflate with PS5 LRG #98 or Super Rare Switch edition."
+    },
+    "scoutUrlsOnly": true
+   },
+   "disposition": "ADDED",
+   "census_id": 3348,
+   "censusTitle": "Nightmare Reaper",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 41.5,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/nightmare-reaper"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/6b44a16f4eb9efee94a549ca332b8c3051eccbfda9f57277c575f304a9590305/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-ninja-five-o",
+   "package_id": "sc-ps4-case-na-ninja-five-o",
+   "batch": "035",
+   "source": "shelf-check-batch-035-2026-12-16.csv",
+   "title": "Ninja Five-O",
+   "package": "Ninja Five-O",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "810148574185",
+    "serial": null,
+    "other": "LRG PS4 #564",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #564 PS4 region-free disc (standard + collector's); PriceCharting UPC 810148574185 with many sealed #564 sales.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.pricecharting.com/game/playstation-4/ninja-five-o",
+      "https://www.bestbuy.ca/en-ca/product/ninja-five-0-standard-edition-limited-run-games-564-playstation-4/19385152",
+      "https://www.ebay.de/itm/205376917797"
+     ],
+     "note": "Sold listings are all sealed/new; no CIB sales shown but sealed resale implies fulfillment. Collector's preorders closed 2024-08-04."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-us/concept/10007959"
+     ],
+     "note": "NA ESRB release of an English-language Konami GBA game."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "810148574185",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "LRG PS4 #564",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2025-01-21",
+      "source": "PriceCharting release date field (not publisher-stated)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Retro re-release of a single GBA game; standard and collector's are one identity. Best Buy CA confusingly references a #109 (that is the PS5 number)."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3349,
+   "censusTitle": "Ninja Five-O",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 30.32,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/ninja-five-o"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/x4sdwekd5phf4xp7/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-liege-dragon",
+   "package_id": "sc-ps4-case-na-liege-dragon",
+   "batch": "035",
+   "source": "shelf-check-batch-035-2026-12-16.csv",
+   "title": "Liege Dragon",
+   "package": "Liege Dragon",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "819976029898",
+    "serial": null,
+    "other": "LRG PS4 #460",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #460 PS4 region-free disc (1,500 copies); Target lists #460 PS4; PriceCharting UPC 819976029898 with sold #460 copies.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.target.com/p/limited-run-games-liege-dragon-limited-run-460-playstation-4/-/A-1003463925",
+      "https://gamedeveloper.com/press-release/liege-dragon-for-ps5ps4-physical-edition-arrives-with-limited-run-games",
+      "https://www.pricecharting.com/game/playstation-4/liege-dragon",
+      "https://www.ebay.de/itm/266900965252"
+     ],
+     "note": "KEMCO press release: physical PS5/PS4 via LRG, preorders May 13 2022. Sold listing references 'LR P338' case code."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://gofdb.com/game/liege-dragon-ps4"
+     ],
+     "note": "NA ESRB (E10+) release; KEMCO English localization. Language list not directly read."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "819976029898",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "LRG PS4 #460",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2022-11-18",
+      "source": "PriceCharting release date field (not publisher-stated)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "KEMCO budget RPG; standalone. PS5 version is LRG PS5 #24 (same identity)."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3350,
+   "censusTitle": "Liege Dragon",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 23.78,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/playstation-4/liege-dragon"
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/48bc61347f2d89b140884099eef264daa2fe43758362254c9337a984f4e2e7c8/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-monster-viator",
+   "package_id": "sc-ps4-case-na-monster-viator",
+   "batch": "035",
+   "source": "shelf-check-batch-035-2026-12-16.csv",
+   "title": "Monster Viator",
+   "package": "Monster Viator",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "819976025906",
+    "serial": "CUSA-18487",
+    "other": "LRG PS4 #404; LR-P285",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #404 PS4 (1,500 copies, manufacturing complete); KEMCO press release; PriceCharting UPC 819976025906 with sold copies incl. 'LR-P285'.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://kemco-games.com/global/pr/movi_ps_lrg.html",
+      "https://www.bestbuy.ca/en-ca/product/monster-viator-limited-run-404-playstation-4/16590504",
+      "https://www.pricecharting.com/game/playstation-4/monster-viator"
+     ],
+     "note": "LRG page snippet: sold out, manufacturing complete, 1,500 copies, region-free."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.kemco-games.com/global/pr/movi_ps.html"
+     ],
+     "note": "NA English release (digital NA launch March 2020); LRG ESRB edition."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "819976025906",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-18487",
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "LRG PS4 #404; LR-P285",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2021-05-21",
+      "source": "KEMCO press release: physical package available (preorder) through Limited Run Games from May 21, 2021; ship date not stated. PriceCharting gives 2021-09-20."
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "KEMCO budget RPG; standalone. CUSA-18487 could not be found in any source."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3351,
+   "censusTitle": "Monster Viator",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/playstation-4/monster-viator",
+     "cib": 17.99,
+     "seen": "2026-12-17"
+    },
+    "note": "Observed value looks like a listing price (x.99); not used."
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/8229e3353a0e60df5b40e6ef3716bd7a8958c56b3656ff210fb67df80e9041b7/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-lovecrafts-untold-stories",
+   "package_id": "sc-ps4-case-eu-lovecrafts-untold-stories-collectors-edition",
+   "batch": "036",
+   "source": "shelf-check-batch-036-2026-12-17.csv",
+   "title": "Lovecraft’s Untold Stories",
+   "package": "Lovecraft’s Untold Stories Collector’s Edition",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "8436566141734",
+    "serial": "CUSA-14767",
+    "other": null,
+    "date": "2019-11-26"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "RPGamer/Gaming Cypher report that Badland released Standard and Collector's PS4 physical editions in European retail. VGCollect lists the PS4 [EU] CE with barcode 8436566141734 (29 Nov 2019); MobyGames gives a UK retail date of 26 Nov 2019.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://rpgamer.com/?p=62166",
+      "https://vgcollect.com/item/178459",
+      "https://www.mobygames.com/game/126561/lovecrafts-untold-stories/releases/playstation-4/",
+      "https://www.pricecharting.com/game/pal-playstation-4/lovecraft%27s-untold-stories"
+     ],
+     "note": "CE contents: soundtrack, artbook, lithographs, pin. PriceCharting shows historical eBay sales."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-bh/product/EP1160-CUSA14767_00-0000000000000000"
+     ],
+     "note": "English-language game; the EU CUSA14767 store product is English. No physical listing I read stated languages explicitly."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "8436566141734",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-14767",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2019-11-26",
+      "source": "MobyGames UK retail date (VGCollect says 2019-11-29)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. The CE extras and the sequel are separate matters."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3352,
+   "censusTitle": "Lovecraft's Untold Stories",
+   "aliases": [
+    "Lovecraft's Untold Stories Collector's Edition"
+   ],
+   "productMapping": {
+    "package": "Lovecraft's Untold Stories Collector's Edition",
+    "ids": [
+     3352
+    ]
+   },
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/lovecraft%27s-untold-stories",
+     "cib": null,
+     "seen": null
+    },
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://vgcollect.com/images/front-box-art/178459.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-jupiter-and-mars",
+   "package_id": "sc-ps4-case-na-jupiter-and-mars",
+   "batch": "036",
+   "source": "shelf-check-batch-036-2026-12-17.csv",
+   "title": "Jupiter & Mars",
+   "package": "Jupiter & Mars",
+   "region": "North America",
+   "scoutIdentifiers": {
+    "ean": "819976023278",
+    "serial": null,
+    "other": "LRG PS4 #308",
+    "date": null
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "LRG #308 PS4 disc (1,500, region-free, 2019-12-06); PSVR optional - PS Store states the entire game is playable in both VR and non-VR.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://vgcollect.com/item/171000",
+      "https://www.pricecharting.com/game/playstation-4/jupiter-&-mars",
+      "https://limitedrungames.com/blogs/news/jupiter-mars-will-be-receiving-a-limited-run-for-the-ps4-next-friday"
+     ],
+     "note": "Completed CIB sales titled 'Limited Run Games #308'. LRG announced disc includes the 1.03 PS4 Pro high-res patch."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-sg/concept/229983"
+     ],
+     "note": "PS Store 'English/Chinese/Japanese Ver.'; US developer."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "819976023278",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "lrgNumber": {
+      "value": "LRG PS4 #308",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2019-12-06",
+      "source": "VGCollect and PriceCharting"
+     }
+    },
+    "curation": {
+     "psvr": "optional",
+     "concerns": "None: LRG page says playable on standard PS4 or in VR; PS Store says entire game playable in VR and non-VR."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3353,
+   "censusTitle": "Jupiter & Mars",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": {
+     "url": "https://www.pricecharting.com/game/playstation-4/jupiter-&-mars",
+     "cib": 24.99,
+     "seen": "2026-12-17"
+    },
+    "note": "Observed value looks like a listing price (x.99); not used."
+   },
+   "cover": {
+    "source": "PriceCharting retail front (cover-pricecharting-retail.js)",
+    "url": "https://storage.googleapis.com/images.pricecharting.com/f4d820602d5c0ec24c05b2b7a1268b3b73dec0f5d23b3be95a6a4ec92f135115/1600.jpg"
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-emergency-call-the-attack-squad",
+   "package_id": "sc-ps4-case-eu-emergency-call-the-attack-squad",
+   "batch": "036",
+   "source": "shelf-check-batch-036-2026-12-17.csv",
+   "title": "Emergency Call - The Attack Squad",
+   "package": "Emergency Call - The Attack Squad",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "4015918161060",
+    "serial": null,
+    "other": "Aerosoft AS16106",
+    "date": "2024-03-08"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Aerosoft sells the PS4 product as a shipping item (AS16106, EAN 4015918161060, English). Rarewaves and hit.co.uk list the PS4 retail release on 8 Mar 2024. PriceCharting has a separate PAL PS4 entry with sold copies, distinct from PS5/Switch.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.aerosoft.com/en/shop/move/emergency/4212/emergency-call-the-attack-squad-ps4",
+      "https://www.rarewaves.com/products/4015918161060-emergency-call-the-attack-squad",
+      "https://hit.co.uk/products/emergency-call-the-attack-squad-ps4",
+      "https://www.pricecharting.com/game/6732830"
+     ],
+     "note": "Aerosoft's page does not literally say 'Blu-ray'. The physical PS4 format is inferred from the shipping item, retail EAN and PAL PS4 sales. The PSN release (Dec 2023) preceded the boxed one."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.aerosoft.com/en/shop/move/emergency/4212/emergency-call-the-attack-squad-ps4",
+      "https://store.playstation.com/en-bg/product/EP2865-CUSA44722_00-0510150563195548"
+     ],
+     "note": "Aerosoft lists English; PS Store voice EN/DE."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4015918161060",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": null,
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2024-03-08",
+      "source": "Rarewaves / hit.co.uk retailer listings"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "Developer credit differs by source: Aerosoft EN page links Toxtronyx, Aerosoft FR page says crenetic. Distinct from Firefighting Simulator: The Squad."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3354,
+   "censusTitle": "Emergency Call - The Attack Squad",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 23.4,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/6732830"
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-jagged-alliance-3",
+   "package_id": "sc-ps4-case-eu-jagged-alliance-3",
+   "batch": "036",
+   "source": "shelf-check-batch-036-2026-12-17.csv",
+   "title": "Jagged Alliance 3",
+   "package": "Jagged Alliance 3",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "9120131601127",
+    "serial": null,
+    "other": null,
+    "date": "2023-11-16"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "wog.ch lists a PS4 SKU with EAN 9120131601127 (THQ Nordic, 16 Nov 2023) and English text and audio. VGCollect ties the same barcode to PlayStation 4 [EU], CUSA-35974.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/180131-Jagged-Alliance-3",
+      "https://vgcollect.com/item/286711"
+     ],
+     "note": "A separate PS5 SKU exists. wog.ch packaging is German, but the game text includes English."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://www.wog.ch/en/index.cfm/details/product/180131-Jagged-Alliance-3"
+     ],
+     "note": "Texts DE/EN/FR, audio EN."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "9120131601127",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-35974",
+      "status": "unverified"
+     },
+     "releaseDate": {
+      "value": "2023-11-16",
+      "source": "wog.ch (PS Store console date 2023-11-14; VGCollect's 2023-07-14 appears to be the PC date)"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "The scout left the CUSA blank; VGCollect gives CUSA-35974 (single source). Distinct from Jagged Alliance: Rage!"
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3355,
+   "censusTitle": "Jagged Alliance 3",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "status": "PENDING",
+    "candidate": null,
+    "note": "No readable PriceCharting CIB."
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": "https://www.wog.ch/nas/cover_large/p4/ps4_jaggedalliance3.jpg",
+    "note": "Non-PriceCharting candidate recorded for owner review only; not wired."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-morbid-the-seven-acolytes",
+   "package_id": "sc-ps4-case-eu-morbid-the-seven-acolytes",
+   "batch": "037",
+   "source": "shelf-check-batch-037-2026-12-17.csv",
+   "title": "Morbid: The Seven Acolytes",
+   "package": "Morbid: The Seven Acolytes",
+   "region": "Europe",
+   "scoutIdentifiers": {
+    "ean": "5060264375905",
+    "serial": "CUSA-20417",
+    "other": null,
+    "date": "2020-12"
+   },
+   "verification": {
+    "verdict": "VERIFIED",
+    "reason": "Centresoft (UK distributor) lists the PS4 SKU (EAN 5060264375905, Merge, street date 4 Dec 2020). RPGamer and Bloody Disgusting report the physical PS4/Switch release. PriceCharting PAL PS4 shows sealed eBay sales.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://www.centresoft.co.uk/products/view/productid/38447/morbid-the-seven-acolytes",
+      "https://rpgamer.com/2020/09/morbid-the-seven-acolytes-gets-physical-releases-for-switch-ps4/",
+      "https://bloody-disgusting.com/video-games/3630154/morbid-seven-acolytes-receiving-signature-edition-ps4-switch-alongside-standard-physical-release/",
+      "https://www.pricecharting.com/game/2245528"
+     ],
+     "note": "A Signature Edition also exists (art card, two enamel pins, CD soundtrack); same identity."
+    },
+    "english": {
+     "onDisc": true,
+     "requiresPatch": false,
+     "evidence": [
+      "https://store.playstation.com/en-fi/product/EP1121-CUSA20417_00-0000000MORBIDEU1"
+     ],
+     "note": "EU CUSA20417 store product is English. No physical listing I read stated languages explicitly."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "5060264375905",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "CUSA-20417",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2020-12-04",
+      "source": "Centresoft street date"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "None. The Signature Edition is not a second identity; the sequel Morbid: The Lords of Ire is separate."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "ADDED",
+   "census_id": 3356,
+   "censusTitle": "Morbid: The Seven Acolytes",
+   "aliases": [],
+   "productMapping": null,
+   "price": {
+    "cib": 73.46,
+    "source": "PriceCharting CIB read by verification pass 2026-12-17 (not re-fetched)",
+    "url": "https://www.pricecharting.com/game/2245528"
+   },
+   "cover": {
+    "status": "COVER NEEDED",
+    "candidate": null,
+    "note": "No flat retail front found."
+   }
+  },
+  {
+   "source_id": "sc-ps4-game-tokyo-psychodemic",
+   "package_id": "sc-ps4-case-jp-tokyo-psychodemic",
+   "batch": "037",
+   "source": "shelf-check-batch-037-2026-12-17.csv",
+   "title": "Tokyo Psychodemic",
+   "package": "東京サイコデミック ～公安調査庁特別事象科学情報分析室 特殊捜査事件簿～",
+   "region": "Japan",
+   "scoutIdentifiers": {
+    "ean": "4595988796022",
+    "serial": null,
+    "other": "PLJM-17351; Redump 138911",
+    "date": "2024-05-30"
+   },
+   "verification": {
+    "verdict": "HOLD",
+    "reason": "The Japanese PS4 disc (PLJM-17351, JAN 4595988796022, 2024-05-30) shipped Japanese-only. English, Korean and both Chinese scripts arrived in the 2024-11-28 'global version' update. English requires a downloaded patch, so it is not on the disc. Curator decision needed.",
+    "physical": {
+     "confirmed": true,
+     "shipped": true,
+     "evidence": [
+      "https://gematsu.com/2024/11/tokyo-psychodemic-launches-november-28-in-the-west",
+      "https://review.kakaku.com/review/K0001602089/",
+      "https://www.japanzon.com/en/game/40923-gravity-game-arise-co-ltd-tokyo-psychodemic-ps4-4595988796022.html"
+     ],
+     "note": "Gematsu: launched in Japan on 2024-05-30 for PS5, PS4, Switch and PC, with physical and digital console versions. Kakaku.com has a PS4 product page. Japanzon's URL ties the PS4 version to JAN 4595988796022 (page returned 403; snippet only). PLJM-17351 appears in a retailer listing snippet."
+    },
+    "english": {
+     "onDisc": false,
+     "requiresPatch": true,
+     "evidence": [
+      "https://www.gamespark.jp/article/2024/11/20/147110.html",
+      "https://www.play-asia.com/en/tokyo-psychodemic/13/70gy8b"
+     ],
+     "note": "Game*Spark (2024-11-20): a global version adding English, Korean, Simplified and Traditional Chinese released on 2024-11-28. Existing owners were updated to the global version by an update the same day; the article does not say whether this is free. Play-Asia's Japan-version listing (Switch, not PS4) says 'The game needs to be patched to include the English language', and a December 2024 reviewer confirms English is not on the cartridge but arrives via the update. No PS4-specific statement was found, but the PS4 disc shipped six months before the language update, so the same conclusion applies. Some retailer listings claim English subtitles; those reflect the patched game."
+    },
+    "identifiers": {
+     "ean": {
+      "value": "4595988796022",
+      "status": "confirmed"
+     },
+     "serial": {
+      "value": "PLJM-17351",
+      "status": "confirmed"
+     },
+     "releaseDate": {
+      "value": "2024-05-30",
+      "source": "Gematsu; Kakaku.com listing"
+     }
+    },
+    "curation": {
+     "psvr": "none",
+     "concerns": "English requires a downloaded update, not the disc. The scout's claim that this is 'allowed under current rules' is a curator call, not established: CLAUDE.md says download entitlements don't independently satisfy an identity, though a patch to an on-disc game is arguably different. CERO D. The Redump entry 138911 / disc v01.02 was not independently verified (Redump was unreachable)."
+    },
+    "scoutUrlsOnly": false
+   },
+   "disposition": "HELD",
+   "census_id": null,
+   "holdReason": "English requires a download: the Japanese PS4 disc (PLJM-17351, 2024-05-30) is Japanese-only; English arrived in the 2024-11-28 global update. English-by-patch is an unresolved curator decision under the language-accessibility rule (same precedent as the Fatal Frame first pass)."
+  }
+ ],
+ "coverNote": "Gallery docs/maintenance/cover-review/2026-12-17-data-batches-020-037.html: 6 displayed, 12 hidden by quality gate (missing_ps4_banner), 26 no cover. Full cover-visual-audit regeneration NOT committed: 36 existing owner-approved covers came back owner_approval_stale (upstream byte drift); only new-ID rows appended.",
+ "hltb": {
+  "newVerified": 28,
+  "gate": "2431 kept, 0 unexplained regressions"
+ }
+}

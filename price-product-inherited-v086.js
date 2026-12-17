@@ -104,6 +104,7 @@
     {productTitle:"Atari Recharged Collection 3",sourceTitle:"Atari Recharged Collection 3",m:31.68,c:"Playstation 4"}, // Data batch 016, 2026-12-14
     {productTitle:"Atari Recharged Collection 4",sourceTitle:"Atari Recharged Collection 4",m:35.75,c:"Playstation 4"}, // Data batch 016, 2026-12-14
     {productTitle:"Clea Complete Collection",sourceTitle:"Clea: Complete Collection",m:39.97,c:"Playstation 4"}, // Data batch 018, 2026-12-14
+    {productTitle:"Bridge Constructor Compilation",sourceTitle:"Bridge Constructor Compilation",m:10.86,c:"PAL Playstation 4"}, // Data batch 033, 2026-12-17 -- reuses the compilation CIB already on file in price-nrd-cleanup-v091.js (Bridge Constructor #203)
     {productTitle:"Enter/Exit the Gungeon",sourceTitle:"Enter-Exit The Gungeon",m:19.17,c:"PAL Playstation 4"}, // Data batch 018, 2026-12-14
     {productTitle:"Five Nights at Freddy's: Core Collection",sourceTitle:"Five Nights at Freddy's [Core Collection]",m:18.12,c:"Playstation 4"}, // Data handoff 2026-12-11
     {productTitle:"Klonoa Phantasy Reverie Series",sourceTitle:"Klonoa Phantasy Reverie Series",m:23.6,c:"PAL Playstation 4"}, // Data handoff 2026-12-11
