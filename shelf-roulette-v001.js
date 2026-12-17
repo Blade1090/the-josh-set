@@ -77,7 +77,7 @@
   }
   function eligiblePool(){
     const played=playedIds(),beaten=beatenIds();
-    const allOwned=items.filter(x=>x.set==='INCLUDED'&&effectiveStatus(x)==='OWNED');
+    const allOwned=items.filter(x=>(window.SHELFCHECK_SCOPE?window.SHELFCHECK_SCOPE.inScope(x):x.set==='INCLUDED')&&effectiveStatus(x)==='OWNED');
     const pool=allOwned.filter(x=>(includePlayed||!played.has(x.id))&&(includeBeaten||!beaten.has(x.id))&&(mode!=='classic'||!shortNight||isShortNight(x)));
     if(mode==='classic')return pool;
     currentMeta=window.SHELFCHECK_STATS?.rouletteRecords?.()||{ready:false,records:new Map()};
