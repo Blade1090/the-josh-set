@@ -84,7 +84,7 @@ try{
  // Confirm the local app can precache and enter the stats page while offline.
  await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:90000});
  const build=await page.evaluate(()=>window.SHELFCHECK_UPDATE.workerBuild());
- assert.equal(build,'shelfcheck-v247');
+ assert.equal(build,JSON.parse(await fs.readFile(path.join(root,'version.json'),'utf8')).build); // the release being tested, not a hard-coded name
  await ctx.setOffline(true);
  await page.reload({waitUntil:'domcontentloaded'});
  await page.waitForFunction(()=>window.SHELFCHECK_STATS?.current()?.total>2000,{},{timeout:60000});

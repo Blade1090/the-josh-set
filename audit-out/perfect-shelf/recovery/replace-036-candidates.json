@@ -1,0 +1,661 @@
+{
+ "summary": {
+  "campaign": "replace-036",
+  "generatedAt": "2026-12-17T18:58:26+00:00",
+  "round": "Final five new games: owner source handoff (2026-12-17), with corrections",
+  "reconsideration": false,
+  "targets": 5,
+  "units": 5,
+  "candidates": 10,
+  "pass": 8,
+  "originals": 1,
+  "corrected": 9,
+  "byPriority": {
+   "missing artwork": 5
+  },
+  "noCandidate": 0,
+  "manualBoundaries": {
+   "ids": [
+    3363,
+    3356,
+    3331,
+    3321
+   ],
+   "how": "front-face corners recorded by eye; rendered with tools/perfect-shelf-tweak.py render_rectified (recipe boundary=manual, quad in source pixels)"
+  },
+  "visualReview": {
+   "at": "2026-12-17T19:01:22+00:00",
+   "by": "Claude (contact sheets and corner zooms, every candidate)",
+   "excludedCandidates": 10,
+   "kept": 10
+  }
+ },
+ "coverInputsHash": "962f98615d79b8279dd9df1b4a68e9d5f3577a2d142b18aaffbc5117e2793264",
+ "standard": "Salvage gallery: every authentic package image found for the identity and non-generative corrections of it (perspective correction, cropping, rim trimming). Detector checks are shown as notes, not used to discard. Nothing generated or reconstructed. Screening is not approval.",
+ "units": [
+  {
+   "unit": "replace:3356",
+   "identities": [
+    {
+     "id": 3356,
+     "title": "Morbid: The Seven Acolytes"
+    }
+   ],
+   "id": 3356,
+   "title": "Morbid: The Seven Acolytes",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "flagged_only",
+   "candidates": [
+    {
+     "source": "corrected_owner_handoff:www.olx.pl",
+     "match": null,
+     "sourcePage": "https://www.olx.pl/d/oferta/morbid-the-seven-acolytes-ps4-nowa-unikat-CID99-ID1a9XJV.html",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3356-afa8cee4c4c0-perspective-manual.jpg",
+     "sha256": "afa8cee4c4c00063452ec0f7a609998b2879879f3c13b55fbcd549a4d6aee48b",
+     "width": 588,
+     "height": 740,
+     "bannerColumnSpan": 0.5306,
+     "bannerPixelRatio": 0.0226,
+     "screen": "FLAG",
+     "screenFlags": [
+      "weak_ps4_banner"
+     ],
+     "note": "Perspective-corrected front face (manual boundary) of the never-offered owner_handoff:www.olx.pl image.",
+     "upgradeNotes": [
+      "Manual boundary: sealed case; shrink-wrap reflections are in the photo and are not removed."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/acbq3fv56btt2-PL/image;s=765x1020",
+      "sha256": "16ac39ad40e57e208b1f14d28d7e4ef689b380a53a2b8104df03ef21e660978c",
+      "source": "owner_handoff:www.olx.pl",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective",
+      "quad": [
+       [
+        85,
+        127
+       ],
+       [
+        656,
+        121
+       ],
+       [
+        666,
+        861
+       ],
+       [
+        85,
+        858
+       ]
+      ],
+      "boundary": "manual",
+      "boundaryWhy": "front-face corners recorded by eye on the source photo (2026-12-17, round 036); spine, background and anything outside the case front excluded; sealed case; shrink-wrap reflections are in the photo and are not removed",
+      "sourceUrl": "https://ireland.apollo.olxcdn.com/v1/files/acbq3fv56btt2-PL/image;s=765x1020",
+      "sourceSha256": "16ac39ad40e57e208b1f14d28d7e4ef689b380a53a2b8104df03ef21e660978c",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective",
+     "handoffFile": "work/local-sources-036/3356-morbid-olx-original.jpg",
+     "handoffSha256": "16ac39ad40e57e208b1f14d28d7e4ef689b380a53a2b8104df03ef21e660978c"
+    },
+    {
+     "source": "corrected_owner_handoff:www.olx.pl",
+     "match": null,
+     "sourcePage": "https://www.olx.pl/d/oferta/morbid-the-seven-acolytes-ps4-nowa-unikat-CID99-ID1a9XJV.html",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3356-336ca9e8eea2-perspective_trim-manual.jpg",
+     "sha256": "336ca9e8eea2fd61548e0988a2d2e9430680f6aadb0c0f8b7d4f878e9515e1fe",
+     "width": 558,
+     "height": 704,
+     "bannerColumnSpan": 0.1194,
+     "bannerPixelRatio": 0.0029,
+     "screen": "FLAG",
+     "screenFlags": [
+      "weak_ps4_banner"
+     ],
+     "note": "Perspective-corrected (manual boundary), then 2.5% trimmed per side (case rim) of the never-offered owner_handoff:www.olx.pl image.",
+     "upgradeNotes": [
+      "Manual boundary: sealed case; shrink-wrap reflections are in the photo and are not removed."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/acbq3fv56btt2-PL/image;s=765x1020",
+      "sha256": "16ac39ad40e57e208b1f14d28d7e4ef689b380a53a2b8104df03ef21e660978c",
+      "source": "owner_handoff:www.olx.pl",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        85,
+        127
+       ],
+       [
+        656,
+        121
+       ],
+       [
+        666,
+        861
+       ],
+       [
+        85,
+        858
+       ]
+      ],
+      "inset": 0.025,
+      "boundary": "manual",
+      "boundaryWhy": "front-face corners recorded by eye on the source photo (2026-12-17, round 036); spine, background and anything outside the case front excluded; sealed case; shrink-wrap reflections are in the photo and are not removed",
+      "sourceUrl": "https://ireland.apollo.olxcdn.com/v1/files/acbq3fv56btt2-PL/image;s=765x1020",
+      "sourceSha256": "16ac39ad40e57e208b1f14d28d7e4ef689b380a53a2b8104df03ef21e660978c",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "handoffFile": "work/local-sources-036/3356-morbid-olx-original.jpg",
+     "handoffSha256": "16ac39ad40e57e208b1f14d28d7e4ef689b380a53a2b8104df03ef21e660978c"
+    }
+   ],
+   "seq": 1,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 036 final-five source handoff",
+   "reviewNote": "Final PEGI 16 retail front (sealed case photo). The shrink-wrap haze and reflections are in the photo; nothing was removed or retouched, so judge whether they are acceptable."
+  },
+  {
+   "unit": "replace:3331",
+   "identities": [
+    {
+     "id": 3331,
+     "title": "Mushoku Tensei: Jobless Reincarnation – Quest of Memories"
+    }
+   ],
+   "id": 3331,
+   "title": "Mushoku Tensei: Jobless Reincarnation – Quest of Memories",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "match": null,
+     "sourcePage": "https://jp.mercari.com/item/m54401704332",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3331-1661fcc8a2fa-perspective-manual.jpg",
+     "sha256": "1661fcc8a2fa3fdd4dd26b20ed60616dbd4528ef130151257f52c60460e8cd4f",
+     "width": 746,
+     "height": 940,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5541,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected front face (manual boundary) of the never-offered owner_handoff:jp.mercari.com image.",
+     "upgradeNotes": [
+      "Manual boundary: the automatic boundary cut off the PS4 banner."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m54401704332_1.jpg?1723330805",
+      "sha256": "4fe43467e7e9ecbc1b3486b3c8af9c6d5ba5caeb94e7378eeaec7cf6c3501bff",
+      "source": "owner_handoff:jp.mercari.com",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective",
+      "quad": [
+       [
+        176,
+        77
+       ],
+       [
+        965,
+        64
+       ],
+       [
+        938,
+        988
+       ],
+       [
+        246,
+        1014
+       ]
+      ],
+      "boundary": "manual",
+      "boundaryWhy": "front-face corners recorded by eye on the source photo (2026-12-17, round 036); spine, background and anything outside the case front excluded; the automatic boundary cut off the PS4 banner",
+      "sourceUrl": "https://static.mercdn.net/item/detail/orig/photos/m54401704332_1.jpg?1723330805",
+      "sourceSha256": "4fe43467e7e9ecbc1b3486b3c8af9c6d5ba5caeb94e7378eeaec7cf6c3501bff",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective",
+     "handoffFile": "work/local-sources-036/3331-mushoku-mercari-original.jpg",
+     "handoffSha256": "4fe43467e7e9ecbc1b3486b3c8af9c6d5ba5caeb94e7378eeaec7cf6c3501bff"
+    },
+    {
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "match": null,
+     "sourcePage": "https://jp.mercari.com/item/m54401704332",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3331-ae7f51fa3a38-perspective_trim-manual.jpg",
+     "sha256": "ae7f51fa3a381c1c1a6638f7ecfe93fa34e6f03ff15de5e04859d41ca70b7582",
+     "width": 708,
+     "height": 892,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4626,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected (manual boundary), then 2.5% trimmed per side (case rim) of the never-offered owner_handoff:jp.mercari.com image.",
+     "upgradeNotes": [
+      "Manual boundary: the automatic boundary cut off the PS4 banner."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m54401704332_1.jpg?1723330805",
+      "sha256": "4fe43467e7e9ecbc1b3486b3c8af9c6d5ba5caeb94e7378eeaec7cf6c3501bff",
+      "source": "owner_handoff:jp.mercari.com",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        176,
+        77
+       ],
+       [
+        965,
+        64
+       ],
+       [
+        938,
+        988
+       ],
+       [
+        246,
+        1014
+       ]
+      ],
+      "inset": 0.025,
+      "boundary": "manual",
+      "boundaryWhy": "front-face corners recorded by eye on the source photo (2026-12-17, round 036); spine, background and anything outside the case front excluded; the automatic boundary cut off the PS4 banner",
+      "sourceUrl": "https://static.mercdn.net/item/detail/orig/photos/m54401704332_1.jpg?1723330805",
+      "sourceSha256": "4fe43467e7e9ecbc1b3486b3c8af9c6d5ba5caeb94e7378eeaec7cf6c3501bff",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "handoffFile": "work/local-sources-036/3331-mushoku-mercari-original.jpg",
+     "handoffSha256": "4fe43467e7e9ecbc1b3486b3c8af9c6d5ba5caeb94e7378eeaec7cf6c3501bff"
+    }
+   ],
+   "seq": 2,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 036 final-five source handoff",
+   "reviewNote": "Manual perspective correction of a retail case photo; the automatic boundary lost the PS4 banner."
+  },
+  {
+   "unit": "replace:3328",
+   "identities": [
+    {
+     "id": 3328,
+     "title": "Night Slashers: Remake"
+    }
+   ],
+   "id": 3328,
+   "title": "Night Slashers: Remake",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "owner_handoff:jp.mercari.com",
+     "match": null,
+     "sourcePage": "https://jp.mercari.com/shops/product/2JVuU6stR29XsZF9QXcU9U",
+     "region": null,
+     "imageUrl": "https://assets.mercari-shops-static.com/-/large/plain/2JVuU6rdH4BAvQfyCGeQm4.webp@jpg",
+     "url": "https://assets.mercari-shops-static.com/-/large/plain/2JVuU6rdH4BAvQfyCGeQm4.webp@jpg",
+     "sha256": "10e9c4c5b57a476dcf4df475a8bd38f571e4769f363c5203dffe7c1129f180bb",
+     "width": 810,
+     "height": 1024,
+     "bannerColumnSpan": 0.9944,
+     "bannerPixelRatio": 0.589,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Original image from owner_handoff:jp.mercari.com.",
+     "upgradeNotes": [],
+     "kind": "original",
+     "handoffFile": "work/local-sources-036/3328-night-slashers-surugaya-mercari.jpg",
+     "handoffSha256": "10e9c4c5b57a476dcf4df475a8bd38f571e4769f363c5203dffe7c1129f180bb"
+    },
+    {
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "match": null,
+     "sourcePage": "https://jp.mercari.com/shops/product/2JVuU6stR29XsZF9QXcU9U",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3328-b14187392568-trim.jpg",
+     "sha256": "b14187392568e85d135a65501e53741f22d03973a71d72515d068014e29b90f4",
+     "width": 770,
+     "height": 972,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5068,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "2.5% trimmed per side (case rim), same pixels of the never offered owner_handoff:jp.mercari.com image.",
+     "upgradeNotes": [],
+     "derivedFrom": {
+      "imageUrl": "https://assets.mercari-shops-static.com/-/large/plain/2JVuU6rdH4BAvQfyCGeQm4.webp@jpg",
+      "sha256": "10e9c4c5b57a476dcf4df475a8bd38f571e4769f363c5203dffe7c1129f180bb",
+      "source": "owner_handoff:jp.mercari.com",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "inset",
+      "inset": 0.025,
+      "sourceUrl": "https://assets.mercari-shops-static.com/-/large/plain/2JVuU6rdH4BAvQfyCGeQm4.webp@jpg",
+      "sourceSha256": "10e9c4c5b57a476dcf4df475a8bd38f571e4769f363c5203dffe7c1129f180bb",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "trim",
+     "handoffFile": "work/local-sources-036/3328-night-slashers-surugaya-mercari.jpg",
+     "handoffSha256": "10e9c4c5b57a476dcf4df475a8bd38f571e4769f363c5203dffe7c1129f180bb"
+    }
+   ],
+   "seq": 3,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 036 final-five source handoff",
+   "reviewNote": "Flat front from a Suruga-ya listing (Mercari Shops). The soundtrack-code badge is printed artwork on the Japanese front."
+  },
+  {
+   "id": 3363,
+   "title": "Tokyo Psychodemic",
+   "candidates": [
+    {
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "match": null,
+     "sourcePage": "https://jp.mercari.com/item/m99175118338",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3363-02af8b967fc9-perspective-manual.jpg",
+     "sha256": "02af8b967fc967066078d51676a149c542ec3c5e97fd0b76be374aa2870811f5",
+     "width": 457,
+     "height": 576,
+     "bannerColumnSpan": 0.9972,
+     "bannerPixelRatio": 0.5525,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected front face (manual boundary) of the never-offered owner_handoff:jp.mercari.com image.",
+     "upgradeNotes": [
+      "Manual boundary: right-hand PS4 case only; the soundtrack CD on the left is outside the boundary."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m99175118338_1.jpg?1718147902",
+      "sha256": "f814ad8ee71731629e312c1b4fac5e4da86b69021f82a1f5d90cd25c046fad2b",
+      "source": "owner_handoff:jp.mercari.com",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective",
+      "quad": [
+       [
+        616,
+        289
+       ],
+       [
+        1071,
+        290
+       ],
+       [
+        1069,
+        866
+       ],
+       [
+        612,
+        857
+       ]
+      ],
+      "boundary": "manual",
+      "boundaryWhy": "front-face corners recorded by eye on the source photo (2026-12-17, round 036); spine, background and anything outside the case front excluded; right-hand PS4 case only; the soundtrack CD on the left is outside the boundary",
+      "sourceUrl": "https://static.mercdn.net/item/detail/orig/photos/m99175118338_1.jpg?1718147902",
+      "sourceSha256": "f814ad8ee71731629e312c1b4fac5e4da86b69021f82a1f5d90cd25c046fad2b",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective",
+     "handoffFile": "work/local-sources-036/3363-tokyo-mercari-original.jpg",
+     "handoffSha256": "f814ad8ee71731629e312c1b4fac5e4da86b69021f82a1f5d90cd25c046fad2b"
+    },
+    {
+     "source": "corrected_owner_handoff:jp.mercari.com",
+     "match": null,
+     "sourcePage": "https://jp.mercari.com/item/m99175118338",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3363-d6bb84a08260-perspective_trim-manual.jpg",
+     "sha256": "d6bb84a08260ece8a9f43e46250f9e2155f0f45a0e5fda377e47e20aee1ef687",
+     "width": 435,
+     "height": 548,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4608,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected (manual boundary), then 2.5% trimmed per side (case rim) of the never-offered owner_handoff:jp.mercari.com image.",
+     "upgradeNotes": [
+      "Manual boundary: right-hand PS4 case only; the soundtrack CD on the left is outside the boundary."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m99175118338_1.jpg?1718147902",
+      "sha256": "f814ad8ee71731629e312c1b4fac5e4da86b69021f82a1f5d90cd25c046fad2b",
+      "source": "owner_handoff:jp.mercari.com",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        616,
+        289
+       ],
+       [
+        1071,
+        290
+       ],
+       [
+        1069,
+        866
+       ],
+       [
+        612,
+        857
+       ]
+      ],
+      "inset": 0.025,
+      "boundary": "manual",
+      "boundaryWhy": "front-face corners recorded by eye on the source photo (2026-12-17, round 036); spine, background and anything outside the case front excluded; right-hand PS4 case only; the soundtrack CD on the left is outside the boundary",
+      "sourceUrl": "https://static.mercdn.net/item/detail/orig/photos/m99175118338_1.jpg?1718147902",
+      "sourceSha256": "f814ad8ee71731629e312c1b4fac5e4da86b69021f82a1f5d90cd25c046fad2b",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "handoffFile": "work/local-sources-036/3363-tokyo-mercari-original.jpg",
+     "handoffSha256": "f814ad8ee71731629e312c1b4fac5e4da86b69021f82a1f5d90cd25c046fad2b"
+    }
+   ],
+   "bucket": "missing artwork",
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 036 final-five source handoff",
+   "priority": 1,
+   "reviewNote": "Manual perspective correction of the right-hand PS4 case only (the soundtrack CD beside it is excluded). The front carries the printed \"PS5 upgrade\" notice of the Japanese PS4 release.",
+   "status": "candidate_ready",
+   "seq": 4
+  },
+  {
+   "unit": "replace:3321",
+   "identities": [
+    {
+     "id": 3321,
+     "title": "Willy Jetman: Astromonkey's Revenge"
+    }
+   ],
+   "id": 3321,
+   "title": "Willy Jetman: Astromonkey's Revenge",
+   "priority": 1,
+   "bucket": "missing artwork",
+   "reason": "missing_cover",
+   "current": {
+    "url": null,
+    "sha256": null,
+    "source": "MISSING",
+    "display": "NONE",
+    "auto": "REVIEW",
+    "autoReason": "missing_cover",
+    "width": null,
+    "height": null
+   },
+   "packages": [],
+   "ownerLookup": [],
+   "status": "candidate_ready",
+   "candidates": [
+    {
+     "source": "corrected_owner_handoff:es.wallapop.com",
+     "match": null,
+     "sourcePage": "https://es.wallapop.com/item/juego-willy-jetman-astromonkey-s-revenge-ps4-1258126956",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3321-ab1a19ec620a-perspective-manual.jpg",
+     "sha256": "ab1a19ec620a48ea93c33ff297b79937f9fd7630ad98cd1d443c8d438f1e37b1",
+     "width": 389,
+     "height": 490,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.5433,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected front face (manual boundary) of the never-offered owner_handoff:es.wallapop.com image.",
+     "upgradeNotes": [
+      "Manual boundary: inner PS4 case (PEGI 7), not the Sweeper Edition outer box."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.wallapop.com/images/10420/kt/20/__/c10420p1258126956/i6467942699.jpg?pictureSize=W640",
+      "sha256": "7e789c1dd1f23240b5360f8854e37da7fc057bacfcfbc4f8d556d0b452455c71",
+      "source": "owner_handoff:es.wallapop.com",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective",
+      "quad": [
+       [
+        163,
+        156
+       ],
+       [
+        529,
+        134
+       ],
+       [
+        610,
+        617
+       ],
+       [
+        151,
+        638
+       ]
+      ],
+      "boundary": "manual",
+      "boundaryWhy": "front-face corners recorded by eye on the source photo (2026-12-17, round 036); spine, background and anything outside the case front excluded; inner PS4 case (PEGI 7), not the Sweeper Edition outer box",
+      "sourceUrl": "https://cdn.wallapop.com/images/10420/kt/20/__/c10420p1258126956/i6467942699.jpg?pictureSize=W640",
+      "sourceSha256": "7e789c1dd1f23240b5360f8854e37da7fc057bacfcfbc4f8d556d0b452455c71",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective",
+     "handoffFile": "work/local-sources-036/3321-willy-wallapop-original.webp",
+     "handoffSha256": "d4f57b44c44c0ffff4e7063d11a5c3275b31d2ddb90087944328db34917f240c"
+    },
+    {
+     "source": "corrected_owner_handoff:es.wallapop.com",
+     "match": null,
+     "sourcePage": "https://es.wallapop.com/item/juego-willy-jetman-astromonkey-s-revenge-ps4-1258126956",
+     "region": null,
+     "imageUrl": "audit-out/perfect-shelf/work/salvage/3321-1a7b222921ab-perspective_trim-manual.jpg",
+     "sha256": "1a7b222921ab6cd38bda8109232e64a9ec1e8f61c3849da1c8efc227a3ef5c34",
+     "width": 369,
+     "height": 466,
+     "bannerColumnSpan": 1.0,
+     "bannerPixelRatio": 0.4367,
+     "screen": "PASS",
+     "screenFlags": [],
+     "note": "Perspective-corrected (manual boundary), then 2.5% trimmed per side (case rim) of the never-offered owner_handoff:es.wallapop.com image.",
+     "upgradeNotes": [
+      "Manual boundary: inner PS4 case (PEGI 7), not the Sweeper Edition outer box."
+     ],
+     "derivedFrom": {
+      "imageUrl": "https://cdn.wallapop.com/images/10420/kt/20/__/c10420p1258126956/i6467942699.jpg?pictureSize=W640",
+      "sha256": "7e789c1dd1f23240b5360f8854e37da7fc057bacfcfbc4f8d556d0b452455c71",
+      "source": "owner_handoff:es.wallapop.com",
+      "ownerVerdict": "never offered"
+     },
+     "recipe": {
+      "method": "perspective+inset",
+      "quad": [
+       [
+        163,
+        156
+       ],
+       [
+        529,
+        134
+       ],
+       [
+        610,
+        617
+       ],
+       [
+        151,
+        638
+       ]
+      ],
+      "inset": 0.025,
+      "boundary": "manual",
+      "boundaryWhy": "front-face corners recorded by eye on the source photo (2026-12-17, round 036); spine, background and anything outside the case front excluded; inner PS4 case (PEGI 7), not the Sweeper Edition outer box",
+      "sourceUrl": "https://cdn.wallapop.com/images/10420/kt/20/__/c10420p1258126956/i6467942699.jpg?pictureSize=W640",
+      "sourceSha256": "7e789c1dd1f23240b5360f8854e37da7fc057bacfcfbc4f8d556d0b452455c71",
+      "encode": "JPEG q92 optimize subsampling=0"
+     },
+     "kind": "perspective_trim",
+     "handoffFile": "work/local-sources-036/3321-willy-wallapop-original.webp",
+     "handoffSha256": "d4f57b44c44c0ffff4e7063d11a5c3275b31d2ddb90087944328db34917f240c"
+    }
+   ],
+   "seq": 5,
+   "origin": "new identity (Data batches 020-037, 2026-12-17); round 036 final-five source handoff",
+   "reviewNote": "Inner PS4 case (PEGI 7, BadLand). Manual perspective correction; the CDN serves this photo as JPEG to non-browser clients (the handoff WebP is the same photo)."
+  }
+ ]
+}
