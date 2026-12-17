@@ -74,7 +74,7 @@ if (cmd === 'apply') {
     const browserLoaded = fromGallery ? probe[d.unit] === 'ok' : undefined;
     for (const id of d.ids || []) {
       const cur = current.get(id);
-      if (decision === 'APPROVE' && cur?.url && !fetched.has(cur.url)) fetched.set(cur.url, await fetchFingerprint(cur.url));
+      if (decision === 'APPROVE' && cur?.url && !fetched.has(cur.url)) fetched.set(cur.url, await fetchFingerprint(cur.url, undefined, { expect: d.sha256 || cur.sha256 }));
       const why = decisionProblem({ ...d, decision, browserLoaded }, cur, cur?.url ? fetched.get(cur.url) : null);
       if (why) { res.rejected.push({ id, title: cur?.title, why }); continue; }
       const entry = {
@@ -98,7 +98,7 @@ if (cmd === 'apply') {
   const problems = [], changed = [];
   if (queue && queue.coverInputsHash !== coverInputsHash()) problems.push('review queue is stale: cover or census inputs changed since the baseline');
   if ([file, ...rest].includes('--fetch')) for (const e of ledger.entries.filter((x) => x.decision === 'APPROVE')) {
-    const f = await fetchFingerprint(e.url);
+    const f = await fetchFingerprint(e.url, undefined, { expect: e.sha256 });
     if (f.error || f.sha256 !== e.sha256) changed.push({ id: e.id, title: e.title, why: f.error ? `approved image unreachable: ${f.error}` : 'approved URL now serves different bytes' });
   }
   const seen = new Set();

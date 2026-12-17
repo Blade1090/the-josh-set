@@ -106,11 +106,25 @@ export function decisionProblem(decision, current, fetched) {
   return null;
 }
 
-export async function fetchFingerprint(url, repo = process.cwd()) {
-  try {
-    if (!/^https?:\/\//.test(url)) return { sha256: sha256(fs.readFileSync(path.join(repo, url.split('?')[0]))) };
-    const res = await fetch(url, { headers: { 'User-Agent': 'ShelfCheck-ArtAudit/1.8' }, signal: AbortSignal.timeout(15000) });
-    if (!res.ok) return { error: `HTTP ${res.status}` };
-    return { sha256: sha256(Buffer.from(await res.arrayBuffer())) };
-  } catch (e) { return { error: String(e.message || e).slice(0, 160) }; }
+// `expect` (optional) is the sha256 the owner reviewed. When a remote URL serves other bytes, wait `retryDelayMs`
+// and fetch once more before reporting them: CDN image optimisers (Cloudflare Polish on now.estarland.com) serve the
+// origin bytes on a cold edge MISS and the approved, re-optimised bytes ~2 s later (issue #147, 2026-12-17).
+// Callers still compare the returned sha256 exactly; the retry only gives the CDN time to settle.
+export async function fetchFingerprint(url, repo = process.cwd(), { expect = null, retryDelayMs = 3000 } = {}) {
+  const once = async () => {
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': 'ShelfCheck-ArtAudit/1.8' }, signal: AbortSignal.timeout(15000) });
+      if (!res.ok) return { error: `HTTP ${res.status}` };
+      return { sha256: sha256(Buffer.from(await res.arrayBuffer())) };
+    } catch (e) { return { error: String(e.message || e).slice(0, 160) }; }
+  };
+  if (!/^https?:\/\//.test(url)) {
+    try { return { sha256: sha256(fs.readFileSync(path.join(repo, url.split('?')[0]))) }; }
+    catch (e) { return { error: String(e.message || e).slice(0, 160) }; }
+  }
+  const first = await once();
+  if (!expect || first.error || first.sha256 === expect) return first;
+  await new Promise((r) => setTimeout(r, retryDelayMs));
+  const second = await once();
+  return second.error ? first : second;
 }

@@ -16,6 +16,8 @@ MANUAL='audit-out/cover-manual-qa.json'
 # Owner-approved covers (cover-perfect-shelf.js): the owner's visual ACCEPT outranks the banner heuristic,
 # but only while the image still has the exact sha256 the owner reviewed.
 OWNER_SHA={}
+# Seconds to wait before re-fetching an owner-approved URL whose bytes did not match (see audit_row).
+OWNER_RETRY_DELAY=float(os.environ.get('COVER_AUDIT_OWNER_RETRY_DELAY','3'))
 if os.path.exists('cover-perfect-shelf.js'):
     _m=re.search(r'window\.SHELFCHECK_PERFECT_SHELF_META=(\{.*?\});\n',open('cover-perfect-shelf.js',encoding='utf-8').read(),re.S)
     if _m: OWNER_SHA={v['url']:v['sha256'] for v in json.loads(_m.group(1)).values()}
@@ -149,6 +151,13 @@ def audit_row(r):
     elif source=='OWNER_APPROVED':
         a_quality,a_reason,physical,span,ratio,err=audit_image(url,'CURATED_TITLE')
         got=(FINGERPRINTS.get(url) or {}).get('sha256')
+        if got and OWNER_SHA.get(url) and got!=OWNER_SHA.get(url) and re.match(r'https?://',url):
+            # CDN image optimisers (Cloudflare Polish on now.estarland.com) serve the origin bytes on a cold edge
+            # MISS and the re-optimised bytes the owner approved ~2 s later (issue #147, 2026-12-17: 36 covers).
+            # Re-fetch once after a pause; the exact-hash rule below is unchanged, so only the approved bytes pass.
+            time.sleep(OWNER_RETRY_DELAY)
+            a_quality,a_reason,physical,span,ratio,err=audit_image(url,'CURATED_TITLE')
+            got=(FINGERPRINTS.get(url) or {}).get('sha256')
         if got and got==OWNER_SHA.get(url):
             quality='GOOD'; reason='owner_approved_front'; physical='CONFIRMED'
         else:

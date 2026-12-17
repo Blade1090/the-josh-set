@@ -118,7 +118,7 @@ for (const b of batches) {
       if (!d.recipe) { fail(d, 'derived image has no recipe (source URL and sha256)'); continue; }
       url = storePath(d.id, d);
     } else {
-      const fp = await fetchFingerprint(url);
+      const fp = await fetchFingerprint(url, undefined, { expect: d.sha256 });
       if (fp.error) { fail(d, `fetch failed: ${fp.error}`); continue; }
       if (fp.sha256 !== d.sha256) { fail(d, 'image URL now serves different bytes than were reviewed'); continue; }
     }
