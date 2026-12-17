@@ -112,7 +112,7 @@ function runBuyAdvice(){
   if(ownedExcluded(buyChoice)){out.innerHTML='<div class="buy-owned-banner">🔵 ALREADY OWNED · EXCLUDED</div><div class="buy-answer unknown"><small>SHELFCHECK SAYS</small><strong>🛑 SKIP IT</strong><p>You already own this physical game. It stays outside the Josh Set, so it does not affect completion, but ShelfCheck will still protect you from buying another copy by accident.</p></div>';return}
   if(el.value===''||!Number.isFinite(p)||p<0){out.innerHTML='<div class="verdict">Enter the store price.</div>';return}
   if(buyChoice.set!=='INCLUDED'){out.innerHTML='<div class="buy-answer unknown"><small>SHELFCHECK SAYS</small><strong>❓ NOT IN THE JOSH SET</strong><p>This identity is outside the curated Josh Set -- ShelfCheck has no purchase recommendation for it.</p></div>';return}
-  if(effectiveStatus(buyChoice)==='OUTSIDE'){out.innerHTML='<div class="buy-answer unknown"><small>SHELFCHECK SAYS</small><strong>🌐 OUTSIDE YOUR US SCOPE</strong><p>No North American physical release is on record yet, so it does not count toward US completion. US release unverified, not import-only. Switch scope to WORLD to count it.</p></div>';return}
+  if(effectiveStatus(buyChoice)==='OUTSIDE'){out.innerHTML='<div class="buy-answer unknown"><small>SHELFCHECK SAYS</small><strong>🌐 OUTSIDE YOUR NORTH AMERICA SCOPE</strong><p>No North American physical release is on record yet, so it does not count toward North America completion. Unverified, not import-only. Switch scope to WORLD to count it.</p></div>';return}
   const st=effectiveStatus(buyChoice),owned=st==='OWNED',v=priceVerdict(buyChoice,p),meta=VERDICT_META[v.tier];
   const ownedBanner=owned?'<div class="buy-owned-banner">🔵 ALREADY OWNED</div>':'';
   const priceBlock=v.tier==='UNKNOWN'

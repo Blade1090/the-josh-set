@@ -17,16 +17,16 @@ North American listings are kept separate from releases verified specifically in
 
 | Measure | Count |
 |---|---:|
-| **North American physical release (US verified or NA listing)** | **2,308** |
-| ↳ US release specifically verified | 1,424 |
-| ↳ North American listing only (US not separately verified) | 884 |
-| **Confirmed international physical release** (EU/JP/Asia) | **1,795** |
-| North American and international | 1,236 |
-| North American only (international unknown) | 1,072 |
-| International only, **US unverified (not "import-only")**: research queue | 559 |
-| No regional evidence yet: research queue | 41 |
+| **North American release evidence (US verified or NA listing)** | **2,324** |
+| ↳ US release specifically verified | 1,435 |
+| ↳ North American listing only (US not separately verified) | 889 |
+| **Confirmed international physical release** (EU/JP/Asia) | **1,808** |
+| North American and international | 1,239 |
+| North American only (international unknown) | 1,085 |
+| International only, **US unverified (not "import-only")**: research queue | 569 |
+| No regional evidence yet: research queue | 15 |
 
-By region confirmed: US 1,424 · NA 2,220 · EU/PAL 1,598 · JP 318 · Asia (English) 94 · Canada 0 · Other 0.
+By region confirmed: US 1,435 · NA 2,227 · EU/PAL 1,606 · JP 321 · Asia (English) 96 · Canada 0 · Other 0. These figures include the verified research intake below. Before the intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41.
 
 International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2. English: Asian English 56 (yes), PAL 427 (likely; PAL can be single-language), JP 76 (unknown, verify per game).
 
@@ -34,8 +34,20 @@ Canada is 0 because no existing source separates Canadian SKUs. Neither Canada n
 
 ## Research queues (for external research)
 
-- `regional/research-queue-unresolved-041.{csv,json}`: the 41 identities with no regional evidence.
-- `regional/research-queue-us-unverified-559.{csv,json}`: the 559 identities confirmed internationally with no US or NA evidence.
+- `regional/research-queue-unresolved-015.{csv,json}`: the 15 identities still without regional evidence after the verified intake.
+- `regional/research-queue-us-unverified-569.{csv,json}`: identities confirmed internationally with no US or NA evidence. This is the original 559 plus 10 that the intake confirmed outside North America only (Infinite: Beyond the Mind, Katana Kami, Skautfold, Beyond the Ice Palace 2, Arcade Spirits: The New Challengers, Deiland, Ankora (via package), GRIME, Nobunaga's Ambition: Awakening, Ib).
+
+## Verified research intake: unresolved 041 (2026-12-17)
+
+The ChatGPT handoff is kept unmodified in `regional/intake/unresolved-041-2026-12-17/`. Every proposed finding was independently checked. Each cited page was fetched; retailer pages that blocked the fetcher (Limited Run, Strictly Limited, Best Buy, Walmart, PLAYISM, First Press) were retried in the built-in browser. Cloudflare and CAPTCHA pages were not bypassed. Decisions are in `regional/research-results-unresolved-041-verified.json`. Accepted, rejected and deferred findings all keep their URLs, identifiers and reasons. `tools/regional-availability-build.mjs` turns only **accepted** findings into evidence (`source: verified-research`) and propagates package findings to every member of the existing census package (`match: verified-package`, English left unknown for siblings).
+
+- 47 findings: **29 accepted**, 1 rejected, 17 deferred. 26 of the 41 identities now have evidence; **15 remain unresolved**.
+- **US-verified (9):** DOOM 64, PixelJunk Monsters 2, We Sing, SingStar Celebration, SteamWorld Dig (and SteamWorld Heist via SteamWorld Collection), Gynoug (and Gleylancer via the combo pack), Clea, Clea 2, Front Mission 2: Remake. US means a US-specific edition: a Limited Run Games edition, a US UPC, or a US publisher announcement.
+- **North America only (6):** Planescape: Torment EE, Icewind Dale EE, Steven Universe: Save the Light, OK K.O.! Let's Play Heroes (downgraded from the proposed US: a VGCollect [NA] entry plus ESRB is not US-specific), Alwa's Awakening and Alwa's Legacy (PriceCharting NTSC listing), and Shiny (Best Buy third-party marketplace listing).
+- **International:** EU for Infinite (Tanya Edition), Skautfold, Beyond the Ice Palace 2, Space Moth (and Star Hunter DX via package), Alwa's Collection, Arcade Spirits: The New Challengers, and Deiland (and Ankora via package). JP for Katana Kami, Front Mission 2: Remake and Ib. Asia for GRIME and Nobunaga's Ambition: Awakening.
+- **Rejected (1):** Kamen Rider: Memory of Heroez. It was proposed as an Asia edition, but the cited listing is the Japan version. The JP lead stays unverified.
+- **Still unresolved (15):** Capcom Beat 'Em Up Bundle, Double Dragon & Kunio-kun Retro Brawler Bundle (alias payload not proven), Resonance of Fate 4K/HD (Cloudflare), Hidden Through Time, YIIK (PS4 physical not shown as shipped; **flag for curator**), Blast Brigade (release date 2026, sold out), Vesper: Zero Light Edition (sold out ≠ shipped), Underhero (physical, English only, but edition region not stated), Robotics;Notes Elite and DaSH (GameStop PS4 variant unavailable, no US-edition proof), Earth Defense Force 6, Kamen Rider: Memory of Heroez, Vampire: The Masquerade – Shadows of New York (Cloudflare), Kamen Rider: Climax Fighters, and Pinstripe (package not tied to PS4).
+- Preservation check: all 3,008 layer records and every earlier evidence row are unchanged; nothing was downgraded. No census, ownership, price, HLTB, artwork or dossier file changed.
 
 Each row keeps the existing evidence (region, source, URL, product, PriceCharting id, UPC), plus aliases and the compilations containing the game. The CSV has blank result columns. Result codes: `us_verified`, `na_listing`, `intl_confirmed`, `package_only`, `not_found`. `not_found` is explicitly **not** an import-only finding.
 

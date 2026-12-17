@@ -1,0 +1,1702 @@
+{
+  "queue": "unresolved-no-regional-evidence",
+  "generated": "2026-12-17",
+  "censusBuild": "shelfcheck-v248",
+  "count": 41,
+  "about": "INCLUDED identities with no regional evidence in any existing repository source.",
+  "rules": [
+    "Research only the identities listed here.",
+    "Keep every existing evidence row; add new evidence with source URLs and product identifiers (PriceCharting id, UPC/EAN/JAN, retailer SKU).",
+    "Distinguish a North American (NTSC-U/C) listing from a specifically verified US release.",
+    "Never classify a game as import-only because a US match is missing; record not_found instead.",
+    "Do not change Josh Set INCLUDED/EXCLUDED; regional availability is separate from curation."
+  ],
+  "resultCodes": {
+    "us_verified": "US-specific physical release found (US retailer listing, US SKU/UPC, US publisher page). Cite URL.",
+    "na_listing": "North American (NTSC-U/C) physical listing found but US-specific release not verified. Cite URL.",
+    "intl_confirmed": "Physical release confirmed in another region (give region: EU/JP/ASIA/OTHER, English yes/no/unknown). Cite URL.",
+    "package_only": "Playable physically only inside a compilation/bundle (name the package and its regions).",
+    "not_found": "No physical record found after searching. This is NOT a finding of import-only or non-release."
+  },
+  "identities": [
+    {
+      "id": 226,
+      "title": "Capcom Beat 'Em Up Bundle",
+      "aliases": [
+        "capcom beat em up bundle"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "JP",
+      "english": "unknown",
+      "evidence_url": "https://www.play-asia.com/en/capcom-belt-action-collection/13/70caw5",
+      "product_identifier": "Play-Asia 70caw5",
+      "notes": "Japanese physical alias Capcom Belt Action Collection; verify Japanese disc language.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "JP",
+          "english": "unknown",
+          "evidence_url": "https://www.play-asia.com/en/capcom-belt-action-collection/13/70caw5",
+          "product_identifier": "Play-Asia 70caw5",
+          "notes": "Japanese physical alias Capcom Belt Action Collection; verify Japanese disc language.",
+          "corroborating_urls": [
+            "https://www.gematsu.com/2018/09/capcom-beat-em-up-bundle-announced-for-ps4-xbox-one-switch-and-pc"
+          ],
+          "certainty": "candidate_confirmed"
+        },
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "ASIA",
+          "english": "yes",
+          "evidence_url": "https://www.play-asia.com/en/capcom-belt-action-collection-multi-language/13/70ccqv",
+          "product_identifier": "Play-Asia 70ccqv",
+          "notes": "Asia multilingual physical edition; verify edition region and language field.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 390,
+      "title": "DOOM 64",
+      "aliases": [
+        "doom 64"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "us_verified",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.gamestop.com/video-games/playstation-4/products/doom-64-limited-run-games---playstation-4/450837.html",
+      "product_identifier": "GameStop SKU 450837",
+      "notes": "US GameStop lists PS4 Limited Run physical used game.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.gamestop.com/video-games/playstation-4/products/doom-64-limited-run-games---playstation-4/450837.html",
+          "product_identifier": "GameStop SKU 450837",
+          "notes": "US GameStop lists PS4 Limited Run physical used game.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 393,
+      "title": "Double Dragon & Kunio-kun Retro Brawler Bundle",
+      "aliases": [
+        "double dragon and kunio kun retro brawler bundle"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "JP",
+      "english": "unknown",
+      "evidence_url": "https://www.cdjapan.co.jp/product/PLJS-36054",
+      "product_identifier": "PLJS-36054",
+      "notes": "Japanese physical Kunio-kun The World Classics Collection. Verify payload matches the 18-game Double Dragon & Kunio-kun identity; don't count a second identity.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "JP",
+          "english": "unknown",
+          "evidence_url": "https://www.cdjapan.co.jp/product/PLJS-36054",
+          "product_identifier": "PLJS-36054",
+          "notes": "Japanese physical Kunio-kun The World Classics Collection. Verify payload matches the 18-game Double Dragon & Kunio-kun identity; don't count a second identity.",
+          "corroborating_urls": [],
+          "certainty": "check_alias_payload"
+        },
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "ASIA",
+          "english": "yes",
+          "evidence_url": "https://www.play-asia.com/en/kunio-kun-the-world-classics-multi-language/13/70cd8r",
+          "product_identifier": "Play-Asia 70cd8r",
+          "notes": "Asia multilingual edition under alternate collection title. US Switch LRG UPC 819976026989 is NOT PS4 evidence.",
+          "corroborating_urls": [
+            "https://www.gamestop.com/video-games/nintendo-switch/products/double-dragon-kunio-kun-retro-brawler-bundle-limited-run-games---nintendo-switch/448611.html"
+          ],
+          "certainty": "check_alias_payload"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 913,
+      "title": "PixelJunk Monsters 2",
+      "aliases": [
+        "pixeljunk monsters 2"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "us_verified",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://limitedrungames.com/collections/all/products/limited-run-150",
+      "product_identifier": "Limited Run PS4 #150",
+      "notes": "ESRB physical edition; product page has copy/paste error in body mentioning WRATH, so corroborate title and platform using alternate sources.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://limitedrungames.com/collections/all/products/limited-run-150",
+          "product_identifier": "Limited Run PS4 #150",
+          "notes": "ESRB physical edition; product page has copy/paste error in body mentioning WRATH, so corroborate title and platform using alternate sources.",
+          "corroborating_urls": [
+            "https://www.play-asia.com/en/pixeljunk-monsters-2/13/70fhnx",
+            "https://www.gematsu.com/2018/05/pixeljunk-monsters-2-limited-run-physical-edition-announced"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 985,
+      "title": "Resonance of Fate 4K / HD Edition",
+      "aliases": [
+        "resonance of fate 4k hd edition"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "ASIA",
+      "english": "yes",
+      "evidence_url": "https://www.gameshome.com.sg/product/end-of-eternity-4k-hd-edition-ps4/",
+      "product_identifier": "",
+      "notes": "Physical Asia release under End of Eternity 4K/HD Edition alias.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "ASIA",
+          "english": "yes",
+          "evidence_url": "https://www.gameshome.com.sg/product/end-of-eternity-4k-hd-edition-ps4/",
+          "product_identifier": "",
+          "notes": "Physical Asia release under End of Eternity 4K/HD Edition alias.",
+          "corroborating_urls": [
+            "https://www.gematsu.com/2019/11/resonance-of-fate-4k-hd-edition-ps4-physical-editions-launch-in-december-in-asia"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 1430,
+      "title": "We Sing",
+      "aliases": [
+        "we sing"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "us_verified",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.bestbuy.com/product/we-sing-standard-edition-playstation-4/J3L7FXTL2P",
+      "product_identifier": "UPC 811994020598",
+      "notes": "US physical retail listing; used physical copy also documented.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.bestbuy.com/product/we-sing-standard-edition-playstation-4/J3L7FXTL2P",
+          "product_identifier": "UPC 811994020598",
+          "notes": "US physical retail listing; used physical copy also documented.",
+          "corroborating_urls": [
+            "https://www.target.com/p/-/A-92078042",
+            "https://gamestoreandmore.com/products/we-sing-playstation-4"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 1638,
+      "title": "Hidden Through Time",
+      "aliases": [
+        "hidden through time"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "EU",
+      "english": "unknown",
+      "evidence_url": "https://www.retroloco.es/producto/hidden-through-time-definite-edition-precintado/",
+      "product_identifier": "",
+      "notes": "Sealed Spanish PS4 Definite Edition; PAL PriceCharting listing and publisher listing corroborate physical product.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "unknown",
+          "evidence_url": "https://www.retroloco.es/producto/hidden-through-time-definite-edition-precintado/",
+          "product_identifier": "",
+          "notes": "Sealed Spanish PS4 Definite Edition; PAL PriceCharting listing and publisher listing corroborate physical product.",
+          "corroborating_urls": [
+            "https://www.pricecharting.com/game/pal-playstation-4/hidden-through-time-definite-edition",
+            "https://iningames.com/collections/puzzle/products/hidden-through-time-definitive-edition-playstation-4"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 1644,
+      "title": "Infinite: Beyond the Mind",
+      "aliases": [
+        "infinite beyond the mind"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "EU",
+      "english": "unknown",
+      "evidence_url": "https://www.strictlylimitedgames.com/collections/low-stock/products/infinite-beyond-the-mind-limited-tanya-edition-ps4",
+      "product_identifier": "",
+      "notes": "German publisher physical Tanya Edition; PAL Olga Edition listing also exists.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "unknown",
+          "evidence_url": "https://www.strictlylimitedgames.com/collections/low-stock/products/infinite-beyond-the-mind-limited-tanya-edition-ps4",
+          "product_identifier": "",
+          "notes": "German publisher physical Tanya Edition; PAL Olga Edition listing also exists.",
+          "corroborating_urls": [
+            "https://www.pricecharting.com/game/pal-playstation-4/infinite-beyond-the-mind-olga-edition"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 1647,
+      "title": "Katana Kami: A Way of the Samurai Story",
+      "aliases": [
+        "katana kami a way of the samurai story"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "JP",
+      "english": "yes",
+      "evidence_url": "https://www.play-asia.com/en/katana-kami-a-way-of-the-samurai-story-multi-language/13/70d1qv",
+      "product_identifier": "Play-Asia 70d1qv",
+      "notes": "Japanese physical multilingual PS4 release.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "JP",
+          "english": "yes",
+          "evidence_url": "https://www.play-asia.com/en/katana-kami-a-way-of-the-samurai-story-multi-language/13/70d1qv",
+          "product_identifier": "Play-Asia 70d1qv",
+          "notes": "Japanese physical multilingual PS4 release.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 1730,
+      "title": "SingStar Celebration",
+      "aliases": [
+        "singstar celebration"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "us_verified",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.walmart.com/ip/56013418",
+      "product_identifier": "UPC 711719511250",
+      "notes": "US retail physical game, corroborated by US used retailer.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.walmart.com/ip/56013418",
+          "product_identifier": "UPC 711719511250",
+          "notes": "US retail physical game, corroborated by US used retailer.",
+          "corroborating_urls": [
+            "https://www.lukiegames.com/singstar-celebration-ps4"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 1793,
+      "title": "YIIK: A Postmodern RPG",
+      "aliases": [
+        "yiik a postmodern rpg"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "not_found",
+      "result_region": "",
+      "english": "unknown",
+      "evidence_url": "https://limitedrungames.com/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4",
+      "product_identifier": "",
+      "notes": "US LRG PS4 physical edition announced/preordered, but publisher lists in production with estimated Oct–Dec 2026 delivery. No confirmed shipped physical evidence located. Do not mark confirmed; recheck fulfillment or buyer photos; do not change census.",
+      "results": [
+        {
+          "result_code": "not_found",
+          "result_region": "",
+          "english": "unknown",
+          "evidence_url": "https://limitedrungames.com/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4",
+          "product_identifier": "",
+          "notes": "US LRG PS4 physical edition announced/preordered, but publisher lists in production with estimated Oct–Dec 2026 delivery. No confirmed shipped physical evidence located. Do not mark confirmed; recheck fulfillment or buyer photos; do not change census.",
+          "corroborating_urls": [
+            "https://www.ackkstudios.com/news"
+          ],
+          "certainty": "unresolved_shipment"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 1846,
+      "title": "Skautfold: Into The Fray",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "EU",
+      "english": "yes",
+      "evidence_url": "https://www.redartgames.com/games/761-skautfold-into-the-fray-ps4.html",
+      "product_identifier": "",
+      "notes": "Red Art Games PS4 physical edition; publisher reporting specifies PEGI PS4 vs ESRB PS5, so do not infer US PS4 from PS5 edition.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "yes",
+          "evidence_url": "https://www.redartgames.com/games/761-skautfold-into-the-fray-ps4.html",
+          "product_identifier": "",
+          "notes": "Red Art Games PS4 physical edition; publisher reporting specifies PEGI PS4 vs ESRB PS5, so do not infer US PS4 from PS5 edition.",
+          "corroborating_urls": [
+            "https://www.gematsu.com/2024/07/skautfold-into-the-fray-coming-to-ps5-xbox-series-ps4-xbox-one-and-switch-on-october-4"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 1964,
+      "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "EU",
+      "english": "unknown",
+      "evidence_url": "https://pixelhort.shop/products/strictly-limited-blast-brigade-ps4-spiel-limited-edition/",
+      "product_identifier": "",
+      "notes": "German physical retail listing plus SLG PS4 publisher page and USK record.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "unknown",
+          "evidence_url": "https://pixelhort.shop/products/strictly-limited-blast-brigade-ps4-spiel-limited-edition/",
+          "product_identifier": "",
+          "notes": "German physical retail listing plus SLG PS4 publisher page and USK record.",
+          "corroborating_urls": [
+            "https://www.strictlylimitedgames.com/en-gb/collections/strictly-limited/products/blast-brigade-vs-the-evil-legion-of-dr-cread-playstation-4",
+            "https://usk.de/en/usktitle/53087/"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 1970,
+      "title": "Vesper: Zero Light Edition",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "EU",
+      "english": "unknown",
+      "evidence_url": "https://www.strictlylimitedgames.com/collections/all/products/vesper-zero-light-edition-ps4",
+      "product_identifier": "",
+      "notes": "Publisher lists both standard and special PS4 disc editions as sold out (release Winter 2024/25 or 2025); sold-out status does not by itself establish delivery, so confirm fulfillment and the regional marker before adding evidence.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "unknown",
+          "evidence_url": "https://www.strictlylimitedgames.com/collections/all/products/vesper-zero-light-edition-ps4",
+          "product_identifier": "",
+          "notes": "Publisher lists both standard and special PS4 disc editions as sold out (release Winter 2024/25 or 2025); sold-out status does not by itself establish delivery, so confirm fulfillment and the regional marker before adding evidence.",
+          "corroborating_urls": [
+            "https://www.strictlylimitedgames.com/en-gb/products/vesper-zero-light-edition-special-limited-edition-ps4"
+          ],
+          "certainty": "check_fulfillment"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 2068,
+      "title": "Beyond the Ice Palace 2",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "EU",
+      "english": "unknown",
+      "evidence_url": "https://www.pixelheart.eu/en/produit/beyond-the-ice-palace-2-ps4-eur-pxm-16/",
+      "product_identifier": "EUR PXM-16",
+      "notes": "Publisher explicitly lists EUR PS4 physical product. Bonus soundtrack download is separate from game disc.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "unknown",
+          "evidence_url": "https://www.pixelheart.eu/en/produit/beyond-the-ice-palace-2-ps4-eur-pxm-16/",
+          "product_identifier": "EUR PXM-16",
+          "notes": "Publisher explicitly lists EUR PS4 physical product. Bonus soundtrack download is separate from game disc.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 2098,
+      "title": "Underhero",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "EU",
+      "english": "yes",
+      "evidence_url": "https://firstpressgames.com/collections/underhero/products/underhero-playstation-4-regular-edition",
+      "product_identifier": "",
+      "notes": "German publisher; May 2026 publisher shipping/unboxing news and July buyer report corroborate actual copies. Verify package-region marker, not simply store country.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "yes",
+          "evidence_url": "https://firstpressgames.com/collections/underhero/products/underhero-playstation-4-regular-edition",
+          "product_identifier": "",
+          "notes": "German publisher; May 2026 publisher shipping/unboxing news and July buyer report corroborate actual copies. Verify package-region marker, not simply store country.",
+          "corroborating_urls": [
+            "https://firstpressgames.com/blogs/news",
+            "https://www.reddit.com/r/LimitedPrintGames/comments/1v89xzt/underhero_from_first_press_games/"
+          ],
+          "certainty": "check_package_region"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 2113,
+      "title": "Robotics;Notes Elite",
+      "aliases": [],
+      "packages": [
+        "Robotics;Notes Double Pack"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.gamestop.com/video-games/products/robotics%3Bnotes-elite-and-dash-double-pack/11102024.html",
+      "product_identifier": "GameStop SKU 11102024",
+      "notes": "Existing package: Robotics;Notes Double Pack. US GameStop double-pack product includes PS4 variant. Verify PS4 variant and existing on-disc membership; not separate standalone releases.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.gamestop.com/video-games/products/robotics%3Bnotes-elite-and-dash-double-pack/11102024.html",
+          "product_identifier": "GameStop SKU 11102024",
+          "notes": "US GameStop double-pack product includes PS4 variant. Verify PS4 variant and existing on-disc membership; not separate standalone releases.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 2114,
+      "title": "Robotics;Notes DaSH",
+      "aliases": [],
+      "packages": [
+        "Robotics;Notes Double Pack"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.gamestop.com/video-games/products/robotics%3Bnotes-elite-and-dash-double-pack/11102024.html",
+      "product_identifier": "GameStop SKU 11102024",
+      "notes": "Existing package: Robotics;Notes Double Pack. US GameStop double-pack product includes PS4 variant. Verify PS4 variant and existing on-disc membership; not separate standalone releases.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.gamestop.com/video-games/products/robotics%3Bnotes-elite-and-dash-double-pack/11102024.html",
+          "product_identifier": "GameStop SKU 11102024",
+          "notes": "US GameStop double-pack product includes PS4 variant. Verify PS4 variant and existing on-disc membership; not separate standalone releases.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 2117,
+      "title": "SteamWorld Dig",
+      "aliases": [],
+      "packages": [
+        "SteamWorld Collection"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.gamestop.com/video-games/playstation-4/products/steamworld-collection---playstation-4/10134190-10134187.html",
+      "product_identifier": "UPC 887195000271; PriceCharting 37087",
+      "notes": "Existing package: SteamWorld Collection. SteamWorld Collection PS4 package for SteamWorld Dig; publisher announcement includes multiple markets including Canada and Europe, but retain those as leads, not independently verified shipped regional editions.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.gamestop.com/video-games/playstation-4/products/steamworld-collection---playstation-4/10134190-10134187.html",
+          "product_identifier": "UPC 887195000271; PriceCharting 37087",
+          "notes": "SteamWorld Collection PS4 package for SteamWorld Dig; publisher announcement includes multiple markets including Canada and Europe, but retain those as leads, not independently verified shipped regional editions.",
+          "corroborating_urls": [
+            "https://www.pricecharting.com/game/playstation-4/steamworld-collection",
+            "https://operationrainfall.com/2016/08/25/rising-star-games-publish-physical-boxed-edition-steamworld-collection/"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 2228,
+      "title": "Planescape: Torment: Enhanced Edition",
+      "aliases": [],
+      "packages": [
+        "Planescape: Torment: Enhanced Edition / Icewind Dale: Enhanced Edition"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.gamestop.com/video-games/playstation-4/products/planescape-torment-icewind-enhanced-edition---playstation-4/10178573-10178573.html",
+      "product_identifier": "GameStop 10178573; PriceCharting 65298; UPC 811949031051 / 811949031068",
+      "notes": "Existing package: Planescape: Torment: Enhanced Edition / Icewind Dale: Enhanced Edition. Both Enhanced Editions in existing single physical package; verify exact variant and on-disc membership.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.gamestop.com/video-games/playstation-4/products/planescape-torment-icewind-enhanced-edition---playstation-4/10178573-10178573.html",
+          "product_identifier": "GameStop 10178573; PriceCharting 65298; UPC 811949031051 / 811949031068",
+          "notes": "Both Enhanced Editions in existing single physical package; verify exact variant and on-disc membership.",
+          "corroborating_urls": [
+            "https://www.pricecharting.com/game/playstation-4/planescape-torment-%26-icewind-dale-enhanced-editions"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 2229,
+      "title": "Icewind Dale: Enhanced Edition",
+      "aliases": [],
+      "packages": [
+        "Planescape: Torment: Enhanced Edition / Icewind Dale: Enhanced Edition"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.gamestop.com/video-games/playstation-4/products/planescape-torment-icewind-enhanced-edition---playstation-4/10178573-10178573.html",
+      "product_identifier": "GameStop 10178573; PriceCharting 65298; UPC 811949031051 / 811949031068",
+      "notes": "Existing package: Planescape: Torment: Enhanced Edition / Icewind Dale: Enhanced Edition. Both Enhanced Editions in existing single physical package; verify exact variant and on-disc membership.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.gamestop.com/video-games/playstation-4/products/planescape-torment-icewind-enhanced-edition---playstation-4/10178573-10178573.html",
+          "product_identifier": "GameStop 10178573; PriceCharting 65298; UPC 811949031051 / 811949031068",
+          "notes": "Both Enhanced Editions in existing single physical package; verify exact variant and on-disc membership.",
+          "corroborating_urls": [
+            "https://www.pricecharting.com/game/playstation-4/planescape-torment-%26-icewind-dale-enhanced-editions"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 2231,
+      "title": "Steven Universe: Save the Light",
+      "aliases": [],
+      "packages": [
+        "Steven Universe: Save the Light / OK K.O.! Let's Play Heroes 2 Games in 1"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.walmart.com/ip/986009321",
+      "product_identifier": "UPC 819338020570",
+      "notes": "Existing package: Steven Universe: Save the Light / OK K.O.! Let's Play Heroes 2 Games in 1. US retail PS4 2-in-1 package; VGCollect NA case entry corroborates exact physical package. Check seller/edition.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.walmart.com/ip/986009321",
+          "product_identifier": "UPC 819338020570",
+          "notes": "US retail PS4 2-in-1 package; VGCollect NA case entry corroborates exact physical package. Check seller/edition.",
+          "corroborating_urls": [
+            "https://vgcollect.com/item/124958"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 2232,
+      "title": "OK K.O.! Let's Play Heroes",
+      "aliases": [],
+      "packages": [
+        "Steven Universe: Save the Light / OK K.O.! Let's Play Heroes 2 Games in 1"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.walmart.com/ip/986009321",
+      "product_identifier": "UPC 819338020570",
+      "notes": "Existing package: Steven Universe: Save the Light / OK K.O.! Let's Play Heroes 2 Games in 1. US retail PS4 2-in-1 package; VGCollect NA case entry corroborates exact physical package. Check seller/edition.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.walmart.com/ip/986009321",
+          "product_identifier": "UPC 819338020570",
+          "notes": "US retail PS4 2-in-1 package; VGCollect NA case entry corroborates exact physical package. Check seller/edition.",
+          "corroborating_urls": [
+            "https://vgcollect.com/item/124958"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3180,
+      "title": "Space Moth: Lunar Edition",
+      "aliases": [],
+      "packages": [
+        "Star Hunter DX & Space Moth: Lunar Edition"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "EU",
+      "english": "unknown",
+      "evidence_url": "https://www.strictlylimitedgames.com/en-es/collections/ps4-in-stock/products/star-hunter-dx-space-moth-lunar-edition-special-limited-edition-ps4-preorder",
+      "product_identifier": "PriceCharting 3197167",
+      "notes": "Existing package: Star Hunter DX & Space Moth: Lunar Edition. Existing Star Hunter DX & Space Moth Lunar Edition PS4 compilation. Publisher lists special edition in stock with estimated delivery, despite preorder suffix in URL. PAL PriceCharting listing corroborates market. US delivery availability is not US edition evidence.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "unknown",
+          "evidence_url": "https://www.strictlylimitedgames.com/en-es/collections/ps4-in-stock/products/star-hunter-dx-space-moth-lunar-edition-special-limited-edition-ps4-preorder",
+          "product_identifier": "PriceCharting 3197167",
+          "notes": "Existing Star Hunter DX & Space Moth Lunar Edition PS4 compilation. Publisher lists special edition in stock with estimated delivery, despite preorder suffix in URL. PAL PriceCharting listing corroborates market. US delivery availability is not US edition evidence.",
+          "corroborating_urls": [
+            "https://www.pricecharting.com/game/pal-playstation-4/star-hunter-dx-%26-space-moth-lunar-edition-special-limited-edition"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3224,
+      "title": "Earth Defense Force 6",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "ASIA",
+      "english": "yes",
+      "evidence_url": "https://www.play-asia.com/en/earth-defense-force-6-multi-language/13/70eyfh",
+      "product_identifier": "Play-Asia 70eyfh",
+      "notes": "Asia PS4 physical English audio and text edition.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "ASIA",
+          "english": "yes",
+          "evidence_url": "https://www.play-asia.com/en/earth-defense-force-6-multi-language/13/70eyfh",
+          "product_identifier": "Play-Asia 70eyfh",
+          "notes": "Asia PS4 physical English audio and text edition.",
+          "corroborating_urls": [
+            "https://www.gematsu.com/2024/01/earth-defense-force-6-for-ps5-ps4-launches-march-14-in-asia-with-english-audio-and-text"
+          ],
+          "certainty": "candidate_confirmed"
+        },
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "JP",
+          "english": "unknown",
+          "evidence_url": "https://jumpichiban.com/products/earth-defense-force-6-japanese-physical-edition",
+          "product_identifier": "",
+          "notes": "Japanese physical PS4 edition; English not inferred from Asian edition.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3226,
+      "title": "Kamen Rider: Memory of Heroez",
+      "aliases": [
+        "kamen rider memory of heroez"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "ASIA",
+      "english": "yes",
+      "evidence_url": "https://www.play-asia.com/en/kamen-rider-memory-of-heroez-multi-language/13/70dmu1",
+      "product_identifier": "Play-Asia 70dmu1",
+      "notes": "Asian multilingual PS4 physical version, corroborated by Asia publisher listing.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "ASIA",
+          "english": "yes",
+          "evidence_url": "https://www.play-asia.com/en/kamen-rider-memory-of-heroez-multi-language/13/70dmu1",
+          "product_identifier": "Play-Asia 70dmu1",
+          "notes": "Asian multilingual PS4 physical version, corroborated by Asia publisher listing.",
+          "corroborating_urls": [
+            "https://www.bandainamcoent.asia/sea/games/kamen-rider%3A-memory-of-heroez"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3241,
+      "title": "Alwa's Awakening",
+      "aliases": [],
+      "packages": [
+        "Alwa's Collection"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "EU",
+      "english": "yes",
+      "evidence_url": "https://clearrivergames.com/games/alwas-collection/",
+      "product_identifier": "",
+      "notes": "Existing package: Alwa's Collection. Both games in Alwa's Collection physical PEGI PS4 release. Existing compilation membership.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "yes",
+          "evidence_url": "https://clearrivergames.com/games/alwas-collection/",
+          "product_identifier": "",
+          "notes": "Both games in Alwa's Collection physical PEGI PS4 release. Existing compilation membership.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        },
+        {
+          "result_code": "na_listing",
+          "result_region": "NA",
+          "english": "yes",
+          "evidence_url": "https://www.pricecharting.com/game/playstation-4/alwa%27s-collection-limited-edition",
+          "product_identifier": "PriceCharting 5446781",
+          "notes": "North American limited edition listing; LRG distribution and US Walmart listing are further US-market leads. Confirm exact US release before upgrading to US_verified.",
+          "corroborating_urls": [
+            "https://www.gamespress.com/tr/Alwas-Collection-bundles-acclaimed-retro-platformers-Alwas-Awakening-a",
+            "https://business.walmart.com/ip/Alwa-s-Collection-for-PlayStation-4/716246130"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3242,
+      "title": "Alwa's Legacy",
+      "aliases": [],
+      "packages": [
+        "Alwa's Collection"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "EU",
+      "english": "yes",
+      "evidence_url": "https://clearrivergames.com/games/alwas-collection/",
+      "product_identifier": "",
+      "notes": "Existing package: Alwa's Collection. Both games in Alwa's Collection physical PEGI PS4 release. Existing compilation membership.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "yes",
+          "evidence_url": "https://clearrivergames.com/games/alwas-collection/",
+          "product_identifier": "",
+          "notes": "Both games in Alwa's Collection physical PEGI PS4 release. Existing compilation membership.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        },
+        {
+          "result_code": "na_listing",
+          "result_region": "NA",
+          "english": "yes",
+          "evidence_url": "https://www.pricecharting.com/game/playstation-4/alwa%27s-collection-limited-edition",
+          "product_identifier": "PriceCharting 5446781",
+          "notes": "North American limited edition listing; LRG distribution and US Walmart listing are further US-market leads. Confirm exact US release before upgrading to US_verified.",
+          "corroborating_urls": [
+            "https://www.gamespress.com/tr/Alwas-Collection-bundles-acclaimed-retro-platformers-Alwas-Awakening-a",
+            "https://business.walmart.com/ip/Alwa-s-Collection-for-PlayStation-4/716246130"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3243,
+      "title": "Arcade Spirits: The New Challengers",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "EU",
+      "english": "unknown",
+      "evidence_url": "https://retro-gaming-club.gr/product/arcade-spirits-the-new-challengers-ps4-new/",
+      "product_identifier": "",
+      "notes": "Greek physical PS4 retailer listing for sequel, not original Arcade Spirits.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "unknown",
+          "evidence_url": "https://retro-gaming-club.gr/product/arcade-spirits-the-new-challengers-ps4-new/",
+          "product_identifier": "",
+          "notes": "Greek physical PS4 retailer listing for sequel, not original Arcade Spirits.",
+          "corroborating_urls": [
+            "https://www.pricecharting.com/game/pal-playstation-4/arcade-spirits-the-new-challengers"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3251,
+      "title": "Vampire: The Masquerade - Shadows of New York",
+      "aliases": [],
+      "packages": [
+        "Vampire: The Masquerade - The New York Bundle"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "EU",
+      "english": "unknown",
+      "evidence_url": "https://www.cultura.com/p-vampire-the-masquerade-the-new-york-bundle-5056607400212.html",
+      "product_identifier": "EAN 5056607400212",
+      "notes": "Existing package: Vampire: The Masquerade - The New York Bundle. Shadows of New York appears in existing The New York Bundle. French and Dutch retail sources corroborate edition.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "unknown",
+          "evidence_url": "https://www.cultura.com/p-vampire-the-masquerade-the-new-york-bundle-5056607400212.html",
+          "product_identifier": "EAN 5056607400212",
+          "notes": "Shadows of New York appears in existing The New York Bundle. French and Dutch retail sources corroborate edition.",
+          "corroborating_urls": [
+            "https://www.nedgame.nl/playstation-4/vampire--the-masquerade---the-new-york-bundle/6662090906/"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3254,
+      "title": "Deiland: Pocket Planet",
+      "aliases": [],
+      "packages": [
+        "Ankora: Lost Days & Deiland: Pocket Planet (Collector's Edition)"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "EU",
+      "english": "unknown",
+      "evidence_url": "https://www.e.leclerc/fp/ankora-lost-days-deiland-pocket-planet-collector-s-edition-ps4-8436016711388",
+      "product_identifier": "EAN 8436016711388",
+      "notes": "Existing package: Ankora: Lost Days & Deiland: Pocket Planet (Collector's Edition). Existing Ankora / Deiland Collector's Edition physical PS4 package from Tesura.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "EU",
+          "english": "unknown",
+          "evidence_url": "https://www.e.leclerc/fp/ankora-lost-days-deiland-pocket-planet-collector-s-edition-ps4-8436016711388",
+          "product_identifier": "EAN 8436016711388",
+          "notes": "Existing Ankora / Deiland Collector's Edition physical PS4 package from Tesura.",
+          "corroborating_urls": [
+            "https://en.tesuragames.com/games/ankora-deiland/"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3264,
+      "title": "Shiny",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "us_verified",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://www.bestbuy.com/product/shiny-playstation-4/J3RQ3LTS8F",
+      "product_identifier": "",
+      "notes": "Best Buy US physical PS4 listing ESRB E.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://www.bestbuy.com/product/shiny-playstation-4/J3RQ3LTS8F",
+          "product_identifier": "",
+          "notes": "Best Buy US physical PS4 listing ESRB E.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3270,
+      "title": "GRIME",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "ASIA",
+      "english": "yes",
+      "evidence_url": "https://www.pricecharting.com/pt/game/asian-english-playstation-4/grime",
+      "product_identifier": "PriceCharting 5591137; GTIN 754590781176",
+      "notes": "Asian English PS4 listing with completed sale; don't infer US from imported copies.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "ASIA",
+          "english": "yes",
+          "evidence_url": "https://www.pricecharting.com/pt/game/asian-english-playstation-4/grime",
+          "product_identifier": "PriceCharting 5591137; GTIN 754590781176",
+          "notes": "Asian English PS4 listing with completed sale; don't infer US from imported copies.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3271,
+      "title": "Kamen Rider: Climax Fighters",
+      "aliases": [
+        "kamen rider climax fighters"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "ASIA",
+      "english": "yes",
+      "evidence_url": "https://www.play-asia.com/en/kamen-rider-climax-fighters-english-subs/13/70bjlp",
+      "product_identifier": "Play-Asia 70bjlp",
+      "notes": "Asian English-subtitled PS4 physical edition.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "ASIA",
+          "english": "yes",
+          "evidence_url": "https://www.play-asia.com/en/kamen-rider-climax-fighters-english-subs/13/70bjlp",
+          "product_identifier": "Play-Asia 70bjlp",
+          "notes": "Asian English-subtitled PS4 physical edition.",
+          "corroborating_urls": [
+            "https://www.playstation.com/en-sg/games/kamen-rider-climax-fighters/",
+            "https://www.ebay.com/itm/376998549271"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3272,
+      "title": "Nobunaga's Ambition: Awakening",
+      "aliases": [
+        "nobunagas ambition awakening"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "ASIA",
+      "english": "yes",
+      "evidence_url": "https://tokyogamestory.com/en/playstation-4-ps4-all/7876-nobunaga-s-ambition-awakening-sony-ps4-asia-new-game-in-english-koei-tecmo-strategy-4710782159105.html",
+      "product_identifier": "EAN 4710782159105",
+      "notes": "Exact PS4 Asia English physical edition; Europe retailer location does not make it EU release.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "ASIA",
+          "english": "yes",
+          "evidence_url": "https://tokyogamestory.com/en/playstation-4-ps4-all/7876-nobunaga-s-ambition-awakening-sony-ps4-asia-new-game-in-english-koei-tecmo-strategy-4710782159105.html",
+          "product_identifier": "EAN 4710782159105",
+          "notes": "Exact PS4 Asia English physical edition; Europe retailer location does not make it EU release.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3277,
+      "title": "Gynoug",
+      "aliases": [],
+      "packages": [
+        "Gleylancer & Gynoug Combo Pack"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://limitedrungames.com/it/collections/all/products/limited-run-549-gleylancer-gynoug-ps4",
+      "product_identifier": "Limited Run PS4 #549",
+      "notes": "Existing package: Gleylancer & Gynoug Combo Pack. US ESRB physical Gleylancer & Gynoug combo; storefront localization isn't region evidence, ESRB product and US publisher are. Verify on-disc membership.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://limitedrungames.com/it/collections/all/products/limited-run-549-gleylancer-gynoug-ps4",
+          "product_identifier": "Limited Run PS4 #549",
+          "notes": "US ESRB physical Gleylancer & Gynoug combo; storefront localization isn't region evidence, ESRB product and US publisher are. Verify on-disc membership.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3306,
+      "title": "Clea",
+      "aliases": [],
+      "packages": [
+        "Clea Complete Collection"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://limitedrungames.com/products/clea-complete-collection-ps4",
+      "product_identifier": "",
+      "notes": "Existing package: Clea Complete Collection. US ESRB physical collection, both Clea and Clea 2 on disc.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://limitedrungames.com/products/clea-complete-collection-ps4",
+          "product_identifier": "",
+          "notes": "US ESRB physical collection, both Clea and Clea 2 on disc.",
+          "corroborating_urls": [
+            "https://limitedgamenews.com/2022/11/06/clea-complete-collection-playstation-4-nintendo-switch/"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3307,
+      "title": "Clea 2",
+      "aliases": [],
+      "packages": [
+        "Clea Complete Collection"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://limitedrungames.com/products/clea-complete-collection-ps4",
+      "product_identifier": "",
+      "notes": "Existing package: Clea Complete Collection. US ESRB physical collection, both Clea and Clea 2 on disc.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://limitedrungames.com/products/clea-complete-collection-ps4",
+          "product_identifier": "",
+          "notes": "US ESRB physical collection, both Clea and Clea 2 on disc.",
+          "corroborating_urls": [
+            "https://limitedgamenews.com/2022/11/06/clea-complete-collection-playstation-4-nintendo-switch/"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3326,
+      "title": "Front Mission 2: Remake",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "us_verified",
+      "result_region": "US",
+      "english": "yes",
+      "evidence_url": "https://tokyogamestory.com/en/playstation-4-ps4-all/14076-front-mission-2-remake-ps4-us-limited-run-games-multilingualstrategy-jrpg-new-810148577278.html",
+      "product_identifier": "EAN 810148577278",
+      "notes": "Explicit US PS4 Limited Run product, not Front Mission 1st or 3.",
+      "results": [
+        {
+          "result_code": "us_verified",
+          "result_region": "US",
+          "english": "yes",
+          "evidence_url": "https://tokyogamestory.com/en/playstation-4-ps4-all/14076-front-mission-2-remake-ps4-us-limited-run-games-multilingualstrategy-jrpg-new-810148577278.html",
+          "product_identifier": "EAN 810148577278",
+          "notes": "Explicit US PS4 Limited Run product, not Front Mission 1st or 3.",
+          "corroborating_urls": [
+            "https://limitedrungames.com/collections/front-mission-2-remake"
+          ],
+          "certainty": "candidate_confirmed"
+        },
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "JP",
+          "english": "yes",
+          "evidence_url": "https://tokyogamestory.com/en/playstation-4-ps4-all/10026-front-mission-2-remake-ps4-japan-physical-game-in-multi-language-new-4580650750228.html",
+          "product_identifier": "EAN 4580650750228",
+          "notes": "Explicit Japanese PS4 multilingual physical product.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3329,
+      "title": "Ib",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "intl_confirmed",
+      "result_region": "JP",
+      "english": "yes",
+      "evidence_url": "https://official-store.playism.com/en-us/products/ib-ps4-normal",
+      "product_identifier": "",
+      "notes": "PLAYISM Japanese PS4 physical product; verify precise language listing, not based on storefront localization.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "JP",
+          "english": "yes",
+          "evidence_url": "https://official-store.playism.com/en-us/products/ib-ps4-normal",
+          "product_identifier": "",
+          "notes": "PLAYISM Japanese PS4 physical product; verify precise language listing, not based on storefront localization.",
+          "corroborating_urls": [],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    },
+    {
+      "id": 3344,
+      "title": "Pinstripe",
+      "aliases": [],
+      "packages": [
+        "Neversong & Pinstripe"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [],
+      "ask": "Find any physical PS4 release in any region (check compilations/bundles first).",
+      "result_code": "package_only",
+      "result_region": "JP",
+      "english": "unknown",
+      "evidence_url": "https://beep-company.com/2020/10/22/elementor-48/",
+      "product_identifier": "",
+      "notes": "Existing package: Neversong & Pinstripe. Japanese publisher confirms Neversong & Pinstripe 2-in-1 physical release; use existing package and keep Neversong's own identity unchanged.",
+      "results": [
+        {
+          "result_code": "intl_confirmed",
+          "result_region": "JP",
+          "english": "unknown",
+          "evidence_url": "https://beep-company.com/2020/10/22/elementor-48/",
+          "product_identifier": "",
+          "notes": "Japanese publisher confirms Neversong & Pinstripe 2-in-1 physical release; use existing package and keep Neversong's own identity unchanged.",
+          "corroborating_urls": [
+            "https://tgs.sega.jp/tgs2020/lineup/title/title_neversong.html"
+          ],
+          "certainty": "candidate_confirmed"
+        }
+      ],
+      "review_status": "research_lead_pending_independent_verification"
+    }
+  ],
+  "researchDate": "2026-12-17",
+  "researchStatus": "Proposed evidence, not imported or independently approved by maintainer",
+  "scope": "All 41 original queue IDs; no census or repo edits.",
+  "summary": {
+    "queueCount": 41,
+    "withRegionalEvidenceLeads": 40,
+    "unresolvedShippedPhysical": 1,
+    "packageRows": 16,
+    "USSpecificLeadRows": 16,
+    "NAListingLeadRows": 2,
+    "internationalLeadRows": 25
+  }
+}

@@ -241,6 +241,25 @@ if (fs.existsSync(REFRESH)) {
   }
 }
 
+// 7. Independently verified research results (regional/research-results-*-verified.json).
+//    Only ACCEPTED findings become evidence. A finding on a census package (compilation) applies to
+//    every identity of that existing package; English is kept only for the named identity.
+const verifiedFiles = fs.readdirSync(path.join(REPO, 'regional')).filter((f) => /^research-results-.*-verified\.json$/.test(f)).sort();
+const verifiedUsed = [];
+for (const vf of verifiedFiles) {
+  const doc = JSON.parse(fs.readFileSync(path.join(REPO, 'regional', vf), 'utf8'));
+  verifiedUsed.push({ file: 'regional/' + vf, verifiedAt: doc.verifiedAt, counts: doc.counts });
+  const accepted = (doc.findings || []).filter((f) => f.decision === 'accepted' && REGIONS.includes(f.region) && byId.has(f.id));
+  const evOf = (f) => ({ source: 'verified-research', market: f.market, url: f.url, product: f.package || f.title, identifiers: f.identifiers || undefined, verified: doc.verifiedAt, finding: f.n, files: ['regional/' + vf] });
+  // Direct findings first, so an identity's own verified row (with its English) wins over a sibling's propagation.
+  for (const f of accepted) addEvidence(f.id, f.region, { ...evOf(f), english: f.english, match: 'verified' });
+  for (const f of accepted) {
+    const pk = f.package && [...packages.values()].find((p) => p.title === f.package);
+    if (f.package && !pk) throw new Error(`verified finding ${f.n}: package not in census: ${f.package}`);
+    if (pk) for (const id of pk.ids) if (id !== f.id) addEvidence(id, f.region, { ...evOf(f), english: 'unknown', match: 'verified-package' });
+  }
+}
+
 // 5. GameStop US catalog
 function parseCsv(t) {
   const rows = []; let row = []; let cell = ''; let q = false;
@@ -274,7 +293,7 @@ const recordFor = (x) => {
   for (const R of REGIONS) {
     const list = ev[R] || [];
     regions[R] = list.length
-      ? { status: 'confirmed', ...(ENGLISH[R] || {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
+      ? { status: 'confirmed', ...(ENGLISH[R] || {}), ...(ENGLISH[R]?.english !== 'yes' && list.some((e) => e.match === 'verified' && e.english === 'yes') ? { english: 'yes', basis: 'English stated for this edition (verified research)' } : {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
       : { status: 'unknown' };
   }
   if (regions.US.status === 'unknown' && regions.NA.status === 'confirmed') regions.US.note = 'North American listing only; US-specific release not separately verified.';
@@ -312,6 +331,7 @@ const audit = {
   censusBuild: JSON.parse(fs.readFileSync(path.join(REPO, 'version.json'), 'utf8')).build,
   censusIncluded: census.included.length,
   pricingRefreshScan: refreshUsed,
+  verifiedResearch: verifiedUsed,
   sourcesInspectedNotUsed: {
     'price-online-v041.js': 'labels every snapshot entry "Playstation 4" by default; not product-level regional evidence',
     'tools/gameeye-2026-08-30-ps4.json / gameye-hltb.json': 'titles and HLTB only; no region or product identifiers',
@@ -383,6 +403,7 @@ const queueDoc = (name, rows, about) => ({
 const qUnresolved = inc.filter((r) => !REGIONS.some((R) => conf(r, R))).map((r) => queueRow(r, 'Find any physical PS4 release in any region (check compilations/bundles first).'));
 const qUS = inc.filter((r) => !na(r) && intl(r)).map((r) => queueRow(r, 'Confirmed outside North America; determine whether a US or North American physical release exists.'));
 const csvCell = (v) => { const t = String(v ?? ''); return /[",\n]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
+for (const f of fs.readdirSync(OUT_DIR)) if (/^research-queue-(unresolved|us-unverified)-\d{3}\.(csv|json)$/.test(f)) fs.unlinkSync(path.join(OUT_DIR, f));
 function writeQueue(file, doc) {
   fs.writeFileSync(path.join(OUT_DIR, file + '.json'), JSON.stringify(doc, null, 1) + '\n');
   const head = ['id', 'title', 'aliases', 'packages', 'confirmed_regions', 'existing_evidence', 'ask', 'result_code', 'result_region', 'english', 'evidence_url', 'product_identifier', 'notes'];

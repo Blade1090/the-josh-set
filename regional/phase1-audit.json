@@ -7,6 +7,21 @@
   "generatedAt": "2026-09-23T20:48:34.006Z",
   "scanned": 2384
  },
+ "verifiedResearch": [
+  {
+   "file": "regional/research-results-unresolved-041-verified.json",
+   "verifiedAt": "2026-12-17",
+   "counts": {
+    "identities": 41,
+    "findings": 47,
+    "accepted": 29,
+    "rejected": 1,
+    "deferred": 17,
+    "identitiesWithAcceptedEvidence": 26,
+    "identitiesStillUnresolved": 15
+   }
+  }
+ ],
  "sourcesInspectedNotUsed": {
   "price-online-v041.js": "labels every snapshot entry \"Playstation 4\" by default; not product-level regional evidence",
   "tools/gameeye-2026-08-30-ps4.json / gameye-hltb.json": "titles and HLTB only; no region or product identifiers",
@@ -15,27 +30,27 @@
  },
  "summary": {
   "includedIdentities": 2908,
-  "northAmericanAvailable": 2308,
-  "usVerified": 1424,
-  "northAmericanListingOnly": 884,
-  "confirmedInternational": 1795,
-  "northAmericanAndInternational": 1236,
-  "internationalOnlyUSUnverified": 559,
-  "northAmericanOnlyInternationalUnknown": 1072,
-  "unresolvedNoRegionalEvidence": 41,
+  "northAmericanAvailable": 2324,
+  "usVerified": 1435,
+  "northAmericanListingOnly": 889,
+  "confirmedInternational": 1808,
+  "northAmericanAndInternational": 1239,
+  "internationalOnlyUSUnverified": 569,
+  "northAmericanOnlyInternationalUnknown": 1085,
+  "unresolvedNoRegionalEvidence": 15,
   "byRegionConfirmed": {
-   "US": 1424,
-   "NA": 2220,
+   "US": 1435,
+   "NA": 2227,
    "CA": 0,
-   "EU": 1598,
-   "JP": 318,
-   "ASIA": 94,
+   "EU": 1606,
+   "JP": 321,
+   "ASIA": 96,
    "OTHER": 0
   },
   "englishOnInternationalOnly": {
-   "asianEnglish": 56,
-   "palLikely": 427,
-   "jpUnknown": 76
+   "asianEnglish": 58,
+   "palLikely": 433,
+   "jpUnknown": 78
   },
   "excludedIdentitiesWithEvidence": 100
  },
@@ -45,6 +60,7 @@
   "pricecharting-census-sweep": 437,
   "pricecharting-price-record": 644,
   "pricecharting-refresh-scan": 4077,
+  "verified-research": 33,
   "gamestop-us-catalog": 1493
  },
  "evidenceByMatch": {
@@ -52,7 +68,9 @@
   "package": 249,
   "bound": 3779,
   "exact-included": 13,
-  "edition": 770
+  "edition": 770,
+  "verified": 29,
+  "verified-package": 4
  },
  "curatorQueueIncludedTiebreak": [
   {
@@ -264,48 +282,20 @@
    "Capcom Beat 'Em Up Bundle"
   ],
   [
-   390,
-   "DOOM 64"
-  ],
-  [
    393,
    "Double Dragon & Kunio-kun Retro Brawler Bundle"
-  ],
-  [
-   913,
-   "PixelJunk Monsters 2"
   ],
   [
    985,
    "Resonance of Fate 4K / HD Edition"
   ],
   [
-   1430,
-   "We Sing"
-  ],
-  [
    1638,
    "Hidden Through Time"
   ],
   [
-   1644,
-   "Infinite: Beyond the Mind"
-  ],
-  [
-   1647,
-   "Katana Kami: A Way of the Samurai Story"
-  ],
-  [
-   1730,
-   "SingStar Celebration"
-  ],
-  [
    1793,
    "YIIK: A Postmodern RPG"
-  ],
-  [
-   1846,
-   "Skautfold: Into The Fray"
   ],
   [
    1964,
@@ -314,10 +304,6 @@
   [
    1970,
    "Vesper: Zero Light Edition"
-  ],
-  [
-   2068,
-   "Beyond the Ice Palace 2"
   ],
   [
    2098,
@@ -332,30 +318,6 @@
    "Robotics;Notes DaSH"
   ],
   [
-   2117,
-   "SteamWorld Dig"
-  ],
-  [
-   2228,
-   "Planescape: Torment: Enhanced Edition"
-  ],
-  [
-   2229,
-   "Icewind Dale: Enhanced Edition"
-  ],
-  [
-   2231,
-   "Steven Universe: Save the Light"
-  ],
-  [
-   2232,
-   "OK K.O.! Let's Play Heroes"
-  ],
-  [
-   3180,
-   "Space Moth: Lunar Edition"
-  ],
-  [
    3224,
    "Earth Defense Force 6"
   ],
@@ -364,60 +326,12 @@
    "Kamen Rider: Memory of Heroez"
   ],
   [
-   3241,
-   "Alwa's Awakening"
-  ],
-  [
-   3242,
-   "Alwa's Legacy"
-  ],
-  [
-   3243,
-   "Arcade Spirits: The New Challengers"
-  ],
-  [
    3251,
    "Vampire: The Masquerade - Shadows of New York"
   ],
   [
-   3254,
-   "Deiland: Pocket Planet"
-  ],
-  [
-   3264,
-   "Shiny"
-  ],
-  [
-   3270,
-   "GRIME"
-  ],
-  [
    3271,
    "Kamen Rider: Climax Fighters"
-  ],
-  [
-   3272,
-   "Nobunaga's Ambition: Awakening"
-  ],
-  [
-   3277,
-   "Gynoug"
-  ],
-  [
-   3306,
-   "Clea"
-  ],
-  [
-   3307,
-   "Clea 2"
-  ],
-  [
-   3326,
-   "Front Mission 2: Remake"
-  ],
-  [
-   3329,
-   "Ib"
   ],
   [
    3344,
@@ -951,6 +865,16 @@
    "EU"
   ],
   [
+   1644,
+   "Infinite: Beyond the Mind",
+   "EU"
+  ],
+  [
+   1647,
+   "Katana Kami: A Way of the Samurai Story",
+   "JP"
+  ],
+  [
    1650,
    "Labyrinth Life",
    "JP"
@@ -1214,6 +1138,11 @@
    1845,
    "Romancing SaGa -Minstrel Song- Remastered",
    "ASIA"
+  ],
+  [
+   1846,
+   "Skautfold: Into The Fray",
+   "EU"
   ],
   [
    1849,
@@ -1813,6 +1742,11 @@
   [
    2067,
    "Toki",
+   "EU"
+  ],
+  [
+   2068,
+   "Beyond the Ice Palace 2",
    "EU"
   ],
   [
@@ -2781,6 +2715,11 @@
    "EU"
   ],
   [
+   3180,
+   "Space Moth: Lunar Edition",
+   "EU"
+  ],
+  [
    3181,
    "Star Hunter DX",
    "EU"
@@ -2956,6 +2895,11 @@
    "EU"
   ],
   [
+   3243,
+   "Arcade Spirits: The New Challengers",
+   "EU"
+  ],
+  [
    3247,
    "Gravity Circuit",
    "EU"
@@ -2973,6 +2917,11 @@
   [
    3253,
    "Ankora: Lost Days",
+   "EU"
+  ],
+  [
+   3254,
+   "Deiland: Pocket Planet",
    "EU"
   ],
   [
@@ -2999,6 +2948,16 @@
    3269,
    "Asterix & Obelix XXL: Romastered",
    "EU"
+  ],
+  [
+   3270,
+   "GRIME",
+   "ASIA"
+  ],
+  [
+   3272,
+   "Nobunaga's Ambition: Awakening",
+   "ASIA"
   ],
   [
    3273,
@@ -3123,6 +3082,11 @@
   [
    3328,
    "Night Slashers: Remake",
+   "JP"
+  ],
+  [
+   3329,
+   "Ib",
    "JP"
   ],
   [
