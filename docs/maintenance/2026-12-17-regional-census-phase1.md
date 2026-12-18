@@ -17,16 +17,16 @@ North American listings are kept separate from releases verified specifically in
 
 | Measure | Count |
 |---|---:|
-| **North American release evidence (US verified or NA listing)** | **2,343** |
-| ↳ US release specifically verified | 1,443 |
+| **North American release evidence (US verified or NA listing)** | **2,345** |
+| ↳ US release specifically verified | 1,445 |
 | ↳ North American listing only (US not separately verified) | 900 |
 | **Confirmed international physical release** (EU/JP/Asia) | **1,817** |
-| North American and international | 1,256 |
+| North American and international | 1,258 |
 | North American only (international unknown) | 1,087 |
-| International only, **US unverified (not "import-only")**: research queue | 561 |
+| International only, **US unverified (not "import-only")**: research queue | 559 |
 | No regional evidence yet: research queue | 4 |
 
-By region confirmed: US 1,443 · NA 2,238 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
+By region confirmed: US 1,445 · NA 2,238 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
 
 International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2. English: Asian English 56 (yes), PAL 427 (likely; PAL can be single-language), JP 76 (unknown, verify per game).
 
@@ -35,7 +35,7 @@ Canada is 0 because no existing source separates Canadian SKUs. Neither Canada n
 ## Research queues (for external research)
 
 - `regional/research-queue-unresolved-004.{csv,json}`: the 4 identities still without regional evidence (YIIK, Blast Brigade, Vesper: Zero Light Edition, Underhero), each with its deferred leads.
-- `regional/research-queue-us-unverified-561.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research pass 001 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
+- `regional/research-queue-us-unverified-559.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-002 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
 
 ## Verified research intake: unresolved 041 (2026-12-17)
 
@@ -62,6 +62,16 @@ ChatGPT's pass 001 is kept unmodified in `regional/intake/research-pass-001-2026
 - Identifier correction: The 25th Ward uses PriceCharting's UPC 810023030218, not the unverified sales-sheet UPC in the proposal.
 - North America scope rises 2,324 → 2,343 (18 direct identities plus Vanquish via package). Unresolved falls 15 → 4.
 - Preservation check: all 3,008 layer records kept; 0 evidence rows lost; 0 downgrades. No census, ownership, price, HLTB, artwork or dossier file changed.
+
+## Verified research intake: pass 002 (2026-12-17)
+
+Kept unmodified in `regional/intake/research-pass-002-2026-12-17/`; decisions in `regional/research-results-pass-002-verified.json`. ChatGPT reviewed 50 more US-unverified rows (ids 1497-1631).
+
+- **Accepted, US (2):** Dariusburst: Chronicle Saviours (Limited Run #48, in hand; English per Gematsu) and Guitar Hero Live (Activision NA game-only and guitar bundle with sales, GameStop US product). Controller requirements and curation unchanged.
+- **Deferred to curator (1):** Contraptions. PriceCharting NA lists a Contraptions Collection (GS2 Games, UPC 850047777300, 2024) said to contain Contraptions 1-3, with no completed sales; the census has no such package. Whether it is a physical path for the Contraptions identity is a curation decision.
+- 47 `not_found` rows kept as prior leads.
+- ChatGPT's `next/...-470` queue was derived from the pre-pass-001 queue: it still listed Vanquish, had a stale Neversong row, and omitted 9 identities that became international-only after pass 001. The handoff instead uses `research-queue-us-unverified-unreviewed-478` derived from the live queue.
+- North America 2,343 → 2,345 (US-verified 1,445). 0 evidence rows lost, 0 downgrades.
 
 ## Evidence reused
 

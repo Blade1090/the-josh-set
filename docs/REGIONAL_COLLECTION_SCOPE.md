@@ -36,8 +36,8 @@ English availability is recorded per confirmed market with its basis: US and Asi
 | Mode | In scope | Notes |
 |---|---|---|
 | `world` (default) | every identity in the curation profile | Same as today's denominator. Shipping the toggle with this default changes no number. |
-| `na` (**North America**) | profile identities where `US` or `NA` is `confirmed` | Labelled North America, never "US". The toggle shows the US-verified subset separately (2,343 with North American release evidence, 1,443 of them US-verified, as of research pass 001). `unknown` identities stay **outside** the denominator but are counted as "unverified, not counted". They are never silently dropped or called import-only. |
-| `us` (strict, **not offered**) | profile identities where `US` is `confirmed` | Reserved. A strict US goal would count only the 1,443 US-verified identities today, putting 900 NA-listed games outside the goal purely for lack of US-specific proof. Decide between a strict US goal and North America coverage before shipping either. |
+| `na` (**North America**) | profile identities where `US` or `NA` is `confirmed` | Labelled North America, never "US". The toggle shows the US-verified subset separately (2,345 with North American release evidence, 1,445 of them US-verified, as of research pass 002). `unknown` identities stay **outside** the denominator but are counted as "unverified, not counted". They are never silently dropped or called import-only. |
+| `us` (strict, **not offered**) | profile identities where `US` is `confirmed` | Reserved. A strict US goal would count only the 1,445 US-verified identities today, putting 900 NA-listed games outside the goal purely for lack of US-specific proof. Decide between a strict US goal and North America coverage before shipping either. |
 
 `CA` evidence would fall inside `na` once sourced. Phase 1 has no Canada-specific evidence, and Canada is not assumed from US records.
 
