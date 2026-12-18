@@ -52,10 +52,22 @@ let gameye = {};
 const coverFor = runtimeCoverResolver(process.cwd(), gameye);
 const sha = (b) => crypto.createHash('sha256').update(b).digest('hex');
 
-const problems = []; let displayed = 0, fetched = 0;
+// A curator duplicate merge (cleanupReason DUPLICATE_IDENTITY naming an INCLUDED keeper) retires an identity on
+// purpose. If the owner moved its approval onto the keeper (its layer entry names the keeper in displayAs),
+// every check below runs against the keeper instead. Otherwise the approved cover is reported as retired, not failed,
+// as long as the layer still records the approval unchanged. Any other loss of INCLUDED status still fails.
+const keeperOf = (x) => {
+  const k = /^DUPLICATE_IDENTITY — same playable game as canonical identity (\d+)/.exec(x?.cleanupReason || '');
+  const y = k && byId.get(Number(k[1]));
+  return y && y.set === 'INCLUDED' ? y : null;
+};
+const problems = [], retired = [], moved = []; let displayed = 0, fetched = 0;
 for (const p of pinned.covers) {
-  const x = byId.get(p.id), m = meta[p.id];
+  let x = byId.get(p.id), m = meta[p.id];
   const bad = (why) => problems.push(`${p.id} ${p.title}: ${why}`);
+  const keeper = x?.set === 'EXCLUDED' ? keeperOf(x) : null;
+  if (keeper && m?.displayAs?.id === keeper.id && m.sha256 === p.sha256) { moved.push(`${p.id}->${keeper.id}`); x = keeper; }
+  else if (keeper && m?.sha256 === p.sha256) { retired.push(`${p.id}->${keeper.id}`); continue; }
   if (!x || x.set !== 'INCLUDED') { bad(`no longer INCLUDED (${x?.set || 'missing'})`); continue; }
   if (titleCount.get(norm(x.title)) !== 1) { bad('title is not unique in the census'); continue; }
   if (!m) { bad('missing from cover-perfect-shelf.js'); continue; }
@@ -110,7 +122,7 @@ for (const p of originals) {
 }
 
 for (const msg of problems) console.error('FAIL', msg);
-console.log(`approved covers pinned ${pinned.covers.length}, displayed as approved ${displayed}${FETCH ? `, remote bytes re-verified ${fetched}` : ''}`);
+console.log(`approved covers pinned ${pinned.covers.length}, displayed as approved ${displayed}${FETCH ? `, remote bytes re-verified ${fetched}` : ''} (moved onto a merge keeper ${moved.length}${moved.length ? ` [${moved.join(', ')}]` : ''}), retired by a duplicate merge ${retired.length}${retired.length ? ` [${retired.join(', ')}]` : ''}`);
 console.log(`approved originals pinned ${originals.length}, displayed ${origShown} (${origLabelled} with a visible FALLBACK label), replaced through the layer ${origReplaced.length}${origReplaced.length ? ` [${origReplaced.join(', ')}]` : ''}`);
-if (problems.length || displayed !== pinned.covers.length || origShown + origReplaced.length !== originals.length) { console.error(`APPROVED_DISPLAY_REGRESSION (${problems.length} problems)`); process.exit(1); }
+if (problems.length || displayed + retired.length !== pinned.covers.length || origShown + origReplaced.length !== originals.length) { console.error(`APPROVED_DISPLAY_REGRESSION (${problems.length} problems)`); process.exit(1); }
 console.log(`APPROVED_DISPLAY_OK ${displayed}/${pinned.covers.length} originals ${origShown}/${originals.length}`);
