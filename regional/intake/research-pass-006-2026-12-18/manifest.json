@@ -1,0 +1,49 @@
+{
+  "source": "shelfcheck-regional-queues-after-pass-005-2026-12-18.zip",
+  "source_sha256": "dd372b49d5d245dbd6f391d642ac181a71e9866bab7703627e4e1876031da205",
+  "source_queue_sha256": "3a8ae6ab5509912871d12638a96a1c8562fcca0daa2c7445063944ae9d6520dc",
+  "live_queue_blob_sha": "6376cfdf5764300be6f6a1e5e2a0a6e9f1cf60ee",
+  "live_commit": "b77645d",
+  "summary": {
+    "input_queue": 328,
+    "reviewed": 150,
+    "identities_with_proposals": 7,
+    "proposed_findings": 7,
+    "reviewed_not_found": 143,
+    "unreviewed_at_input": 178
+  },
+  "proposed_by_region": {
+    "NA": 2,
+    "US": 5
+  },
+  "census_build": "shelfcheck-v248",
+  "review_status": "research only; pending independent verification",
+  "snapshot_status": "NOT authoritative after integration; rebuild live queue",
+  "curator_lead_ids": [
+    2308,
+    2407,
+    2429
+  ],
+  "audit_lead_ids": [
+    2112,
+    2257
+  ],
+  "shipping_lead_ids": [
+    2431,
+    2456,
+    2476,
+    2569
+  ],
+  "baseline": {
+    "world": 2908,
+    "north_america": 2351,
+    "us_verified": 1448,
+    "unresolved": 4
+  },
+  "projection_if_all_accepted": {
+    "world": 2908,
+    "north_america": 2358,
+    "us_verified": 1453,
+    "unresolved": 4
+  }
+}

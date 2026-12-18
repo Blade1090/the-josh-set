@@ -9,10 +9,11 @@ const market=x=>{const p=priceFor(x),n=Number(p?.m??p?.x??x.max);return Number.i
 // They get their own band below rather than silently sitting inside PRICE PENDING.
 const isNoReliableData=x=>!!priceFor(x)?.noReliableData;
 const inBand=x=>{const v=market(x);if(priceBand==='ALL')return true;if(priceBand==='NODATA')return v==null&&isNoReliableData(x);if(priceBand==='PENDING')return v==null&&!isNoReliableData(x);if(v==null)return false;if(priceBand==='UNDER10')return v<10;if(priceBand==='10TO20')return v>=10&&v<20;if(priceBand==='20TO40')return v>=20&&v<40;return priceBand==='40PLUS'&&v>=40};
-const neededPool=()=>{const q=norm($('#q').value);return items.filter(x=>x.set==='INCLUDED'&&effectiveStatus(x)==='NEEDED'&&inBand(x)&&(!q||x.search.includes(q)))};
+const scoped=x=>window.SHELFCHECK_SCOPE?window.SHELFCHECK_SCOPE.inScope(x):x.set==='INCLUDED';
+const neededPool=()=>{const q=norm($('#q').value);return items.filter(x=>scoped(x)&&effectiveStatus(x)==='NEEDED'&&inBand(x)&&(!q||x.search.includes(q)))};
 const playtime=x=>{const h=typeof hltbFor==='function'?hltbFor(x):null,n=Number(h?.a??h?.e??h?.c);return Number.isFinite(n)&&n>=0?n:null};
 const inLengthBand=x=>{const h=playtime(x);if(ownedBand==='ALL')return true;if(ownedBand==='PENDING')return h==null;if(h==null)return false;if(ownedBand==='UNDER4')return h<4;if(ownedBand==='4TO8')return h>=4&&h<=8;if(ownedBand==='8TO15')return h>8&&h<=15;if(ownedBand==='15TO30')return h>15&&h<=30;return ownedBand==='30PLUS'&&h>30};
-const ownedPool=()=>{const q=norm($('#q').value);return items.filter(x=>x.set==='INCLUDED'&&effectiveStatus(x)==='OWNED'&&inLengthBand(x)&&(!q||x.search.includes(q)))};
+const ownedPool=()=>{const q=norm($('#q').value);return items.filter(x=>scoped(x)&&effectiveStatus(x)==='OWNED'&&inLengthBand(x)&&(!q||x.search.includes(q)))};
 function cleanTools(){document.querySelectorAll('.hunt-tools').forEach(x=>x.remove());document.querySelectorAll('.random-main').forEach(x=>x.remove())}
 // On NEEDED, Random belongs in the same control row as Should I Buy This?, exactly where
 // the user's thumb already is. Price bands remain immediately below that row.
@@ -111,6 +112,7 @@ function runBuyAdvice(){
   if(ownedExcluded(buyChoice)){out.innerHTML='<div class="buy-owned-banner">🔵 ALREADY OWNED · EXCLUDED</div><div class="buy-answer unknown"><small>SHELFCHECK SAYS</small><strong>🛑 SKIP IT</strong><p>You already own this physical game. It stays outside the Josh Set, so it does not affect completion, but ShelfCheck will still protect you from buying another copy by accident.</p></div>';return}
   if(el.value===''||!Number.isFinite(p)||p<0){out.innerHTML='<div class="verdict">Enter the store price.</div>';return}
   if(buyChoice.set!=='INCLUDED'){out.innerHTML='<div class="buy-answer unknown"><small>SHELFCHECK SAYS</small><strong>❓ NOT IN THE JOSH SET</strong><p>This identity is outside the curated Josh Set -- ShelfCheck has no purchase recommendation for it.</p></div>';return}
+  if(effectiveStatus(buyChoice)==='OUTSIDE'){out.innerHTML='<div class="buy-answer unknown"><small>SHELFCHECK SAYS</small><strong>🌐 OUTSIDE YOUR NORTH AMERICA SCOPE</strong><p>No North American physical release is on record yet, so it does not count toward North America completion. Unverified, not import-only. Switch scope to WORLD to count it.</p></div>';return}
   const st=effectiveStatus(buyChoice),owned=st==='OWNED',v=priceVerdict(buyChoice,p),meta=VERDICT_META[v.tier];
   const ownedBanner=owned?'<div class="buy-owned-banner">🔵 ALREADY OWNED</div>':'';
   const priceBlock=v.tier==='UNKNOWN'

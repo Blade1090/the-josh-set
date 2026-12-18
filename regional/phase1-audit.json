@@ -1,0 +1,3041 @@
+{
+ "generated": "2026-12-18",
+ "censusBuild": "shelfcheck-v248",
+ "censusIncluded": 2908,
+ "pricingRefreshScan": {
+  "file": "C:/Users/josh/Documents/the-josh-set/audit-out/price-refresh-report.json",
+  "generatedAt": "2026-09-23T20:48:34.006Z",
+  "scanned": 2384
+ },
+ "verifiedResearch": [
+  {
+   "file": "regional/research-results-curator-2026-12-18-verified.json",
+   "verifiedAt": "2026-12-18",
+   "counts": {
+    "findings": 2,
+    "accepted": 1,
+    "rejected": 1
+   }
+  },
+  {
+   "file": "regional/research-results-pass-001-verified.json",
+   "verifiedAt": "2026-12-17",
+   "counts": {
+    "findings": 66,
+    "accepted": 29,
+    "notFound": 37,
+    "downgraded": 1,
+    "identifierCorrected": 1
+   }
+  },
+  {
+   "file": "regional/research-results-pass-002-verified.json",
+   "verifiedAt": "2026-12-17",
+   "counts": {
+    "findings": 50,
+    "accepted": 2,
+    "deferred": 1,
+    "notFound": 47
+   }
+  },
+  {
+   "file": "regional/research-results-pass-003-verified.json",
+   "verifiedAt": "2026-12-17",
+   "counts": {
+    "findings": 50,
+    "accepted": 1,
+    "deferred": 1,
+    "notFound": 48
+   }
+  },
+  {
+   "file": "regional/research-results-pass-004-verified.json",
+   "verifiedAt": "2026-12-18",
+   "counts": {
+    "findings": 52,
+    "accepted": 5,
+    "rejected": 1,
+    "notFound": 46
+   }
+  },
+  {
+   "file": "regional/research-results-pass-005-verified.json",
+   "verifiedAt": "2026-12-18",
+   "counts": {
+    "findings": 50,
+    "accepted": 0,
+    "notFound": 50
+   }
+  },
+  {
+   "file": "regional/research-results-pass-006-verified.json",
+   "verifiedAt": "2026-12-18",
+   "counts": {
+    "findings": 150,
+    "accepted": 7,
+    "notFound": 143
+   }
+  },
+  {
+   "file": "regional/research-results-pass-007-verified.json",
+   "verifiedAt": "2026-12-18",
+   "counts": {
+    "findings": 178,
+    "accepted": 12,
+    "notFound": 166
+   }
+  },
+  {
+   "file": "regional/research-results-unresolved-041-verified.json",
+   "verifiedAt": "2026-12-17",
+   "counts": {
+    "identities": 41,
+    "findings": 47,
+    "accepted": 29,
+    "rejected": 1,
+    "deferred": 17,
+    "identitiesWithAcceptedEvidence": 26,
+    "identitiesStillUnresolved": 15
+   }
+  }
+ ],
+ "sourcesInspectedNotUsed": {
+  "price-online-v041.js": "labels every snapshot entry \"Playstation 4\" by default; not product-level regional evidence",
+  "tools/gameeye-2026-08-30-ps4.json / gameye-hltb.json": "titles and HLTB only; no region or product identifiers",
+  "GameEye ownership export Country column": "ownership lives in browser storage, not the repository; candidate Phase 2 source",
+  "Redump": "no Redump records exist in the repository or working folders"
+ },
+ "summary": {
+  "includedIdentities": 2908,
+  "northAmericanAvailable": 2371,
+  "usVerified": 1464,
+  "northAmericanListingOnly": 907,
+  "confirmedInternational": 1817,
+  "northAmericanAndInternational": 1284,
+  "internationalOnlyUSUnverified": 533,
+  "northAmericanOnlyInternationalUnknown": 1087,
+  "unresolvedNoRegionalEvidence": 4,
+  "byRegionConfirmed": {
+   "US": 1464,
+   "NA": 2245,
+   "CA": 0,
+   "EU": 1608,
+   "JP": 327,
+   "ASIA": 99,
+   "OTHER": 0
+  },
+  "englishOnInternationalOnly": {
+   "asianEnglish": 61,
+   "palLikely": 395,
+   "jpUnknown": 77
+  },
+  "excludedIdentitiesWithEvidence": 100
+ },
+ "evidenceBySource": {
+  "pricecharting-url": 92,
+  "research-ledger": 638,
+  "pricecharting-census-sweep": 437,
+  "pricecharting-price-record": 644,
+  "pricecharting-refresh-scan": 4077,
+  "verified-research": 96,
+  "gamestop-us-catalog": 1493
+ },
+ "evidenceByMatch": {
+  "exact": 2570,
+  "package": 249,
+  "bound": 3779,
+  "exact-included": 13,
+  "edition": 770,
+  "verified": 86,
+  "verified-package": 10
+ },
+ "curatorQueueIncludedTiebreak": [
+  {
+   "id": 120,
+   "title": "Attack on Titan 2: Final Battle",
+   "region": "US",
+   "product": "Attack on Titan 2"
+  },
+  {
+   "id": 420,
+   "title": "Dying Light",
+   "region": "NA",
+   "product": "Dying Light The Following Enhanced Edition"
+  },
+  {
+   "id": 662,
+   "title": "Killzone: Shadow Fall",
+   "region": "US",
+   "product": "Killzone: Shadow Fall"
+  },
+  {
+   "id": 662,
+   "title": "Killzone: Shadow Fall",
+   "region": "EU",
+   "product": "Killzone Shadow Fall"
+  },
+  {
+   "id": 662,
+   "title": "Killzone: Shadow Fall",
+   "region": "JP",
+   "product": "Killzone Shadow Fall"
+  },
+  {
+   "id": 1231,
+   "title": "The Crew",
+   "region": "NA",
+   "product": "The Crew Wild Run Edition"
+  },
+  {
+   "id": 1482,
+   "title": "Ys: Memories of Celceta",
+   "region": "NA",
+   "product": "Ys: Memories of Celceta"
+  },
+  {
+   "id": 1556,
+   "title": "Dark Pictures Anthology: Man of Medan",
+   "region": "US",
+   "product": "Dark Pictures: Man of Medan"
+  },
+  {
+   "id": 1556,
+   "title": "Dark Pictures Anthology: Man of Medan",
+   "region": "NA",
+   "product": "Dark Pictures Anthology: Man of Medan"
+  },
+  {
+   "id": 1710,
+   "title": "River City Melee: Battle Royal Special",
+   "region": "US",
+   "product": "River City Melee"
+  },
+  {
+   "id": 1780,
+   "title": "Velocity 2X",
+   "region": "US",
+   "product": "Velocity 2X: Critical Mass Edition"
+  },
+  {
+   "id": 1780,
+   "title": "Velocity 2X",
+   "region": "EU",
+   "product": "Velocity 2X Critical Mass Edition"
+  },
+  {
+   "id": 1992,
+   "title": "Another World",
+   "region": "NA",
+   "product": "Another World"
+  }
+ ],
+ "curatorQueueAmbiguous": [],
+ "unmatched": {
+  "pricechartingUrls": 29,
+  "priceTuples": 0,
+  "gamestopListings": 467,
+  "pricechartingUrlSample": [
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/the-elf-on-the-shelf-christmas-heroes",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/ys-ix-monstrum-nox-pact-edition",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-texas-chainsaw-massacre",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://pricecharting.com/game/playstation-4/mount-",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/grid-legends",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/the-house-of-the-dead-remake-limidead-edition",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/psychonauts-2-motherlobe-edition",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/tony-stewart's-all-american-racing",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/mudrunner",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/fatesamurai-remnant",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/planet-coaster",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/the-dungeon-of-naheulbeuk-the-amulet-of-chaos-chicken-edition",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/golf-club-2019",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/cobra-kai-2-dojos-rising",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/matchpoint-tennis-championships-legends-edition",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/crisis-core-final-fantasy-vii-reunion",
+    "file": "audit-out/ALL_BATCHES_01-05_completed.csv"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/jp-playstation-4/grimgrimoire-once-more",
+    "file": "audit-out/cover-remediation/discovery-03.json"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/adk-damashii",
+    "file": "audit-out/perfect-shelf/campaign/research-log-028.json"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/shadowrun-trilogy",
+    "file": "audit-out/perfect-shelf/campaign/research-log-028.json"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/knights-of-pen-",
+    "file": "census-data-batches-020-037-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/jupiter-",
+    "file": "census-data-batches-020-037-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/commandos-2-",
+    "file": "census-data-handoff-b-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/death-end-re",
+    "file": "census-data-handoff-b-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/might-",
+    "file": "census-data-handoff-b-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/my-universe-doctors-",
+    "file": "census-gamestop-batch06-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/my-universe-pet-clinic-cats-",
+    "file": "census-gamestop-batch06-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/the-hunter-call-of-the-wild",
+    "file": "cover-perfect-shelf.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/shikhondo",
+    "file": "cover-perfect-shelf.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/don%27t-starve",
+    "file": "cover-perfect-shelf.js"
+   }
+  ]
+ },
+ "unresolvedIncluded": [
+  [
+   1793,
+   "YIIK: A Postmodern RPG"
+  ],
+  [
+   1964,
+   "Blast Brigade vs. the Evil Legion of Dr. Cread"
+  ],
+  [
+   1970,
+   "Vesper: Zero Light Edition"
+  ],
+  [
+   2098,
+   "Underhero"
+  ]
+ ],
+ "internationalOnlyUSUnverified": [
+  [
+   4,
+   "11-11: Memories Retold",
+   "EU"
+  ],
+  [
+   8,
+   "2Dark",
+   "EU"
+  ],
+  [
+   30,
+   "Accel World vs. Sword Art Online: Millennium Twilight",
+   "EU"
+  ],
+  [
+   41,
+   "AER: Memories of Old",
+   "EU"
+  ],
+  [
+   65,
+   "Alienation",
+   "JP+ASIA"
+  ],
+  [
+   76,
+   "Anima: Gate of Memories - The Nameless Chronicles",
+   "EU"
+  ],
+  [
+   148,
+   "bayala - the game",
+   "EU"
+  ],
+  [
+   154,
+   "Beholder: Complete Edition",
+   "EU"
+  ],
+  [
+   161,
+   "Big Pharma",
+   "EU"
+  ],
+  [
+   201,
+   "Braveland Trilogy",
+   "EU"
+  ],
+  [
+   226,
+   "Capcom Beat 'Em Up Bundle",
+   "JP"
+  ],
+  [
+   298,
+   "Darius Cozmic Collection: Arcade",
+   "EU"
+  ],
+  [
+   299,
+   "Darius Cozmic Collection: Console",
+   "EU"
+  ],
+  [
+   331,
+   "Dead or Alive Xtreme 3: Fortune",
+   "JP+ASIA"
+  ],
+  [
+   393,
+   "Double Dragon & Kunio-kun Retro Brawler Bundle",
+   "JP+ASIA"
+  ],
+  [
+   427,
+   "Earth Defense Force: Iron Rain",
+   "JP+ASIA"
+  ],
+  [
+   449,
+   "Evoland: Legendary Edition",
+   "EU"
+  ],
+  [
+   477,
+   "Final Fantasy Crystal Chronicles: Remastered Edition",
+   "JP"
+  ],
+  [
+   481,
+   "Final Fantasy VIII Remastered",
+   "EU"
+  ],
+  [
+   536,
+   "Goat Simulator: The Bundle",
+   "EU"
+  ],
+  [
+   557,
+   "Gryphon Knight Epic",
+   "EU"
+  ],
+  [
+   568,
+   "Halloween Forever",
+   "EU"
+  ],
+  [
+   634,
+   "JackQuest: The Tale of the Sword",
+   "EU"
+  ],
+  [
+   643,
+   "JoJo's Bizarre Adventure: Eyes of Heaven",
+   "EU"
+  ],
+  [
+   645,
+   "Journey",
+   "EU"
+  ],
+  [
+   737,
+   "Mafia II: Definitive Edition",
+   "EU"
+  ],
+  [
+   775,
+   "Metropolis: Lux Obscura",
+   "EU"
+  ],
+  [
+   895,
+   "Patapon",
+   "JP+ASIA"
+  ],
+  [
+   968,
+   "Redeemer: Enhanced Edition",
+   "EU"
+  ],
+  [
+   985,
+   "Resonance of Fate 4K / HD Edition",
+   "ASIA"
+  ],
+  [
+   998,
+   "Risen 3: Titan Lords - Enhanced Edition",
+   "EU"
+  ],
+  [
+   1148,
+   "Stellaris: Console Edition",
+   "EU"
+  ],
+  [
+   1259,
+   "The Last Door: Complete Edition",
+   "EU"
+  ],
+  [
+   1356,
+   "Travis Strikes Again: No More Heroes - Complete Edition",
+   "JP"
+  ],
+  [
+   1399,
+   "Vasara Collection",
+   "EU"
+  ],
+  [
+   1448,
+   "World End Syndrome",
+   "EU"
+  ],
+  [
+   1497,
+   "Chants of Sennaar",
+   "EU"
+  ],
+  [
+   1498,
+   "Deadlight: Director's Cut",
+   "EU"
+  ],
+  [
+   1499,
+   "Dex",
+   "EU"
+  ],
+  [
+   1506,
+   "Ghost Trick: Phantom Detective",
+   "EU+JP+ASIA"
+  ],
+  [
+   1507,
+   "Ghostrunner",
+   "JP+ASIA"
+  ],
+  [
+   1508,
+   "Gori: Cuddly Carnage",
+   "EU"
+  ],
+  [
+   1514,
+   "Kholat",
+   "EU"
+  ],
+  [
+   1523,
+   "Promenade",
+   "EU"
+  ],
+  [
+   1524,
+   "Romancing SaGa 2: Revenge of the Seven",
+   "JP"
+  ],
+  [
+   1525,
+   "Ryuu ga Gotoku 7 Gaiden: Na o Keshita Otoko",
+   "ASIA"
+  ],
+  [
+   1527,
+   "Seven: Enhanced Edition",
+   "EU"
+  ],
+  [
+   1530,
+   "Slain: Back from Hell",
+   "EU"
+  ],
+  [
+   1531,
+   "Source of Madness",
+   "EU"
+  ],
+  [
+   1532,
+   "Steel Rats",
+   "EU+JP"
+  ],
+  [
+   1537,
+   "Forgotten City",
+   "JP"
+  ],
+  [
+   1539,
+   "This War of Mine: The Little Ones",
+   "EU"
+  ],
+  [
+   1540,
+   "Tokyo 42",
+   "EU"
+  ],
+  [
+   1546,
+   "World of Horror",
+   "JP"
+  ],
+  [
+   1557,
+   "112th Seed",
+   "EU"
+  ],
+  [
+   1558,
+   "7th Sector",
+   "EU"
+  ],
+  [
+   1559,
+   "99Vidas",
+   "EU"
+  ],
+  [
+   1560,
+   "A Short Hike",
+   "EU"
+  ],
+  [
+   1563,
+   "Agatha Christie: Murder on the Orient Express - Deluxe Edition",
+   "EU"
+  ],
+  [
+   1564,
+   "AK-xolotl",
+   "EU"
+  ],
+  [
+   1565,
+   "Alternate Jake Hunter: Daedalus - The Awakening of Golden Jazz",
+   "ASIA"
+  ],
+  [
+   1567,
+   "Aokana - Four Rhythms Across the Blue",
+   "JP"
+  ],
+  [
+   1569,
+   "Arise: A Simple Story",
+   "EU"
+  ],
+  [
+   1576,
+   "Asterix & Obelix XXL 3: The Crystal Menhir",
+   "EU"
+  ],
+  [
+   1577,
+   "Awesome Pea",
+   "EU"
+  ],
+  [
+   1578,
+   "Awesome Pea 2",
+   "EU"
+  ],
+  [
+   1584,
+   "Bud Spencer & Terence Hill: Slaps And Beans",
+   "EU"
+  ],
+  [
+   1589,
+   "Chocobo's Mystery Dungeon: Every Buddy!",
+   "JP"
+  ],
+  [
+   1591,
+   "Clannad",
+   "JP"
+  ],
+  [
+   1594,
+   "Crash Dummy",
+   "EU"
+  ],
+  [
+   1595,
+   "Crashbots",
+   "EU"
+  ],
+  [
+   1603,
+   "Dino Dini's Kick Off Revival",
+   "EU"
+  ],
+  [
+   1604,
+   "DJMax Respect",
+   "JP+ASIA"
+  ],
+  [
+   1605,
+   "Door Kickers: Action Squad",
+   "EU"
+  ],
+  [
+   1613,
+   "Evan's Remains",
+   "EU"
+  ],
+  [
+   1616,
+   "Fatal Twelve",
+   "JP"
+  ],
+  [
+   1617,
+   "Fighting EX Layer",
+   "JP+ASIA"
+  ],
+  [
+   1618,
+   "Fimbul",
+   "EU"
+  ],
+  [
+   1619,
+   "Flockers",
+   "EU"
+  ],
+  [
+   1622,
+   "Fury Unleashed",
+   "EU"
+  ],
+  [
+   1626,
+   "Galaxy of Pen & Paper +1 Edition",
+   "EU"
+  ],
+  [
+   1630,
+   "Gundemoniums",
+   "EU+JP"
+  ],
+  [
+   1631,
+   "GunLord X",
+   "EU"
+  ],
+  [
+   1632,
+   "Guns, Gore & Cannoli",
+   "EU"
+  ],
+  [
+   1633,
+   "Hatsune Miku: Project Diva Future Tone",
+   "JP"
+  ],
+  [
+   1634,
+   "Heaven's Vault",
+   "EU"
+  ],
+  [
+   1638,
+   "Hidden Through Time",
+   "EU"
+  ],
+  [
+   1640,
+   "Hyper Sentinel",
+   "EU"
+  ],
+  [
+   1641,
+   "I Am Setsuna",
+   "JP+ASIA"
+  ],
+  [
+   1642,
+   "Immortal Redneck",
+   "EU"
+  ],
+  [
+   1644,
+   "Infinite: Beyond the Mind",
+   "EU"
+  ],
+  [
+   1647,
+   "Katana Kami: A Way of the Samurai Story",
+   "JP"
+  ],
+  [
+   1650,
+   "Labyrinth Life",
+   "JP"
+  ],
+  [
+   1651,
+   "Last Labyrinth",
+   "EU+JP"
+  ],
+  [
+   1655,
+   "Lethal League Blaze",
+   "JP"
+  ],
+  [
+   1658,
+   "Little Nightmares III",
+   "EU"
+  ],
+  [
+   1659,
+   "LocoRoco",
+   "JP+ASIA"
+  ],
+  [
+   1660,
+   "LocoRoco 2 Remastered",
+   "ASIA"
+  ],
+  [
+   1661,
+   "Lode Runner Legacy",
+   "EU"
+  ],
+  [
+   1668,
+   "Matterfall",
+   "EU"
+  ],
+  [
+   1669,
+   "METAGAL",
+   "EU"
+  ],
+  [
+   1672,
+   "MISTOVER",
+   "JP+ASIA"
+  ],
+  [
+   1677,
+   "Necrosphere Deluxe",
+   "EU"
+  ],
+  [
+   1680,
+   "Nightmare Boy",
+   "EU"
+  ],
+  [
+   1681,
+   "No Heroes Here",
+   "EU"
+  ],
+  [
+   1682,
+   "Now That's What I Call Sing",
+   "EU"
+  ],
+  [
+   1683,
+   "Obey Me",
+   "EU"
+  ],
+  [
+   1689,
+   "Pankapu",
+   "EU"
+  ],
+  [
+   1690,
+   "Pantsu Hunter: Back to the 90s",
+   "EU"
+  ],
+  [
+   1692,
+   "Pillar",
+   "EU"
+  ],
+  [
+   1695,
+   "Pressure Overdrive",
+   "EU"
+  ],
+  [
+   1698,
+   "R-Type Dimensions EX",
+   "EU"
+  ],
+  [
+   1700,
+   "Raging Justice",
+   "EU"
+  ],
+  [
+   1702,
+   "Red Death",
+   "EU"
+  ],
+  [
+   1711,
+   "Robozarro",
+   "EU"
+  ],
+  [
+   1713,
+   "Rogue Aces",
+   "EU"
+  ],
+  [
+   1715,
+   "Romancing SaGa 2",
+   "ASIA"
+  ],
+  [
+   1716,
+   "Romancing SaGa 3",
+   "ASIA"
+  ],
+  [
+   1724,
+   "Shadow of the Beast",
+   "ASIA"
+  ],
+  [
+   1728,
+   "Sigi: A Fart for Melusina",
+   "EU"
+  ],
+  [
+   1738,
+   "Super Life of Pixel",
+   "EU"
+  ],
+  [
+   1739,
+   "Super Pixel Racers",
+   "EU+JP+ASIA"
+  ],
+  [
+   1740,
+   "Syndrome",
+   "EU"
+  ],
+  [
+   1750,
+   "The Count Lucanor",
+   "EU"
+  ],
+  [
+   1754,
+   "The Journey Down: Chapter One",
+   "EU"
+  ],
+  [
+   1755,
+   "The Journey Down: Chapter Three",
+   "EU"
+  ],
+  [
+   1756,
+   "The Journey Down: Chapter Two",
+   "EU"
+  ],
+  [
+   1757,
+   "The King's Bird",
+   "EU"
+  ],
+  [
+   1770,
+   "Transference",
+   "JP"
+  ],
+  [
+   1773,
+   "Ultracore",
+   "EU"
+  ],
+  [
+   1777,
+   "Vambrace: Cold Soul",
+   "JP"
+  ],
+  [
+   1784,
+   "Warlock's Tower",
+   "EU"
+  ],
+  [
+   1787,
+   "Wonder Boy Returns",
+   "EU"
+  ],
+  [
+   1789,
+   "Worlds of Magic: Planar Conquest",
+   "EU"
+  ],
+  [
+   1792,
+   "Yasai Ninja",
+   "EU"
+  ],
+  [
+   1796,
+   "Aleste Collection",
+   "JP"
+  ],
+  [
+   1842,
+   "Broken Sword - Shadow of the Templars: Reforged",
+   "EU"
+  ],
+  [
+   1844,
+   "MACROSS -Shooting Insight-",
+   "EU+JP"
+  ],
+  [
+   1845,
+   "Romancing SaGa -Minstrel Song- Remastered",
+   "ASIA"
+  ],
+  [
+   1846,
+   "Skautfold: Into The Fray",
+   "EU"
+  ],
+  [
+   1849,
+   "BROK: The InvestiGator",
+   "EU"
+  ],
+  [
+   1850,
+   "Lost Ruins",
+   "EU"
+  ],
+  [
+   1852,
+   "Jets'N'Guns 2",
+   "EU"
+  ],
+  [
+   1853,
+   "Spellcaster University",
+   "EU"
+  ],
+  [
+   1854,
+   "Super Zangyura",
+   "EU"
+  ],
+  [
+   1856,
+   "Oaken",
+   "EU"
+  ],
+  [
+   1858,
+   "Shinorubi",
+   "EU"
+  ],
+  [
+   1860,
+   "Smelter",
+   "EU"
+  ],
+  [
+   1862,
+   "OmegaBot",
+   "EU"
+  ],
+  [
+   1865,
+   "Escape From Life Inc.",
+   "EU"
+  ],
+  [
+   1866,
+   "Godstrike",
+   "EU"
+  ],
+  [
+   1867,
+   "Aground",
+   "EU"
+  ],
+  [
+   1868,
+   "Cybertrash STATYX",
+   "EU"
+  ],
+  [
+   1869,
+   "Light Fairytale Episode 2",
+   "EU"
+  ],
+  [
+   1870,
+   "Skautfold: Usurper",
+   "EU"
+  ],
+  [
+   1871,
+   "Z-Warp",
+   "EU"
+  ],
+  [
+   1872,
+   "Enter Digiton: Heart of Corruption",
+   "EU"
+  ],
+  [
+   1874,
+   "Lacuna",
+   "EU"
+  ],
+  [
+   1875,
+   "Taimumari",
+   "EU"
+  ],
+  [
+   1876,
+   "Acalesia",
+   "EU"
+  ],
+  [
+   1877,
+   "Hillbilly Doomsday",
+   "EU"
+  ],
+  [
+   1878,
+   "Sophstar",
+   "EU"
+  ],
+  [
+   1879,
+   "Catmaze",
+   "EU"
+  ],
+  [
+   1881,
+   "Spacewing War",
+   "EU"
+  ],
+  [
+   1882,
+   "Heidelberg 1693",
+   "EU"
+  ],
+  [
+   1883,
+   "Golf Club Wasteland",
+   "EU+ASIA"
+  ],
+  [
+   1884,
+   "Inked: A Tale of Love",
+   "EU"
+  ],
+  [
+   1885,
+   "Pato Box",
+   "EU"
+  ],
+  [
+   1886,
+   "Adventures of Chris",
+   "EU"
+  ],
+  [
+   1887,
+   "Milli & Greg",
+   "EU"
+  ],
+  [
+   1888,
+   "Helvetii",
+   "EU"
+  ],
+  [
+   1889,
+   "Karma: Incarnation 1",
+   "EU"
+  ],
+  [
+   1890,
+   "Amazing Princess Sarah",
+   "EU"
+  ],
+  [
+   1892,
+   "Colt Canyon",
+   "EU"
+  ],
+  [
+   1893,
+   "Glam's Incredible Run: Escape from Dukha",
+   "EU"
+  ],
+  [
+   1894,
+   "Mayhem Brawler",
+   "EU"
+  ],
+  [
+   1895,
+   "Cathedral",
+   "EU"
+  ],
+  [
+   1896,
+   "Gunborg: Dark Matters",
+   "EU"
+  ],
+  [
+   1897,
+   "Batbarian: Testament of the Primordials",
+   "EU"
+  ],
+  [
+   1898,
+   "Catty & Batty: The Spirit Guide",
+   "EU"
+  ],
+  [
+   1899,
+   "Mask of Mists",
+   "EU"
+  ],
+  [
+   1901,
+   "Endocrisis",
+   "EU"
+  ],
+  [
+   1902,
+   "Immortal Planet",
+   "EU"
+  ],
+  [
+   1903,
+   "Skautfold: Shrouded in Sanity",
+   "EU"
+  ],
+  [
+   1904,
+   "Light Fairytale Episode 1",
+   "EU"
+  ],
+  [
+   1905,
+   "Hellbreachers",
+   "EU"
+  ],
+  [
+   1906,
+   "Kingdom of Arcadia",
+   "EU"
+  ],
+  [
+   1907,
+   "Ravva and the Cyclops Curse",
+   "EU"
+  ],
+  [
+   1908,
+   "Project Starship",
+   "EU"
+  ],
+  [
+   1909,
+   "Null Drifter",
+   "EU"
+  ],
+  [
+   1911,
+   "The Procession to Calvary",
+   "EU"
+  ],
+  [
+   1912,
+   "In rays of the Light",
+   "EU"
+  ],
+  [
+   1913,
+   "Brotherhood United",
+   "EU"
+  ],
+  [
+   1914,
+   "Damsel",
+   "EU"
+  ],
+  [
+   1916,
+   "Rift Keeper",
+   "EU"
+  ],
+  [
+   1918,
+   "Inspector Waffles",
+   "EU"
+  ],
+  [
+   1919,
+   "Swordbreaker The Game",
+   "EU"
+  ],
+  [
+   1920,
+   "Die With Glory",
+   "EU"
+  ],
+  [
+   1921,
+   "Horned Knight",
+   "EU"
+  ],
+  [
+   1922,
+   "Nongunz: Doppelganger Edition",
+   "EU"
+  ],
+  [
+   1923,
+   "Monster Prom XXL",
+   "EU"
+  ],
+  [
+   1924,
+   "YesterMorrow",
+   "EU"
+  ],
+  [
+   1925,
+   "Journey of the Broken Circle",
+   "EU"
+  ],
+  [
+   1926,
+   "One Night Stand",
+   "EU"
+  ],
+  [
+   1927,
+   "Blind Men",
+   "EU"
+  ],
+  [
+   1928,
+   "Escape From Tethys",
+   "EU"
+  ],
+  [
+   1929,
+   "Duck Souls+",
+   "EU"
+  ],
+  [
+   1930,
+   "Steam Tactics",
+   "EU"
+  ],
+  [
+   1931,
+   "Super Skull Smash GO! 2 Turbo",
+   "EU"
+  ],
+  [
+   1932,
+   "The Mooseman",
+   "EU"
+  ],
+  [
+   1933,
+   "Creepy Road",
+   "EU"
+  ],
+  [
+   1934,
+   "Ovivo",
+   "EU"
+  ],
+  [
+   1935,
+   "War Theatre",
+   "EU"
+  ],
+  [
+   1936,
+   "Legend of the Skyfish",
+   "EU"
+  ],
+  [
+   1937,
+   "War Tech Fighters",
+   "EU"
+  ],
+  [
+   1938,
+   "Gekido Kintaro's Revenge",
+   "EU"
+  ],
+  [
+   1939,
+   "Oure",
+   "EU"
+  ],
+  [
+   1940,
+   "Stay",
+   "EU"
+  ],
+  [
+   1941,
+   "Old Man's Journey",
+   "EU"
+  ],
+  [
+   1942,
+   "Fullblast",
+   "EU"
+  ],
+  [
+   1943,
+   "The Deer God",
+   "EU"
+  ],
+  [
+   1944,
+   "Bit Dungeon +",
+   "EU"
+  ],
+  [
+   1945,
+   "Demetrios the Big Cynical Adventure",
+   "EU"
+  ],
+  [
+   1946,
+   "Riddled Corpses EX",
+   "EU"
+  ],
+  [
+   1947,
+   "Ice Cream Surfer",
+   "EU"
+  ],
+  [
+   1966,
+   "Shinobi non Grata",
+   "EU"
+  ],
+  [
+   1968,
+   "Snow Battle Princess Sayuki",
+   "EU"
+  ],
+  [
+   1972,
+   "Rising Hell",
+   "EU"
+  ],
+  [
+   1974,
+   "Panorama Cotton",
+   "EU"
+  ],
+  [
+   1975,
+   "Cotton 100%",
+   "EU"
+  ],
+  [
+   1976,
+   "Sisters Royale",
+   "EU+JP"
+  ],
+  [
+   1977,
+   "Air Twister",
+   "EU"
+  ],
+  [
+   1978,
+   "Rainbow Cotton",
+   "EU"
+  ],
+  [
+   1979,
+   "Trouble Witches Final: Episode 1 - Daughters of Amalgam",
+   "EU"
+  ],
+  [
+   1980,
+   "Guns, Gore & Cannoli 2",
+   "EU"
+  ],
+  [
+   1981,
+   "SturmFront - The Mutant War: Übel Edition",
+   "EU"
+  ],
+  [
+   1982,
+   "My Aunt is a Witch",
+   "EU"
+  ],
+  [
+   1983,
+   "Void Gore",
+   "EU"
+  ],
+  [
+   1984,
+   "Unto The End",
+   "EU"
+  ],
+  [
+   1985,
+   "Dogurai",
+   "EU"
+  ],
+  [
+   1986,
+   "Urban Trial Tricky Deluxe Edition",
+   "EU"
+  ],
+  [
+   1987,
+   "Arietta of Spirits",
+   "EU"
+  ],
+  [
+   1988,
+   "Macrotis: A Mother's Journey",
+   "EU"
+  ],
+  [
+   1989,
+   "Akinofa",
+   "EU"
+  ],
+  [
+   1990,
+   "Projection: First Light",
+   "EU"
+  ],
+  [
+   2051,
+   "Metaphor: ReFantazio",
+   "ASIA"
+  ],
+  [
+   2052,
+   "Shin Megami Tensei V: Vengeance",
+   "ASIA"
+  ],
+  [
+   2054,
+   "Samurai Maiden",
+   "JP"
+  ],
+  [
+   2055,
+   "Hamidashi Creative",
+   "JP"
+  ],
+  [
+   2057,
+   "River City Saga: Three Kingdoms Next",
+   "ASIA"
+  ],
+  [
+   2058,
+   "ENDER MAGNOLIA: Bloom in the Mist",
+   "EU+JP"
+  ],
+  [
+   2059,
+   "Concept Destruction",
+   "EU"
+  ],
+  [
+   2060,
+   "Okinawa Rush",
+   "EU"
+  ],
+  [
+   2061,
+   "Shing!",
+   "EU"
+  ],
+  [
+   2062,
+   "Ganryu 2: Hakuma Kojiro",
+   "EU"
+  ],
+  [
+   2063,
+   "Guns N' Runs",
+   "EU"
+  ],
+  [
+   2064,
+   "Andro Dunos 2",
+   "EU"
+  ],
+  [
+   2065,
+   "Golden Force",
+   "EU"
+  ],
+  [
+   2066,
+   "Tanuki Justice",
+   "EU"
+  ],
+  [
+   2067,
+   "Toki",
+   "EU"
+  ],
+  [
+   2068,
+   "Beyond the Ice Palace 2",
+   "EU"
+  ],
+  [
+   2083,
+   "Saint Seiya: Soldiers' Soul",
+   "EU+JP"
+  ],
+  [
+   2085,
+   "Yuuna and the Haunted Hot Springs: Steam Dungeon",
+   "JP"
+  ],
+  [
+   2086,
+   "SD Gundam G Generation Cross Rays",
+   "JP+ASIA"
+  ],
+  [
+   2088,
+   "S.T.A.L.K.E.R.: Shadow of Chornobyl",
+   "JP"
+  ],
+  [
+   2089,
+   "S.T.A.L.K.E.R.: Clear Sky",
+   "JP"
+  ],
+  [
+   2090,
+   "S.T.A.L.K.E.R.: Call of Prypiat",
+   "JP"
+  ],
+  [
+   2095,
+   "Mulaka",
+   "EU"
+  ],
+  [
+   2096,
+   "Rival Megagun",
+   "EU"
+  ],
+  [
+   2097,
+   "Natsuki Chronicles",
+   "EU"
+  ],
+  [
+   2112,
+   "Odallus: The Dark Call",
+   "ASIA"
+  ],
+  [
+   2205,
+   "Apollo Justice: Ace Attorney",
+   "JP+ASIA"
+  ],
+  [
+   2206,
+   "Phoenix Wright: Ace Attorney - Dual Destinies",
+   "ASIA"
+  ],
+  [
+   2207,
+   "Phoenix Wright: Ace Attorney - Spirit of Justice",
+   "ASIA"
+  ],
+  [
+   2239,
+   "Breakers Collection",
+   "EU"
+  ],
+  [
+   2241,
+   "Steel Empire Chronicles",
+   "EU"
+  ],
+  [
+   2242,
+   "Ninja JaJaMaru Legendary Ninja Collection",
+   "EU"
+  ],
+  [
+   2243,
+   "Irem Collection Volume 1",
+   "EU"
+  ],
+  [
+   2245,
+   "Eschatos",
+   "EU"
+  ],
+  [
+   2248,
+   "Cotton Guardian Force Saturn Tribute",
+   "EU+JP"
+  ],
+  [
+   2249,
+   "Shadow of the Ninja - Reborn",
+   "EU"
+  ],
+  [
+   2255,
+   "Wonder Boy Anniversary Collection",
+   "EU"
+  ],
+  [
+   2257,
+   "Heroes of Hammerwatch - Ultimate Edition",
+   "EU"
+  ],
+  [
+   2258,
+   "Spelunker HD Deluxe",
+   "EU"
+  ],
+  [
+   2260,
+   "Asterix & Obelix: Slap Them All!",
+   "EU"
+  ],
+  [
+   2262,
+   "Turrican Anthology Vol. 1",
+   "EU"
+  ],
+  [
+   2263,
+   "Turrican Anthology Vol. 2",
+   "EU"
+  ],
+  [
+   2272,
+   "Aeterna Noctis",
+   "EU"
+  ],
+  [
+   2277,
+   "Astebros",
+   "EU"
+  ],
+  [
+   2281,
+   "Atomicrops",
+   "JP"
+  ],
+  [
+   2285,
+   "Beautiful Desolation",
+   "ASIA"
+  ],
+  [
+   2286,
+   "Beholgar",
+   "EU"
+  ],
+  [
+   2288,
+   "Blazing Beaks",
+   "EU"
+  ],
+  [
+   2292,
+   "Breathedge",
+   "EU"
+  ],
+  [
+   2308,
+   "Fahrenheit",
+   "EU"
+  ],
+  [
+   2313,
+   "GYLT",
+   "EU"
+  ],
+  [
+   2320,
+   "Lake",
+   "EU"
+  ],
+  [
+   2323,
+   "Mato Anomalies",
+   "EU"
+  ],
+  [
+   2324,
+   "Megaquarium",
+   "JP"
+  ],
+  [
+   2329,
+   "NeverAwake",
+   "JP"
+  ],
+  [
+   2330,
+   "Neversong",
+   "EU+JP"
+  ],
+  [
+   2338,
+   "Ravenswatch",
+   "EU"
+  ],
+  [
+   2344,
+   "Silt",
+   "EU"
+  ],
+  [
+   2345,
+   "Skabma Snowfall",
+   "EU"
+  ],
+  [
+   2348,
+   "Souldiers",
+   "EU"
+  ],
+  [
+   2363,
+   "Unicorn Overlord",
+   "JP+ASIA"
+  ],
+  [
+   2366,
+   "Wobbledogs",
+   "EU"
+  ],
+  [
+   2370,
+   "Dogfighter WW2",
+   "ASIA"
+  ],
+  [
+   2371,
+   "Gintama Rumble",
+   "JP+ASIA"
+  ],
+  [
+   2375,
+   "Buccanyar",
+   "JP"
+  ],
+  [
+   2378,
+   "Everyone Spelunker",
+   "JP"
+  ],
+  [
+   2385,
+   "Headliner: NoviNews",
+   "JP"
+  ],
+  [
+   2386,
+   "Idol Manager",
+   "JP"
+  ],
+  [
+   2389,
+   "Liberated",
+   "JP"
+  ],
+  [
+   2390,
+   "Loopers",
+   "JP"
+  ],
+  [
+   2392,
+   "Marchen Forest",
+   "JP"
+  ],
+  [
+   2397,
+   "Obduction",
+   "JP"
+  ],
+  [
+   2399,
+   "Puyo Puyo eSports",
+   "JP"
+  ],
+  [
+   2407,
+   "Tantei Bokumetsu",
+   "JP"
+  ],
+  [
+   2409,
+   "Trailmakers",
+   "JP"
+  ],
+  [
+   2414,
+   "Chimparty",
+   "EU"
+  ],
+  [
+   2415,
+   "Coffee Crisis",
+   "EU"
+  ],
+  [
+   2416,
+   "Distrust",
+   "EU"
+  ],
+  [
+   2417,
+   "Dogchild",
+   "EU"
+  ],
+  [
+   2418,
+   "Dreamfall Chapters",
+   "EU"
+  ],
+  [
+   2419,
+   "Eldrador Creatures",
+   "EU"
+  ],
+  [
+   2420,
+   "Grave Danger",
+   "EU"
+  ],
+  [
+   2422,
+   "Indiecalypse",
+   "EU"
+  ],
+  [
+   2428,
+   "Nippon Marathon",
+   "EU"
+  ],
+  [
+   2429,
+   "Noob: Les Sans-Factions",
+   "EU"
+  ],
+  [
+   2431,
+   "PlateUp",
+   "EU"
+  ],
+  [
+   2436,
+   "Shoppe Keep",
+   "EU"
+  ],
+  [
+   2437,
+   "Skyhill",
+   "EU"
+  ],
+  [
+   2439,
+   "Symmetry",
+   "EU"
+  ],
+  [
+   2443,
+   "Zapling Bygone",
+   "EU"
+  ],
+  [
+   2456,
+   "Animal Hospital",
+   "EU"
+  ],
+  [
+   2457,
+   "Circuit Breakers",
+   "EU"
+  ],
+  [
+   2458,
+   "Do Not Open",
+   "EU"
+  ],
+  [
+   2459,
+   "Downward Spiral: Horus Station",
+   "EU"
+  ],
+  [
+   2460,
+   "Drawfighters",
+   "EU"
+  ],
+  [
+   2462,
+   "Malnazidos",
+   "EU"
+  ],
+  [
+   2463,
+   "Memorrha",
+   "EU"
+  ],
+  [
+   2465,
+   "Rolling Gunner",
+   "EU"
+  ],
+  [
+   2466,
+   "Tadeo Jones y el Manuscrito Perdido",
+   "EU"
+  ],
+  [
+   2467,
+   "United Assault: Normandy '44",
+   "EU"
+  ],
+  [
+   2476,
+   "Adam Wolfe",
+   "EU"
+  ],
+  [
+   2496,
+   "Ash of Gods: Redemption",
+   "EU"
+  ],
+  [
+   2497,
+   "Asterix & Obelix XXXL: The Ram from Hibernia",
+   "EU"
+  ],
+  [
+   2498,
+   "Asterix & Obelix: Heroes",
+   "EU"
+  ],
+  [
+   2504,
+   "Atelier Yumia: The Alchemist Of Memories & The Envisioned Land",
+   "EU"
+  ],
+  [
+   2518,
+   "Beyond Enemy Lines 2: Enhanced Edition",
+   "EU"
+  ],
+  [
+   2523,
+   "Blade Arcus Rebellion from Shining",
+   "JP"
+  ],
+  [
+   2524,
+   "Blade Arcus from Shining EX",
+   "JP"
+  ],
+  [
+   2529,
+   "Bleach: Rebirth Of Souls",
+   "EU"
+  ],
+  [
+   2533,
+   "Bounty Battle",
+   "EU"
+  ],
+  [
+   2536,
+   "Broken Pieces",
+   "EU"
+  ],
+  [
+   2537,
+   "Broken Sword 5 The Serpent's Curse",
+   "EU"
+  ],
+  [
+   2538,
+   "Bullet Girls Phantasia",
+   "JP+ASIA"
+  ],
+  [
+   2539,
+   "Bunny Must Die! Chelsea and the 7 Devils",
+   "EU+JP"
+  ],
+  [
+   2541,
+   "Buried Stars",
+   "JP"
+  ],
+  [
+   2542,
+   "Bus Simulator",
+   "EU"
+  ],
+  [
+   2545,
+   "Call of the Sea",
+   "EU"
+  ],
+  [
+   2546,
+   "Candle: The Power of the Flame",
+   "EU"
+  ],
+  [
+   2552,
+   "Chicken Range",
+   "EU"
+  ],
+  [
+   2568,
+   "Earth Defense Force: World Brothers",
+   "JP+ASIA"
+  ],
+  [
+   2569,
+   "Earth Defense Force: World Brothers 2",
+   "JP"
+  ],
+  [
+   2577,
+   "Everreach: Project Eden",
+   "EU"
+  ],
+  [
+   2585,
+   "Garden Life: A Cozy Simulator",
+   "EU"
+  ],
+  [
+   2586,
+   "Garden Simulator",
+   "EU"
+  ],
+  [
+   2590,
+   "Gene Rain",
+   "ASIA"
+  ],
+  [
+   2591,
+   "Ghost Of A Tale",
+   "EU"
+  ],
+  [
+   2596,
+   "Ginger Beyond the Crystal",
+   "EU"
+  ],
+  [
+   2598,
+   "Hand Of Fate 2",
+   "EU+ASIA"
+  ],
+  [
+   2599,
+   "Harry Potter: Quidditch Champions",
+   "EU"
+  ],
+  [
+   2602,
+   "Heart & Slash",
+   "EU"
+  ],
+  [
+   2604,
+   "Hentai Vs. Evil",
+   "EU"
+  ],
+  [
+   2605,
+   "Hidden Dragon Legend",
+   "JP+ASIA"
+  ],
+  [
+   2607,
+   "Hishou Same! Same! Same",
+   "JP"
+  ],
+  [
+   2613,
+   "Infinity Strash: Dragon Quest The Adventure of Dai",
+   "JP"
+  ],
+  [
+   2616,
+   "Intruders: Hide And Seek",
+   "EU"
+  ],
+  [
+   2624,
+   "Jujutsu Kaisen: Cursed Clash",
+   "EU"
+  ],
+  [
+   2652,
+   "Mad Games Tycoon",
+   "EU"
+  ],
+  [
+   2653,
+   "Mad Tower Tycoon",
+   "EU"
+  ],
+  [
+   2657,
+   "Naught: Extended Edition",
+   "EU"
+  ],
+  [
+   2658,
+   "Nayuta no Kiseki: Kai",
+   "JP"
+  ],
+  [
+   2666,
+   "Octopath Traveler 0",
+   "JP"
+  ],
+  [
+   2671,
+   "On the Road: Truck Simulator",
+   "EU"
+  ],
+  [
+   2673,
+   "One Piece Unlimited World Red",
+   "EU"
+  ],
+  [
+   2675,
+   "Onechanbara Origin",
+   "JP"
+  ],
+  [
+   2696,
+   "Quintessential Quintuplets Fives Memories With You",
+   "JP"
+  ],
+  [
+   2703,
+   "Radirgy 2",
+   "JP"
+  ],
+  [
+   2706,
+   "Raiden Nova",
+   "JP"
+  ],
+  [
+   2710,
+   "SD Gundam Battle Alliance",
+   "ASIA"
+  ],
+  [
+   2711,
+   "SD Gundam G Generation Genesis",
+   "JP+ASIA"
+  ],
+  [
+   2729,
+   "Tadeo Jones: La Tabla Esmeralda",
+   "EU"
+  ],
+  [
+   2731,
+   "Tales Of Graces F Remastered",
+   "EU"
+  ],
+  [
+   2733,
+   "Tales of the Neon Sea",
+   "EU"
+  ],
+  [
+   2736,
+   "Task Force Kampas",
+   "EU"
+  ],
+  [
+   2737,
+   "Tasomachi: Behind the Twilight",
+   "JP"
+  ],
+  [
+   2745,
+   "Unbound: Worlds Apart",
+   "EU"
+  ],
+  [
+   2750,
+   "Unknown 9: Awakening",
+   "EU"
+  ],
+  [
+   2751,
+   "Unruly Heroes",
+   "EU"
+  ],
+  [
+   2754,
+   "Venus Vacation Prism: Dead Or Alive Xtreme",
+   "JP+ASIA"
+  ],
+  [
+   2756,
+   "Visions Of Mana",
+   "EU"
+  ],
+  [
+   2758,
+   "Vostok Inc",
+   "EU"
+  ],
+  [
+   2759,
+   "Wallachia: Reign of Dracula",
+   "EU"
+  ],
+  [
+   2763,
+   "Warui Ousama To Rippana Yuusha",
+   "JP"
+  ],
+  [
+   2766,
+   "Xuan-Yuan Sword: The Gate of Firmament",
+   "ASIA"
+  ],
+  [
+   2767,
+   "Yasha: Legends Of The Demon Blade",
+   "ASIA"
+  ],
+  [
+   2773,
+   "Your Toy",
+   "ASIA"
+  ],
+  [
+   2774,
+   "Youtubers Life OMG",
+   "EU"
+  ],
+  [
+   2776,
+   "Yuppie Psycho: Executive Edition",
+   "EU"
+  ],
+  [
+   2778,
+   "Zero Fire: Toaplan Arcade Garage",
+   "JP"
+  ],
+  [
+   2779,
+   "Zero: Tsukihami No Kamen",
+   "JP"
+  ],
+  [
+   3112,
+   "Monopoly Madness",
+   "EU"
+  ],
+  [
+   3113,
+   "9 Monkeys of Shaolin",
+   "EU"
+  ],
+  [
+   3114,
+   "Ace Attorney Investigations 2: Prosecutor's Gambit",
+   "JP"
+  ],
+  [
+   3115,
+   "Ace Attorney Investigations: Miles Edgeworth",
+   "JP"
+  ],
+  [
+   3116,
+   "BQM: BlockQuest Maker – Complete Edition",
+   "JP"
+  ],
+  [
+   3118,
+   "Death Come True",
+   "JP"
+  ],
+  [
+   3125,
+   "Klonoa 2: Lunatea's Veil",
+   "EU"
+  ],
+  [
+   3126,
+   "Klonoa: Door to Phantomile",
+   "EU"
+  ],
+  [
+   3127,
+   "Kyurinaga's Revenge",
+   "EU"
+  ],
+  [
+   3138,
+   "RayForce",
+   "JP"
+  ],
+  [
+   3142,
+   "Songbird Symphony",
+   "EU"
+  ],
+  [
+   3144,
+   "Space Elite Force",
+   "EU"
+  ],
+  [
+   3145,
+   "Space Elite Force II",
+   "EU"
+  ],
+  [
+   3149,
+   "Autobahn Police Simulator 2",
+   "EU"
+  ],
+  [
+   3150,
+   "Autobahn Police Simulator 3",
+   "EU"
+  ],
+  [
+   3151,
+   "Bus Driver Simulator",
+   "EU"
+  ],
+  [
+   3153,
+   "Chaos on Deponia",
+   "EU"
+  ],
+  [
+   3156,
+   "Dead or School",
+   "EU"
+  ],
+  [
+   3158,
+   "Doraemon Story of Seasons",
+   "EU"
+  ],
+  [
+   3163,
+   "Get Even",
+   "EU"
+  ],
+  [
+   3172,
+   "Oninaki",
+   "EU"
+  ],
+  [
+   3173,
+   "Paperman: Adventure Delivered",
+   "EU"
+  ],
+  [
+   3174,
+   "Pilot Sports",
+   "EU"
+  ],
+  [
+   3176,
+   "Road to Guangdong",
+   "EU"
+  ],
+  [
+   3180,
+   "Space Moth: Lunar Edition",
+   "EU"
+  ],
+  [
+   3181,
+   "Star Hunter DX",
+   "EU"
+  ],
+  [
+   3182,
+   "State of Mind",
+   "EU"
+  ],
+  [
+   3183,
+   "Super Robot Wars T",
+   "ASIA"
+  ],
+  [
+   3185,
+   "Super Robot Wars X",
+   "ASIA"
+  ],
+  [
+   3190,
+   "Unravel Two",
+   "EU"
+  ],
+  [
+   3191,
+   "We Love Katamari REROLL+ Royal Reverie",
+   "ASIA"
+  ],
+  [
+   3196,
+   "Manifold Garden",
+   "JP"
+  ],
+  [
+   3197,
+   "Mantis Burn Racing",
+   "JP"
+  ],
+  [
+   3198,
+   "My Girlfriend is a Mermaid!? Refine",
+   "JP"
+  ],
+  [
+   3201,
+   "Silence",
+   "EU"
+  ],
+  [
+   3202,
+   "World of Warriors",
+   "EU"
+  ],
+  [
+   3203,
+   "Kizuna AI - Touch the Beat!",
+   "JP"
+  ],
+  [
+   3204,
+   "Super Stardust Ultra",
+   "EU"
+  ],
+  [
+   3205,
+   "The Great Ace Attorney: Adventures",
+   "JP+ASIA"
+  ],
+  [
+   3206,
+   "The Great Ace Attorney 2: Resolve",
+   "JP+ASIA"
+  ],
+  [
+   3207,
+   "ZOMBI",
+   "EU"
+  ],
+  [
+   3211,
+   "Metal Gear",
+   "EU"
+  ],
+  [
+   3212,
+   "Metal Gear 2: Solid Snake",
+   "EU"
+  ],
+  [
+   3213,
+   "Metal Gear Solid",
+   "EU"
+  ],
+  [
+   3214,
+   "Metal Gear Solid 2: Sons of Liberty",
+   "EU"
+  ],
+  [
+   3215,
+   "Metal Gear Solid 3: Snake Eater",
+   "EU"
+  ],
+  [
+   3216,
+   "Super Kickers League",
+   "EU"
+  ],
+  [
+   3217,
+   "Monster Hunter Stories",
+   "EU"
+  ],
+  [
+   3218,
+   "Two Point Campus",
+   "EU"
+  ],
+  [
+   3219,
+   "Yakuza Kiwami 3",
+   "JP"
+  ],
+  [
+   3220,
+   "A Space for the Unbound",
+   "EU+ASIA"
+  ],
+  [
+   3223,
+   "DreadOut 2",
+   "ASIA"
+  ],
+  [
+   3224,
+   "Earth Defense Force 6",
+   "JP"
+  ],
+  [
+   3225,
+   "Full Metal Panic! Fight! Who Dares Wins",
+   "JP+ASIA"
+  ],
+  [
+   3226,
+   "Kamen Rider: Memory of Heroez",
+   "JP"
+  ],
+  [
+   3227,
+   "River City Saga: Three Kingdoms",
+   "ASIA"
+  ],
+  [
+   3228,
+   "Super Robot Wars 30",
+   "ASIA"
+  ],
+  [
+   3229,
+   "Super Robot Wars OG: The Moon Dwellers",
+   "ASIA"
+  ],
+  [
+   3234,
+   "Library of Ruina",
+   "JP+ASIA"
+  ],
+  [
+   3238,
+   "Touhou Luna Nights",
+   "JP"
+  ],
+  [
+   3243,
+   "Arcade Spirits: The New Challengers",
+   "EU"
+  ],
+  [
+   3247,
+   "Gravity Circuit",
+   "EU"
+  ],
+  [
+   3251,
+   "Vampire: The Masquerade - Shadows of New York",
+   "EU"
+  ],
+  [
+   3252,
+   "Alpine - The Simulation Game",
+   "EU"
+  ],
+  [
+   3253,
+   "Ankora: Lost Days",
+   "EU"
+  ],
+  [
+   3254,
+   "Deiland: Pocket Planet",
+   "EU"
+  ],
+  [
+   3260,
+   "Asterix & Obelix: Slap Them All! 2",
+   "EU"
+  ],
+  [
+   3261,
+   "Baboon!",
+   "EU"
+  ],
+  [
+   3267,
+   "Motor Strike: Immortal Legends",
+   "EU"
+  ],
+  [
+   3268,
+   "The World of Nubla",
+   "EU"
+  ],
+  [
+   3269,
+   "Asterix & Obelix XXL: Romastered",
+   "EU"
+  ],
+  [
+   3270,
+   "GRIME",
+   "ASIA"
+  ],
+  [
+   3271,
+   "Kamen Rider: Climax Fighters",
+   "JP+ASIA"
+  ],
+  [
+   3272,
+   "Nobunaga's Ambition: Awakening",
+   "ASIA"
+  ],
+  [
+   3273,
+   "Yuoni",
+   "ASIA"
+  ],
+  [
+   3282,
+   "Pinkman+",
+   "EU"
+  ],
+  [
+   3283,
+   "Survivor: Castaway Island",
+   "EU"
+  ],
+  [
+   3285,
+   "Demons of Asteborg",
+   "EU"
+  ],
+  [
+   3287,
+   "Goodbye Deponia",
+   "EU"
+  ],
+  [
+   3288,
+   "Deponia Doomsday",
+   "EU"
+  ],
+  [
+   3289,
+   "Dead Synchronicity: Tomorrow Comes Today",
+   "EU"
+  ],
+  [
+   3298,
+   "Elden Ring Nightreign",
+   "EU"
+  ],
+  [
+   3299,
+   "Crown Trick",
+   "EU"
+  ],
+  [
+   3301,
+   "Flynn: Son of Crimson",
+   "EU"
+  ],
+  [
+   3302,
+   "Forgive Me Father",
+   "EU"
+  ],
+  [
+   3305,
+   "CATAN: Console Edition",
+   "EU"
+  ],
+  [
+   3308,
+   "Colossus Down",
+   "EU"
+  ],
+  [
+   3310,
+   "Exit the Gungeon",
+   "EU"
+  ],
+  [
+   3311,
+   "TramSim: Console Edition",
+   "EU"
+  ],
+  [
+   3312,
+   "Liftoff: Drone Racing",
+   "EU"
+  ],
+  [
+   3313,
+   "Fishing: North Atlantic",
+   "EU"
+  ],
+  [
+   3315,
+   "Red Wings: Aces of the Sky",
+   "EU"
+  ],
+  [
+   3316,
+   "Expeditions: A MudRunner Game",
+   "EU"
+  ],
+  [
+   3318,
+   "ENCODYA",
+   "EU"
+  ],
+  [
+   3321,
+   "Willy Jetman: Astromonkey's Revenge",
+   "EU"
+  ],
+  [
+   3323,
+   "Knights of Pen & Paper +1 Deluxier Edition",
+   "EU"
+  ],
+  [
+   3327,
+   "Front Mission 3: Remake",
+   "JP"
+  ],
+  [
+   3328,
+   "Night Slashers: Remake",
+   "JP"
+  ],
+  [
+   3329,
+   "Ib",
+   "JP"
+  ],
+  [
+   3330,
+   "Gnosia",
+   "JP"
+  ],
+  [
+   3331,
+   "Mushoku Tensei: Jobless Reincarnation – Quest of Memories",
+   "JP"
+  ],
+  [
+   3333,
+   "UnMetal",
+   "EU"
+  ],
+  [
+   3334,
+   "The Tartarus Key",
+   "EU"
+  ],
+  [
+   3340,
+   "Stonefly",
+   "EU"
+  ],
+  [
+   3341,
+   "Chronicles of 2 Heroes: Amaterasu's Wrath",
+   "EU"
+  ],
+  [
+   3342,
+   "VED",
+   "EU"
+  ],
+  [
+   3343,
+   "Koa and the Five Pirates of Mara",
+   "EU"
+  ],
+  [
+   3344,
+   "Pinstripe",
+   "JP"
+  ],
+  [
+   3345,
+   "Bridge Constructor Stunts",
+   "EU"
+  ],
+  [
+   3352,
+   "Lovecraft's Untold Stories",
+   "EU"
+  ],
+  [
+   3354,
+   "Emergency Call - The Attack Squad",
+   "EU"
+  ],
+  [
+   3355,
+   "Jagged Alliance 3",
+   "EU"
+  ],
+  [
+   3356,
+   "Morbid: The Seven Acolytes",
+   "EU"
+  ],
+  [
+   3358,
+   "Fury of Dracula: Digital Edition",
+   "EU"
+  ],
+  [
+   3359,
+   "Front Mission 1st: Remake",
+   "JP"
+  ],
+  [
+   3360,
+   "Cross Tails",
+   "JP"
+  ],
+  [
+   3361,
+   "Melon Journey: Bittersweet Memories",
+   "JP"
+  ],
+  [
+   3362,
+   "Magicians Dead: Force of the Soul",
+   "JP"
+  ],
+  [
+   3363,
+   "Tokyo Psychodemic",
+   "JP"
+  ]
+ ]
+}

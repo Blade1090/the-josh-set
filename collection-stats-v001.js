@@ -43,10 +43,12 @@ function playtimeRecords(games,hours){
  const total=known.reduce((v,r)=>v+r.h,0);
  return {known,total,mean:known.length?total/known.length:null,short:known[0]||null,long:known.at(-1)||null,bands:[['Up to 5h',0,5],['Over 5–15h',5,15],['Over 15–30h',15,30],['Over 30–60h',30,60],['Over 60h',60,Infinity]].map(([label,lo,hi])=>[label,known.filter(r=>r.h>lo&&r.h<=hi).length])};
 }
+// Collection scope (collection-scope-v001.js); without it, World == INCLUDED.
+const inScope=x=>typeof window!=='undefined'&&window.SHELFCHECK_SCOPE?window.SHELFCHECK_SCOPE.inScope(x):x?.set==='INCLUDED';
 function ownedGames(){
  if(typeof items==='undefined'||typeof byId==='undefined'||typeof ownedSet==='undefined'||(typeof censusFinalized!=='undefined'&&!censusFinalized))return [];
- const ids=new Set([...ownedSet].filter(id=>byId.get(id)?.set==='INCLUDED'));
- if(typeof productMap!=='undefined'&&typeof productSet!=='undefined')for(const p of productMap.values())if(productSet.has(p.key))for(const id of p.ids||[])if(byId.get(id)?.set==='INCLUDED')ids.add(id);
+ const ids=new Set([...ownedSet].filter(id=>inScope(byId.get(id))));
+ if(typeof productMap!=='undefined'&&typeof productSet!=='undefined')for(const p of productMap.values())if(productSet.has(p.key))for(const id of p.ids||[])if(inScope(byId.get(id)))ids.add(id);
  return [...ids].map(id=>byId.get(id)).filter(Boolean);
 }
 function aggregate(rows,year){
@@ -74,10 +76,11 @@ function addInventory(s,inv){
 function upsert(h,r){const i=h.findIndex(x=>x.date===r.date);if(i<0)h.push(r);else h[i]=r;h.sort((a,b)=>a.date.localeCompare(b.date))}
 function current(){
  if(typeof items==='undefined'||typeof byId==='undefined'||typeof ownedSet==='undefined'||(typeof censusFinalized!=='undefined'&&!censusFinalized))return null;
- const included=items.filter(x=>x.set==='INCLUDED');if(!included.length)return null;
- const ids=new Set([...ownedSet].filter(id=>byId.get(id)?.set==='INCLUDED'));
- if(typeof productMap!=='undefined'&&typeof productSet!=='undefined')for(const p of productMap.values())if(productSet.has(p.key))for(const id of p.ids||[])if(byId.get(id)?.set==='INCLUDED')ids.add(id);
- return {owned:ids.size,total:included.length,physical:Number.isSafeInteger(stateCache?.ownershipAudit?.ps4Rows)?stateCache.ownershipAudit.ps4Rows:null};
+ const included=items.filter(inScope);if(!included.length)return null;
+ const ids=new Set([...ownedSet].filter(id=>inScope(byId.get(id))));
+ if(typeof productMap!=='undefined'&&typeof productSet!=='undefined')for(const p of productMap.values())if(productSet.has(p.key))for(const id of p.ids||[])if(inScope(byId.get(id)))ids.add(id);
+ const sc=typeof window!=='undefined'&&window.SHELFCHECK_SCOPE?window.SHELFCHECK_SCOPE.summary():null;
+ return {owned:ids.size,total:included.length,scope:sc?sc.mode:'world',remainingValue:sc?sc.remainingValue:null,remainingPriced:sc?sc.remainingPriced:null,outside:sc?sc.outside:0,physical:Number.isSafeInteger(stateCache?.ownershipAudit?.ps4Rows)?stateCache.ownershipAudit.ps4Rows:null};
 }
 function recordLive(){
  try{if(typeof stateCache==='undefined')return;const a=stateCache?.ownershipAudit,d=date(a?.at);if(!d||!Number.isSafeInteger(a?.ps4Rows)||a.ps4Rows<0)return;
@@ -117,7 +120,7 @@ function renderStats(){
  recordLive();const s=read(),c=current(),invs=s.inventories.filter(i=>scope==='ps4'?i.rows.some(r=>ps4(r.platform)):new Set(i.rows.map(r=>key(r.platform))).size>1).sort((a,b)=>b.observed.localeCompare(a.observed)),inv=invs[0],rows=inv?inv.rows.filter(r=>scope==='ps4'?ps4(r.platform):true):[],a=aggregate(rows,year),p=c?100*c.owned/c.total:0,m=c?.physical==null?null:(Math.floor(c.physical/100)+1)*100;
  const controls='<div class="scstats-controls"><button data-tab="stats" aria-pressed="'+(tab==='stats')+'">Collection Stats</button><button data-tab="wrapped" aria-pressed="'+(tab==='wrapped')+'">'+year+' Wrapped</button><select id="scstatsScope"><option value="ps4"'+(scope==='ps4'?' selected':'')+'>PS4</option><option value="all"'+(scope==='all'?' selected':'')+'>All imported platforms</option></select><select id="scstatsYear">'+Array.from(new Set([new Date().getFullYear(),2026,...rows.map(r=>Number(r.date?.slice(0,4))).filter(n=>n>=1900&&n<=new Date().getFullYear())])).sort((a,b)=>b-a).map(n=>'<option'+(n===year?' selected':'')+'>'+n+'</option>').join('')+'</select></div><div class="scstats-controls"><label>Import GameEye for stats<input id="scstatsFile" type="file" accept=".csv,text/csv" hidden></label><button id="scstatsExport">Export stats backup</button><label>Restore stats<input id="scstatsRestore" type="file" accept=".json" hidden></label><button id="scstatsBack">My Shelf</button></div>';
  let html='<section class="scstats"><h2>Collection Stats</h2>'+controls+'<p class="muted">Stats imports are local and do not alter ownership, wishlist or the census. CreatedAt means recorded in GameEye, not necessarily purchased.</p><p id="scstatsNotice" class="muted">'+esc(notice)+'</p>';
- if(tab==='stats'&&c){html+='<div class="scstats-hero"><small>THE JOSH SET · PERSONAL CENSUS</small><strong>'+p.toFixed(2)+'%</strong>'+num(c.owned)+' / '+num(c.total)+' playable identities'+bar(p)+'</div><div class="scstats-grid">'+tile('GameEye PS4 records',c.physical==null?'Unknown':num(c.physical))+tile('Identities remaining',num(c.total-c.owned))+'</div>';if(m)html+='<h3>Road to '+m+' PS4 records</h3>'+bar(c.physical/m*100)+'<p>'+num(m-c.physical)+' to go</p>'}
+ if(tab==='stats'&&c){html+='<div class="scstats-hero"><small>THE JOSH SET · PERSONAL CENSUS</small><strong>'+p.toFixed(2)+'%</strong>'+num(c.owned)+' / '+num(c.total)+' playable identities'+bar(p)+'</div><div class="scstats-grid">'+tile('GameEye PS4 records',c.physical==null?'Unknown':num(c.physical))+tile('Identities remaining',num(c.total-c.owned))+(c.remainingValue!=null?tile('Est. remaining value',money(c.remainingValue)):'')+'</div>';if(m)html+='<h3>Road to '+m+' PS4 records</h3>'+bar(c.physical/m*100)+'<p>'+num(m-c.physical)+' to go</p>'}
  if(tab==='stats'&&scope==='ps4')html+=playtimeHtml();
  if(!inv)html+='<p class="muted">Import your latest full GameEye CSV to unlock dated entries, value, publishers, regions and Wrapped.</p>';
  else{
@@ -167,7 +170,7 @@ function matchRouletteRecords(rows,games,opts={}){
 function rouletteRecords(){
  const snapshot=read().inventories.filter(i=>i.rows.some(r=>ps4(r.platform))).sort((a,b)=>b.observed.localeCompare(a.observed))[0];
  if(!snapshot||typeof items==='undefined'||typeof norm!=='function')return{ready:false,records:new Map()};
- const games=items.filter(g=>g.set==='INCLUDED');
+ const games=items.filter(inScope);
  const products=k=>typeof productMap!=='undefined'?productMap.get(k)||null:null;
  return {ready:true,records:matchRouletteRecords(snapshot.rows,games,{normalize:norm,aliases:g=>typeof aliasesById!=='undefined'?aliasesById.get(g.id)||[]:[],products})};
 }

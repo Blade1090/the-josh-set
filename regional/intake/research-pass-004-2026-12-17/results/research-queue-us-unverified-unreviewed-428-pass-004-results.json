@@ -1,0 +1,3945 @@
+{
+  "schema": 1,
+  "name": "Regional research handoff 2, pass 004: us-unverified-unreviewed-428",
+  "researchAt": "2026-12-17",
+  "censusBuild": "shelfcheck-v248",
+  "sourceQueue": "international-confirmed-us-unverified",
+  "sourceFile": "research-queue-us-unverified-unreviewed-428.json",
+  "liveQueue": "regional/research-queue-us-unverified-558.json",
+  "liveQueueBlobSha": "11858644bec2183ec2dbd526af00ea4a86dd0eb1",
+  "liveBranch": "census/regional-scope-2026-12-17",
+  "liveCommit": "36db130",
+  "method": "Indexed web research and cross-source checks; candidates only. Reviewed rows exactly match the live 558-row queue at research time; entire 428-row corrected input cross-checked against the live branch. Not-found is not region evidence.",
+  "counts": {
+    "input_queue": 428,
+    "reviewed": 50,
+    "identities_with_proposals": 4,
+    "proposed_findings": 4,
+    "reviewed_not_found": 46,
+    "unreviewed_at_input": 378
+  },
+  "identities": [
+    {
+      "id": 1772,
+      "title": "UglyDolls: An Imperfect Adventure",
+      "aliases": [
+        "uglydolls an imperfect adventure"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-price-record",
+          "market": "PAL",
+          "product": "Ugly Dolls: An Imperfect Adventure",
+          "match": "bound",
+          "file": "price-batch-004-v083.js"
+        },
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/ugly-dolls-an-imperfect-adventure?q=ugly+dolls%3A+an+imperfect+adventure+playstation+4",
+          "product": "Ugly Dolls: An Imperfect Adventure",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "candidate_pending_independent_verification",
+      "findings": [
+        {
+          "n": "1772.regional2p004.1",
+          "title": "UglyDolls: An Imperfect Adventure",
+          "id": 1772,
+          "result_code": "na_listing",
+          "region": "NA",
+          "english": "unknown",
+          "product": "UglyDolls: An Imperfect Adventure (PS4, Outright Games)",
+          "product_identifier": "UPC 819338020716; PriceCharting ID 58287; GameStop 10173131-10173132",
+          "package": null,
+          "certainty": "candidate_confirmed",
+          "url": "https://www.eknightmedia.com/ugly-dolls-an-imperfect-adventure-ps4.html",
+          "corroborating": [
+            "https://www.pricecharting.com/game/playstation-4/ugly-dolls",
+            "https://spotgg.com/ps4/ntsc-u/ugly-dolls",
+            "https://www.gamestop.com/video-games/playstation-4/products/uglydolls-imperfect-adventure---playstation-4/10173131-10173132.html",
+            "https://www.gematsu.com/2019/02/uglydolls-an-imperfect-adventure-announced-for-ps4-xbox-one-switch-and-pc"
+          ],
+          "reason": "Exact PS4 UPC is in stock at a retailer explicitly describing NTSC North American video games; PriceCharting lists a single disc and completed sales; SpotGG matches region and UPC. GameStop US has a pre-owned product, but publisher/age rating metadata differs (Bandai Namco versus Outright, E10+ versus E). Conservative NA classification, not a US-specific publisher edition claim."
+        }
+      ]
+    },
+    {
+      "id": 1773,
+      "title": "Ultracore",
+      "aliases": [
+        "ultracore"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/ultracore",
+          "product": "Ultracore",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1773.regional2p004.1",
+          "title": "Ultracore",
+          "id": 1773,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Strictly Limited's PS4 physical edition is the known international pressing. US PS Store is download; no separate shipped NA disc or regional product identifier located.",
+          "reviewed_lead_urls": [
+            "https://www.strictlylimitedgames.com/collections/run-and-gun/products/ultracore-ps4-preorder",
+            "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/ultracore",
+            "https://store.playstation.com/en-us/product/UP3693-CUSA16659_00-0000440000000001",
+            "https://www.strictlylimitedgames.com/collections/collectors-edition/products/ultracore-collectors-edition-ps4-preorder",
+            "https://www.gematsu.com/games/ultracore"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1777,
+      "title": "Vambrace: Cold Soul",
+      "aliases": [
+        "vambrace cold soul"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "confirmed",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "JP",
+          "source": "pricecharting-price-record",
+          "market": "NTSC-J",
+          "product": "Vambrace: Cold Soul",
+          "match": "bound",
+          "file": "price-direct-v050.js"
+        },
+        {
+          "region": "JP",
+          "source": "pricecharting-refresh-scan",
+          "market": "NTSC-J",
+          "url": "https://www.pricecharting.com/game/jp-playstation-4/vambrace-cold-soul?q=vambrace%3A+cold+soul+playstation+4",
+          "product": "Vambrace: Cold Soul",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1777.regional2p004.1",
+          "title": "Vambrace: Cold Soul",
+          "id": 1777,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Headup announcement covers global console release; Gematsu explicitly identifies the physical PS4 edition in Japan. No NA physical product located.",
+          "reviewed_lead_urls": [
+            "https://www.headupgames.com/news.php?page=22",
+            "https://www.gematsu.com/2019/05/vambrace-cold-soul-ps4-physical-edition-launches-august-29-in-japan",
+            "https://www.gematsu.com/2019/02/vambrace-cold-soul-launches-april-25-for-pc-q3-2019-for-ps4-xbox-one-and-switch",
+            "https://www.playstationlifestyle.net/2019/08/13/vambrace-cold-soul-ps4-release-date-set-for-end-of-august-2019/",
+            "https://www.nextleveltrophies.com/Games/9489/Vambrace-Cold-Soul/Oktid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1781,
+      "title": "Verdun",
+      "aliases": [
+        "verdun"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-price-record",
+          "market": "PAL",
+          "product": "WWI Verdun Western Front",
+          "match": "bound",
+          "file": "price-negative-space-v042.js"
+        },
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/wwi-verdun-western-front",
+          "product": "WWI Verdun Western Front",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "candidate_pending_independent_verification",
+      "findings": [
+        {
+          "n": "1781.regional2p004.1",
+          "title": "Verdun",
+          "id": 1781,
+          "result_code": "us_verified",
+          "region": "US",
+          "english": "unknown",
+          "product": "WWI: Verdun - Western Front (PS4, GS2 Games)",
+          "product_identifier": "UPC 850017102644; CUSA-03802; GameStop 330716; GS00083",
+          "package": null,
+          "certainty": "candidate_confirmed",
+          "url": "https://gamefaqs.gamespot.com/ps4/191947-wwi-verdun-western-front/data",
+          "corroborating": [
+            "https://www.pricecharting.com/game/playstation-4/wwi-verdun-western-front",
+            "https://www.gamestop.com/video-games/playstation-4/products/wwi-verdun---western-front---playstation-4/330716.html?bvroute=Review%2F244735623",
+            "https://www.walmart.com/ip/655829759",
+            "https://www.ebay.com/itm/198868122789"
+          ],
+          "reason": "Release database expressly gives US GS2 Games PS4 boxed edition dated Jan 25 2022, CUSA-03802 and UPC 850017102644 under the exact Verdun game's release data. GS2 retail listing at Walmart US and GameStop PS4 listing corroborate; PriceCharting completed-sale history and sealed disc stock demonstrate shipment. Do not use different PS5 UPC."
+        }
+      ]
+    },
+    {
+      "id": 1784,
+      "title": "Warlock's Tower",
+      "aliases": [
+        "warlock s tower"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/warlock%27s-tower?q=warlock%27s+tower+playstation+4",
+          "product": "Warlock's Tower",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1784.regional2p004.1",
+          "title": "Warlock's Tower",
+          "id": 1784,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Eastasiasoft and US PS Store establish digital PS4 availability. VGP lists the imported Red Art pressing; no distinct NA edition or identifier found.",
+          "reviewed_lead_urls": [
+            "https://www.eastasiasoft.com/games/Warlocks-Tower",
+            "https://store.playstation.com/en-us/concept/230091/",
+            "https://store.playstation.com/en-us/product/UP0891-CUSA10782_00-RATAGWARLOCKSTOW/",
+            "https://videogamesplus.ca/collections/sales/products/warlocks-tower-ps4-red-art-games",
+            "https://www.target.com/p/-/A-1003463823"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1787,
+      "title": "Wonder Boy Returns",
+      "aliases": [
+        "wonder boy returns"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/wonder-boy-returns",
+          "product": "Wonder Boy Returns",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1787.regional2p004.1",
+          "title": "Wonder Boy Returns",
+          "id": 1787,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "ESRB and US store establish a rating and digital release. Wonder Boy Returns Remix is not automatically the original title’s physical release; no qualifying NA disc located.",
+          "reviewed_lead_urls": [
+            "https://www.esrb.org/ratings/10031999/wonder-boy-returns/",
+            "https://store.playstation.com/en-us/concept/225518",
+            "https://store.playstation.com/en-us/concept/234675/",
+            "https://gamefaqs.gamespot.com/ps4/207760-wonder-boy-returns/data",
+            "https://gamefaqs.gamespot.com/ps4/270652-wonder-boy-returns-remix/data",
+            "https://www.strictlylimitedgames.com/collections/wonder-boy-returns",
+            "https://www.ebay.com/p/11035666906",
+            "https://www.strictlylimitedgames.com/collections/wonder-boy-returns/products/wonder-boy-returns-ps4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1789,
+      "title": "Worlds of Magic: Planar Conquest",
+      "aliases": [
+        "worlds of magic planar conquest"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/worlds-of-magic-planar-conquest?q=worlds+of+magic%3A+planar+conquest+playstation+4",
+          "product": "Worlds of Magic Planar Conquest",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1789.regional2p004.1",
+          "title": "Worlds of Magic: Planar Conquest",
+          "id": 1789,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Walmart lists a Maximum Games PS4 product but no proof of its pressing region or distinct barcode. ESRB and publisher's game page do not settle physical region. Existing physical evidence points overseas; hold for NA-specific SKU/box.",
+          "reviewed_lead_urls": [
+            "https://teyon.com/games/worlds-magic-planar-conquest/",
+            "https://store.playstation.com/en-sa/product/EP4370-CUSA05023_00-WORLDSOFMAGICEUR",
+            "https://store.playstation.com/en-us/product/UP4370-CUSA05103_00-WORLDSOFMAGICUSA/",
+            "https://www.walmart.com/ip/225808836",
+            "https://store.playstation.com/en-us/product/UP4370-CUSA05103_00-WORLDSOFMAGICUSA",
+            "https://ogdb.eu/index.php?gameid=106125&section=game",
+            "https://gamesdb.launchbox-app.com/games/images/374347-worlds-of-magic-planar-conquest",
+            "https://itemdrop.co.uk/worlds-of-magic-ps4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1790,
+      "title": "Worms Battlegrounds",
+      "aliases": [
+        "worms battlegrounds"
+      ],
+      "packages": [
+        "Worms Battleground / Worms W.M.D"
+      ],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/worms-battlegrounds",
+          "match": "bound",
+          "file": "audit-out/perfect-shelf/recovery/replace-020-candidates.json"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "candidate_pending_independent_verification",
+      "findings": [
+        {
+          "n": "1790.regional2p004.1",
+          "title": "Worms Battlegrounds",
+          "id": 1790,
+          "result_code": "package_only",
+          "region": "NA",
+          "english": "unknown",
+          "product": "Worms Battlegrounds + Worms W.M.D (PS4, Team17 / Sold Out)",
+          "product_identifier": "UPC 812303013232; PriceCharting ID 68886; GameStop 209378; ePID 11045266449",
+          "package": "Worms Battleground / Worms W.M.D",
+          "certainty": "candidate_confirmed",
+          "url": "https://www.pricecharting.com/game/playstation-4/worms-battlegrounds-%2B-worms-wmd",
+          "corroborating": [
+            "https://www.gamestop.com/video-games/playstation-4/products/worms-battleground-and-worms-wmd---playstation-4/209378.html",
+            "https://www.ebay.com/itm/388985159260",
+            "https://www.ebay.com/p/11045266449",
+            "https://gamefaqs.gamespot.com/ps4/274774-worms-battlegrounds-worms-wmd/data"
+          ],
+          "reason": "Use existing census package, not a standalone copy. NA PriceCharting product names both games, specifies one game disc and completed sales; preowned PS4 GameStop listing and matching barcode seller with sales corroborate the physical package. GameFAQs US entry explicitly digital so not used to prove a standalone physical or US-specific pressing. Independently confirm existing package mapping and any affected co-members."
+        }
+      ]
+    },
+    {
+      "id": 1791,
+      "title": "Xeno Crisis",
+      "aliases": [
+        "xeno crisis"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/xeno-crisis",
+          "match": "bound",
+          "file": "audit-out/cover-remediation/work-queue.json"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "candidate_pending_independent_verification",
+      "findings": [
+        {
+          "n": "1791.regional2p004.1",
+          "title": "Xeno Crisis",
+          "id": 1791,
+          "result_code": "na_listing",
+          "region": "NA",
+          "english": "unknown",
+          "product": "Xeno Crisis (PS4, Reef Entertainment 2026 retail reissue)",
+          "product_identifier": "UPC 644197951792; eStarland item 83066; Walmart product 20252051135",
+          "package": null,
+          "certainty": "candidate_confirmed",
+          "url": "https://www.bitmapbureau.com/post/xeno-crisis-physical-editions-available-now-for-ps5-ps4-and-nintendo-switch-xbox-launches-augus",
+          "corroborating": [
+            "https://www.popngames.com/collections/ps5/products/xeno-crisis",
+            "https://www.estarland.com/product-description/Playstation4/Xeno-Crisis/83066",
+            "https://www.ebay.com/itm/147485542263",
+            "https://business.walmart.com/ip/Xeno-Crisis-PlayStation-4/20252051135",
+            "https://www.bestbuy.ca/en-ca/product/xeno-crisis-playstation-4/20015738?cmp=seo-20015738"
+          ],
+          "reason": "Bitmap Bureau explicitly announced North American PS4 boxed reissue for August 6 2026, distinct from earlier Strictly Limited pressing. Date is past; eStarland specifies NTSC-U/C and date, retailer lists exact UPC for PS4 (not PS5), matching sealed NTSC-U/C product on eBay and Canadian listing, Walmart US physical Blu-ray retail stock. Classify NA because publisher calls this NA edition and UPC is not verified as US-specific."
+        }
+      ]
+    },
+    {
+      "id": 1792,
+      "title": "Yasai Ninja",
+      "aliases": [
+        "yasai ninja"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/yasai-ninja?q=yasai+ninja+playstation+4",
+          "product": "Yasai Ninja",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1792.regional2p004.1",
+          "title": "Yasai Ninja",
+          "id": 1792,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "North American PS Store update identifies digital release. No shipped distinct NA PS4 disc found.",
+          "reviewed_lead_urls": [
+            "https://www.pushsquare.com/games/ps4/yasai_ninja",
+            "https://store.playstation.com/en-us/concept/205450/",
+            "https://www.pushsquare.com/news/2015/07/store_update_21st_july_2015_north_america",
+            "https://collected.games/catalog/games/yasai-ninja/",
+            "https://gemepic.com/games/yasai-ninja-ps4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1796,
+      "title": "Aleste Collection",
+      "aliases": [
+        "aleste collection"
+      ],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "confirmed",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "JP",
+          "source": "pricecharting-refresh-scan",
+          "market": "NTSC-J",
+          "url": "https://www.pricecharting.com/game/jp-playstation-4/aleste-collection",
+          "product": "Aleste Collection",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1796.regional2p004.1",
+          "title": "Aleste Collection",
+          "id": 1796,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Gematsu reports Japan release and later English trophy data; language/trophy localization is not regional disc distribution. DoesItPlay verifies CERO edition, not NA.",
+          "reviewed_lead_urls": [
+            "https://www.gematsu.com/2020/09/aleste-collection-announced-for-ps4-switch",
+            "https://www.gematsu.com/2020/12/aleste-collection-english-ps4-trophies-surface",
+            "https://www.doesitplay.org/game/Aleste%20Collection/ps4/PS4%20Pro?region=CERO&version=Standard",
+            "https://tryorchard.org/games/aleste-collection",
+            "https://retrocharting.com/games/aleste-collection-playstation-4-price-guide-values",
+            "https://db.retrocharting.com/games/aleste-collection-playstation-4-price-guide-values",
+            "https://www.mobygames.com/game/155424/aleste-collection/releases/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1842,
+      "title": "Broken Sword - Shadow of the Templars: Reforged",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/broken-sword-shadow-of-the-templars-reforged",
+          "product": "Broken Sword - Shadow Of The Templars: Reforged",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1842.regional2p004.1",
+          "title": "Broken Sword - Shadow of the Templars: Reforged",
+          "id": 1842,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art's PS4 pressing is PAL/European; physical release reporting distinguishes PS4 PAL from ESRB editions on other platforms. No qualifying PS4 NA disc.",
+          "reviewed_lead_urls": [
+            "https://www.gamesunit.de/artikel/broken-sword-shadow-of-the-templars-reforged-is-coming-out-july-25-physically-two-new-versions-added-214081.html",
+            "https://www.playstation.com/en-us/games/broken-sword-shadow-of-the-templars-reforged/",
+            "https://www.playstationtrophies.org/news/broken-sword-shadow-of-the-templars-reforged-physical-edition-july-release/",
+            "https://videogamesplus.ca/collections/red-art-games?filter.p.product_type=PS4&grid_list=grid-view&page=1",
+            "https://www.redartgames.com/games/897-broken-sword-shadow-of-the-templars-reforged-ps4.html",
+            "https://playday.one/2025/06/04/broken-sword-shadow-of-the-templars-reforged-sees-physical-release-on-all-platforms-25th-july-deluxe-ed-details/",
+            "https://www.esrb.org/ratings/40298/broken-sword-shadow-of-the-templars-reforged/",
+            "https://www.gamestop.com/video-games/products/broken-sword---shadow-of-the-templar-reforged/20015792.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1844,
+      "title": "MACROSS -Shooting Insight-",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "confirmed",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/macross-shooting-insight",
+          "product": "Macross: Shooting Insight",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        },
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/macross-shooting-insight-collector%27s-edition",
+          "product": "Macross: Shooting Insight [Collector's Edition]",
+          "match": "edition",
+          "file": "pricing-refresh-scan 2026-09-23"
+        },
+        {
+          "region": "JP",
+          "source": "research-ledger",
+          "market": "NTSC-J",
+          "url": "https://www.pricecharting.com/game/jp-playstation-4/macross-shooting-insight",
+          "match": "bound",
+          "file": "audit-out/perfect-shelf/decisions/2026-12-14-candidates-replace-020.json"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1844.regional2p004.1",
+          "title": "MACROSS -Shooting Insight-",
+          "id": 1844,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Publisher announcement restricts PS4 physical edition to Europe; PS4 ESRB rating or NA digital launch does not prove ESRB disc. Other physical platforms do not count.",
+          "reviewed_lead_urls": [
+            "https://www.gamespress.com/tr/MACROSS--Shooting-Insight--is-coming-to-Nintendo-Switch--Red-Art-Games",
+            "https://macross-si.bushiroad.com/en/news/post-14/",
+            "https://www.esrb.org/ratings/40210/macross-shooting-insight/",
+            "https://www.redartgames.com/games/791-macross-shooting-insight-ps4.html",
+            "https://www.crunchyroll.com/news/latest/2024/8/21/macross-shooting-insight-western-release-date",
+            "https://www.gematsu.com/2024/08/macross-shooting-insight-launches-december-6-in-the-west",
+            "https://1me.com/game/macross-shooting-insight?platform=playstation-4",
+            "https://www.ebay.com/itm/820460109541"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1845,
+      "title": "Romancing SaGa -Minstrel Song- Remastered",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "unknown",
+        "JP": "unknown",
+        "ASIA": "confirmed",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "ASIA",
+          "source": "research-ledger",
+          "market": "Asian English",
+          "url": "https://www.pricecharting.com/game/asian-english-playstation-4/romancing-saga-minstrel-song-remastered",
+          "match": "bound",
+          "file": "audit-out/cover-remediation/work-queue.json"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1845.regional2p004.1",
+          "title": "Romancing SaGa -Minstrel Song- Remastered",
+          "id": 1845,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Square Enix's broad international boxed/digital announcement is not PS4 NA shipment proof. Physical-region details separate North American Switch/PS5 products from European PS4 release.",
+          "reviewed_lead_urls": [
+            "https://press.na.square-enix.com/SQUARE-ENIX-ANNOUNCES-ROMANCING-SAGA--MINSTREL-SONG--REMASTERED-INTERN",
+            "https://press.na.square-enix.com/ROMANCING-SAGA--MINSTREL-SONG--REMASTERED-INTERNATIONAL-PHYSICAL-DIGIT",
+            "https://www.gamereactor.eu/romancing-saga-minstrel-song-has-an-international-remaster-on-the-way-1422543/",
+            "https://rpgamer.com/2024/08/romancing-saga-minstrel-song-physical-release-more-localisations-announced/",
+            "https://www.esrb.org/ratings/40717/romancing-saga-minstrel-song-remastered-international/",
+            "https://www.redartgames.com/games/782-romancing-saga-minstrel-song-remastered-international-ps4.html",
+            "https://www.gematsu.com/2025/08/romancing-saga-minstrel-song-remastered-international-launches-december-9",
+            "https://www.gamestop.com/video-games/products/romancing-saga--minstrel-song--remastered-international/20015828.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1846,
+      "title": "Skautfold: Into The Fray",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "verified-research",
+          "market": "PAL / Europe",
+          "url": "https://www.redartgames.com/games/761-skautfold-into-the-fray-ps4.html",
+          "product": "Skautfold: Into The Fray",
+          "verified": "2026-12-17",
+          "finding": "1846.1",
+          "english": "yes",
+          "match": "verified",
+          "file": "regional/research-results-unresolved-041-verified.json"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1846.regional2p004.1",
+          "title": "Skautfold: Into The Fray",
+          "id": 1846,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Gematsu specifies PEGI PS4 physical copies and ESRB PS5 edition. General news saying PS4/PS5 physical and ESRB does not establish a NA PS4 pressing.",
+          "reviewed_lead_urls": [
+            "https://nichegamer.com/skautfold-into-the-fray-getting-console-ports-this-fall/",
+            "https://www.gematsu.com/games/skautfold-into-the-fray",
+            "https://1me.com/game/skautfold-into-the-fray",
+            "https://limitedgamenews.com/2024/08/17/skautfold-into-the-fray-playstation-4-5/",
+            "https://www.reddit.com/r/LimitedPrintGames/comments/1emeaut",
+            "https://www.gematsu.com/2024/07/skautfold-into-the-fray-coming-to-ps5-xbox-series-ps4-xbox-one-and-switch-on-october-4",
+            "https://www.redartgames.com/games/761-skautfold-into-the-fray-ps4.html",
+            "https://www.redartgames.com/?rag=10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1849,
+      "title": "BROK: The InvestiGator",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/brok-the-investigator",
+          "match": "bound",
+          "file": "audit-out/cover-remediation/discovery-01.json"
+        },
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/brok-the-investigator?q=brok%3A+the+investigator+playstation+4",
+          "product": "BROK: The Investigator",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1849.regional2p004.1",
+          "title": "BROK: The InvestiGator",
+          "id": 1849,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Developer press kit and physical release coverage do not establish a distinct NA PS4 physical edition; Red Art international pressing and other-platform releases are not qualifying evidence.",
+          "reviewed_lead_urls": [
+            "https://www.brokgame.com/presskit.php",
+            "https://tokyogamestory.com/en/red-art-games-/10730-brok-the-investigator-exclusive-edition-ps4-red-art-games-rag-004-new-euro-3760328372933.html",
+            "https://www.pricecharting.com/game/pal-playstation-4/brok-the-investigator",
+            "https://www.redartgames.com/games/646-brok-the-investigator-ps4-exclusive-edition.html",
+            "https://tokyogamestory.com/fr/red-art-games-/10730-brok-the-investigator-exclusive-edition-ps4-red-art-games-rag-004-new-euro-3760328372933.html",
+            "https://www.gematsu.com/games/brok-the-investigator",
+            "https://pixelark.net/es/games/brok-the-investigator",
+            "https://meridiem-games.com/game/brok-the-investigator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1850,
+      "title": "Lost Ruins",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/lost-ruins",
+          "match": "bound",
+          "file": "audit-out/cover-remediation/discovery-03.json"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1850.regional2p004.1",
+          "title": "Lost Ruins",
+          "id": 1850,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "GameStop's generic listing and ESRB physical reports cover other platforms (PS5/Switch). Red Art PS4 pressing is not identified as a separate NA disc.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/playstation-4/640-lost-ruins-ps4.html",
+            "https://www.redartgames.com/games/642-lost-ruins-ps5.html",
+            "https://www.esrb.org/ratings/39549/lost-ruins/",
+            "https://www.nintendolife.com/news/2023/09/survival-metroidvania-lost-ruins-is-getting-a-physical-release-on-switch",
+            "https://www.gamestop.com/video-games/products/lost-ruins/20009090.html",
+            "https://www.redartgames.com/deluxe-edition/639-lost-ruins-ps4-deluxe-edition.html",
+            "https://www.reddit.com/r/LimitedPrintGames/comments/16pdcn6",
+            "https://ninten-switch.com/legend-of-keepers-for-switch-and-ps5-and-ps4-physical-release-announce-in-red-art-games"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1852,
+      "title": "Jets'N'Guns 2",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/jets%27n%27guns-2",
+          "product": "Jets'n'Guns 2",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1852.regional2p004.1",
+          "title": "Jets'N'Guns 2",
+          "id": 1852,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Gematsu reports PS4 digital launch; Red Art PS4 box is known international product. No NA pressing-specific ID or primary publisher proof.",
+          "reviewed_lead_urls": [
+            "https://www.gematsu.com/2023/08/jetsnguns-2-coming-to-ps5-ps4-on-august-25",
+            "https://www.redartgames.com/playstation-4/614-jets-n-guns-2-ps4-deluxe-edition.html",
+            "https://store.playstation.com/en-us/concept/10008081/",
+            "https://www.gematsu.com/games/jetsnguns-2",
+            "https://retrocharting.com/games/jets-n-guns-2-playstation-4-price-guide-values"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1853,
+      "title": "Spellcaster University",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/spellcaster-university?q=spellcaster+university+playstation+4",
+          "product": "Spellcaster University",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1853.regional2p004.1",
+          "title": "Spellcaster University",
+          "id": 1853,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art standard and deluxe PS4 products and US digital entry found. No distinct NA PS4 physical product established.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/playstation-4/599-spellcaster-university-ps4.html",
+            "https://www.redartgames.com/games/604-spellcaster-university-ps4-deluxe-edition.html",
+            "https://store.playstation.com/en-us/concept/10008860",
+            "https://www.vgcatalog.app/en/console/playstation-4/spellcaster-university-111086",
+            "https://platprices.com/physical/155449-spellcaster-university/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1854,
+      "title": "Super Zangyura",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/super-zangyura",
+          "match": "bound",
+          "file": "audit-out/cover-remediation/work-queue.json"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1854.regional2p004.1",
+          "title": "Super Zangyura",
+          "id": 1854,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Western launch includes digital availability; Red Art PS4 international pressing alone does not prove NA disc distribution.",
+          "reviewed_lead_urls": [
+            "https://www.platinedispositif.net/pd/superzangyura/index_en.htm",
+            "https://www.vgchartz.com/article/452761/super-zangyura-out-now-for-switch-and-ps4-in-the-west/",
+            "https://store.playstation.com/en-us/product/UP2535-CUSA28148_00-SUPERZANGYURA000",
+            "https://www.redartgames.com/playstation-4/587-super-zangyura-ps4.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1856,
+      "title": "Oaken",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/oaken?q=oaken+playstation+4",
+          "product": "Oaken",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1856.regional2p004.1",
+          "title": "Oaken",
+          "id": 1856,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Best Buy third-party PS4 listing has ESRB metadata but does not identify region-specific box/UPC; Red Art product establishes a physical copy overseas only. Hold for disc evidence.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/games/558-oaken-ps4.html",
+            "https://www.bestbuy.com/product/oaken-playstation-4-playstation-4/JVHCGQQ4CJ",
+            "https://www.gematsu.com/games/oaken",
+            "https://www.truetrophies.com/game/Oaken-PS4",
+            "https://www.thegamecollection.net/products/oaken-ps4",
+            "https://geekd.dk/sv/products/oaken-1",
+            "https://store.playstation.com/en-us/product/UP4912-PPSA15868_00-0732258547545763",
+            "https://www.psmania.net/game/oaken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1858,
+      "title": "Shinorubi",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/shinorubi",
+          "product": "Shinorubi",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1858.regional2p004.1",
+          "title": "Shinorubi",
+          "id": 1858,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art PS4 box and PS4 digital release data found; ESRB physical coverage on other platforms cannot establish NA PS4 pressing.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/games/532-shinorubi-ps4.html",
+            "https://www.pushsquare.com/games/ps5/shinorubi",
+            "https://spotgg.com/game/shinorubi",
+            "https://www.dekudeals.com/items/shinorubi",
+            "https://www.bol.com/nl/nl/p/shinorubi-red-art-games-ps4/9300000164774385/",
+            "https://store.playstation.com/en-us/product/UP4912-PPSA09527_00-3040641865352769",
+            "https://www.playstation.com/en-us/games/shinorubi/",
+            "https://gamefaqs.gamespot.com/ps4/376932-shinorubi/data"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1860,
+      "title": "Smelter",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/smelter",
+          "product": "Smelter",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1860.regional2p004.1",
+          "title": "Smelter",
+          "id": 1860,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art boxed PS4 offering and Walmart third-party bundle match an import lead, not separate regional disc evidence; no verified NA-specific product.",
+          "reviewed_lead_urls": [
+            "https://nichegamer.com/smelter-is-getting-a-physical-release/",
+            "https://www.redartgames.com/playstation-4/363-smelter-collector-ps4-pre-order.html",
+            "https://business.walmart.com/ip/Smelter-w-Bonus-Acrylic-Stand-PlayStation-4/2208844890",
+            "https://www.cgmagonline.com/review/game/smelter-ps4-review/",
+            "https://store.playstation.com/en-us/concept/10000363/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1862,
+      "title": "OmegaBot",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/omegabot?q=omegabot+playstation+4",
+          "product": "OmegaBot",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1862.regional2p004.1",
+          "title": "OmegaBot",
+          "id": 1862,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Physical catalog and UK Game Collection seller indicate overseas PS4 copy; no independent NA edition identifier or shipped disc found.",
+          "reviewed_lead_urls": [
+            "https://spotgg.com/game/omegabot",
+            "https://gemepic.com/games/omegabot-ps4",
+            "https://gamewatch.games/games/omegabot",
+            "https://www.thegamecollection.net/products/omegabot-ps4",
+            "https://store.playstation.com/en-us/concept/10005442/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1865,
+      "title": "Escape From Life Inc.",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/escape-from-life-inc?q=escape+from+life+inc.+playstation+4",
+          "product": "Escape from Life Inc",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1865.regional2p004.1",
+          "title": "Escape From Life Inc.",
+          "id": 1865,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "VideoGamesNewYork, Best Buy and Walmart offer Red Art PS4 stock, but local marketplace presence/ESRB metadata cannot distinguish imports from NA pressing.",
+          "reviewed_lead_urls": [
+            "https://videogamesnewyork.com/escape-from-life-inc-red-art-games-playstation-4/",
+            "https://www.bestbuy.com/product/ps4-escape-from-life-inc-red-art-games-playstation-4/JVHCGQQT4Q",
+            "https://store.playstation.com/en-us/product/UP1675-CUSA24947_00-SYPS4ESCAPELIFEI/",
+            "https://business.walmart.com/ip/Escape-from-Life-Inc-Sony-PlayStation-4/5131071224",
+            "https://www.ebay.com/p/15058126304"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1866,
+      "title": "Godstrike",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/godstrike",
+          "match": "bound",
+          "file": "audit-out/perfect-shelf/recovery/replace-002-candidates.json"
+        },
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/godstrike?q=godstrike+playstation+4",
+          "product": "Godstrike",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1866.regional2p004.1",
+          "title": "Godstrike",
+          "id": 1866,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Target marketplace offers Red Art PS4 stock. Publisher listing alone lacks NA edition/region; US PSN data doesn't establish disc.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/playstation-4/307-godstrike-ps4-pre-order.html",
+            "https://www.target.com/p/-/A-1010147373",
+            "https://www.dekudeals.com/items/godstrike",
+            "https://platprices.com/game/78353-godstrike?lang=en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1867,
+      "title": "Aground",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/aground?q=aground+playstation+4",
+          "product": "Aground",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1867.regional2p004.1",
+          "title": "Aground",
+          "id": 1867,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "PS Store and console launch coverage establish US digital distribution. Physical catalog leads do not identify a NA PS4 pressing.",
+          "reviewed_lead_urls": [
+            "https://store.playstation.com/en-us/product/UP5223-CUSA25789_00-USAAGROUNDFULL00",
+            "https://www.gamespress.com/tr/AGROUND-ARRIVES-ON-CONSOLES",
+            "https://db.retrocharting.com/games/aground-playstation-4-price-guide-values",
+            "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat296300050018&cp=45&id=pcat17071&qp=platformcompatibilitymv_facet%3DCompatible+Platform~Xbox+360&st=pcmcat296300050018_categoryid%24pcmcat1487698928729"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1868,
+      "title": "Cybertrash STATYX",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/cybertrash-statyx",
+          "product": "Cybertrash Statyx",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1868.regional2p004.1",
+          "title": "Cybertrash STATYX",
+          "id": 1868,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Release databases and US PSN price history indicate downloads; no NA disc source or separate physical SKU located.",
+          "reviewed_lead_urls": [
+            "https://www.mobygames.com/game/243606/cybertrash-statyx/releases/playstation-4/",
+            "https://www.mobygames.com/game/243606/cybertrash-statyx/?s=platform",
+            "https://www.truetrophies.com/game/Cybertrash-STATYX-v2/price",
+            "https://psprices.com/region-us/game/6999328/cybertrash-statyx",
+            "https://printrunindex.com/platform/playstation-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1869,
+      "title": "Light Fairytale Episode 2",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/light-fairytale-episode-2?q=light+fairytale+episode+2+playstation+4",
+          "product": "Light Fairytale Episode 2",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1869.regional2p004.1",
+          "title": "Light Fairytale Episode 2",
+          "id": 1869,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Developer's limited physical PS4 announcement and explicitly EU release from US eBay seller are consistent with an imported copy; no regional NA disc.",
+          "reviewed_lead_urls": [
+            "https://store.playstation.com/en-us/product/UP0906-CUSA30124_00-LIGHTFAIRYTALE02",
+            "https://www.neogaf.com/threads/indie-game-development-thread-3-indie-jones-and-the-template-of-doom.1381176/page-55",
+            "https://gamejolt.com/p/limited-physical-ps4-edition-of-light-fairytale-episode-2-now-avail-fwhstkku",
+            "https://www.ebay.com/itm/145865347409",
+            "https://gamefaqs.gamespot.com/ps4/339018-light-fairytale-episode-2/data"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1870,
+      "title": "Skautfold: Usurper",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/skautfold-usurper?q=skautfold%3A+usurper+playstation+4",
+          "product": "Skautfold: Usurper",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1870.regional2p004.1",
+          "title": "Skautfold: Usurper",
+          "id": 1870,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art PS4 product and Western digital launch do not identify NA pressing. Bloody Pack compilation evidence is for Switch, not an existing qualifying PS4 package.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/playstation-4/505-skautfold-usurper-ps4-deluxe-edition.html",
+            "https://www.gematsu.com/2023/05/skautfold-usurper-coming-to-ps5-xbox-series-ps4-xbox-one-and-switch-on-june-23",
+            "https://nichegamer.com/skautfold-usurper-console-ports-june/",
+            "https://gamebrary.com/g/251103/skautfold-usurper",
+            "https://store.playstation.com/en-us/concept/10007300",
+            "https://www.dekudeals.com/items/skautfold-usurper",
+            "https://maximidia.org/lancamentos-usa/",
+            "https://www.gamestop.com/video-games/nintendo-switch/products/skautfold-bloody-pack---nintendo-switch/394424.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1871,
+      "title": "Z-Warp",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/z-warp?q=z-warp+playstation+4",
+          "product": "Z-Warp",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1871.regional2p004.1",
+          "title": "Z-Warp",
+          "id": 1871,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art boxed PS4 release and box/catalog evidence point to international edition; no independently identified NA pressing.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/games/497-zw-pre-order.html",
+            "https://retrocharting.com/games/z-warp-playstation-4-price-guide-values",
+            "https://gamefaqs.gamespot.com/ps4/363700-z-warp/boxes/886013",
+            "https://www.target.com/p/-/A-1003463981"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1872,
+      "title": "Enter Digiton: Heart of Corruption",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/enter-digiton-heart-of-corruption?q=enter+digiton%3A+heart+of+corruption+playstation+4",
+          "product": "Enter Digiton: Heart of Corruption",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1872.regional2p004.1",
+          "title": "Enter Digiton: Heart of Corruption",
+          "id": 1872,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "VGP Red Art import listing and PAL PriceCharting release do not establish a North American edition; digital showcase not disc evidence.",
+          "reviewed_lead_urls": [
+            "https://www.eastasiasoft.com/news/380/EAS-End-of-Summer-Showcase-Covers-More-Than-a-Dozen-Upcoming-Titles",
+            "https://www.reddit.com/r/LimitedPrintGames/comments/10x6f06",
+            "https://videogamesplus.ca/collections/red-art-games/products/enter-digiton-heart-of-corruption-ps4-red-art-games?_fid=d11aeceb4&_pos=45&_ss=c",
+            "https://www.pricecharting.com/game/pal-playstation-4/enter-digiton-heart-of-corruption",
+            "https://retrocharting.com/games/enter-digiton-heart-of-corruption-playstation-4-price-guide-values"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1874,
+      "title": "Lacuna",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/lacuna?q=lacuna+playstation+4",
+          "product": "Lacuna",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1874.regional2p004.1",
+          "title": "Lacuna",
+          "id": 1874,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Physical release news and collector catalog identify overseas PS4 box; no verifiable NA-specific PS4 product identifier.",
+          "reviewed_lead_urls": [
+            "https://spotgg.com/game/lacuna",
+            "https://gametyrant.com/news/sci-fi-noir-adventure-game-lacuna-gets-a-physical-release",
+            "https://www.vgcatalog.app/en/console/playstation-4/lacuna-138733",
+            "https://www.target.com/p/-/A-1010147181",
+            "https://store.playstation.com/en-us/product/UP5290-CUSA29932_00-7465873015639856"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1875,
+      "title": "Taimumari",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-price-record",
+          "market": "PAL",
+          "product": "Taimumari: Complete Edition",
+          "match": "bound",
+          "file": "price-direct-v051.js"
+        },
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/taimumari-complete-edition?q=taimumari%3A+complete+edition+playstation+4",
+          "product": "Taimumari: Complete Edition",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        },
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/taimumari-complete-edition?q=taimumari+playstation+4",
+          "product": "Taimumari: Complete Edition",
+          "match": "edition",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1875.regional2p004.1",
+          "title": "Taimumari",
+          "id": 1875,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "MobyGames and US store establish digital Complete Edition. No qualifying NA physical issue or package mapping.",
+          "reviewed_lead_urls": [
+            "https://www.mobygames.com/game/145608/taimumari-complete-edition/releases/",
+            "https://store.playstation.com/en-us/concept/10000274",
+            "https://platprices.com/game/7473-taimumari-complete-edition?lang=en",
+            "https://www.mobygames.com/game/145608/taimumari-complete-edition/stores/",
+            "https://buttonmasher.org/games/taimumari-complete-edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1876,
+      "title": "Acalesia",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/acalesia?q=acalesia+playstation+4",
+          "product": "Acalesia",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1876.regional2p004.1",
+          "title": "Acalesia",
+          "id": 1876,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art physical PS4 product and marketplace offer lack proof of NA pressing; no regional NA barcode or dated shipment.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/playstation-4/431-acalesia-ps4-pre-order.html",
+            "https://gamefaqs.gamespot.com/ps4/317057-acalesia/data",
+            "https://www.ebay.com/itm/374856682944",
+            "https://retrocharting.com/games/acalesia-playstation-4-price-guide-values",
+            "https://db.retrocharting.com/games/acalesia-playstation-4-price-guide-values"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1877,
+      "title": "Hillbilly Doomsday",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/hillbilly-doomsday?q=hillbilly+doomsday+playstation+4",
+          "product": "Hillbilly Doomsday",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1877.regional2p004.1",
+          "title": "Hillbilly Doomsday",
+          "id": 1877,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Trader Games explicitly describes the European Red Art PS4 edition; PriceCharting is PAL and US store is digital. No NA physical evidence.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/playstation-4/428-hillbilly-doomsday-bonus-pre-order.html",
+            "https://www.tradergames.fr/en/playstation-4/299010-hillbilly-doomsday-500ex-ps4-euro-new-game-in-english-red-art-games-3760328371967.html",
+            "https://platprices.com/game/90665-hillbilly-doomsday",
+            "https://www.pricecharting.com/offers?product=4305198",
+            "https://www.ebay.ca/itm/128161283223"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1878,
+      "title": "Sophstar",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/sophstar",
+          "match": "bound",
+          "file": "audit-out/cover-remediation/work-queue.json"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1878.regional2p004.1",
+          "title": "Sophstar",
+          "id": 1878,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "US Best Buy/Target third-party listings describe Red Art product, not verified NA pressing. ESRB listing metadata and local fulfillment are insufficient.",
+          "reviewed_lead_urls": [
+            "https://www.bestbuy.com/product/sophstar-playstation-4-playstation-4/JVHCGQQK87",
+            "https://www.target.com/p/-/A-1003793201",
+            "https://www.redartgames.com/playstation-4/354-sophstar-ps4-pre-order.html",
+            "https://limitedgamenews.com/2022/09/24/sophstar-playstation-4-5-nintendo-switch/",
+            "https://www.dekudeals.com/items/sophstar?platform=all"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1879,
+      "title": "Catmaze",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/catmaze?q=catmaze+playstation+4",
+          "product": "Catmaze",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1879.regional2p004.1",
+          "title": "Catmaze",
+          "id": 1879,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Limited Game News reports physical Red Art release; VGP catalog and overseas retailer do not establish a separate NA disc.",
+          "reviewed_lead_urls": [
+            "https://www.ntower.de/news/83746-catmaze-niedliches-metroidvania-bekommt-eine-physische-version-spendiert/",
+            "https://limitedgamenews.com/2023/01/31/catmaze-playstation-4-nintendo-switch/",
+            "https://videogamesplus.ca/collections/all-ps4?page=10",
+            "https://filmsdvdoccasion.fr/produit/catmaze-ps4/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1881,
+      "title": "Spacewing War",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/spacewing-war",
+          "match": "bound",
+          "file": "audit-out/cover-remediation/work-queue.json"
+        },
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/spacewing-war?q=spacewing+war+playstation+4",
+          "product": "Spacewing War",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1881.regional2p004.1",
+          "title": "Spacewing War",
+          "id": 1881,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Best Buy third-party seller labels Red Art PS4 stock ESRB but gives no NA pressing-specific barcode/box; no qualifying independent NA source.",
+          "reviewed_lead_urls": [
+            "https://www.bestbuy.com/product/spacewing-war-playstation-4-playstation-4/JVHCGQQKGF",
+            "https://www.bestbuy.com/product/spacewing-war-playstation-4-playstation-4/JVHCGQQKGF/sku/12332200",
+            "https://www.redartgames.com/playstation-4/399-spacewing-war.html",
+            "https://psdeals.net/us-store/game/2394918/spacewing-war-ps4-and-ps5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1882,
+      "title": "Heidelberg 1693",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/heidelberg-1693?q=heidelberg+1693+playstation+4",
+          "product": "Heidelberg 1693",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1882.regional2p004.1",
+          "title": "Heidelberg 1693",
+          "id": 1882,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art PS4 edition and Walmart marketplace stock do not distinguish imported disc from regional release. PriceCharting search no verified NA PS4 SKU.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/playstation-4/383-heidelberg-1693-ps4-pre-order.html",
+            "https://www.chalgyr.com/2022/08/news-heidelberg1693-release.html?m=0",
+            "https://www.pricecharting.com/search-products?q=heidelberg+1693&type=market",
+            "https://business.walmart.com/ip/Heidelberg-1693-PlayStation-4/2890911524",
+            "https://www.target.com/p/-/A-1003464004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1883,
+      "title": "Golf Club Wasteland",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "confirmed",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/golf-club-wasteland",
+          "match": "bound",
+          "file": "audit-out/perfect-shelf/recovery/replace-020-candidates.json"
+        },
+        {
+          "region": "ASIA",
+          "source": "research-ledger",
+          "market": "Asian English",
+          "url": "https://www.pricecharting.com/game/asian-english-playstation-4/golf-club-wasteland",
+          "match": "bound",
+          "file": "audit-out/perfect-shelf/decisions/2026-12-14-candidates-replace-020.json"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1883.regional2p004.1",
+          "title": "Golf Club Wasteland",
+          "id": 1883,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art PS4 boxed product and US marketplace listings are not proof of NA pressing. Unrelated Golf Club Collector's Edition PriceCharting product must not be mapped.",
+          "reviewed_lead_urls": [
+            "https://www.bestbuy.com/product/golf-club-wasteland-playstation-4-playstation-4/JVHCGQQKQ4",
+            "https://www.bestbuy.ca/en-ca/product/golf-club-wasteland-playstation-4/16982314",
+            "https://www.redartgames.com/playstation-4/376-golf-club-wasteland-ps4-pre-order.html",
+            "https://www.loiretek.fr/images/Malles_liens/2024-Liste_des_jeux.pdf#page=1",
+            "https://www.gamespress.com/Human-Life-is-Wiped-Out-Earth-is-Now-a-Golf-Course-for--Wire-Tap-Media",
+            "https://www.walmart.com/ip/1691478217",
+            "https://www.pushsquare.com/games/ps4/golf_club_wasteland",
+            "https://spotgg.com/ps4/ntsc-u/golf-club-collector-s-edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1884,
+      "title": "Inked: A Tale of Love",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/inked-a-tale-of-love?q=inked%3A+a+tale+of+love+playstation+4",
+          "product": "Inked: A Tale of Love",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1884.regional2p004.1",
+          "title": "Inked: A Tale of Love",
+          "id": 1884,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art PS4 boxed product and overseas retailer indicate international physical edition. No NA-specific disc identifier.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/playstation-4/373-inked-a-tale-of-love-ps4-pre-order.html",
+            "https://www.wog.ch/en/index.cfm/details/product/179628-Inked-A-Tale-of-Love",
+            "https://www.truetrophies.com/game/Inked-A-Tale-of-Love/price",
+            "https://www.pricecharting.com/search-products?q=Inked",
+            "https://www.target.com/p/-/A-1003464083"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1885,
+      "title": "Pato Box",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/pato-box?q=pato+box+playstation+4",
+          "product": "Pato Box",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1885.regional2p004.1",
+          "title": "Pato Box",
+          "id": 1885,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art PS4 physical listing and Canadian retailer offers do not identify a distinct NA PS4 pressing; Eastasiasoft digital availability/other platforms not sufficient.",
+          "reviewed_lead_urls": [
+            "https://www.eastasiasoft.com/games/Pato-Box",
+            "https://www.redartgames.com/playstation-4/372-pato-box-ps4-pre-order.html",
+            "https://videogamesplus.ca/collections/all-ps4/products/pato-box-ps4",
+            "https://www.bestbuy.ca/en-ca/product/pato-box-playstation-4/19382766",
+            "https://nichegamer.com/physical-release-announced-for-pato-box/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1886,
+      "title": "Adventures of Chris",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/adventures-of-chris?q=adventures+of+chris+playstation+4",
+          "product": "Adventures of Chris",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1886.regional2p004.1",
+          "title": "Adventures of Chris",
+          "id": 1886,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "News reports international Red Art physical PS4 edition; marketplace listing and US digital listing do not establish a separate NA disc.",
+          "reviewed_lead_urls": [
+            "https://games-mag.de/2022/06/23/red-art-games-bringt-physische-version-von-adventures-of-chris-auf-die-playstation-4/",
+            "https://www.ebay.com/p/6060874532",
+            "https://db.retrocharting.com/games/adventures-of-chris-playstation-4-price-guide-values",
+            "https://store.playstation.com/en-us/product/UP4912-CUSA33315_00-3457690791776511/",
+            "https://videogamesnewyork.com/red-art-games-1/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1887,
+      "title": "Milli & Greg",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/milli-&-greg?q=milli+%26+greg+playstation+4",
+          "product": "Milli & Greg",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1887.regional2p004.1",
+          "title": "Milli & Greg",
+          "id": 1887,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "PS4 physical catalogue and box shot leads do not identify NA physical pressing; no verified separate regional product.",
+          "reviewed_lead_urls": [
+            "https://db.retrocharting.com/games/milli-greg-playstation-4-price-guide-values",
+            "https://retrocharting.com/games/milli-greg-playstation-4-price-guide-values",
+            "https://collected.games/catalog/games/milli-greg/",
+            "https://gamefaqs.gamespot.com/ps4/335373-milli-and-greg/boxes/821456",
+            "https://www.bestbuy.com/site/playstation-4-ps4/playstation-4-ps4-video-games/pcmcat296300050018.c?id=pcmcat296300050018%2F"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1888,
+      "title": "Helvetii",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/helvetii",
+          "product": "Helvetii",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1888.regional2p004.1",
+          "title": "Helvetii",
+          "id": 1888,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Developer information and limited physical release coverage found. No NA-specific PS4 edition or disc shipment proof.",
+          "reviewed_lead_urls": [
+            "https://limitedgamenews.com/2022/05/07/helvetii-playstation-4/",
+            "https://team-kwakwa.com/helvetii",
+            "https://platprices.com/game/102466-helvetii?lang=en",
+            "https://platprices.com/game/102466-helvetii",
+            "https://store.playstation.com/en-us/product/UP4912-CUSA31802_00-8700613438224620"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1889,
+      "title": "Karma: Incarnation 1",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/karma-incarnation-1?q=karma%3A+incarnation+1+playstation+4",
+          "product": "Karma: Incarnation 1",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1889.regional2p004.1",
+          "title": "Karma: Incarnation 1",
+          "id": 1889,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Target third-party Red Art stock and eBay offers lack proof of NA pressing; search results for PS5 are not PS4 evidence.",
+          "reviewed_lead_urls": [
+            "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat296300050018&cp=45&id=pcat17071&qp=format_facet%3DFormat~Physical%5Egenre1_facet%3DAction+and+Adventure~Action+and+Adventure&st=pcmcat296300050018_categoryid%24pcmcat1487698928729",
+            "https://www.target.com/p/-/A-1003464068",
+            "https://www.ebay.com/itm/325841393166",
+            "https://www.ebay.com/shop/karma-ps5?_nkw=karma+ps5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1890,
+      "title": "Amazing Princess Sarah",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/amazing-princess-sarah?q=amazing+princess+sarah+playstation+4",
+          "product": "Amazing Princess Sarah",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1890.regional2p004.1",
+          "title": "Amazing Princess Sarah",
+          "id": 1890,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Red Art PS4 boxed release and PS Store digital availability found; no verified NA regional physical edition.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/playstation-4/337-amazing-princess-sarah.html",
+            "https://store.playstation.com/concept/10004553",
+            "https://psprices.com/region-us/game/5249765/amazing-princess-sarah",
+            "https://store.playstation.com/en-us/concept/10004553/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1892,
+      "title": "Colt Canyon",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "research-ledger",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/colt-canyon",
+          "match": "bound",
+          "file": "audit-out/cover-remediation/discovery-02.json"
+        },
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/colt-canyon?q=colt+canyon+playstation+4",
+          "product": "Colt Canyon",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1892.regional2p004.1",
+          "title": "Colt Canyon",
+          "id": 1892,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Target marketplace offer and US PlayStation Store download do not establish a NA physical edition. Known overseas PS4 disc not sufficient.",
+          "reviewed_lead_urls": [
+            "https://www.redartgames.com/games/333-colt-canyon-ps4-pre-oder.html",
+            "https://store.playstation.com/en-us/product/UP0825-CUSA24886_00-COLTCANYON4SIEA0",
+            "https://www.proshop.de/Spiele/Colt-Canyon-Sony-PlayStation-4-Shoot-em-up-PEGI-16/3207260",
+            "https://www.co-optimus.com/game/6183/playstation-4/colt-canyon.html",
+            "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat296300050018&cp=52&id=pcat17071&qp=format_facet%3DFormat~Physical%5Egenre1_facet%3DAction+and+Adventure~Action+and+Adventure&st=pcmcat296300050018_categoryid%24pcmcat1487698928729",
+            "https://www.target.com/p/-/A-1003464035",
+            "https://store.steampowered.com/oldnews/?appgroupname=Colt+Canyon&appids=940710&enddate=1672560000&feed=steam_community_announcements",
+            "https://www.nostalgiabit.com/playstation-4/colt-canyon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1893,
+      "title": "Glam's Incredible Run: Escape from Dukha",
+      "aliases": [],
+      "packages": [],
+      "current": {
+        "US": "unknown",
+        "NA": "unknown",
+        "CA": "unknown",
+        "EU": "confirmed",
+        "JP": "unknown",
+        "ASIA": "unknown",
+        "OTHER": "unknown"
+      },
+      "evidence": [
+        {
+          "region": "EU",
+          "source": "pricecharting-refresh-scan",
+          "market": "PAL",
+          "url": "https://www.pricecharting.com/game/pal-playstation-4/glam%27s-incredible-run-escape-from-dukha?q=glam%27s+incredible+run%3A+escape+from+dukha+playstation+4",
+          "product": "Glam's Incredible Run: Escape from Dukha",
+          "match": "bound",
+          "file": "pricing-refresh-scan 2026-09-23"
+        }
+      ],
+      "priorLeads": [],
+      "ask": "Confirmed outside North America; determine whether a US or North American physical release exists.",
+      "research_status": "searched_no_qualifying_finding",
+      "findings": [
+        {
+          "n": "1893.regional2p004.1",
+          "title": "Glam's Incredible Run: Escape from Dukha",
+          "id": 1893,
+          "result_code": "not_found",
+          "region": null,
+          "certainty": "not_verified_this_pass",
+          "english": "unknown",
+          "product": null,
+          "product_identifier": null,
+          "package": null,
+          "url": null,
+          "corroborating": [],
+          "reason": "Canadian Best Buy marketplace listing is explicitly Red Art PS4 edition; no identified NA pressing-specific SKU/box, and US PS Store is digital.",
+          "reviewed_lead_urls": [
+            "https://store.playstation.com/en-us/concept/10004442",
+            "https://ip77.ip-142-44-251.net/news/16680/Glam%27s-Incredible-Run%3A-Escape-from-Dukhaon-is-Coming-to-Console.html",
+            "https://db.retrocharting.com/games/glam-s-incredible-run-escape-from-dukha-playstation-4-price-guide-values",
+            "https://www.bestbuy.ca/en-ca/product/ps4-glamas-incredible-run-escape-from-dukha-red-art-games/16590926?cmp=seo-16590926",
+            "https://business.walmart.com/ip/Glam-s-Incredible-Run-Escape-from-Dukha-PlayStation-4/1255289142"
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "n": "1772.regional2p004.1",
+      "title": "UglyDolls: An Imperfect Adventure",
+      "id": 1772,
+      "result_code": "na_listing",
+      "region": "NA",
+      "english": "unknown",
+      "product": "UglyDolls: An Imperfect Adventure (PS4, Outright Games)",
+      "product_identifier": "UPC 819338020716; PriceCharting ID 58287; GameStop 10173131-10173132",
+      "package": null,
+      "certainty": "candidate_confirmed",
+      "url": "https://www.eknightmedia.com/ugly-dolls-an-imperfect-adventure-ps4.html",
+      "corroborating": [
+        "https://www.pricecharting.com/game/playstation-4/ugly-dolls",
+        "https://spotgg.com/ps4/ntsc-u/ugly-dolls",
+        "https://www.gamestop.com/video-games/playstation-4/products/uglydolls-imperfect-adventure---playstation-4/10173131-10173132.html",
+        "https://www.gematsu.com/2019/02/uglydolls-an-imperfect-adventure-announced-for-ps4-xbox-one-switch-and-pc"
+      ],
+      "reason": "Exact PS4 UPC is in stock at a retailer explicitly describing NTSC North American video games; PriceCharting lists a single disc and completed sales; SpotGG matches region and UPC. GameStop US has a pre-owned product, but publisher/age rating metadata differs (Bandai Namco versus Outright, E10+ versus E). Conservative NA classification, not a US-specific publisher edition claim."
+    },
+    {
+      "n": "1773.regional2p004.1",
+      "title": "Ultracore",
+      "id": 1773,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Strictly Limited's PS4 physical edition is the known international pressing. US PS Store is download; no separate shipped NA disc or regional product identifier located.",
+      "reviewed_lead_urls": [
+        "https://www.strictlylimitedgames.com/collections/run-and-gun/products/ultracore-ps4-preorder",
+        "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/ultracore",
+        "https://store.playstation.com/en-us/product/UP3693-CUSA16659_00-0000440000000001",
+        "https://www.strictlylimitedgames.com/collections/collectors-edition/products/ultracore-collectors-edition-ps4-preorder",
+        "https://www.gematsu.com/games/ultracore"
+      ]
+    },
+    {
+      "n": "1777.regional2p004.1",
+      "title": "Vambrace: Cold Soul",
+      "id": 1777,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Headup announcement covers global console release; Gematsu explicitly identifies the physical PS4 edition in Japan. No NA physical product located.",
+      "reviewed_lead_urls": [
+        "https://www.headupgames.com/news.php?page=22",
+        "https://www.gematsu.com/2019/05/vambrace-cold-soul-ps4-physical-edition-launches-august-29-in-japan",
+        "https://www.gematsu.com/2019/02/vambrace-cold-soul-launches-april-25-for-pc-q3-2019-for-ps4-xbox-one-and-switch",
+        "https://www.playstationlifestyle.net/2019/08/13/vambrace-cold-soul-ps4-release-date-set-for-end-of-august-2019/",
+        "https://www.nextleveltrophies.com/Games/9489/Vambrace-Cold-Soul/Oktid"
+      ]
+    },
+    {
+      "n": "1781.regional2p004.1",
+      "title": "Verdun",
+      "id": 1781,
+      "result_code": "us_verified",
+      "region": "US",
+      "english": "unknown",
+      "product": "WWI: Verdun - Western Front (PS4, GS2 Games)",
+      "product_identifier": "UPC 850017102644; CUSA-03802; GameStop 330716; GS00083",
+      "package": null,
+      "certainty": "candidate_confirmed",
+      "url": "https://gamefaqs.gamespot.com/ps4/191947-wwi-verdun-western-front/data",
+      "corroborating": [
+        "https://www.pricecharting.com/game/playstation-4/wwi-verdun-western-front",
+        "https://www.gamestop.com/video-games/playstation-4/products/wwi-verdun---western-front---playstation-4/330716.html?bvroute=Review%2F244735623",
+        "https://www.walmart.com/ip/655829759",
+        "https://www.ebay.com/itm/198868122789"
+      ],
+      "reason": "Release database expressly gives US GS2 Games PS4 boxed edition dated Jan 25 2022, CUSA-03802 and UPC 850017102644 under the exact Verdun game's release data. GS2 retail listing at Walmart US and GameStop PS4 listing corroborate; PriceCharting completed-sale history and sealed disc stock demonstrate shipment. Do not use different PS5 UPC."
+    },
+    {
+      "n": "1784.regional2p004.1",
+      "title": "Warlock's Tower",
+      "id": 1784,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Eastasiasoft and US PS Store establish digital PS4 availability. VGP lists the imported Red Art pressing; no distinct NA edition or identifier found.",
+      "reviewed_lead_urls": [
+        "https://www.eastasiasoft.com/games/Warlocks-Tower",
+        "https://store.playstation.com/en-us/concept/230091/",
+        "https://store.playstation.com/en-us/product/UP0891-CUSA10782_00-RATAGWARLOCKSTOW/",
+        "https://videogamesplus.ca/collections/sales/products/warlocks-tower-ps4-red-art-games",
+        "https://www.target.com/p/-/A-1003463823"
+      ]
+    },
+    {
+      "n": "1787.regional2p004.1",
+      "title": "Wonder Boy Returns",
+      "id": 1787,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "ESRB and US store establish a rating and digital release. Wonder Boy Returns Remix is not automatically the original title’s physical release; no qualifying NA disc located.",
+      "reviewed_lead_urls": [
+        "https://www.esrb.org/ratings/10031999/wonder-boy-returns/",
+        "https://store.playstation.com/en-us/concept/225518",
+        "https://store.playstation.com/en-us/concept/234675/",
+        "https://gamefaqs.gamespot.com/ps4/207760-wonder-boy-returns/data",
+        "https://gamefaqs.gamespot.com/ps4/270652-wonder-boy-returns-remix/data",
+        "https://www.strictlylimitedgames.com/collections/wonder-boy-returns",
+        "https://www.ebay.com/p/11035666906",
+        "https://www.strictlylimitedgames.com/collections/wonder-boy-returns/products/wonder-boy-returns-ps4"
+      ]
+    },
+    {
+      "n": "1789.regional2p004.1",
+      "title": "Worlds of Magic: Planar Conquest",
+      "id": 1789,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Walmart lists a Maximum Games PS4 product but no proof of its pressing region or distinct barcode. ESRB and publisher's game page do not settle physical region. Existing physical evidence points overseas; hold for NA-specific SKU/box.",
+      "reviewed_lead_urls": [
+        "https://teyon.com/games/worlds-magic-planar-conquest/",
+        "https://store.playstation.com/en-sa/product/EP4370-CUSA05023_00-WORLDSOFMAGICEUR",
+        "https://store.playstation.com/en-us/product/UP4370-CUSA05103_00-WORLDSOFMAGICUSA/",
+        "https://www.walmart.com/ip/225808836",
+        "https://store.playstation.com/en-us/product/UP4370-CUSA05103_00-WORLDSOFMAGICUSA",
+        "https://ogdb.eu/index.php?gameid=106125&section=game",
+        "https://gamesdb.launchbox-app.com/games/images/374347-worlds-of-magic-planar-conquest",
+        "https://itemdrop.co.uk/worlds-of-magic-ps4"
+      ]
+    },
+    {
+      "n": "1790.regional2p004.1",
+      "title": "Worms Battlegrounds",
+      "id": 1790,
+      "result_code": "package_only",
+      "region": "NA",
+      "english": "unknown",
+      "product": "Worms Battlegrounds + Worms W.M.D (PS4, Team17 / Sold Out)",
+      "product_identifier": "UPC 812303013232; PriceCharting ID 68886; GameStop 209378; ePID 11045266449",
+      "package": "Worms Battleground / Worms W.M.D",
+      "certainty": "candidate_confirmed",
+      "url": "https://www.pricecharting.com/game/playstation-4/worms-battlegrounds-%2B-worms-wmd",
+      "corroborating": [
+        "https://www.gamestop.com/video-games/playstation-4/products/worms-battleground-and-worms-wmd---playstation-4/209378.html",
+        "https://www.ebay.com/itm/388985159260",
+        "https://www.ebay.com/p/11045266449",
+        "https://gamefaqs.gamespot.com/ps4/274774-worms-battlegrounds-worms-wmd/data"
+      ],
+      "reason": "Use existing census package, not a standalone copy. NA PriceCharting product names both games, specifies one game disc and completed sales; preowned PS4 GameStop listing and matching barcode seller with sales corroborate the physical package. GameFAQs US entry explicitly digital so not used to prove a standalone physical or US-specific pressing. Independently confirm existing package mapping and any affected co-members."
+    },
+    {
+      "n": "1791.regional2p004.1",
+      "title": "Xeno Crisis",
+      "id": 1791,
+      "result_code": "na_listing",
+      "region": "NA",
+      "english": "unknown",
+      "product": "Xeno Crisis (PS4, Reef Entertainment 2026 retail reissue)",
+      "product_identifier": "UPC 644197951792; eStarland item 83066; Walmart product 20252051135",
+      "package": null,
+      "certainty": "candidate_confirmed",
+      "url": "https://www.bitmapbureau.com/post/xeno-crisis-physical-editions-available-now-for-ps5-ps4-and-nintendo-switch-xbox-launches-augus",
+      "corroborating": [
+        "https://www.popngames.com/collections/ps5/products/xeno-crisis",
+        "https://www.estarland.com/product-description/Playstation4/Xeno-Crisis/83066",
+        "https://www.ebay.com/itm/147485542263",
+        "https://business.walmart.com/ip/Xeno-Crisis-PlayStation-4/20252051135",
+        "https://www.bestbuy.ca/en-ca/product/xeno-crisis-playstation-4/20015738?cmp=seo-20015738"
+      ],
+      "reason": "Bitmap Bureau explicitly announced North American PS4 boxed reissue for August 6 2026, distinct from earlier Strictly Limited pressing. Date is past; eStarland specifies NTSC-U/C and date, retailer lists exact UPC for PS4 (not PS5), matching sealed NTSC-U/C product on eBay and Canadian listing, Walmart US physical Blu-ray retail stock. Classify NA because publisher calls this NA edition and UPC is not verified as US-specific."
+    },
+    {
+      "n": "1792.regional2p004.1",
+      "title": "Yasai Ninja",
+      "id": 1792,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "North American PS Store update identifies digital release. No shipped distinct NA PS4 disc found.",
+      "reviewed_lead_urls": [
+        "https://www.pushsquare.com/games/ps4/yasai_ninja",
+        "https://store.playstation.com/en-us/concept/205450/",
+        "https://www.pushsquare.com/news/2015/07/store_update_21st_july_2015_north_america",
+        "https://collected.games/catalog/games/yasai-ninja/",
+        "https://gemepic.com/games/yasai-ninja-ps4"
+      ]
+    },
+    {
+      "n": "1796.regional2p004.1",
+      "title": "Aleste Collection",
+      "id": 1796,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Gematsu reports Japan release and later English trophy data; language/trophy localization is not regional disc distribution. DoesItPlay verifies CERO edition, not NA.",
+      "reviewed_lead_urls": [
+        "https://www.gematsu.com/2020/09/aleste-collection-announced-for-ps4-switch",
+        "https://www.gematsu.com/2020/12/aleste-collection-english-ps4-trophies-surface",
+        "https://www.doesitplay.org/game/Aleste%20Collection/ps4/PS4%20Pro?region=CERO&version=Standard",
+        "https://tryorchard.org/games/aleste-collection",
+        "https://retrocharting.com/games/aleste-collection-playstation-4-price-guide-values",
+        "https://db.retrocharting.com/games/aleste-collection-playstation-4-price-guide-values",
+        "https://www.mobygames.com/game/155424/aleste-collection/releases/"
+      ]
+    },
+    {
+      "n": "1842.regional2p004.1",
+      "title": "Broken Sword - Shadow of the Templars: Reforged",
+      "id": 1842,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art's PS4 pressing is PAL/European; physical release reporting distinguishes PS4 PAL from ESRB editions on other platforms. No qualifying PS4 NA disc.",
+      "reviewed_lead_urls": [
+        "https://www.gamesunit.de/artikel/broken-sword-shadow-of-the-templars-reforged-is-coming-out-july-25-physically-two-new-versions-added-214081.html",
+        "https://www.playstation.com/en-us/games/broken-sword-shadow-of-the-templars-reforged/",
+        "https://www.playstationtrophies.org/news/broken-sword-shadow-of-the-templars-reforged-physical-edition-july-release/",
+        "https://videogamesplus.ca/collections/red-art-games?filter.p.product_type=PS4&grid_list=grid-view&page=1",
+        "https://www.redartgames.com/games/897-broken-sword-shadow-of-the-templars-reforged-ps4.html",
+        "https://playday.one/2025/06/04/broken-sword-shadow-of-the-templars-reforged-sees-physical-release-on-all-platforms-25th-july-deluxe-ed-details/",
+        "https://www.esrb.org/ratings/40298/broken-sword-shadow-of-the-templars-reforged/",
+        "https://www.gamestop.com/video-games/products/broken-sword---shadow-of-the-templar-reforged/20015792.html"
+      ]
+    },
+    {
+      "n": "1844.regional2p004.1",
+      "title": "MACROSS -Shooting Insight-",
+      "id": 1844,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Publisher announcement restricts PS4 physical edition to Europe; PS4 ESRB rating or NA digital launch does not prove ESRB disc. Other physical platforms do not count.",
+      "reviewed_lead_urls": [
+        "https://www.gamespress.com/tr/MACROSS--Shooting-Insight--is-coming-to-Nintendo-Switch--Red-Art-Games",
+        "https://macross-si.bushiroad.com/en/news/post-14/",
+        "https://www.esrb.org/ratings/40210/macross-shooting-insight/",
+        "https://www.redartgames.com/games/791-macross-shooting-insight-ps4.html",
+        "https://www.crunchyroll.com/news/latest/2024/8/21/macross-shooting-insight-western-release-date",
+        "https://www.gematsu.com/2024/08/macross-shooting-insight-launches-december-6-in-the-west",
+        "https://1me.com/game/macross-shooting-insight?platform=playstation-4",
+        "https://www.ebay.com/itm/820460109541"
+      ]
+    },
+    {
+      "n": "1845.regional2p004.1",
+      "title": "Romancing SaGa -Minstrel Song- Remastered",
+      "id": 1845,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Square Enix's broad international boxed/digital announcement is not PS4 NA shipment proof. Physical-region details separate North American Switch/PS5 products from European PS4 release.",
+      "reviewed_lead_urls": [
+        "https://press.na.square-enix.com/SQUARE-ENIX-ANNOUNCES-ROMANCING-SAGA--MINSTREL-SONG--REMASTERED-INTERN",
+        "https://press.na.square-enix.com/ROMANCING-SAGA--MINSTREL-SONG--REMASTERED-INTERNATIONAL-PHYSICAL-DIGIT",
+        "https://www.gamereactor.eu/romancing-saga-minstrel-song-has-an-international-remaster-on-the-way-1422543/",
+        "https://rpgamer.com/2024/08/romancing-saga-minstrel-song-physical-release-more-localisations-announced/",
+        "https://www.esrb.org/ratings/40717/romancing-saga-minstrel-song-remastered-international/",
+        "https://www.redartgames.com/games/782-romancing-saga-minstrel-song-remastered-international-ps4.html",
+        "https://www.gematsu.com/2025/08/romancing-saga-minstrel-song-remastered-international-launches-december-9",
+        "https://www.gamestop.com/video-games/products/romancing-saga--minstrel-song--remastered-international/20015828.html"
+      ]
+    },
+    {
+      "n": "1846.regional2p004.1",
+      "title": "Skautfold: Into The Fray",
+      "id": 1846,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Gematsu specifies PEGI PS4 physical copies and ESRB PS5 edition. General news saying PS4/PS5 physical and ESRB does not establish a NA PS4 pressing.",
+      "reviewed_lead_urls": [
+        "https://nichegamer.com/skautfold-into-the-fray-getting-console-ports-this-fall/",
+        "https://www.gematsu.com/games/skautfold-into-the-fray",
+        "https://1me.com/game/skautfold-into-the-fray",
+        "https://limitedgamenews.com/2024/08/17/skautfold-into-the-fray-playstation-4-5/",
+        "https://www.reddit.com/r/LimitedPrintGames/comments/1emeaut",
+        "https://www.gematsu.com/2024/07/skautfold-into-the-fray-coming-to-ps5-xbox-series-ps4-xbox-one-and-switch-on-october-4",
+        "https://www.redartgames.com/games/761-skautfold-into-the-fray-ps4.html",
+        "https://www.redartgames.com/?rag=10"
+      ]
+    },
+    {
+      "n": "1849.regional2p004.1",
+      "title": "BROK: The InvestiGator",
+      "id": 1849,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Developer press kit and physical release coverage do not establish a distinct NA PS4 physical edition; Red Art international pressing and other-platform releases are not qualifying evidence.",
+      "reviewed_lead_urls": [
+        "https://www.brokgame.com/presskit.php",
+        "https://tokyogamestory.com/en/red-art-games-/10730-brok-the-investigator-exclusive-edition-ps4-red-art-games-rag-004-new-euro-3760328372933.html",
+        "https://www.pricecharting.com/game/pal-playstation-4/brok-the-investigator",
+        "https://www.redartgames.com/games/646-brok-the-investigator-ps4-exclusive-edition.html",
+        "https://tokyogamestory.com/fr/red-art-games-/10730-brok-the-investigator-exclusive-edition-ps4-red-art-games-rag-004-new-euro-3760328372933.html",
+        "https://www.gematsu.com/games/brok-the-investigator",
+        "https://pixelark.net/es/games/brok-the-investigator",
+        "https://meridiem-games.com/game/brok-the-investigator"
+      ]
+    },
+    {
+      "n": "1850.regional2p004.1",
+      "title": "Lost Ruins",
+      "id": 1850,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "GameStop's generic listing and ESRB physical reports cover other platforms (PS5/Switch). Red Art PS4 pressing is not identified as a separate NA disc.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/playstation-4/640-lost-ruins-ps4.html",
+        "https://www.redartgames.com/games/642-lost-ruins-ps5.html",
+        "https://www.esrb.org/ratings/39549/lost-ruins/",
+        "https://www.nintendolife.com/news/2023/09/survival-metroidvania-lost-ruins-is-getting-a-physical-release-on-switch",
+        "https://www.gamestop.com/video-games/products/lost-ruins/20009090.html",
+        "https://www.redartgames.com/deluxe-edition/639-lost-ruins-ps4-deluxe-edition.html",
+        "https://www.reddit.com/r/LimitedPrintGames/comments/16pdcn6",
+        "https://ninten-switch.com/legend-of-keepers-for-switch-and-ps5-and-ps4-physical-release-announce-in-red-art-games"
+      ]
+    },
+    {
+      "n": "1852.regional2p004.1",
+      "title": "Jets'N'Guns 2",
+      "id": 1852,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Gematsu reports PS4 digital launch; Red Art PS4 box is known international product. No NA pressing-specific ID or primary publisher proof.",
+      "reviewed_lead_urls": [
+        "https://www.gematsu.com/2023/08/jetsnguns-2-coming-to-ps5-ps4-on-august-25",
+        "https://www.redartgames.com/playstation-4/614-jets-n-guns-2-ps4-deluxe-edition.html",
+        "https://store.playstation.com/en-us/concept/10008081/",
+        "https://www.gematsu.com/games/jetsnguns-2",
+        "https://retrocharting.com/games/jets-n-guns-2-playstation-4-price-guide-values"
+      ]
+    },
+    {
+      "n": "1853.regional2p004.1",
+      "title": "Spellcaster University",
+      "id": 1853,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art standard and deluxe PS4 products and US digital entry found. No distinct NA PS4 physical product established.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/playstation-4/599-spellcaster-university-ps4.html",
+        "https://www.redartgames.com/games/604-spellcaster-university-ps4-deluxe-edition.html",
+        "https://store.playstation.com/en-us/concept/10008860",
+        "https://www.vgcatalog.app/en/console/playstation-4/spellcaster-university-111086",
+        "https://platprices.com/physical/155449-spellcaster-university/"
+      ]
+    },
+    {
+      "n": "1854.regional2p004.1",
+      "title": "Super Zangyura",
+      "id": 1854,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Western launch includes digital availability; Red Art PS4 international pressing alone does not prove NA disc distribution.",
+      "reviewed_lead_urls": [
+        "https://www.platinedispositif.net/pd/superzangyura/index_en.htm",
+        "https://www.vgchartz.com/article/452761/super-zangyura-out-now-for-switch-and-ps4-in-the-west/",
+        "https://store.playstation.com/en-us/product/UP2535-CUSA28148_00-SUPERZANGYURA000",
+        "https://www.redartgames.com/playstation-4/587-super-zangyura-ps4.html"
+      ]
+    },
+    {
+      "n": "1856.regional2p004.1",
+      "title": "Oaken",
+      "id": 1856,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Best Buy third-party PS4 listing has ESRB metadata but does not identify region-specific box/UPC; Red Art product establishes a physical copy overseas only. Hold for disc evidence.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/games/558-oaken-ps4.html",
+        "https://www.bestbuy.com/product/oaken-playstation-4-playstation-4/JVHCGQQ4CJ",
+        "https://www.gematsu.com/games/oaken",
+        "https://www.truetrophies.com/game/Oaken-PS4",
+        "https://www.thegamecollection.net/products/oaken-ps4",
+        "https://geekd.dk/sv/products/oaken-1",
+        "https://store.playstation.com/en-us/product/UP4912-PPSA15868_00-0732258547545763",
+        "https://www.psmania.net/game/oaken"
+      ]
+    },
+    {
+      "n": "1858.regional2p004.1",
+      "title": "Shinorubi",
+      "id": 1858,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art PS4 box and PS4 digital release data found; ESRB physical coverage on other platforms cannot establish NA PS4 pressing.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/games/532-shinorubi-ps4.html",
+        "https://www.pushsquare.com/games/ps5/shinorubi",
+        "https://spotgg.com/game/shinorubi",
+        "https://www.dekudeals.com/items/shinorubi",
+        "https://www.bol.com/nl/nl/p/shinorubi-red-art-games-ps4/9300000164774385/",
+        "https://store.playstation.com/en-us/product/UP4912-PPSA09527_00-3040641865352769",
+        "https://www.playstation.com/en-us/games/shinorubi/",
+        "https://gamefaqs.gamespot.com/ps4/376932-shinorubi/data"
+      ]
+    },
+    {
+      "n": "1860.regional2p004.1",
+      "title": "Smelter",
+      "id": 1860,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art boxed PS4 offering and Walmart third-party bundle match an import lead, not separate regional disc evidence; no verified NA-specific product.",
+      "reviewed_lead_urls": [
+        "https://nichegamer.com/smelter-is-getting-a-physical-release/",
+        "https://www.redartgames.com/playstation-4/363-smelter-collector-ps4-pre-order.html",
+        "https://business.walmart.com/ip/Smelter-w-Bonus-Acrylic-Stand-PlayStation-4/2208844890",
+        "https://www.cgmagonline.com/review/game/smelter-ps4-review/",
+        "https://store.playstation.com/en-us/concept/10000363/"
+      ]
+    },
+    {
+      "n": "1862.regional2p004.1",
+      "title": "OmegaBot",
+      "id": 1862,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Physical catalog and UK Game Collection seller indicate overseas PS4 copy; no independent NA edition identifier or shipped disc found.",
+      "reviewed_lead_urls": [
+        "https://spotgg.com/game/omegabot",
+        "https://gemepic.com/games/omegabot-ps4",
+        "https://gamewatch.games/games/omegabot",
+        "https://www.thegamecollection.net/products/omegabot-ps4",
+        "https://store.playstation.com/en-us/concept/10005442/"
+      ]
+    },
+    {
+      "n": "1865.regional2p004.1",
+      "title": "Escape From Life Inc.",
+      "id": 1865,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "VideoGamesNewYork, Best Buy and Walmart offer Red Art PS4 stock, but local marketplace presence/ESRB metadata cannot distinguish imports from NA pressing.",
+      "reviewed_lead_urls": [
+        "https://videogamesnewyork.com/escape-from-life-inc-red-art-games-playstation-4/",
+        "https://www.bestbuy.com/product/ps4-escape-from-life-inc-red-art-games-playstation-4/JVHCGQQT4Q",
+        "https://store.playstation.com/en-us/product/UP1675-CUSA24947_00-SYPS4ESCAPELIFEI/",
+        "https://business.walmart.com/ip/Escape-from-Life-Inc-Sony-PlayStation-4/5131071224",
+        "https://www.ebay.com/p/15058126304"
+      ]
+    },
+    {
+      "n": "1866.regional2p004.1",
+      "title": "Godstrike",
+      "id": 1866,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Target marketplace offers Red Art PS4 stock. Publisher listing alone lacks NA edition/region; US PSN data doesn't establish disc.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/playstation-4/307-godstrike-ps4-pre-order.html",
+        "https://www.target.com/p/-/A-1010147373",
+        "https://www.dekudeals.com/items/godstrike",
+        "https://platprices.com/game/78353-godstrike?lang=en"
+      ]
+    },
+    {
+      "n": "1867.regional2p004.1",
+      "title": "Aground",
+      "id": 1867,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "PS Store and console launch coverage establish US digital distribution. Physical catalog leads do not identify a NA PS4 pressing.",
+      "reviewed_lead_urls": [
+        "https://store.playstation.com/en-us/product/UP5223-CUSA25789_00-USAAGROUNDFULL00",
+        "https://www.gamespress.com/tr/AGROUND-ARRIVES-ON-CONSOLES",
+        "https://db.retrocharting.com/games/aground-playstation-4-price-guide-values",
+        "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat296300050018&cp=45&id=pcat17071&qp=platformcompatibilitymv_facet%3DCompatible+Platform~Xbox+360&st=pcmcat296300050018_categoryid%24pcmcat1487698928729"
+      ]
+    },
+    {
+      "n": "1868.regional2p004.1",
+      "title": "Cybertrash STATYX",
+      "id": 1868,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Release databases and US PSN price history indicate downloads; no NA disc source or separate physical SKU located.",
+      "reviewed_lead_urls": [
+        "https://www.mobygames.com/game/243606/cybertrash-statyx/releases/playstation-4/",
+        "https://www.mobygames.com/game/243606/cybertrash-statyx/?s=platform",
+        "https://www.truetrophies.com/game/Cybertrash-STATYX-v2/price",
+        "https://psprices.com/region-us/game/6999328/cybertrash-statyx",
+        "https://printrunindex.com/platform/playstation-4"
+      ]
+    },
+    {
+      "n": "1869.regional2p004.1",
+      "title": "Light Fairytale Episode 2",
+      "id": 1869,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Developer's limited physical PS4 announcement and explicitly EU release from US eBay seller are consistent with an imported copy; no regional NA disc.",
+      "reviewed_lead_urls": [
+        "https://store.playstation.com/en-us/product/UP0906-CUSA30124_00-LIGHTFAIRYTALE02",
+        "https://www.neogaf.com/threads/indie-game-development-thread-3-indie-jones-and-the-template-of-doom.1381176/page-55",
+        "https://gamejolt.com/p/limited-physical-ps4-edition-of-light-fairytale-episode-2-now-avail-fwhstkku",
+        "https://www.ebay.com/itm/145865347409",
+        "https://gamefaqs.gamespot.com/ps4/339018-light-fairytale-episode-2/data"
+      ]
+    },
+    {
+      "n": "1870.regional2p004.1",
+      "title": "Skautfold: Usurper",
+      "id": 1870,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art PS4 product and Western digital launch do not identify NA pressing. Bloody Pack compilation evidence is for Switch, not an existing qualifying PS4 package.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/playstation-4/505-skautfold-usurper-ps4-deluxe-edition.html",
+        "https://www.gematsu.com/2023/05/skautfold-usurper-coming-to-ps5-xbox-series-ps4-xbox-one-and-switch-on-june-23",
+        "https://nichegamer.com/skautfold-usurper-console-ports-june/",
+        "https://gamebrary.com/g/251103/skautfold-usurper",
+        "https://store.playstation.com/en-us/concept/10007300",
+        "https://www.dekudeals.com/items/skautfold-usurper",
+        "https://maximidia.org/lancamentos-usa/",
+        "https://www.gamestop.com/video-games/nintendo-switch/products/skautfold-bloody-pack---nintendo-switch/394424.html"
+      ]
+    },
+    {
+      "n": "1871.regional2p004.1",
+      "title": "Z-Warp",
+      "id": 1871,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art boxed PS4 release and box/catalog evidence point to international edition; no independently identified NA pressing.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/games/497-zw-pre-order.html",
+        "https://retrocharting.com/games/z-warp-playstation-4-price-guide-values",
+        "https://gamefaqs.gamespot.com/ps4/363700-z-warp/boxes/886013",
+        "https://www.target.com/p/-/A-1003463981"
+      ]
+    },
+    {
+      "n": "1872.regional2p004.1",
+      "title": "Enter Digiton: Heart of Corruption",
+      "id": 1872,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "VGP Red Art import listing and PAL PriceCharting release do not establish a North American edition; digital showcase not disc evidence.",
+      "reviewed_lead_urls": [
+        "https://www.eastasiasoft.com/news/380/EAS-End-of-Summer-Showcase-Covers-More-Than-a-Dozen-Upcoming-Titles",
+        "https://www.reddit.com/r/LimitedPrintGames/comments/10x6f06",
+        "https://videogamesplus.ca/collections/red-art-games/products/enter-digiton-heart-of-corruption-ps4-red-art-games?_fid=d11aeceb4&_pos=45&_ss=c",
+        "https://www.pricecharting.com/game/pal-playstation-4/enter-digiton-heart-of-corruption",
+        "https://retrocharting.com/games/enter-digiton-heart-of-corruption-playstation-4-price-guide-values"
+      ]
+    },
+    {
+      "n": "1874.regional2p004.1",
+      "title": "Lacuna",
+      "id": 1874,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Physical release news and collector catalog identify overseas PS4 box; no verifiable NA-specific PS4 product identifier.",
+      "reviewed_lead_urls": [
+        "https://spotgg.com/game/lacuna",
+        "https://gametyrant.com/news/sci-fi-noir-adventure-game-lacuna-gets-a-physical-release",
+        "https://www.vgcatalog.app/en/console/playstation-4/lacuna-138733",
+        "https://www.target.com/p/-/A-1010147181",
+        "https://store.playstation.com/en-us/product/UP5290-CUSA29932_00-7465873015639856"
+      ]
+    },
+    {
+      "n": "1875.regional2p004.1",
+      "title": "Taimumari",
+      "id": 1875,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "MobyGames and US store establish digital Complete Edition. No qualifying NA physical issue or package mapping.",
+      "reviewed_lead_urls": [
+        "https://www.mobygames.com/game/145608/taimumari-complete-edition/releases/",
+        "https://store.playstation.com/en-us/concept/10000274",
+        "https://platprices.com/game/7473-taimumari-complete-edition?lang=en",
+        "https://www.mobygames.com/game/145608/taimumari-complete-edition/stores/",
+        "https://buttonmasher.org/games/taimumari-complete-edition"
+      ]
+    },
+    {
+      "n": "1876.regional2p004.1",
+      "title": "Acalesia",
+      "id": 1876,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art physical PS4 product and marketplace offer lack proof of NA pressing; no regional NA barcode or dated shipment.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/playstation-4/431-acalesia-ps4-pre-order.html",
+        "https://gamefaqs.gamespot.com/ps4/317057-acalesia/data",
+        "https://www.ebay.com/itm/374856682944",
+        "https://retrocharting.com/games/acalesia-playstation-4-price-guide-values",
+        "https://db.retrocharting.com/games/acalesia-playstation-4-price-guide-values"
+      ]
+    },
+    {
+      "n": "1877.regional2p004.1",
+      "title": "Hillbilly Doomsday",
+      "id": 1877,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Trader Games explicitly describes the European Red Art PS4 edition; PriceCharting is PAL and US store is digital. No NA physical evidence.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/playstation-4/428-hillbilly-doomsday-bonus-pre-order.html",
+        "https://www.tradergames.fr/en/playstation-4/299010-hillbilly-doomsday-500ex-ps4-euro-new-game-in-english-red-art-games-3760328371967.html",
+        "https://platprices.com/game/90665-hillbilly-doomsday",
+        "https://www.pricecharting.com/offers?product=4305198",
+        "https://www.ebay.ca/itm/128161283223"
+      ]
+    },
+    {
+      "n": "1878.regional2p004.1",
+      "title": "Sophstar",
+      "id": 1878,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "US Best Buy/Target third-party listings describe Red Art product, not verified NA pressing. ESRB listing metadata and local fulfillment are insufficient.",
+      "reviewed_lead_urls": [
+        "https://www.bestbuy.com/product/sophstar-playstation-4-playstation-4/JVHCGQQK87",
+        "https://www.target.com/p/-/A-1003793201",
+        "https://www.redartgames.com/playstation-4/354-sophstar-ps4-pre-order.html",
+        "https://limitedgamenews.com/2022/09/24/sophstar-playstation-4-5-nintendo-switch/",
+        "https://www.dekudeals.com/items/sophstar?platform=all"
+      ]
+    },
+    {
+      "n": "1879.regional2p004.1",
+      "title": "Catmaze",
+      "id": 1879,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Limited Game News reports physical Red Art release; VGP catalog and overseas retailer do not establish a separate NA disc.",
+      "reviewed_lead_urls": [
+        "https://www.ntower.de/news/83746-catmaze-niedliches-metroidvania-bekommt-eine-physische-version-spendiert/",
+        "https://limitedgamenews.com/2023/01/31/catmaze-playstation-4-nintendo-switch/",
+        "https://videogamesplus.ca/collections/all-ps4?page=10",
+        "https://filmsdvdoccasion.fr/produit/catmaze-ps4/"
+      ]
+    },
+    {
+      "n": "1881.regional2p004.1",
+      "title": "Spacewing War",
+      "id": 1881,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Best Buy third-party seller labels Red Art PS4 stock ESRB but gives no NA pressing-specific barcode/box; no qualifying independent NA source.",
+      "reviewed_lead_urls": [
+        "https://www.bestbuy.com/product/spacewing-war-playstation-4-playstation-4/JVHCGQQKGF",
+        "https://www.bestbuy.com/product/spacewing-war-playstation-4-playstation-4/JVHCGQQKGF/sku/12332200",
+        "https://www.redartgames.com/playstation-4/399-spacewing-war.html",
+        "https://psdeals.net/us-store/game/2394918/spacewing-war-ps4-and-ps5"
+      ]
+    },
+    {
+      "n": "1882.regional2p004.1",
+      "title": "Heidelberg 1693",
+      "id": 1882,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art PS4 edition and Walmart marketplace stock do not distinguish imported disc from regional release. PriceCharting search no verified NA PS4 SKU.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/playstation-4/383-heidelberg-1693-ps4-pre-order.html",
+        "https://www.chalgyr.com/2022/08/news-heidelberg1693-release.html?m=0",
+        "https://www.pricecharting.com/search-products?q=heidelberg+1693&type=market",
+        "https://business.walmart.com/ip/Heidelberg-1693-PlayStation-4/2890911524",
+        "https://www.target.com/p/-/A-1003464004"
+      ]
+    },
+    {
+      "n": "1883.regional2p004.1",
+      "title": "Golf Club Wasteland",
+      "id": 1883,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art PS4 boxed product and US marketplace listings are not proof of NA pressing. Unrelated Golf Club Collector's Edition PriceCharting product must not be mapped.",
+      "reviewed_lead_urls": [
+        "https://www.bestbuy.com/product/golf-club-wasteland-playstation-4-playstation-4/JVHCGQQKQ4",
+        "https://www.bestbuy.ca/en-ca/product/golf-club-wasteland-playstation-4/16982314",
+        "https://www.redartgames.com/playstation-4/376-golf-club-wasteland-ps4-pre-order.html",
+        "https://www.loiretek.fr/images/Malles_liens/2024-Liste_des_jeux.pdf#page=1",
+        "https://www.gamespress.com/Human-Life-is-Wiped-Out-Earth-is-Now-a-Golf-Course-for--Wire-Tap-Media",
+        "https://www.walmart.com/ip/1691478217",
+        "https://www.pushsquare.com/games/ps4/golf_club_wasteland",
+        "https://spotgg.com/ps4/ntsc-u/golf-club-collector-s-edition"
+      ]
+    },
+    {
+      "n": "1884.regional2p004.1",
+      "title": "Inked: A Tale of Love",
+      "id": 1884,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art PS4 boxed product and overseas retailer indicate international physical edition. No NA-specific disc identifier.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/playstation-4/373-inked-a-tale-of-love-ps4-pre-order.html",
+        "https://www.wog.ch/en/index.cfm/details/product/179628-Inked-A-Tale-of-Love",
+        "https://www.truetrophies.com/game/Inked-A-Tale-of-Love/price",
+        "https://www.pricecharting.com/search-products?q=Inked",
+        "https://www.target.com/p/-/A-1003464083"
+      ]
+    },
+    {
+      "n": "1885.regional2p004.1",
+      "title": "Pato Box",
+      "id": 1885,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art PS4 physical listing and Canadian retailer offers do not identify a distinct NA PS4 pressing; Eastasiasoft digital availability/other platforms not sufficient.",
+      "reviewed_lead_urls": [
+        "https://www.eastasiasoft.com/games/Pato-Box",
+        "https://www.redartgames.com/playstation-4/372-pato-box-ps4-pre-order.html",
+        "https://videogamesplus.ca/collections/all-ps4/products/pato-box-ps4",
+        "https://www.bestbuy.ca/en-ca/product/pato-box-playstation-4/19382766",
+        "https://nichegamer.com/physical-release-announced-for-pato-box/"
+      ]
+    },
+    {
+      "n": "1886.regional2p004.1",
+      "title": "Adventures of Chris",
+      "id": 1886,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "News reports international Red Art physical PS4 edition; marketplace listing and US digital listing do not establish a separate NA disc.",
+      "reviewed_lead_urls": [
+        "https://games-mag.de/2022/06/23/red-art-games-bringt-physische-version-von-adventures-of-chris-auf-die-playstation-4/",
+        "https://www.ebay.com/p/6060874532",
+        "https://db.retrocharting.com/games/adventures-of-chris-playstation-4-price-guide-values",
+        "https://store.playstation.com/en-us/product/UP4912-CUSA33315_00-3457690791776511/",
+        "https://videogamesnewyork.com/red-art-games-1/"
+      ]
+    },
+    {
+      "n": "1887.regional2p004.1",
+      "title": "Milli & Greg",
+      "id": 1887,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "PS4 physical catalogue and box shot leads do not identify NA physical pressing; no verified separate regional product.",
+      "reviewed_lead_urls": [
+        "https://db.retrocharting.com/games/milli-greg-playstation-4-price-guide-values",
+        "https://retrocharting.com/games/milli-greg-playstation-4-price-guide-values",
+        "https://collected.games/catalog/games/milli-greg/",
+        "https://gamefaqs.gamespot.com/ps4/335373-milli-and-greg/boxes/821456",
+        "https://www.bestbuy.com/site/playstation-4-ps4/playstation-4-ps4-video-games/pcmcat296300050018.c?id=pcmcat296300050018%2F"
+      ]
+    },
+    {
+      "n": "1888.regional2p004.1",
+      "title": "Helvetii",
+      "id": 1888,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Developer information and limited physical release coverage found. No NA-specific PS4 edition or disc shipment proof.",
+      "reviewed_lead_urls": [
+        "https://limitedgamenews.com/2022/05/07/helvetii-playstation-4/",
+        "https://team-kwakwa.com/helvetii",
+        "https://platprices.com/game/102466-helvetii?lang=en",
+        "https://platprices.com/game/102466-helvetii",
+        "https://store.playstation.com/en-us/product/UP4912-CUSA31802_00-8700613438224620"
+      ]
+    },
+    {
+      "n": "1889.regional2p004.1",
+      "title": "Karma: Incarnation 1",
+      "id": 1889,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Target third-party Red Art stock and eBay offers lack proof of NA pressing; search results for PS5 are not PS4 evidence.",
+      "reviewed_lead_urls": [
+        "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat296300050018&cp=45&id=pcat17071&qp=format_facet%3DFormat~Physical%5Egenre1_facet%3DAction+and+Adventure~Action+and+Adventure&st=pcmcat296300050018_categoryid%24pcmcat1487698928729",
+        "https://www.target.com/p/-/A-1003464068",
+        "https://www.ebay.com/itm/325841393166",
+        "https://www.ebay.com/shop/karma-ps5?_nkw=karma+ps5"
+      ]
+    },
+    {
+      "n": "1890.regional2p004.1",
+      "title": "Amazing Princess Sarah",
+      "id": 1890,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Red Art PS4 boxed release and PS Store digital availability found; no verified NA regional physical edition.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/playstation-4/337-amazing-princess-sarah.html",
+        "https://store.playstation.com/concept/10004553",
+        "https://psprices.com/region-us/game/5249765/amazing-princess-sarah",
+        "https://store.playstation.com/en-us/concept/10004553/"
+      ]
+    },
+    {
+      "n": "1892.regional2p004.1",
+      "title": "Colt Canyon",
+      "id": 1892,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Target marketplace offer and US PlayStation Store download do not establish a NA physical edition. Known overseas PS4 disc not sufficient.",
+      "reviewed_lead_urls": [
+        "https://www.redartgames.com/games/333-colt-canyon-ps4-pre-oder.html",
+        "https://store.playstation.com/en-us/product/UP0825-CUSA24886_00-COLTCANYON4SIEA0",
+        "https://www.proshop.de/Spiele/Colt-Canyon-Sony-PlayStation-4-Shoot-em-up-PEGI-16/3207260",
+        "https://www.co-optimus.com/game/6183/playstation-4/colt-canyon.html",
+        "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat296300050018&cp=52&id=pcat17071&qp=format_facet%3DFormat~Physical%5Egenre1_facet%3DAction+and+Adventure~Action+and+Adventure&st=pcmcat296300050018_categoryid%24pcmcat1487698928729",
+        "https://www.target.com/p/-/A-1003464035",
+        "https://store.steampowered.com/oldnews/?appgroupname=Colt+Canyon&appids=940710&enddate=1672560000&feed=steam_community_announcements",
+        "https://www.nostalgiabit.com/playstation-4/colt-canyon"
+      ]
+    },
+    {
+      "n": "1893.regional2p004.1",
+      "title": "Glam's Incredible Run: Escape from Dukha",
+      "id": 1893,
+      "result_code": "not_found",
+      "region": null,
+      "certainty": "not_verified_this_pass",
+      "english": "unknown",
+      "product": null,
+      "product_identifier": null,
+      "package": null,
+      "url": null,
+      "corroborating": [],
+      "reason": "Canadian Best Buy marketplace listing is explicitly Red Art PS4 edition; no identified NA pressing-specific SKU/box, and US PS Store is digital.",
+      "reviewed_lead_urls": [
+        "https://store.playstation.com/en-us/concept/10004442",
+        "https://ip77.ip-142-44-251.net/news/16680/Glam%27s-Incredible-Run%3A-Escape-from-Dukhaon-is-Coming-to-Console.html",
+        "https://db.retrocharting.com/games/glam-s-incredible-run-escape-from-dukha-playstation-4-price-guide-values",
+        "https://www.bestbuy.ca/en-ca/product/ps4-glamas-incredible-run-escape-from-dukha-red-art-games/16590926?cmp=seo-16590926",
+        "https://business.walmart.com/ip/Glam-s-Incredible-Run-Escape-from-Dukha-PlayStation-4/1255289142"
+      ]
+    }
+  ]
+}
