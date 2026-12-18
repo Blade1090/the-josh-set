@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "censusBuild": "shelfcheck-v248",
  "censusIncluded": 2908,
  "pricingRefreshScan": {
@@ -8,6 +8,17 @@
   "scanned": 2384
  },
  "verifiedResearch": [
+  {
+   "file": "regional/research-results-pass-001-verified.json",
+   "verifiedAt": "2026-12-17",
+   "counts": {
+    "findings": 66,
+    "accepted": 29,
+    "notFound": 37,
+    "downgraded": 1,
+    "identifierCorrected": 1
+   }
+  },
   {
    "file": "regional/research-results-unresolved-041-verified.json",
    "verifiedAt": "2026-12-17",
@@ -30,27 +41,27 @@
  },
  "summary": {
   "includedIdentities": 2908,
-  "northAmericanAvailable": 2324,
-  "usVerified": 1435,
-  "northAmericanListingOnly": 889,
-  "confirmedInternational": 1808,
-  "northAmericanAndInternational": 1239,
-  "internationalOnlyUSUnverified": 569,
-  "northAmericanOnlyInternationalUnknown": 1085,
-  "unresolvedNoRegionalEvidence": 15,
+  "northAmericanAvailable": 2343,
+  "usVerified": 1443,
+  "northAmericanListingOnly": 900,
+  "confirmedInternational": 1817,
+  "northAmericanAndInternational": 1256,
+  "internationalOnlyUSUnverified": 561,
+  "northAmericanOnlyInternationalUnknown": 1087,
+  "unresolvedNoRegionalEvidence": 4,
   "byRegionConfirmed": {
-   "US": 1435,
-   "NA": 2227,
+   "US": 1443,
+   "NA": 2238,
    "CA": 0,
-   "EU": 1606,
-   "JP": 321,
-   "ASIA": 96,
+   "EU": 1608,
+   "JP": 327,
+   "ASIA": 99,
    "OTHER": 0
   },
   "englishOnInternationalOnly": {
-   "asianEnglish": 58,
-   "palLikely": 433,
-   "jpUnknown": 78
+   "asianEnglish": 61,
+   "palLikely": 421,
+   "jpUnknown": 79
   },
   "excludedIdentitiesWithEvidence": 100
  },
@@ -60,7 +71,7 @@
   "pricecharting-census-sweep": 437,
   "pricecharting-price-record": 644,
   "pricecharting-refresh-scan": 4077,
-  "verified-research": 33,
+  "verified-research": 65,
   "gamestop-us-catalog": 1493
  },
  "evidenceByMatch": {
@@ -69,8 +80,8 @@
   "bound": 3779,
   "exact-included": 13,
   "edition": 770,
-  "verified": 29,
-  "verified-package": 4
+  "verified": 58,
+  "verified-package": 7
  },
  "curatorQueueIncludedTiebreak": [
   {
@@ -278,22 +289,6 @@
  },
  "unresolvedIncluded": [
   [
-   226,
-   "Capcom Beat 'Em Up Bundle"
-  ],
-  [
-   393,
-   "Double Dragon & Kunio-kun Retro Brawler Bundle"
-  ],
-  [
-   985,
-   "Resonance of Fate 4K / HD Edition"
-  ],
-  [
-   1638,
-   "Hidden Through Time"
-  ],
-  [
    1793,
    "YIIK: A Postmodern RPG"
   ],
@@ -308,34 +303,6 @@
   [
    2098,
    "Underhero"
-  ],
-  [
-   2113,
-   "Robotics;Notes Elite"
-  ],
-  [
-   2114,
-   "Robotics;Notes DaSH"
-  ],
-  [
-   3224,
-   "Earth Defense Force 6"
-  ],
-  [
-   3226,
-   "Kamen Rider: Memory of Heroez"
-  ],
-  [
-   3251,
-   "Vampire: The Masquerade - Shadows of New York"
-  ],
-  [
-   3271,
-   "Kamen Rider: Climax Fighters"
-  ],
-  [
-   3344,
-   "Pinstripe"
   ]
  ],
  "internationalOnlyUSUnverified": [
@@ -365,34 +332,14 @@
    "JP+ASIA"
   ],
   [
-   75,
-   "Anima: Gate of Memories",
-   "EU"
-  ],
-  [
    76,
    "Anima: Gate of Memories - The Nameless Chronicles",
-   "EU"
-  ],
-  [
-   92,
-   "ArmaGallant: Decks of Destiny",
-   "EU"
-  ],
-  [
-   135,
-   "Batman: The Enemy Within - The Telltale Series",
    "EU"
   ],
   [
    148,
    "bayala - the game",
    "EU"
-  ],
-  [
-   149,
-   "Bayonetta",
-   "JP"
   ],
   [
    154,
@@ -410,6 +357,11 @@
    "EU"
   ],
   [
+   226,
+   "Capcom Beat 'Em Up Bundle",
+   "JP"
+  ],
+  [
    298,
    "Darius Cozmic Collection: Arcade",
    "EU"
@@ -422,6 +374,11 @@
   [
    331,
    "Dead or Alive Xtreme 3: Fortune",
+   "JP+ASIA"
+  ],
+  [
+   393,
+   "Double Dragon & Kunio-kun Retro Brawler Bundle",
    "JP+ASIA"
   ],
   [
@@ -460,11 +417,6 @@
    "EU"
   ],
   [
-   589,
-   "Hitman",
-   "EU"
-  ],
-  [
    634,
    "JackQuest: The Tale of the Sword",
    "EU"
@@ -477,11 +429,6 @@
   [
    645,
    "Journey",
-   "EU"
-  ],
-  [
-   690,
-   "Lapis x Labyrinth",
    "EU"
   ],
   [
@@ -505,18 +452,13 @@
    "EU"
   ],
   [
+   985,
+   "Resonance of Fate 4K / HD Edition",
+   "ASIA"
+  ],
+  [
    998,
    "Risen 3: Titan Lords - Enhanced Edition",
-   "EU"
-  ],
-  [
-   1083,
-   "Skylanders Imaginators",
-   "EU"
-  ],
-  [
-   1084,
-   "Skylanders SuperChargers",
    "EU"
   ],
   [
@@ -525,43 +467,8 @@
    "EU"
   ],
   [
-   1214,
-   "The 25th Ward: The Silver Case",
-   "EU"
-  ],
-  [
-   1221,
-   "The Bard's Tale: Remastered and Resnarkled",
-   "EU"
-  ],
-  [
-   1222,
-   "The Binding of Isaac: Afterbirth+",
-   "EU"
-  ],
-  [
    1259,
    "The Last Door: Complete Edition",
-   "EU"
-  ],
-  [
-   1321,
-   "This is the Police 2",
-   "EU"
-  ],
-  [
-   1340,
-   "Tony Hawk's Pro Skater 1 + 2",
-   "JP"
-  ],
-  [
-   1347,
-   "Tower of Guns",
-   "EU"
-  ],
-  [
-   1348,
-   "Toy Soldiers: War Chest",
    "EU"
   ],
   [
@@ -572,11 +479,6 @@
   [
    1399,
    "Vasara Collection",
-   "EU"
-  ],
-  [
-   1433,
-   "White Day: A Labyrinth Named School",
    "EU"
   ],
   [
@@ -850,6 +752,11 @@
    "EU"
   ],
   [
+   1638,
+   "Hidden Through Time",
+   "EU"
+  ],
+  [
    1640,
    "Hyper Sentinel",
    "EU"
@@ -1077,11 +984,6 @@
   [
    1777,
    "Vambrace: Cold Soul",
-   "JP"
-  ],
-  [
-   1779,
-   "Vanquish",
    "JP"
   ],
   [
@@ -2855,9 +2757,19 @@
    "ASIA"
   ],
   [
+   3224,
+   "Earth Defense Force 6",
+   "JP"
+  ],
+  [
    3225,
    "Full Metal Panic! Fight! Who Dares Wins",
    "JP+ASIA"
+  ],
+  [
+   3226,
+   "Kamen Rider: Memory of Heroez",
+   "JP"
   ],
   [
    3227,
@@ -2910,6 +2822,11 @@
    "EU"
   ],
   [
+   3251,
+   "Vampire: The Masquerade - Shadows of New York",
+   "EU"
+  ],
+  [
    3252,
    "Alpine - The Simulation Game",
    "EU"
@@ -2953,6 +2870,11 @@
    3270,
    "GRIME",
    "ASIA"
+  ],
+  [
+   3271,
+   "Kamen Rider: Climax Fighters",
+   "JP+ASIA"
   ],
   [
    3272,
@@ -3128,6 +3050,11 @@
    3343,
    "Koa and the Five Pirates of Mara",
    "EU"
+  ],
+  [
+   3344,
+   "Pinstripe",
+   "JP"
   ],
   [
    3345,

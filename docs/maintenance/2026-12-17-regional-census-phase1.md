@@ -17,16 +17,16 @@ North American listings are kept separate from releases verified specifically in
 
 | Measure | Count |
 |---|---:|
-| **North American release evidence (US verified or NA listing)** | **2,324** |
-| ↳ US release specifically verified | 1,435 |
-| ↳ North American listing only (US not separately verified) | 889 |
-| **Confirmed international physical release** (EU/JP/Asia) | **1,808** |
-| North American and international | 1,239 |
-| North American only (international unknown) | 1,085 |
-| International only, **US unverified (not "import-only")**: research queue | 569 |
-| No regional evidence yet: research queue | 15 |
+| **North American release evidence (US verified or NA listing)** | **2,343** |
+| ↳ US release specifically verified | 1,443 |
+| ↳ North American listing only (US not separately verified) | 900 |
+| **Confirmed international physical release** (EU/JP/Asia) | **1,817** |
+| North American and international | 1,256 |
+| North American only (international unknown) | 1,087 |
+| International only, **US unverified (not "import-only")**: research queue | 561 |
+| No regional evidence yet: research queue | 4 |
 
-By region confirmed: US 1,435 · NA 2,227 · EU/PAL 1,606 · JP 321 · Asia (English) 96 · Canada 0 · Other 0. These figures include the verified research intake below. Before the intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41.
+By region confirmed: US 1,443 · NA 2,238 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
 
 International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2. English: Asian English 56 (yes), PAL 427 (likely; PAL can be single-language), JP 76 (unknown, verify per game).
 
@@ -34,8 +34,8 @@ Canada is 0 because no existing source separates Canadian SKUs. Neither Canada n
 
 ## Research queues (for external research)
 
-- `regional/research-queue-unresolved-015.{csv,json}`: the 15 identities still without regional evidence after the verified intake.
-- `regional/research-queue-us-unverified-569.{csv,json}`: identities confirmed internationally with no US or NA evidence. This is the original 559 plus 10 that the intake confirmed outside North America only (Infinite: Beyond the Mind, Katana Kami, Skautfold, Beyond the Ice Palace 2, Arcade Spirits: The New Challengers, Deiland, Ankora (via package), GRIME, Nobunaga's Ambition: Awakening, Ib).
+- `regional/research-queue-unresolved-004.{csv,json}`: the 4 identities still without regional evidence (YIIK, Blast Brigade, Vesper: Zero Light Edition, Underhero), each with its deferred leads.
+- `regional/research-queue-us-unverified-561.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research pass 001 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
 
 ## Verified research intake: unresolved 041 (2026-12-17)
 
@@ -50,6 +50,18 @@ The ChatGPT handoff is kept unmodified in `regional/intake/unresolved-041-2026-1
 - Preservation check: all 3,008 layer records and every earlier evidence row are unchanged; nothing was downgraded. No census, ownership, price, HLTB, artwork or dossier file changed.
 
 Each row keeps the existing evidence (region, source, URL, product, PriceCharting id, UPC), plus aliases and the compilations containing the game. The CSV has blank result columns. Result codes: `us_verified`, `na_listing`, `intl_confirmed`, `package_only`, `not_found`. `not_found` is explicitly **not** an import-only finding.
+
+## Verified research intake: handoff 2, pass 001 (2026-12-17)
+
+ChatGPT's pass 001 is kept unmodified in `regional/intake/research-pass-001-2026-12-17/`. It covered all 15 unresolved identities and the first 49 rows of the 569 US-unverified queue; the other 520 rows were not reviewed. Every positive finding was checked against its cited pages in the built-in browser. Pages behind Cloudflare or returning 403 (Suruga-ya, Trader Games, Cultura, eStarland, one eBay item) were not bypassed; those findings rest on the other cited sources. Decisions are in `regional/research-results-pass-001-verified.json`.
+
+- 66 rows: **29 positive findings accepted**, 37 `not_found` rows kept as prior leads (searched, not proven absent, never import-only).
+- **US-verified (7, plus 1 via package):** Bayonetta (and Vanquish via the Bayonetta & Vanquish 10th Anniversary Bundle, Sega of America), Lapis x Labyrinth and The 25th Ward: The Silver Case (NIS America), The Bard's Tale: Remastered and Resnarkled (Limited Run), Tony Hawk's Pro Skater 1 + 2 (US model 88473206US), Robotics;Notes Elite and Robotics;Notes DaSH (Spike Chunsoft Double Pack).
+- **North America only (11):** Anima: Gate of Memories (**downgraded from the proposed US**: PriceCharting names Sega as publisher, the proposal NIS America; no US-specific marker verified), ArmaGallant, Batman: The Enemy Within (season-pass disc; curation unchanged), Hitman, Skylanders Imaginators, Skylanders SuperChargers, The Binding of Isaac: Afterbirth+, This is the Police 2, Tower of Guns, Toy Soldiers: War Chest (Hall of Fame Edition at retail), White Day.
+- **International (11 findings, 9 previously unresolved identities):** JP for Capcom Beat 'Em Up Bundle, Double Dragon & Kunio-kun Retro Brawler Bundle (alias proven: Kunio-kun The World Classics Collection), Earth Defense Force 6, Kamen Rider: Memory of Heroez, Kamen Rider: Climax Fighters and Pinstripe (Neversong & Pinstripe package); Asia for Retro Brawler Bundle, Resonance of Fate 4K/HD (End of Eternity, English stated) and Kamen Rider: Climax Fighters (Asia English version); EU for Hidden Through Time (ININ UK version, English) and Shadows of New York (The New York Bundle, PAL).
+- Identifier correction: The 25th Ward uses PriceCharting's UPC 810023030218, not the unverified sales-sheet UPC in the proposal.
+- North America scope rises 2,324 → 2,343 (18 direct identities plus Vanquish via package). Unresolved falls 15 → 4.
+- Preservation check: all 3,008 layer records kept; 0 evidence rows lost; 0 downgrades. No census, ownership, price, HLTB, artwork or dossier file changed.
 
 ## Evidence reused
 

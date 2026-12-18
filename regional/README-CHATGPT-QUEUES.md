@@ -1,4 +1,4 @@
-# ShelfCheck regional research queues: handoff 2 (2026-12-17)
+# ShelfCheck regional research queues (current: after pass 001, 2026-12-17)
 
 Census build shelfcheck-v248 · branch `census/regional-scope-2026-12-17` · research only, not a census update.
 
@@ -6,9 +6,9 @@ Census build shelfcheck-v248 · branch `census/regional-scope-2026-12-17` · res
 
 | Folder / file | What it is | Your task |
 |---|---|---|
-| `queues/research-queue-unresolved-015.{json,csv}` | 15 INCLUDED identities with **no accepted regional evidence** in any region. Each row carries `priorLeads`: earlier findings that were **deferred or rejected** on independent verification, with the reason. | Find any shipped physical PS4 release in any region. Close the stated gap in each prior lead, or find a different source. |
-| `queues/research-queue-us-unverified-569.{json,csv}` | 569 INCLUDED identities **confirmed outside North America** with no US or North American evidence yet. | Find whether a US-specific or North American physical PS4 release exists. |
-| `reference/research-results-unresolved-041-verified.json` | Decisions on your previous 41-identity handoff: 29 accepted, 1 rejected, 17 deferred, with URLs and reasons. | **Reference only.** Accepted findings are already evidence. Do not resubmit them. |
+| `queues/research-queue-unresolved-004.{json,csv}` | 4 INCLUDED identities with **no accepted regional evidence** in any region. Each row carries `priorLeads`: earlier findings that were **deferred or rejected** on independent verification, with the reason. | Find any shipped physical PS4 release in any region. Close the stated gap in each prior lead, or find a different source. |
+| `queues/research-queue-us-unverified-561.{json,csv}` | 561 INCLUDED identities **confirmed outside North America** with no US or North American evidence yet. Rows reviewed in pass 001 without a finding carry a `not_found` prior lead with the URLs checked. | Find whether a US-specific or North American physical PS4 release exists. |
+| `reference/research-results-*-verified.json` | Decisions on previous handoffs (unresolved 041; pass 001: 29 accepted, 37 not_found, Anima downgraded US→NA), with URLs and reasons. | **Reference only.** Accepted findings are already evidence. Do not resubmit them. |
 
 The JSON files are authoritative. Each CSV is a flat view of its JSON with blank result columns.
 

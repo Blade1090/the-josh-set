@@ -6,7 +6,7 @@ Status: **implemented on branch `census/regional-scope-2026-12-17`, not deployed
 - `collection-scope-v001.js`: `window.SHELFCHECK_SCOPE` (`mode`, `inScope`, `outside`, `pool`, `denominator`, `summary` with remaining count and value, `set`, `onChange`), plus a WORLD/US toggle above the filter tabs. The mode is a per-device preference (`localStorage`). It is not part of BACKUP.
 - `status()` returns `OUTSIDE` for an unowned included identity outside the scope, so the NEEDED tab, wishlist, random picks and collection "missing" lists follow the scope. Owned identities stay `OWNED`. `advice()` and the buy tool explain OUTSIDE as "US release unverified, not import-only".
 - Wired consumers: `progress-stable-v061.js` (header; `DATA.n` stays the profile size), `collection-stats-v001.js` (completion, identities remaining, est. remaining value, roulette records), `my-shelf-v001.js`, `shelf-roulette-v001.js`, `fun-features-v103.js`.
-- Tests: `tools/collection-scope-test.mjs` (World parity on all 2,908, US = 2,308, ownership and compilations, fallbacks, bitmask vs evidence layer), plus the existing determinism, stats, buy-tool and PWA tests.
+- Tests: `tools/collection-scope-test.mjs` (World parity on all 2,908, North America = INCLUDED with US or NA evidence (count read from the audit), ownership and compilations, fallbacks, bitmask vs evidence layer), plus the existing determinism, stats, buy-tool and PWA tests.
 
 ## Two independent axes
 
@@ -36,8 +36,8 @@ English availability is recorded per confirmed market with its basis: US and Asi
 | Mode | In scope | Notes |
 |---|---|---|
 | `world` (default) | every identity in the curation profile | Same as today's denominator. Shipping the toggle with this default changes no number. |
-| `na` (**North America**) | profile identities where `US` or `NA` is `confirmed` | Labelled North America, never "US". The toggle shows the US-verified subset separately (2,324 with North American release evidence, 1,435 of them US-verified). `unknown` identities stay **outside** the denominator but are counted as "unverified, not counted". They are never silently dropped or called import-only. |
-| `us` (strict, **not offered**) | profile identities where `US` is `confirmed` | Reserved. A strict US goal would count only the 1,435 US-verified identities today, putting 889 NA-listed games outside the goal purely for lack of US-specific proof. Decide between a strict US goal and North America coverage before shipping either. |
+| `na` (**North America**) | profile identities where `US` or `NA` is `confirmed` | Labelled North America, never "US". The toggle shows the US-verified subset separately (2,343 with North American release evidence, 1,443 of them US-verified, as of research pass 001). `unknown` identities stay **outside** the denominator but are counted as "unverified, not counted". They are never silently dropped or called import-only. |
+| `us` (strict, **not offered**) | profile identities where `US` is `confirmed` | Reserved. A strict US goal would count only the 1,443 US-verified identities today, putting 900 NA-listed games outside the goal purely for lack of US-specific proof. Decide between a strict US goal and North America coverage before shipping either. |
 
 `CA` evidence would fall inside `na` once sourced. Phase 1 has no Canada-specific evidence, and Canada is not assumed from US records.
 
