@@ -17,16 +17,16 @@ North American listings are kept separate from releases verified specifically in
 
 | Measure | Count |
 |---|---:|
-| **North American release evidence (US verified or NA listing)** | **2,345** |
-| ↳ US release specifically verified | 1,445 |
+| **North American release evidence (US verified or NA listing)** | **2,346** |
+| ↳ US release specifically verified | 1,446 |
 | ↳ North American listing only (US not separately verified) | 900 |
 | **Confirmed international physical release** (EU/JP/Asia) | **1,817** |
-| North American and international | 1,258 |
+| North American and international | 1,259 |
 | North American only (international unknown) | 1,087 |
-| International only, **US unverified (not "import-only")**: research queue | 559 |
+| International only, **US unverified (not "import-only")**: research queue | 558 |
 | No regional evidence yet: research queue | 4 |
 
-By region confirmed: US 1,445 · NA 2,238 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
+By region confirmed: US 1,446 · NA 2,238 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
 
 International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2. English: Asian English 56 (yes), PAL 427 (likely; PAL can be single-language), JP 76 (unknown, verify per game).
 
@@ -35,7 +35,7 @@ Canada is 0 because no existing source separates Canadian SKUs. Neither Canada n
 ## Research queues (for external research)
 
 - `regional/research-queue-unresolved-004.{csv,json}`: the 4 identities still without regional evidence (YIIK, Blast Brigade, Vesper: Zero Light Edition, Underhero), each with its deferred leads.
-- `regional/research-queue-us-unverified-559.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-002 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
+- `regional/research-queue-us-unverified-558.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-003 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
 
 ## Verified research intake: unresolved 041 (2026-12-17)
 
@@ -72,6 +72,15 @@ Kept unmodified in `regional/intake/research-pass-002-2026-12-17/`; decisions in
 - 47 `not_found` rows kept as prior leads.
 - ChatGPT's `next/...-470` queue was derived from the pre-pass-001 queue: it still listed Vanquish, had a stale Neversong row, and omitted 9 identities that became international-only after pass 001. The handoff instead uses `research-queue-us-unverified-unreviewed-478` derived from the live queue.
 - North America 2,343 → 2,345 (US-verified 1,445). 0 evidence rows lost, 0 downgrades.
+
+## Verified research intake: pass 003 (2026-12-17)
+
+Kept unmodified in `regional/intake/research-pass-003-2026-12-17/`; decisions in `regional/research-results-pass-003-verified.json`. ChatGPT reviewed the first 50 rows of the corrected 478 queue.
+
+- **Accepted, US (1):** Tokyo Twilight Ghost Hunters, via the Aksys Games PS4 retail release of Daybreak: Special Gigs (UPC 853736006200), which the census already merges into this identity.
+- **Held for curator (1):** Now That's What I Call Sing vs the North American Let's Sing 2016 (different tracklist, no census alias). Not remapped.
+- 48 `not_found` rows kept as prior leads.
+- North America 2,345 → 2,346 (US-verified 1,446). 0 evidence rows lost, 0 downgrades. The next unreviewed queue (428) was regenerated from the live queue and matches ChatGPT's snapshot exactly.
 
 ## Evidence reused
 
