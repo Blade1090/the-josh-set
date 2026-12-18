@@ -45,7 +45,12 @@ dossiers, HLTB or artwork.
 | Special Reserve Games | 33 | 33 | |
 | Signature Edition Games | 29 | 27 | |
 | Super Rare Games | 5 | 4 | Wikipedia lists exactly five PS4 releases (2023); shop rate-limited. |
-| eastasiasoft, Play-Asia, First Press, Premium Edition Games, Tesura, Video Games Plus | pending | | Research in progress at the time of this build; dossier-note leads cover some titles. |
+| eastasiasoft | 60 | 51 | Full PS4 limited-editions list (EAS-P4 codes); "Regular Edition: Yes" counts as a retail alternative. |
+| Play-Asia | 52 | 4 | PS4 exclusives are eastasiasoft editions sold only via Play-Asia (counted once, under eastasiasoft); Physical Revival reprints are seller rows. Several pages 403/429. |
+| First Press Games | 20 | 6 | Store product feed; many 2026 pre-orders. |
+| Premium Edition Games | 11 | 0 | Its 5 own PS4 Steelbooks are unshipped pre-orders; 6 partner products skipped. |
+| Tesura Games | 135 | 28 | Distributor catalogue: only special editions count; 93 standard rows are leads. PS4 from catalogue icons only. |
+| Video Games Plus | 56 | 0 | Site rate-limited (429); rows from Limited Game News. One VGP exclusive (The Eternal Castle), no census match; other rows are VGP as seller, skipped. |
 
 Known limits: LRG rows are agent-collected from the publisher's feed. A spot check confirmed the feed's shape, then
 LRG rate-limited further checks; a per-row re-check is pending. Print runs conflict for Super Rare #1-#3 (1,000 vs

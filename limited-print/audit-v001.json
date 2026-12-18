@@ -1,17 +1,17 @@
 {
  "generated": "2026-12-18",
  "censusIncluded": 2903,
- "identities": 934,
+ "identities": 935,
  "byTier": {
   "publisher-catalog": 783,
-  "reference-list": 57,
+  "reference-list": 58,
   "regional-evidence": 9,
   "dossier-note": 85
  },
  "categories": {
-  "LIMITED_ONLY_VERIFIED": 903,
-  "LIMITED_AND_RETAIL": 31,
-  "MULTIPLE_BOUTIQUE": 65,
+  "LIMITED_ONLY_VERIFIED": 893,
+  "LIMITED_AND_RETAIL": 42,
+  "MULTIPLE_BOUTIQUE": 67,
   "INTERNATIONAL_ALTERNATIVE": 218
  },
  "byPublisher": {
@@ -22,7 +22,7 @@
   "PixelHeart": 12,
   "Pix'n Love": 25,
   "eastasiasoft": 71,
-  "Play-Asia": 22,
+  "Play-Asia": 25,
   "First Press Games": 6,
   "Premium Edition Games": 1,
   "Tesura Games": 29,
@@ -104,9 +104,13 @@
   },
   {
    "publisher": "Play-Asia",
-   "file": null,
-   "rows": 0,
-   "note": "not yet researched"
+   "file": "limited-print/intake/catalogs/play-asia.json",
+   "researchedAt": "2026-12-18",
+   "rows": 52,
+   "matched": 4,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 47,
+   "blocked": 5
   },
   {
    "publisher": "First Press Games",
@@ -169,7 +173,7 @@
    "blocked": 6
   }
  ],
- "unmatchedCatalogRows": 343,
+ "unmatchedCatalogRows": 344,
  "ambiguousCatalogRows": 0,
  "rules": [
   "Publisher branding is not scarcity: a category says which publishers released a game physically, not how rare it is.",
@@ -7377,6 +7381,28 @@
    "source": "https://www.eastasiasoft.com/news/412/Bishoujo-Battle-Double-Strike-2in1-Physical-Release-Incoming",
    "sourceFetched": "https://www.eastasiasoft.com/news/412/Bishoujo-Battle-Double-Strike-2in1-Physical-Release-Incoming",
    "file": "limited-print/intake/catalogs/eastasiasoft.json"
+  },
+  {
+   "publisher": "Play-Asia",
+   "publisherKey": "pla",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Oniken + Odallus Collection",
+   "edition": "Limited",
+   "number": "EAS-P4031",
+   "numbered": null,
+   "region": null,
+   "printRun": "1200",
+   "identifiers": {},
+   "date": "March 2020",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "eastasiasoft news/25: \"Individual copies of each title will be available on PS4, with an included display box when both PS4 games are purchased. PS4 copies of each title will be manufactured to a limit of 1,200 physical copies.\" (Oniken: Unstoppable Edition and Odallus: The Dark Call)",
+   "publisherStated": "eastasiasoft",
+   "tier": "publisher-catalog",
+   "source": "https://www.eastasiasoft.com/limited-editions",
+   "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+   "file": "limited-print/intake/catalogs/play-asia.json"
   },
   {
    "publisher": "First Press Games",

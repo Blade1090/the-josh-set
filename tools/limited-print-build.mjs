@@ -165,7 +165,7 @@ for (const [id, r] of [...rec].sort((a, b) => a[0] - b[0])) {
   // Catalog statements count only when they speak of a PS4 standard/retail edition (not another platform, not "no PS4 ...").
   for (const e of r.editions) if (e.otherPhysicalNoted) {
     const t = e.otherPhysicalNoted, ps4 = /\b(ps4|playstation 4)\b/i.test(t) && !/\bno ps4\b/i.test(t);
-    if (/boutique box around/.test(t) || (ps4 && /\b(standard|retail|regular)\b/i.test(t))) retail.push({ basis: 'catalog statement', text: t, source: e.source });
+    if (/boutique box around/.test(t) || (ps4 && /\b(standard|retail|regular)\b/i.test(t)) || (/regular edition:\s*"?yes|lists a standard edition|standard \(se\) listing/i.test(t))) retail.push({ basis: 'catalog statement', text: t, source: e.source });
     else retail.push({ basis: 'catalog statement about another platform or edition; not a PS4 retail alternative', text: t, source: e.source, review: true });
   }
   // An unlimited-print standard edition is not scarce even when the publisher is a boutique label.
