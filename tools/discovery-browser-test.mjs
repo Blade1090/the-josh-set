@@ -67,7 +67,20 @@ try {
     dealt.push(...(await hand()).split(','));
   }
   assert.equal(new Set(dealt).size, dealt.length, 'no game is dealt twice before every match has been dealt');
+  // Shelf Roulette: games dealt in the last 7 days (any session) are dealt only when too few others remain.
+  const rl = await page.evaluate(() => {
+    const R = window.SHELFCHECK_ROULETTE, pool = R.eligiblePool().map((x) => x.id), keep = pool.slice(0, 3), now = Date.now();
+    localStorage.setItem('shelfcheck.roulette.recent.v1', JSON.stringify(Object.fromEntries(pool.slice(3).map((id) => [id, now]))));
+    R.openShelfRoulette(); const hand = R.currentHandIds.slice().sort((a, b) => a - b);
+    document.getElementById('dlg')?.close?.();
+    localStorage.setItem('shelfcheck.roulette.recent.v1', JSON.stringify(Object.fromEntries(pool.map((id) => [id, now - 8 * 864e5]))));
+    R.openShelfRoulette(); const afterExpiry = R.currentHandIds.length; document.getElementById('dlg')?.close?.();
+    return { pool: pool.length, keep: keep.sort((a, b) => a - b), hand, afterExpiry };
+  });
+  assert.ok(rl.pool >= 6, 'roulette pool in the test profile');
+  assert.deepEqual(rl.hand, rl.keep, 'roulette deals the three games not dealt in the last 7 days');
+  assert.equal(rl.afterExpiry, 3, 'entries older than 7 days no longer hold games back');
   assert.equal(await page.evaluate(personal), before, 'Josh Set personal state untouched');
   assert.deepEqual(errors, [], 'no page errors');
-  console.log(`PASS: discover - example query ${r.eng.length} games (matches independent computation), owned/not-owned/limited-print partitions, rejections and EXCLUDED never shown, ${dealt.length} dealt without repeats from ${n}, personal state untouched.`);
+  console.log(`PASS: discover - example query ${r.eng.length} games (matches independent computation), owned/not-owned/limited-print partitions, rejections and EXCLUDED never shown, ${dealt.length} dealt without repeats from ${n}, personal state untouched; roulette prefers games not dealt in the last 7 days.`);
 } finally { await browser.close(); server.close(); }

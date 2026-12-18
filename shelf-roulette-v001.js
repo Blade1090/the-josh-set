@@ -97,7 +97,12 @@
   }
   function prefersReducedMotion(){return typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches}
   function shuffle(arr){for(let i=arr.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]]}return arr}
-  function dealHand(){const pool=eligiblePool();let candidates=pool.filter(x=>!sessionSeenIds.has(x.id));if((mode==='classic'&&candidates.length<Math.min(3,pool.length))||(!candidates.length&&pool.length)){sessionSeenIds=new Set();candidates=pool}const hand=shuffle(candidates.slice()).slice(0,Math.min(3,candidates.length));hand.forEach(x=>sessionSeenIds.add(x.id));return{hand,poolSize:pool.length}}
+  function dealHand(){const pool=eligiblePool();let candidates=pool.filter(x=>!sessionSeenIds.has(x.id));if((mode==='classic'&&candidates.length<Math.min(3,pool.length))||(!candidates.length&&pool.length)){sessionSeenIds=new Set();candidates=pool}const recent=recentDealt(),fresh=candidates.filter(x=>!recent.has(x.id));const from=fresh.length>=Math.min(3,candidates.length)?fresh:candidates;const hand=shuffle(from.slice()).slice(0,Math.min(3,from.length));hand.forEach(x=>sessionSeenIds.add(x.id));rememberDealt(hand);return{hand,poolSize:pool.length}}
+  // Across sessions (the session bag above still resets on open): games dealt in the last 7 days are dealt only when
+  // too few others remain. Kept under its own localStorage key, never in Josh Set state.
+  const RECENT_KEY='shelfcheck.roulette.recent.v1',RECENT_MS=7*864e5;
+  function recentDealt(){try{const m=JSON.parse(localStorage.getItem(RECENT_KEY)||'{}'),now=Date.now();return new Set(Object.entries(m).filter(([,t])=>now-t<RECENT_MS).map(([id])=>Number(id)))}catch{return new Set()}}
+  function rememberDealt(hand){try{const m=JSON.parse(localStorage.getItem(RECENT_KEY)||'{}'),now=Date.now();for(const [id,t] of Object.entries(m))if(now-t>=RECENT_MS)delete m[id];for(const x of hand)m[x.id]=now;localStorage.setItem(RECENT_KEY,JSON.stringify(m))}catch{}}
   function timeLabel(x){const h=typeof hltbFor==='function'?hltbFor(x):null;if(!h)return'TIME UNKNOWN';const t=fmtHours(h.a)||fmtHours(h.e)||fmtHours(h.c);return t?`~${t} main`:'TIME UNKNOWN'}
   function hookText(x){const d=typeof dossierFor==='function'?dossierFor(x):null;if(!d||(typeof summaryLooksWrong==='function'&&summaryLooksWrong(d,x)))return'';const s=typeof usefulText==='function'?usefulText(d.s):'';if(!s)return'';return s.length>140?s.slice(0,137).trimEnd()+'…':s}
   function modeLabel(x){const m=MODES.find(m=>m.id===mode);return mode==='classic'?roleFor(x):{icon:m.icon,label:m.name.toUpperCase()}}
