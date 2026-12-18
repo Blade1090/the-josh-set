@@ -35,7 +35,7 @@ Canada is 0 because no existing source separates Canadian SKUs. Neither Canada n
 ## Research queues (for external research)
 
 - `regional/research-queue-unresolved-004.{csv,json}`: the 4 identities still without regional evidence (YIIK, Blast Brigade, Vesper: Zero Light Edition, Underhero), each with its deferred leads.
-- `regional/research-queue-us-unverified-553.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-004 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
+- `regional/research-queue-us-unverified-553.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-005 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
 
 ## Verified research intake: unresolved 041 (2026-12-17)
 
@@ -120,3 +120,9 @@ Rebuild: `node tools/regional-availability-build.mjs` (set `REGIONAL_PRICE_REFRE
 - **Curator decisions (Josh):** Contraptions is accepted as US through the Contraptions Collection on the condition that the games are on the disc. A US library catalogues the disc (title from disc label, GS2 Games, UPC 850047777300, CUSA-46429, "three games in one": Contraptions 1-3). Regional evidence only; no census package added. Now That's What I Call Sing is kept separate from Let's Sing 2016 (different soundtracks); it stays EU-confirmed with US/NA unverified.
 - 46 rows not found, kept as prior leads.
 - North America 2,346 → 2,351 (US-verified 1,446 → 1,448). 0 evidence rows lost, 0 downgrades (Worms W.M.D gained package evidence only).
+
+## Verified research intake: pass 005 (2026-12-18)
+
+- Source: `regional/intake/research-pass-005-2026-12-18/` (ChatGPT, unmodified). 50 rows, all matching the live unreviewed queue in order and field-for-field. Decisions: `regional/research-results-pass-005-verified.json`.
+- No positive findings proposed: 50 not_found, kept as prior leads (mostly European Red Art editions; US marketplace listings of imports, NA PS5/Vita/Switch listings and ESRB metadata were correctly not treated as NA PS4 evidence). Ambiguous leads noted in the rows (The Procession to Calvary, Escape From Tethys, The Mooseman, In Rays of the Light) stay leads only.
+- Evidence layer unchanged: North America 2,351 (US-verified 1,448), World 2,908.

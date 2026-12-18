@@ -1,4 +1,4 @@
-# ShelfCheck regional research queues (current: after pass 004, 2026-12-18)
+# ShelfCheck regional research queues (current: after pass 005, 2026-12-18)
 
 Census build shelfcheck-v248 · branch `census/regional-scope-2026-12-17` · research only, not a census update.
 
@@ -7,9 +7,9 @@ Census build shelfcheck-v248 · branch `census/regional-scope-2026-12-17` · res
 | Folder / file | What it is | Your task |
 |---|---|---|
 | `queues/research-queue-unresolved-004.{json,csv}` | 4 INCLUDED identities with **no accepted regional evidence** in any region. Each row carries `priorLeads`: earlier findings that were **deferred or rejected** on independent verification, with the reason. | Find any shipped physical PS4 release in any region. Close the stated gap in each prior lead, or find a different source. |
-| `queues/research-queue-us-unverified-553.{json,csv}` | 553 INCLUDED identities **confirmed outside North America** with no US or North American evidence yet. Rows reviewed in passes 001-004 without a finding carry a `not_found` prior lead with the URLs checked. | Find whether a US-specific or North American physical PS4 release exists. |
-| `queues/research-queue-us-unverified-unreviewed-378.{json,csv}` | **Next input.** The 378 rows of the 553 never reviewed for a North American release, regenerated from the live queue after pass 004 (identical to the pass-004 snapshot). | Research these next, in order. |
-| `reference/research-results-*-verified.json` | Decisions on previous handoffs (unresolved 041; pass 001: 29 accepted, 37 not_found, Anima downgraded US→NA; pass 002: 2 accepted, 47 not_found, Contraptions Collection deferred to curator; pass 003: Tokyo Twilight Ghost Hunters accepted US, Now That's What I Call Sing held for curator, 48 not_found; pass 004: Verdun accepted US, UglyDolls, Xeno Crisis and Worms Battlegrounds (package) accepted NA, 46 not_found; curator: Contraptions accepted US via the Contraptions Collection disc, Now That's What I Call Sing kept separate from Let's Sing 2016), with URLs and reasons. | **Reference only.** Accepted findings are already evidence. Do not resubmit them. |
+| `queues/research-queue-us-unverified-553.{json,csv}` | 553 INCLUDED identities **confirmed outside North America** with no US or North American evidence yet. Rows reviewed in passes 001-005 without a finding carry a `not_found` prior lead with the URLs checked. | Find whether a US-specific or North American physical PS4 release exists. |
+| `queues/research-queue-us-unverified-unreviewed-328.{json,csv}` | **Next input.** The 328 rows of the 553 never reviewed for a North American release, regenerated from the live queue after pass 005 (identical to the pass-005 snapshot). | Research these next, in order. |
+| `reference/research-results-*-verified.json` | Decisions on previous handoffs (unresolved 041; pass 001: 29 accepted, 37 not_found, Anima downgraded US→NA; pass 002: 2 accepted, 47 not_found, Contraptions Collection deferred to curator; pass 003: Tokyo Twilight Ghost Hunters accepted US, Now That's What I Call Sing held for curator, 48 not_found; pass 004: Verdun accepted US, UglyDolls, Xeno Crisis and Worms Battlegrounds (package) accepted NA, 46 not_found; curator: Contraptions accepted US via the Contraptions Collection disc, Now That's What I Call Sing kept separate from Let's Sing 2016; pass 005: 50 not_found), with URLs and reasons. | **Reference only.** Accepted findings are already evidence. Do not resubmit them. |
 
 The JSON files are authoritative. Each CSV is a flat view of its JSON with blank result columns.
 
