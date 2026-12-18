@@ -26,9 +26,12 @@ Touhou Genso Wanderer (1343) and Wonderland TOD-Reloaded (2410) were reviewed in
 
 ## Artwork
 
-Two duplicates had owner-approved Operation Perfect Shelf covers: Fahrenheit (2308) and Noob: Les Sans-Factions (2429). The approvals remain in `cover-perfect-shelf.js` unchanged, but those identities are no longer displayed. NOOB: The Factionless already has its own approved cover. **Indigo Prophecy (618) has no approved cover** (it shows an IGDB image); whether to move the approved PAL Fahrenheit art onto it is left to Josh.
+Two duplicates had owner-approved Operation Perfect Shelf covers: Fahrenheit (2308) and Noob: Les Sans-Factions (2429).
 
-`tools/perfect-shelf-approved-display-test.mjs` now reports a pinned cover as *retired by a duplicate merge* (instead of failing) only when its identity is EXCLUDED with a `DUPLICATE_IDENTITY` reason naming an INCLUDED keeper and the layer still records the approval unchanged. Any other loss of INCLUDED status still fails. The pinned baseline file is untouched.
+- **Fahrenheit → Indigo Prophecy (moved, Josh's decision 2026-12-18: "Move the art").** The approval record stays under 2308 in `cover-perfect-shelf.js` (same file `covers/ps4/2308.jpg`, same sha256, same replace-031 batch), with a new `displayAs: {id: 618, title: 'Indigo Prophecy', …}`. The layer's title map now keys that file by "indigo prophecy" instead of "fahrenheit", so Indigo Prophecy shows the approved front instead of its IGDB image. The ledger gains an APPROVE entry for 618 bound to the same sha256 (the 2308 entry is kept), and the committed review queue moves 618 into that approved unit (its old GameEye routine unit is dropped). `covers/ps4/SOURCES.json` is unchanged.
+- **Noob: Les Sans-Factions (retired).** NOOB: The Factionless (3051) already has its own approved cover, so the 2429 approval is carried unchanged and displays nothing.
+
+`tools/perfect-shelf-promote.mjs` carries merge-retired approvals forward (EXCLUDED with a `DUPLICATE_IDENTITY` reason naming an INCLUDED keeper; stored file bytes re-checked). A `displayAs` must name exactly that keeper (id and title), the keeper must have a unique INCLUDED title, and the keeper may not have its own approval. `tools/perfect-shelf-approved-display-test.mjs` verifies a moved approval end to end on the keeper (title map, `coverFor()`, runtime gates, file bytes) and reports `2308->618` as moved and `2429->3051` as retired. Any other loss of INCLUDED status still fails. The pinned baseline file is untouched.
 
 ## Checks
 
