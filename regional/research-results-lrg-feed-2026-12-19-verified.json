@@ -1,0 +1,1298 @@
+{
+ "schema": "shelfcheck.regional.verified-research.v1",
+ "name": "lrg-feed-2026-12-19",
+ "verifiedAt": "2026-12-19",
+ "censusBuild": "shelfcheck-v248",
+ "intake": "Limited Run Games products.json feed (all pages) + Wikipedia List of Limited Run Games releases (wikitext)",
+ "method": "Deterministic: PS4 product, \"Shipping Complete\" tag, unique exact census title/alias match, Wikipedia row with the same LRG number marked PS4/PSVR for the same identity. US because LRG is a US publisher. English not assessed.",
+ "counts": {
+  "products": 3181,
+  "accepted": 71,
+  "notPs4": 2352,
+  "notShipped": 513,
+  "noMatch": 98,
+  "noNumber": 54,
+  "wikiMismatch": 61,
+  "alreadyUs": 5
+ },
+ "findings": [
+  {
+   "n": "19.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 19,
+   "title": "A Boy and His Blob",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #461; LRG product 6887692402741",
+   "url": "https://limitedrungames.com/products/limited-run-461-a-boy-and-his-blob-deluxe-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=8",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #461: A Boy and His Blob Deluxe Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #461 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "21.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 21,
+   "title": "A Hole New World",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #250; LRG product 1559741825077",
+   "url": "https://limitedrungames.com/products/limited-run-250-a-hole-new-world-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=12",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #250: A Hole New World (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #250 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "45.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 45,
+   "title": "Afterparty",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #387; LRG product 5023083692085",
+   "url": "https://limitedrungames.com/products/limited-run-387-afterparty-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=10",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #387: Afterparty (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #387 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "68.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 68,
+   "title": "Always Sometimes Monsters",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #435; LRG product 6703237398581",
+   "url": "https://limitedrungames.com/products/limited-run-always-sometimes-monster-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #435: Always Sometimes Monsters (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #435 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "86.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 86,
+   "title": "Arcade Classics Anniversary Collection",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #487; LRG product 7092417298485",
+   "url": "https://limitedrungames.com/products/limited-run-487-arcade-classics-anniversary-collection-ultimate-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #487: Arcade Classics Anniversary Collection Ultimate Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #487 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "140.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 140,
+   "title": "Battle Princess Madelyn",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #298; LRG product 4295592280117",
+   "url": "https://limitedrungames.com/products/limited-run-298-battle-princess-madelyn-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=11",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #298: Battle Princess Madelyn (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #298 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "211.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 211,
+   "title": "Bug Fables: The Everlasting Sapling",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #400; LRG product 6591655346229",
+   "url": "https://limitedrungames.com/products/limited-run-400-bug-fables-the-everlasting-sapling-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=10",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #400: Bug Fables: The Everlasting Sapling Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #400 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "233.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 233,
+   "title": "Castlevania Anniversary Collection",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #405; LRG product 6605210583093",
+   "url": "https://limitedrungames.com/products/limited-run-405-castlevania-anniversary-collection-ultimate-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=10",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #405: Castlevania Anniversary Collection - Ultimate Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #405 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "244.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 244,
+   "title": "Children of Zodiarcs",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #306; LRG product 4254203412533",
+   "url": "https://limitedrungames.com/products/limited-run-306-children-of-zodiarcs",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=11",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #306: Children of Zodiarcs (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #306 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "265.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 265,
+   "title": "Contra Anniversary Collection",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #446; LRG product 6776848121909",
+   "url": "https://limitedrungames.com/products/limited-run-446-contra-anniversary-collection-ultimate-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=8",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #446: Contra Anniversary Collection Ultimate Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #446 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "315.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 315,
+   "title": "Day of the Tentacle Remastered",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #470; LRG product 6956070174773",
+   "url": "https://limitedrungames.com/products/limited-run-470-day-of-the-tentacle-remastered-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=8",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #470: Day of the Tentacle Remastered Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #470 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "454.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 454,
+   "title": "Factotum 90",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #122; LRG product 70701154307",
+   "url": "https://limitedrungames.com/products/limited-run-122-factotum-90-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=12",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #122: Factotum 90 (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #122 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "511.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 511,
+   "title": "Full Throttle Remastered",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #483; LRG product 7057485922357",
+   "url": "https://limitedrungames.com/products/limited-run-483-full-throttle-remastered-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #483: Full Throttle Remastered Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #483 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "553.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 553,
+   "title": "Grim Fandango Remastered",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #485; LRG product 7088016261173",
+   "url": "https://limitedrungames.com/products/limited-run-485-grim-fandango-remastered-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #485: Grim Fandango Remastered Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #485 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "565.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 565,
+   "title": "Gunhouse",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #176; LRG product 1387144413237",
+   "url": "https://limitedrungames.com/products/limited-run-176-gunhouse-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=12",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #176: Gunhouse (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #176 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "688.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 688,
+   "title": "Lair of the Clockwork God",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #437; LRG product 6741431779381",
+   "url": "https://limitedrungames.com/products/limited-run-437-lair-of-the-clockwork-god-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #437: Lair of the Clockwork God (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #437 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "819.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 819,
+   "title": "Narita Boy",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #436; LRG product 6693143445557",
+   "url": "https://limitedrungames.com/products/limited-run-436-narita-boy-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #436: Narita Boy (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #436 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "831.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 831,
+   "title": "Neon City Riders",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #359; LRG product 4644806098997",
+   "url": "https://limitedrungames.com/products/limited-run-359-neon-city-riders-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=10",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #359: Neon City Riders (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #359 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "843.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 843,
+   "title": "Night in the Woods",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #493; LRG product 7111061012533",
+   "url": "https://limitedrungames.com/products/limited-run-night-in-the-woods-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #493: Night in the Woods (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #493 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "872.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 872,
+   "title": "One Step From Eden",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #417; LRG product 6662223691829",
+   "url": "https://limitedrungames.com/products/limited-run-417-one-step-from-eden-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #417: One Step From Eden (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #417 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "936.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 936,
+   "title": "Project Warlock",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #394; LRG product 6558962286645",
+   "url": "https://limitedrungames.com/products/limited-run-394-project-warlock-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=10",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #394: Project Warlock (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #394 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "990.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 990,
+   "title": "Revenant Saga",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #110; LRG product 503819206709",
+   "url": "https://limitedrungames.com/products/limited-run-110-revenant-saga-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=12",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #110: Revenant Saga (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #110 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1079.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1079,
+   "title": "Skelattack",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #499; LRG product 7148509233205",
+   "url": "https://limitedrungames.com/products/limited-run-499-skelattack-classic-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #499: Skelattack Classic Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #499 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1094.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1094,
+   "title": "SmuggleCraft",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #402; LRG product 6591469322293",
+   "url": "https://limitedrungames.com/products/limited-run-402-smugglecraft-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=10",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #402: SmuggleCraft (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #402 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1179.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1179,
+   "title": "Super Meat Boy",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #410; LRG product 6649674629173",
+   "url": "https://limitedrungames.com/products/limited-run-290-super-meat-boy-collectors-edition",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #410: Super Meat Boy Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #410 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1494.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1494,
+   "title": "Astalon: Tears of the Earth",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #445; LRG product 6767424143413",
+   "url": "https://limitedrungames.com/products/limited-run-astalon-tears-of-the-earth-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #445: Astalon: Tears of the Earth (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #445 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1512.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1512,
+   "title": "Ikenfell",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #426; LRG product 6664661041205",
+   "url": "https://limitedrungames.com/products/limited-run-ikenfell-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #426: Ikenfell (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #426 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1602.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1602,
+   "title": "Desert Child",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #267; LRG product 3672874352693",
+   "url": "https://limitedrungames.com/products/limited-run-267-desert-child-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=12",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #267: Desert Child (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #267 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1678.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1678,
+   "title": "Neonwall",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #211; LRG product 1500861890613",
+   "url": "https://limitedrungames.com/products/limited-run-211-neonwall-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=13",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #211: Neonwall (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #211 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1797.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1797,
+   "title": "Castlevania Advance Collection",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #524; LRG product 7214590787637",
+   "url": "https://limitedrungames.com/products/limited-run-524-castlevania-advance-collection-ultimate-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=6",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #524: Castlevania Advance Collection Ultimate Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #524 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1816.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1816,
+   "title": "Nine Witches: Family Disruption",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #427; LRG product 6673526849589",
+   "url": "https://limitedrungames.com/products/limited-run-427-nine-witches-family-disruption-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #427: Nine Witches: Family Disruption (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #427 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1818.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1818,
+   "title": "Sir Lovelot",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #422; LRG product 6662198296629",
+   "url": "https://limitedrungames.com/products/limited-run-422-sir-lovelot-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #422 : Sir Lovelot (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #422 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1825.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1825,
+   "title": "River City Girls 2",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #476; LRG product 7031341940789",
+   "url": "https://limitedrungames.com/products/limited-run-476-river-city-girls-2-ultimate-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #476: River City Girls 2 Ultimate Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #476 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1828.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1828,
+   "title": "Akka Arrh",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #502; LRG product 7165165142069",
+   "url": "https://limitedrungames.com/products/limited-run-502-akka-arrh-deluxe-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=6",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #502: Akka Arrh Deluxe Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #502 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1836.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1836,
+   "title": "Demon's Tier+",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #373; LRG product 4907047354421",
+   "url": "https://limitedrungames.com/products/limited-run-373-demons-tier-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=10",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #373: Demon's Tier+ (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #373 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "1997.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 1997,
+   "title": "RWBY: Arrowfell",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #500; LRG product 7141183062069",
+   "url": "https://limitedrungames.com/products/limited-run-500-rwby-arrowfell-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #500: RWBY: Arrowfell Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #500 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2007.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2007,
+   "title": "Demon's Tilt",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #428; LRG product 6668548702261",
+   "url": "https://limitedrungames.com/products/limited-run-426-demons-tilt-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #428: Demon's Tilt (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #428 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2008.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2008,
+   "title": "Shantae",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #468; LRG product 6914358050869",
+   "url": "https://limitedrungames.com/products/limited-run-468-shantae-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=8",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #468: Shantae Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #468 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2011.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2011,
+   "title": "Night Book",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #454; LRG product 6844717563957",
+   "url": "https://limitedrungames.com/products/limited-run-454-night-book-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=8",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #454: Night Book (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #454 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2015.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2015,
+   "title": "Haven",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #418; LRG product 6655409160245",
+   "url": "https://limitedrungames.com/products/limited-run-418-haven-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #418: Haven - Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #418 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2024.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2024,
+   "title": "Monster Sanctuary",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #438; LRG product 6733447430197",
+   "url": "https://limitedrungames.com/products/limited-run-438-monster-sanctuary-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #438: Monster Sanctuary (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #438 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2026.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2026,
+   "title": "Spidersaurs",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #495; LRG product 7124813709365",
+   "url": "https://limitedrungames.com/products/limited-run-495-spidersaurs-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #495: Spidersaurs Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #495 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2031.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2031,
+   "title": "Dustwind - The Last Resort",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #492; LRG product 7114452500533",
+   "url": "https://limitedrungames.com/products/limited-run-492-dustwind-the-last-resort-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #492: Dustwind - The Last Resort (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #492 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2038.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2038,
+   "title": "Roombo: First Blood",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #399; LRG product 6659473834037",
+   "url": "https://limitedrungames.com/products/limited-run-399-roombo-first-blood-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #399: Roombo: First Blood (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #399 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2041.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2041,
+   "title": "Feather",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #442; LRG product 6744593367093",
+   "url": "https://limitedrungames.com/products/limited-run-442-feather-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #442: Feather (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #442 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2042.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2042,
+   "title": "Dark Nights with Poe & Munro",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #441; LRG product 6742291087413",
+   "url": "https://limitedrungames.com/products/limited-run-441-dark-nights-with-poe-munro-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #441: Dark Nights with Poe & Munro (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #441 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2045.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2045,
+   "title": "Blacksmith of the Sand Kingdom",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #440; LRG product 6756934778933",
+   "url": "https://limitedrungames.com/products/limited-run-440-blacksmith-of-the-sand-kingdom-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #440: Blacksmith of the Sand Kingdom (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #440 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2046.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2046,
+   "title": "The TakeOver",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #408; LRG product 6631091470389",
+   "url": "https://limitedrungames.com/products/limited-run-408-the-takeover-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #408: The TakeOver (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #408 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2075.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2075,
+   "title": "Alphadia Genesis 2",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #455; LRG product 6835059359797",
+   "url": "https://limitedrungames.com/products/limited-run-455-alphadia-genesis-2-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=8",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #455: Alphadia Genesis 2 (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #455 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2077.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2077,
+   "title": "American Hero",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #465; LRG product 6905702613045",
+   "url": "https://limitedrungames.com/products/limited-run-465-american-hero-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=8",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #465: American Hero Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #465 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2276.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2276,
+   "title": "Armed Emeth",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #471; LRG product 6956143083573",
+   "url": "https://limitedrungames.com/products/limited-run-471-armed-emeth-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=8",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #471: Armed Emeth (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #471 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2289.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2289,
+   "title": "Bloodrayne Betrayal: Fresh Bites",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #425; LRG product 6660729765941",
+   "url": "https://limitedrungames.com/products/limited-run-bloodrayne-betrayal-fresh-bites-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #425: BloodRayne Betrayal: Fresh Bites (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #425 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2290.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2290,
+   "title": "Bloodrayne: ReVamped",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #432; LRG product 6680192974901",
+   "url": "https://limitedrungames.com/products/limited-run-432-bloodrayne-revamped",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #432: Bloodrayne: Revamped (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #432 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2297.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2297,
+   "title": "Chroma Quaternion",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #486; LRG product 7089026203701",
+   "url": "https://limitedrungames.com/products/limited-run-chroma-quaternion-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #486: Chroma Quaternion (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #486 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2306.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2306,
+   "title": "Enclave HD",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #472; LRG product 7043803447349",
+   "url": "https://limitedrungames.com/products/limited-run-472-enclave-hd-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #472: Enclave HD Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #472 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2325.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2325,
+   "title": "Mighty Goose",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #478; LRG product 7057285513269",
+   "url": "https://limitedrungames.com/products/limited-run-478-mighty-goose-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #478: Mighty Goose (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #478 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2333.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2333,
+   "title": "Persona 3 Portable",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #537; LRG product 7230360354869",
+   "url": "https://limitedrungames.com/products/limited-run-537-persona-3-portable-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=5",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #537: Persona 3 Portable (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #537 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2334.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2334,
+   "title": "Persona 4 Golden",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #538; LRG product 7237975408693",
+   "url": "https://limitedrungames.com/products/limited-run-538-persona-4-golden-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=5",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #538: Persona 4 Golden (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #538 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2350.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2350,
+   "title": "Summertime Madness",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #451; LRG product 6799255732277",
+   "url": "https://limitedrungames.com/products/limited-run-451-summertime-madness-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #451: Summertime Madness (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #451 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2449.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2449,
+   "title": "Kombinera",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #480; LRG product 7049124511797",
+   "url": "https://limitedrungames.com/products/limited-run-480-kombinera-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #480: Kombinera (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #480 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2493.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2493,
+   "title": "Arzette: The Jewel Of Faramore",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #548; LRG product 7330358231093",
+   "url": "https://limitedrungames.com/products/limited-run-548-arzette-the-jewel-of-faramore-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=5",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #548: Arzette: The Jewel of Faramore Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #548 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2495.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2495,
+   "title": "Asdivine Saga",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #491; LRG product 7108039344181",
+   "url": "https://limitedrungames.com/products/limited-run-491-asdivine-saga-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #491: Asdivine Saga (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #491 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2677.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2677,
+   "title": "Outbreak Contagious Memories",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #484; LRG product 7071204540469",
+   "url": "https://limitedrungames.com/products/limited-run-484-outbreak-contagious-memories-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=3",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #484: Outbreak: Contagious Memories (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #484 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2719.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2719,
+   "title": "Sam & Max: Save the World",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #563; LRG product 7596072370229",
+   "url": "https://limitedrungames.com/products/limited-run-563-sam-max-save-the-world-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=4",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #563: Sam & Max Save the World (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #563 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "2725.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 2725,
+   "title": "Seek Hearts",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #351; LRG product 4634536869941",
+   "url": "https://limitedrungames.com/products/limited-run-351-seek-hearts-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=10",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #351: Seek Hearts (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #351 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "3177.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 3177,
+   "title": "Shadow Man Remastered",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #439; LRG product 6787155132469",
+   "url": "https://limitedrungames.com/products/limited-run-shadow-439-man-remastered-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #439: Shadow Man Remastered (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #439 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "3200.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 3200,
+   "title": "Quake",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #419; LRG product 6658146730037",
+   "url": "https://limitedrungames.com/products/limited-run-419-quake-ultimate-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #419: Quake Ultimate Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #419 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "3262.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 3262,
+   "title": "BloodRayne 2: ReVamped",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #433; LRG product 6687237046325",
+   "url": "https://limitedrungames.com/products/limited-run-433-bloodrayne-2-revamped-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #433: Bloodrayne 2: Revamped (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #433 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "3284.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 3284,
+   "title": "Crystal Ortha",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #482; LRG product 7060487864373",
+   "url": "https://limitedrungames.com/products/limited-run-482-crystal-ortha-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=7",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #482: Crystal Ortha (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #482 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "3319.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 3319,
+   "title": "River City Girls Zero",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #444; LRG product 6771603570741",
+   "url": "https://limitedrungames.com/products/limited-run-444-river-city-girls-zero-ultimate-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=9",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #444: River City Girls Zero Ultimate Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #444 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  },
+  {
+   "n": "3332.lrgfeed.2026-12-19",
+   "queue": "lrg-feed-second-pass",
+   "id": 3332,
+   "title": "Phantom Breaker: Omnia",
+   "package": null,
+   "decision": "accepted",
+   "region": "US",
+   "market": "US edition (Limited Run Games)",
+   "english": "unknown",
+   "identifiers": "Limited Run #452; LRG product 6809242501173",
+   "url": "https://limitedrungames.com/products/limited-run-452-phantom-breaker-omnia-collectors-edition-ps4",
+   "corroborating": [
+    "https://limitedrungames.com/products.json?limit=250&page=8",
+    "https://en.wikipedia.org/wiki/List_of_Limited_Run_Games_releases"
+   ],
+   "reason": "Limited Run Games (US publisher) product feed lists \"Limited Run #452: Phantom Breaker: Omnia Collector's Edition (PS4)\" tagged \"Shipping Complete\"; Wikipedia's LRG release list has #452 (PS4) for the same game. Checked by tools/regional-lrg-feed-verify.mjs on 2026-12-19."
+  }
+ ]
+}
