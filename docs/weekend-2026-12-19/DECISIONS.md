@@ -24,6 +24,13 @@ Each entry: id, question, evidence, recommendation, what happens on each answer.
   verification; no membership change.
 - **D-006 `curation-josh-set-pass-v007.js`.** An unloaded staging copy; all its effects are applied by
   `census-finalize.js`. Keep it as a record (current state) or delete it?
+- **D-007 Budget Cuts (210): PSVR-required?** INCLUDED today. GameStop lists it as "Budget Cuts PSVR"; pass #6 excluded
+  comparable VR-native games. Recommendation: verify VR-only status and exclude as PSVR_REQUIRED if confirmed (it has no
+  cover either). No change made.
+- **D-008 Catlateral Damage: Remeowstered (2787) dossier.** It displays the original Catlateral Damage dossier through
+  the alias. Recommendation: write a Remeowstered-specific dossier when you next run a dossier batch.
+- **D-009 Trouble on Blobolonia (3280) evidence row.** Remove the research-ledger row citing the 2009 A Boy and His Blob
+  PriceCharting page? NA status is unaffected (package row). Recommendation: remove it in the next ledger pass.
 
 ## Decided (for the record)
 - 2026-12-18: Contraptions accepted (US) via the Contraptions Collection disc; Now That's What I Call Sing kept
