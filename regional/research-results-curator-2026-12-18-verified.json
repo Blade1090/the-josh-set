@@ -1,0 +1,50 @@
+{
+ "schema": "shelfcheck.regional.verified-research.v1",
+ "name": "Curator decisions 2026-12-18: Leisure Suit Larry Wet Dreams Saga, Monopoly Madness",
+ "verifiedAt": "2026-12-18",
+ "censusBuild": "shelfcheck-v248",
+ "intake": null,
+ "method": "Decisions given by Josh; the Wet Dreams Saga disc contents were verified in the built-in browser before applying.",
+ "counts": {
+  "findings": 2,
+  "accepted": 1,
+  "rejected": 1
+ },
+ "findings": [
+  {
+   "n": "3166.curator.2026-12-18",
+   "queue": "curator-decision",
+   "id": 3166,
+   "title": "Leisure Suit Larry: Wet Dreams Dry Twice",
+   "package": null,
+   "decision": "accepted",
+   "region": "NA",
+   "market": "North American exclusive (VideoGamesPlus)",
+   "english": "unknown",
+   "identifiers": "Leisure Suit Larry: Wet Dreams Saga; UPC 850024469389; PriceCharting 6768133",
+   "proposed": null,
+   "url": "https://videogamesplus.ca/products/leisure-suit-larry-wet-dreams-saga-playstation-4",
+   "corroborating": [
+    "https://www.pricecharting.com/game/playstation-4/leisure-suit-larry-wet-dreams-saga",
+    "https://club.clz.com/t/added-leisure-suit-larry-wet-dreams-saga-ps4/4270"
+   ],
+   "reason": "CURATOR DECISION (Josh, 2026-12-18): accept the Wet Dreams Saga disc as a physical path for Wet Dreams Dry Twice if both games are on the disc. Verified: VideoGamesPlus (the exclusive North American distributor) lists the PS4 Wet Dreams Saga [VGP North American Exclusive] by Red Art Games as Contains 2 Games on 1 Disc: Wet Dreams Don't Dry and Wet Dreams Dry Twice. PriceCharting NA: UPC 850024469389, 1 game disc, completed sales. CLZ catalog entry: region USA, same barcode, same contents. Canadian distributor and French publisher, so NA rather than US. Regional evidence only; no census package added."
+  },
+  {
+   "n": "3112.curator.2026-12-18",
+   "queue": "curator-decision",
+   "id": 3112,
+   "title": "Monopoly Madness",
+   "package": null,
+   "decision": "rejected",
+   "region": "NA",
+   "market": null,
+   "english": null,
+   "identifiers": "Monopoly Plus + Monopoly Madness; UPC 887256112066",
+   "proposed": null,
+   "url": null,
+   "corroborating": [],
+   "reason": "CURATOR DECISION (Josh, 2026-12-18): do not count the US Monopoly Plus + Monopoly Madness disc as a path for Monopoly Madness, because only part of Madness is reportedly playable without a download and download entitlements do not satisfy an identity. Monopoly Madness stays EU-confirmed with US/NA unverified."
+  }
+ ]
+}

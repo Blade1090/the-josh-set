@@ -17,16 +17,16 @@ North American listings are kept separate from releases verified specifically in
 
 | Measure | Count |
 |---|---:|
-| **North American release evidence (US verified or NA listing)** | **2,370** |
+| **North American release evidence (US verified or NA listing)** | **2,371** |
 | ↳ US release specifically verified | 1,464 |
-| ↳ North American listing only (US not separately verified) | 906 |
+| ↳ North American listing only (US not separately verified) | 907 |
 | **Confirmed international physical release** (EU/JP/Asia) | **1,817** |
-| North American and international | 1,283 |
+| North American and international | 1,284 |
 | North American only (international unknown) | 1,087 |
-| International only, **US unverified (not "import-only")**: research queue | 534 |
+| International only, **US unverified (not "import-only")**: research queue | 533 |
 | No regional evidence yet: research queue | 4 |
 
-By region confirmed: US 1,464 · NA 2,244 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
+By region confirmed: US 1,464 · NA 2,245 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
 
 International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2. English: Asian English 56 (yes), PAL 427 (likely; PAL can be single-language), JP 76 (unknown, verify per game).
 
@@ -35,7 +35,7 @@ Canada is 0 because no existing source separates Canadian SKUs. Neither Canada n
 ## Research queues (for external research)
 
 - `regional/research-queue-unresolved-004.{csv,json}`: the 4 identities still without regional evidence (YIIK, Blast Brigade, Vesper: Zero Light Edition, Underhero), each with its deferred leads.
-- `regional/research-queue-us-unverified-534.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-007 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
+- `regional/research-queue-us-unverified-533.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-007 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
 
 ## Verified research intake: unresolved 041 (2026-12-17)
 
@@ -142,3 +142,14 @@ Rebuild: `node tools/regional-availability-build.mjs` (set `REGIONAL_PRICE_REFRE
 - **Accepted NA (1):** Commandos 3 – HD Remaster via the existing census package Commandos 2 & 3 HD Remaster Double Pack (848466001632).
 - 166 not_found, kept as prior leads. Advisory curator items not acted on: Monopoly Madness 3112 (US Monopoly Plus & Monopoly Madness disc, reportedly partial Madness content); Leisure Suit Larry: Wet Dreams Dry Twice 3166 (Wet Dreams Saga two-game NA disc, no census package); possible regional-name duplicates Nayuta no Kiseki: Kai 2658 / The Legend of Nayuta: Boundless Trails 2050 and Warui Ousama To Rippana Yuusha 2763 / The Cruel King and the Great Hero 3000; We Love Katamari REROLL+ 3191 and EDF 6 3224 held for lack of shipment proof.
 - North America 2,358 → 2,370 (US-verified 1,453 → 1,464). 0 evidence rows lost, 0 downgrades (Commandos 2 gained package evidence only).
+
+## Curator decisions (Josh, 2026-12-18)
+
+Decisions: `regional/research-results-curator-2026-12-18-verified.json`.
+
+- **Leisure Suit Larry: Wet Dreams Dry Twice: accepted as NA** through the Wet Dreams Saga disc, on the condition that both games are on it. Verified: VideoGamesPlus, the exclusive North American distributor, lists the PS4 disc (Red Art Games, UPC 850024469389) as "2 Games on 1 Disc": Wet Dreams Don't Dry and Wet Dreams Dry Twice. PriceCharting NA has the same UPC with sales. Regional evidence only; no census package added.
+- **Monopoly Madness: not counted** through the US Monopoly Plus + Monopoly Madness disc, because only part of Madness is reportedly playable without a download. It stays EU-confirmed, US/NA unverified.
+- **Touhou Genso Wanderer (1343) and Wonderland TOD-Reloaded (2410) stay separate identities.** Reloaded is the expanded re-release; no merge.
+- **Five regional-name duplicate pairs will be merged** (Fahrenheit into Indigo Prophecy, Tantei Bokumetsu into Process of Elimination, Noob: Les Sans-Factions into NOOB: The Factionless, Nayuta no Kiseki: Kai into The Legend of Nayuta: Boundless Trails, Warui Ousama To Rippana Yuusha into The Cruel King and the Great Hero). That is a census membership change, so it is staged on its own branch rather than here; this regional branch keeps World at 2,908 until that branch lands, after which the regional layer should be rebuilt.
+- YIIK stays unresolved: the Limited Run Games PS4 edition is still "In Production" as of 2026-12-18.
+- North America 2,370 → 2,371 (US-verified 1,464). 0 evidence rows lost, 0 downgrades.
