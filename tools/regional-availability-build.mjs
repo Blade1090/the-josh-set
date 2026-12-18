@@ -91,6 +91,12 @@ for (const [k, p] of packages) {
 }
 
 const byId = new Map(all.map((x) => [x.id, x]));
+// Curator duplicate merges: an identity EXCLUDED as DUPLICATE_IDENTITY names the INCLUDED keeper it was folded into.
+const keeperOf = (x) => {
+  const k = /^DUPLICATE_IDENTITY — same playable game as canonical identity (\d+)/.exec(x?.cleanupReason || '');
+  const y = k && byId.get(Number(k[1]));
+  return y && y.set === 'INCLUDED' ? y : null;
+};
 const SIG = (s) => new Set(norm(s).split(' ').filter((w) => w.length > 2 && !['the', 'and', 'edition', 'for', 'ps4', 'playstation'].includes(w)));
 function looseAgree(a, b) { // token overlap sanity check for explicitly bound records
   const A = SIG(a); const B = SIG(b); if (!A.size || !B.size) return false;
@@ -236,7 +242,9 @@ if (fs.existsSync(REFRESH)) {
       const ev = { source: 'pricecharting-refresh-scan', market: mk.market, url: c.url, product: c.title, files: [tag] };
       if (c === sel && VERIFIED.has(x.status) && names.some((nm) => looseAgree(c.title, nm))) { addEvidence(x.id, mk.region, { ...ev, match: 'bound' }); continue; }
       const res = resolve(c.title);
-      if (res && res.ids && res.ids.includes(x.id)) addEvidence(x.id, mk.region, { ...ev, match: res.match });
+      // After a curator merge the dropped title resolves to its keeper; the scan row still belongs to the dropped
+      // identity (and is carried to the keeper in step 8).
+      if (res && res.ids && (res.ids.includes(x.id) || res.ids.includes(keeperOf(byId.get(x.id))?.id))) addEvidence(x.id, mk.region, { ...ev, match: res.match });
     }
   }
 }
@@ -290,6 +298,20 @@ for (const f of tracked.filter((x) => /gamestop-ps4-preowned-catalog.*\.csv$/.te
   }
 }
 
+// 8. Curator duplicate merges. An identity EXCLUDED as DUPLICATE_IDENTITY (a curation pass folded it into an
+//    INCLUDED keeper as the same playable game under another regional or original-language title) keeps its own
+//    record, and every piece of its evidence and every prior lead is also carried to the keeper, tagged mergedFrom,
+//    so no regional evidence is lost when Josh approves a merge.
+const mergesFolded = [];
+for (const x of all) {
+  const k = x.set === 'EXCLUDED' ? keeperOf(x) : null; if (!k) continue;
+  const from = { id: x.id, title: x.title };
+  let n = 0;
+  for (const [R, list] of Object.entries(layer.get(x.id) || {})) for (const e of list) { addEvidence(k.id, R, { ...e, match: 'merged-identity', mergedFrom: { ...from, match: e.match } }); n++; }
+  for (const l of priorLeads.get(x.id) || []) { if (!priorLeads.has(k.id)) priorLeads.set(k.id, []); priorLeads.get(k.id).push({ ...l, mergedFrom: from }); }
+  mergesFolded.push({ from: x.id, fromTitle: x.title, into: k.id, intoTitle: k.title, evidence: n, leads: (priorLeads.get(x.id) || []).length });
+}
+
 // ---------- assemble layer ----------
 const included = new Set(census.included.map((x) => x.id));
 const recordFor = (x) => {
@@ -337,6 +359,7 @@ const audit = {
   censusIncluded: census.included.length,
   pricingRefreshScan: refreshUsed,
   verifiedResearch: verifiedUsed,
+  curatorDuplicateMerges: mergesFolded,
   sourcesInspectedNotUsed: {
     'price-online-v041.js': 'labels every snapshot entry "Playstation 4" by default; not product-level regional evidence',
     'tools/gameeye-2026-08-30-ps4.json / gameye-hltb.json': 'titles and HLTB only; no region or product identifiers',

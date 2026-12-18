@@ -2,7 +2,7 @@
  "queue": "international-confirmed-us-unverified",
  "generated": "2026-12-18",
  "censusBuild": "shelfcheck-v248",
- "count": 533,
+ "count": 528,
  "about": "INCLUDED identities confirmed physically outside North America with no US or North American evidence yet. US status is UNVERIFIED, not import-only.",
  "rules": [
   "Research only the identities listed here.",
@@ -13823,63 +13823,6 @@
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
   },
   {
-   "id": 2308,
-   "title": "Fahrenheit",
-   "aliases": [],
-   "packages": [],
-   "current": {
-    "US": "unknown",
-    "NA": "unknown",
-    "CA": "unknown",
-    "EU": "confirmed",
-    "JP": "unknown",
-    "ASIA": "unknown",
-    "OTHER": "unknown"
-   },
-   "evidence": [
-    {
-     "region": "EU",
-     "source": "pricecharting-census-sweep",
-     "market": "PAL",
-     "pcid": "6943461",
-     "product": "Fahrenheit",
-     "match": "bound",
-     "file": "census-v052-pricecharting-negative-space.js"
-    },
-    {
-     "region": "EU",
-     "source": "pricecharting-price-record",
-     "market": "PAL",
-     "product": "Fahrenheit",
-     "match": "bound",
-     "file": "price-batch-005-v084.js"
-    },
-    {
-     "region": "EU",
-     "source": "pricecharting-refresh-scan",
-     "market": "PAL",
-     "url": "https://www.pricecharting.com/game/pal-playstation-4/fahrenheit",
-     "product": "Fahrenheit",
-     "match": "bound",
-     "file": "pricing-refresh-scan 2026-09-23"
-    }
-   ],
-   "priorLeads": [
-    {
-     "finding": "2308.regional2p006.1",
-     "decision": "not_found",
-     "proposedRegion": null,
-     "region": null,
-     "url": null,
-     "corroborating": [],
-     "identifiers": null,
-     "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). Possible duplicate / regional name: Fahrenheit is Indigo Prophecy; Limited Run #331 US physical exists under existing census identity 618, already NA. Hold regional transfer pending owner curation; don't merge or double-count.",
-     "file": "regional/research-results-pass-006-verified.json"
-    }
-   ],
-   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
-  },
-  {
    "id": 2313,
    "title": "GYLT",
    "aliases": [],
@@ -15069,55 +15012,6 @@
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
   },
   {
-   "id": 2407,
-   "title": "Tantei Bokumetsu",
-   "aliases": [],
-   "packages": [],
-   "current": {
-    "US": "unknown",
-    "NA": "unknown",
-    "CA": "unknown",
-    "EU": "unknown",
-    "JP": "confirmed",
-    "ASIA": "unknown",
-    "OTHER": "unknown"
-   },
-   "evidence": [
-    {
-     "region": "JP",
-     "source": "pricecharting-census-sweep",
-     "market": "NTSC-J",
-     "pcid": "11035346",
-     "product": "Tantei Bokumetsu",
-     "match": "bound",
-     "file": "census-v053-pricecharting-regional-sweep.js"
-    },
-    {
-     "region": "JP",
-     "source": "pricecharting-refresh-scan",
-     "market": "NTSC-J",
-     "url": "https://www.pricecharting.com/game/jp-playstation-4/tantei-bokumetsu?q=tantei+bokumetsu+playstation+4",
-     "product": "Tantei Bokumetsu",
-     "match": "bound",
-     "file": "pricing-refresh-scan 2026-09-23"
-    }
-   ],
-   "priorLeads": [
-    {
-     "finding": "2407.regional2p006.1",
-     "decision": "not_found",
-     "proposedRegion": null,
-     "region": null,
-     "url": null,
-     "corroborating": [],
-     "identifiers": null,
-     "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). Tantei Bokumetsu is localized as Process of Elimination, existing census ID 3057 already US/NA. Hold as possible duplicate for curator, do not apply evidence or merge.",
-     "file": "regional/research-results-pass-006-verified.json"
-    }
-   ],
-   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
-  },
-  {
    "id": 2409,
    "title": "Trailmakers",
    "aliases": [],
@@ -15658,55 +15552,6 @@
      "corroborating": [],
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). US PS Store and western PS4 release, no distinct NA physical product identified.",
-     "file": "regional/research-results-pass-006-verified.json"
-    }
-   ],
-   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
-  },
-  {
-   "id": 2429,
-   "title": "Noob: Les Sans-Factions",
-   "aliases": [],
-   "packages": [],
-   "current": {
-    "US": "unknown",
-    "NA": "unknown",
-    "CA": "unknown",
-    "EU": "confirmed",
-    "JP": "unknown",
-    "ASIA": "unknown",
-    "OTHER": "unknown"
-   },
-   "evidence": [
-    {
-     "region": "EU",
-     "source": "pricecharting-census-sweep",
-     "market": "PAL",
-     "pcid": "11711741",
-     "product": "Noob: Les Sans-Factions [Limited Edition]",
-     "match": "bound",
-     "file": "census-v053-pricecharting-regional-sweep.js"
-    },
-    {
-     "region": "EU",
-     "source": "pricecharting-refresh-scan",
-     "market": "PAL",
-     "url": "https://www.pricecharting.com/game/pal-playstation-4/noob-les-sans-factions-limited-edition?q=noob%3A+les+sans-factions+playstation+4",
-     "product": "Noob: Les Sans-Factions [Limited Edition]",
-     "match": "edition",
-     "file": "pricing-refresh-scan 2026-09-23"
-    }
-   ],
-   "priorLeads": [
-    {
-     "finding": "2429.regional2p006.1",
-     "decision": "not_found",
-     "proposedRegion": null,
-     "region": null,
-     "url": null,
-     "corroborating": [],
-     "identifiers": null,
-     "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). French title localized as Noob: The Factionless, existing US/NA census ID 3051. Do not duplicate regional credit or alter membership; curator review only.",
      "file": "regional/research-results-pass-006-verified.json"
     }
    ],
@@ -18423,55 +18268,6 @@
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
   },
   {
-   "id": 2658,
-   "title": "Nayuta no Kiseki: Kai",
-   "aliases": [],
-   "packages": [],
-   "current": {
-    "US": "unknown",
-    "NA": "unknown",
-    "CA": "unknown",
-    "EU": "unknown",
-    "JP": "confirmed",
-    "ASIA": "unknown",
-    "OTHER": "unknown"
-   },
-   "evidence": [
-    {
-     "region": "JP",
-     "source": "pricecharting-census-sweep",
-     "market": "NTSC-J",
-     "pcid": "4859379",
-     "product": "Nayuta no Kiseki: Kai",
-     "match": "bound",
-     "file": "census-v058-pricecharting-mr-sweep.js"
-    },
-    {
-     "region": "JP",
-     "source": "pricecharting-refresh-scan",
-     "market": "NTSC-J",
-     "url": "https://www.pricecharting.com/game/jp-playstation-4/nayuta-no-kiseki-kai?q=nayuta+no+kiseki%3A+kai+playstation+4",
-     "product": "Nayuta no Kiseki: Kai",
-     "match": "bound",
-     "file": "pricing-refresh-scan 2026-09-23"
-    }
-   ],
-   "priorLeads": [
-    {
-     "finding": "2658.regional2p007.1",
-     "decision": "not_found",
-     "proposedRegion": null,
-     "region": null,
-     "url": null,
-     "corroborating": [],
-     "identifiers": null,
-     "reason": "Reviewed by ChatGPT pass 007 with no qualifying finding (not verified as absent; never import-only). CURATION: The Legend of Nayuta: Boundless Trails (2050, already US/NA) appears to be the localized version of this enhanced game. Do not merge or transfer automatically.",
-     "file": "regional/research-results-pass-007-verified.json"
-    }
-   ],
-   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
-  },
-  {
    "id": 2666,
    "title": "Octopath Traveler 0",
    "aliases": [],
@@ -19559,55 +19355,6 @@
      "corroborating": [],
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 007 with no qualifying finding (not verified as absent; never import-only). Reviewed exact PS4 title Wallachia: Reign of Dracula with regional/physical-release searches. Lead results included Wallachia: Reign of Dracula; Tanuki Justice et Wallachia Reign of Dracula arrivent sur Playstation 4 en 2021 ! - Maximum Entertainment Fran; Wallachia Reign Of Dracula PS4. No independently corroborated shipped US or NTSC-U/C PS4 disc identified; existing non-NA evidence unchanged.",
-     "file": "regional/research-results-pass-007-verified.json"
-    }
-   ],
-   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
-  },
-  {
-   "id": 2763,
-   "title": "Warui Ousama To Rippana Yuusha",
-   "aliases": [],
-   "packages": [],
-   "current": {
-    "US": "unknown",
-    "NA": "unknown",
-    "CA": "unknown",
-    "EU": "unknown",
-    "JP": "confirmed",
-    "ASIA": "unknown",
-    "OTHER": "unknown"
-   },
-   "evidence": [
-    {
-     "region": "JP",
-     "source": "pricecharting-census-sweep",
-     "market": "NTSC-J",
-     "pcid": "6732909",
-     "product": "Warui Ousama To Rippana Yuusha",
-     "match": "bound",
-     "file": "census-v059-pricecharting-sz-sweep.js"
-    },
-    {
-     "region": "JP",
-     "source": "pricecharting-refresh-scan",
-     "market": "NTSC-J",
-     "url": "https://www.pricecharting.com/game/jp-playstation-4/warui-ousama-to-rippana-yuusha?q=warui+ousama+to+rippana+yuusha+playstation+4",
-     "product": "Warui Ousama To Rippana Yuusha",
-     "match": "exact",
-     "file": "pricing-refresh-scan 2026-09-23"
-    }
-   ],
-   "priorLeads": [
-    {
-     "finding": "2763.regional2p007.1",
-     "decision": "not_found",
-     "proposedRegion": null,
-     "region": null,
-     "url": null,
-     "corroborating": [],
-     "identifiers": null,
-     "reason": "Reviewed by ChatGPT pass 007 with no qualifying finding (not verified as absent; never import-only). CURATION: The Cruel King and the Great Hero (3000, already NA) appears to be same game localized. Do not automatically merge/transfer evidence.",
      "file": "regional/research-results-pass-007-verified.json"
     }
    ],

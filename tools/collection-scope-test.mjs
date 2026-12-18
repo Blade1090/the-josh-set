@@ -2,7 +2,7 @@
 //
 // Runs the real collection-scope-v001.js + regional-scope-data-v001.js + progress-stable-v061.js
 // against the real finalized runtime census and checks:
-//   - World is the default and reproduces the pre-scope numbers exactly (2,908 INCLUDED,
+//   - World is the default and reproduces the pre-scope numbers exactly (2,903 INCLUDED,
 //     status() identical for every identity, DATA.n untouched).
 //   - North America counts exactly the INCLUDED identities with US or NA evidence in
 //     regional/availability-v001.json (reported separately as US-verified vs NA listing, never as
@@ -21,7 +21,7 @@ import { loadRuntimeCensus } from './lib/runtime-census.mjs';
 const REPO = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read = (f) => fs.readFileSync(path.join(REPO, f), 'utf8');
 const census = await loadRuntimeCensus({ repo: REPO });
-const EXPECTED_INCLUDED = 2908;
+const EXPECTED_INCLUDED = 2903;   // 2,908 before curation pass #16 (five regional-name duplicate merges)
 assert.equal(census.included.length, EXPECTED_INCLUDED, 'finalized census INCLUDED count');
 
 // Independent expectation from the full evidence layer.

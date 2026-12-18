@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-18",
  "censusBuild": "shelfcheck-v248",
- "censusIncluded": 2908,
+ "censusIncluded": 2903,
  "pricingRefreshScan": {
   "file": "C:/Users/josh/Documents/the-josh-set/audit-out/price-refresh-report.json",
   "generatedAt": "2026-09-23T20:48:34.006Z",
@@ -99,6 +99,112 @@
    }
   }
  ],
+ "curatorDuplicateMerges": [
+  {
+   "from": 78,
+   "fromTitle": "Another World: 20th Anniversary Edition",
+   "into": 1992,
+   "intoTitle": "Another World",
+   "evidence": 0,
+   "leads": 0
+  },
+  {
+   "from": 119,
+   "fromTitle": "Attack on Titan 2",
+   "into": 120,
+   "intoTitle": "Attack on Titan 2: Final Battle",
+   "evidence": 0,
+   "leads": 0
+  },
+  {
+   "from": 421,
+   "fromTitle": "Dying Light: The Following",
+   "into": 420,
+   "intoTitle": "Dying Light",
+   "evidence": 0,
+   "leads": 0
+  },
+  {
+   "from": 1233,
+   "fromTitle": "The Crew: Wild Run",
+   "into": 1231,
+   "intoTitle": "The Crew",
+   "evidence": 0,
+   "leads": 0
+  },
+  {
+   "from": 1483,
+   "fromTitle": "Ys: Memories of Celceta - Kai",
+   "into": 1482,
+   "intoTitle": "Ys: Memories of Celceta",
+   "evidence": 0,
+   "leads": 0
+  },
+  {
+   "from": 1703,
+   "fromTitle": "Redout: Lightspeed Edition",
+   "into": 969,
+   "intoTitle": "Redout",
+   "evidence": 0,
+   "leads": 0
+  },
+  {
+   "from": 1765,
+   "fromTitle": "Tokyo Twilight Ghost Hunters: Daybreak Special Gigs",
+   "into": 1764,
+   "intoTitle": "Tokyo Twilight Ghost Hunters",
+   "evidence": 0,
+   "leads": 0
+  },
+  {
+   "from": 2308,
+   "fromTitle": "Fahrenheit",
+   "into": 618,
+   "intoTitle": "Indigo Prophecy",
+   "evidence": 2,
+   "leads": 1
+  },
+  {
+   "from": 2407,
+   "fromTitle": "Tantei Bokumetsu",
+   "into": 3057,
+   "intoTitle": "Process of Elimination",
+   "evidence": 2,
+   "leads": 1
+  },
+  {
+   "from": 2429,
+   "fromTitle": "Noob: Les Sans-Factions",
+   "into": 3051,
+   "intoTitle": "NOOB: The Factionless",
+   "evidence": 2,
+   "leads": 1
+  },
+  {
+   "from": 2645,
+   "fromTitle": "Lapis Re Abyss",
+   "into": 690,
+   "intoTitle": "Lapis x Labyrinth",
+   "evidence": 1,
+   "leads": 0
+  },
+  {
+   "from": 2658,
+   "fromTitle": "Nayuta no Kiseki: Kai",
+   "into": 2050,
+   "intoTitle": "The Legend of Nayuta: Boundless Trails",
+   "evidence": 2,
+   "leads": 1
+  },
+  {
+   "from": 2763,
+   "fromTitle": "Warui Ousama To Rippana Yuusha",
+   "into": 3000,
+   "intoTitle": "The Cruel King and the Great Hero",
+   "evidence": 2,
+   "leads": 1
+  }
+ ],
  "sourcesInspectedNotUsed": {
   "price-online-v041.js": "labels every snapshot entry \"Playstation 4\" by default; not product-level regional evidence",
   "tools/gameeye-2026-08-30-ps4.json / gameye-hltb.json": "titles and HLTB only; no region or product identifiers",
@@ -106,48 +212,49 @@
   "Redump": "no Redump records exist in the repository or working folders"
  },
  "summary": {
-  "includedIdentities": 2908,
+  "includedIdentities": 2903,
   "northAmericanAvailable": 2371,
   "usVerified": 1464,
   "northAmericanListingOnly": 907,
-  "confirmedInternational": 1817,
-  "northAmericanAndInternational": 1284,
-  "internationalOnlyUSUnverified": 533,
-  "northAmericanOnlyInternationalUnknown": 1087,
+  "confirmedInternational": 1814,
+  "northAmericanAndInternational": 1286,
+  "internationalOnlyUSUnverified": 528,
+  "northAmericanOnlyInternationalUnknown": 1085,
   "unresolvedNoRegionalEvidence": 4,
   "byRegionConfirmed": {
    "US": 1464,
    "NA": 2245,
    "CA": 0,
-   "EU": 1608,
-   "JP": 327,
+   "EU": 1607,
+   "JP": 328,
    "ASIA": 99,
    "OTHER": 0
   },
   "englishOnInternationalOnly": {
    "asianEnglish": 61,
-   "palLikely": 395,
-   "jpUnknown": 77
+   "palLikely": 393,
+   "jpUnknown": 74
   },
-  "excludedIdentitiesWithEvidence": 100
+  "excludedIdentitiesWithEvidence": 105
  },
  "evidenceBySource": {
   "pricecharting-url": 92,
   "research-ledger": 638,
-  "pricecharting-census-sweep": 437,
+  "pricecharting-census-sweep": 443,
   "pricecharting-price-record": 644,
-  "pricecharting-refresh-scan": 4077,
+  "pricecharting-refresh-scan": 4082,
   "verified-research": 96,
   "gamestop-us-catalog": 1493
  },
  "evidenceByMatch": {
-  "exact": 2570,
+  "exact": 2569,
   "package": 249,
-  "bound": 3779,
-  "exact-included": 13,
+  "bound": 3778,
+  "exact-included": 15,
   "edition": 770,
   "verified": 86,
-  "verified-package": 10
+  "verified-package": 10,
+  "merged-identity": 11
  },
  "curatorQueueIncludedTiebreak": [
   {
@@ -161,6 +268,12 @@
    "title": "Dying Light",
    "region": "NA",
    "product": "Dying Light The Following Enhanced Edition"
+  },
+  {
+   "id": 618,
+   "title": "Indigo Prophecy",
+   "region": "EU",
+   "product": "Fahrenheit"
   },
   {
    "id": 662,
@@ -227,6 +340,12 @@
    "title": "Another World",
    "region": "NA",
    "product": "Another World"
+  },
+  {
+   "id": 2763,
+   "title": "Warui Ousama To Rippana Yuusha",
+   "region": "JP",
+   "product": "Warui Ousama To Rippana Yuusha"
   }
  ],
  "curatorQueueAmbiguous": [],
@@ -1843,11 +1962,6 @@
    "EU"
   ],
   [
-   2308,
-   "Fahrenheit",
-   "EU"
-  ],
-  [
    2313,
    "GYLT",
    "EU"
@@ -1963,11 +2077,6 @@
    "JP"
   ],
   [
-   2407,
-   "Tantei Bokumetsu",
-   "JP"
-  ],
-  [
    2409,
    "Trailmakers",
    "JP"
@@ -2015,11 +2124,6 @@
   [
    2428,
    "Nippon Marathon",
-   "EU"
-  ],
-  [
-   2429,
-   "Noob: Les Sans-Factions",
    "EU"
   ],
   [
@@ -2293,11 +2397,6 @@
    "EU"
   ],
   [
-   2658,
-   "Nayuta no Kiseki: Kai",
-   "JP"
-  ],
-  [
    2666,
    "Octopath Traveler 0",
    "JP"
@@ -2401,11 +2500,6 @@
    2759,
    "Wallachia: Reign of Dracula",
    "EU"
-  ],
-  [
-   2763,
-   "Warui Ousama To Rippana Yuusha",
-   "JP"
   ],
   [
    2766,

@@ -153,3 +153,31 @@ Decisions: `regional/research-results-curator-2026-12-18-verified.json`.
 - **Five regional-name duplicate pairs will be merged** (Fahrenheit into Indigo Prophecy, Tantei Bokumetsu into Process of Elimination, Noob: Les Sans-Factions into NOOB: The Factionless, Nayuta no Kiseki: Kai into The Legend of Nayuta: Boundless Trails, Warui Ousama To Rippana Yuusha into The Cruel King and the Great Hero). That is a census membership change, so it is staged on its own branch rather than here; this regional branch keeps World at 2,908 until that branch lands, after which the regional layer should be rebuilt.
 - YIIK stays unresolved: the Limited Run Games PS4 edition is still "In Production" as of 2026-12-18.
 - North America 2,370 → 2,371 (US-verified 1,464). 0 evidence rows lost, 0 downgrades.
+
+## Addendum: reconciled with curation pass #16 (2026-12-18, integration branch `weekend/integration-2026-12-19`)
+
+The five regional-name duplicate merges Josh approved (pass #16) are now in the census this layer is built from:
+INCLUDED 2,903. The builder gained step 8: an identity EXCLUDED as `DUPLICATE_IDENTITY` keeps its own record, and
+each piece of its evidence and each prior lead is also carried to the INCLUDED keeper with `match: 'merged-identity'`
+and `mergedFrom: {id, title, match}`. A pricing-refresh-scan row of a merged identity whose title now resolves to the
+keeper stays attached to the merged identity (and is carried over) instead of being dropped.
+
+Preservation check against the pre-merge layer: 3,008 records before and after, 0 regions downgraded. One evidence
+entry left its old record: Fahrenheit's PAL price record now resolves directly to Indigo Prophecy (exact-included).
+Every evidence entry of each merged identity is on its keeper (Fahrenheit→Indigo Prophecy 2, Tantei Bokumetsu→Process
+of Elimination 2, Noob: Les Sans-Factions→NOOB: The Factionless 2, Nayuta no Kiseki: Kai→The Legend of Nayuta 2,
+Warui Ousama→The Cruel King and the Great Hero 2). The same rule also applies to one earlier curator merge with
+evidence: Lapis Re Abyss→Lapis x Labyrinth (1).
+
+| Measure | Before (2,908) | After (2,903) |
+|---|---|---|
+| North America available | 2,371 | 2,371 |
+| US-verified | 1,464 | 1,464 |
+| Confirmed international | 1,817 | 1,814 |
+| North American and international | 1,284 | 1,286 |
+| International only, US unverified (queue) | 533 | 528 |
+| North American only | 1,087 | 1,085 |
+| Unresolved | 4 | 4 |
+
+Keepers gained regions: Indigo Prophecy EU; Process of Elimination, The Legend of Nayuta, The Cruel King and the Great
+Hero, Lapis x Labyrinth JP. `regional-scope-data-v001.js?v=10`. The queue file is now `research-queue-us-unverified-528`.
