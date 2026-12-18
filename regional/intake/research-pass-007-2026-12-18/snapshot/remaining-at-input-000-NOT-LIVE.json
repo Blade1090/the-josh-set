@@ -1,0 +1,23 @@
+{
+  "queue": "us-unverified-unreviewed",
+  "generated": "2026-12-18",
+  "censusBuild": "shelfcheck-v248",
+  "count": 0,
+  "about": "Immutable snapshot of the input remainder only. Not a new authoritative queue. Claude must regenerate the next unreviewed queue from the live evidence and all review decisions after integration.",
+  "rules": [
+    "Research only the identities listed here.",
+    "Keep every existing evidence row; add new evidence with source URLs and product identifiers (PriceCharting id, UPC/EAN/JAN, retailer SKU).",
+    "Distinguish a North American (NTSC-U/C) listing from a specifically verified US release.",
+    "priorLeads are earlier findings that were REJECTED or DEFERRED on independent verification (reason given). They are not evidence; resolve the stated gap or find a different source.",
+    "Never classify a game as import-only because a US match is missing; record not_found instead.",
+    "Do not change Josh Set INCLUDED/EXCLUDED; regional availability is separate from curation."
+  ],
+  "resultCodes": {
+    "us_verified": "US-specific physical release found (US retailer listing, US SKU/UPC, US publisher page). Cite URL.",
+    "na_listing": "North American (NTSC-U/C) physical listing found but US-specific release not verified. Cite URL.",
+    "intl_confirmed": "Physical release confirmed in another region (give region: EU/JP/ASIA/OTHER, English yes/no/unknown). Cite URL.",
+    "package_only": "Playable physically only inside a compilation/bundle (name the package and its regions).",
+    "not_found": "No physical record found after searching. This is NOT a finding of import-only or non-release."
+  },
+  "identities": []
+}

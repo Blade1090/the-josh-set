@@ -17,16 +17,16 @@ North American listings are kept separate from releases verified specifically in
 
 | Measure | Count |
 |---|---:|
-| **North American release evidence (US verified or NA listing)** | **2,358** |
-| ↳ US release specifically verified | 1,453 |
-| ↳ North American listing only (US not separately verified) | 905 |
+| **North American release evidence (US verified or NA listing)** | **2,370** |
+| ↳ US release specifically verified | 1,464 |
+| ↳ North American listing only (US not separately verified) | 906 |
 | **Confirmed international physical release** (EU/JP/Asia) | **1,817** |
-| North American and international | 1,271 |
+| North American and international | 1,283 |
 | North American only (international unknown) | 1,087 |
-| International only, **US unverified (not "import-only")**: research queue | 546 |
+| International only, **US unverified (not "import-only")**: research queue | 534 |
 | No regional evidence yet: research queue | 4 |
 
-By region confirmed: US 1,453 · NA 2,243 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
+By region confirmed: US 1,464 · NA 2,244 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
 
 International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2. English: Asian English 56 (yes), PAL 427 (likely; PAL can be single-language), JP 76 (unknown, verify per game).
 
@@ -35,7 +35,7 @@ Canada is 0 because no existing source separates Canadian SKUs. Neither Canada n
 ## Research queues (for external research)
 
 - `regional/research-queue-unresolved-004.{csv,json}`: the 4 identities still without regional evidence (YIIK, Blast Brigade, Vesper: Zero Light Edition, Underhero), each with its deferred leads.
-- `regional/research-queue-us-unverified-546.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-006 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
+- `regional/research-queue-us-unverified-534.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-007 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
 
 ## Verified research intake: unresolved 041 (2026-12-17)
 
@@ -134,3 +134,11 @@ Rebuild: `node tools/regional-availability-build.mjs` (set `REGIONAL_PRICE_REFRE
 - **Accepted NA (2):** Clash: Artifacts of Chaos (Zeno Edition, UPC 814290018788); Praetorians - HD Remaster via the existing census package Commandos 2 / Praetorians HD Remaster Double Pack (UPC 816819018217).
 - 143 not_found, kept as prior leads. ChatGPT's advisory curator flags (possible regional-name duplicates Fahrenheit 2308 / Indigo Prophecy 618, Tantei Bokumetsu 2407 / Process of Elimination 3057, Noob: Les Sans-Factions 2429 / Noob The Factionless 3051, and Touhou Genso Wanderer 1343 / Wonderland TOD-Reloaded 2410) were not acted on; census membership is unchanged.
 - North America 2,351 → 2,358 (US-verified 1,448 → 1,453). 0 evidence rows lost, 0 downgrades (Commandos 2 gained package evidence only).
+
+## Verified research intake: pass 007 (2026-12-18)
+
+- Source: `regional/intake/research-pass-007-2026-12-18/` (ChatGPT, unmodified). The final 178 unreviewed rows, all matching the live queue in order and field-for-field. Decisions: `regional/research-results-pass-007-verified.json`. Every identity in the US-unverified queue has now had a first-pass review.
+- **Accepted US (11):** Offroad Racing (Microids, 850340008736); PAW Patrol Rescue Wheels: Championship (Outright, 819338025063); Gabby's Dollhouse: Ready to Party (Outright, 819338024783); Metal Slug Tactics (Limited Run Games standard edition, 810148571634); Song of Horror (Limited Run Games, 819976027511); Dungeons II (Kalypso, 848466000581); Monochrome Mobius (NIS America, 810100862893); The Last Spell (Limited Run Games, 810105676563); Trine 5 (THQ Nordic, 811994023773); Richman 11 (GS2 Games PS4 disc 850047777331; the GameFAQs US row is the PS5 disc and was not used); Formula Retro Racing: World Tour Special Edition (850047163172; GameStop US pre-owned listing; the cited GameFAQs Mac page was not used).
+- **Accepted NA (1):** Commandos 3 – HD Remaster via the existing census package Commandos 2 & 3 HD Remaster Double Pack (848466001632).
+- 166 not_found, kept as prior leads. Advisory curator items not acted on: Monopoly Madness 3112 (US Monopoly Plus & Monopoly Madness disc, reportedly partial Madness content); Leisure Suit Larry: Wet Dreams Dry Twice 3166 (Wet Dreams Saga two-game NA disc, no census package); possible regional-name duplicates Nayuta no Kiseki: Kai 2658 / The Legend of Nayuta: Boundless Trails 2050 and Warui Ousama To Rippana Yuusha 2763 / The Cruel King and the Great Hero 3000; We Love Katamari REROLL+ 3191 and EDF 6 3224 held for lack of shipment proof.
+- North America 2,358 → 2,370 (US-verified 1,453 → 1,464). 0 evidence rows lost, 0 downgrades (Commandos 2 gained package evidence only).
