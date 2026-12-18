@@ -17,16 +17,16 @@ North American listings are kept separate from releases verified specifically in
 
 | Measure | Count |
 |---|---:|
-| **North American release evidence (US verified or NA listing)** | **2,346** |
-| ↳ US release specifically verified | 1,446 |
-| ↳ North American listing only (US not separately verified) | 900 |
+| **North American release evidence (US verified or NA listing)** | **2,351** |
+| ↳ US release specifically verified | 1,448 |
+| ↳ North American listing only (US not separately verified) | 903 |
 | **Confirmed international physical release** (EU/JP/Asia) | **1,817** |
-| North American and international | 1,259 |
+| North American and international | 1,264 |
 | North American only (international unknown) | 1,087 |
-| International only, **US unverified (not "import-only")**: research queue | 558 |
+| International only, **US unverified (not "import-only")**: research queue | 553 |
 | No regional evidence yet: research queue | 4 |
 
-By region confirmed: US 1,446 · NA 2,238 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
+By region confirmed: US 1,448 · NA 2,241 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
 
 International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2. English: Asian English 56 (yes), PAL 427 (likely; PAL can be single-language), JP 76 (unknown, verify per game).
 
@@ -35,7 +35,7 @@ Canada is 0 because no existing source separates Canadian SKUs. Neither Canada n
 ## Research queues (for external research)
 
 - `regional/research-queue-unresolved-004.{csv,json}`: the 4 identities still without regional evidence (YIIK, Blast Brigade, Vesper: Zero Light Edition, Underhero), each with its deferred leads.
-- `regional/research-queue-us-unverified-558.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-003 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
+- `regional/research-queue-us-unverified-553.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-004 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
 
 ## Verified research intake: unresolved 041 (2026-12-17)
 
@@ -111,3 +111,12 @@ Inspected but not used: `price-online-v041.js` (labels every snapshot entry `Pla
 4. Build the compact runtime bitmask and `collection-scope-v001.js` with `world` as the default, and prove every number is unchanged before exposing the US toggle.
 
 Rebuild: `node tools/regional-availability-build.mjs` (set `REGIONAL_PRICE_REFRESH` to point at a different refresh scan).
+
+## Verified research intake: pass 004 and curator decisions (2026-12-18)
+
+- Source: `regional/intake/research-pass-004-2026-12-17/` (ChatGPT, unmodified). 50 rows; all matched the live unreviewed queue in order and field-for-field. Decisions: `regional/research-results-pass-004-verified.json`.
+- **Accepted US (1):** Verdun (WWI: Verdun - Western Front, GS2 Games of Portland OR, UPC 850017102644, CUSA-03802; GameFAQs US release row, PriceCharting NA with sales, GameStop US).
+- **Accepted NA (3):** UglyDolls: An Imperfect Adventure (UPC 819338020716, Outright Games); Xeno Crisis (Bitmap Bureau/Reef North American edition, 6 Aug 2026, UPC 644197951792; Best Buy Canada, POPnGAMES US); Worms Battlegrounds via the existing census package Worms Battleground / Worms W.M.D (UPC 812303013232).
+- **Curator decisions (Josh):** Contraptions is accepted as US through the Contraptions Collection on the condition that the games are on the disc. A US library catalogues the disc (title from disc label, GS2 Games, UPC 850047777300, CUSA-46429, "three games in one": Contraptions 1-3). Regional evidence only; no census package added. Now That's What I Call Sing is kept separate from Let's Sing 2016 (different soundtracks); it stays EU-confirmed with US/NA unverified.
+- 46 rows not found, kept as prior leads.
+- North America 2,346 → 2,351 (US-verified 1,446 → 1,448). 0 evidence rows lost, 0 downgrades (Worms W.M.D gained package evidence only).
