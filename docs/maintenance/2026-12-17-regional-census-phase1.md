@@ -17,16 +17,16 @@ North American listings are kept separate from releases verified specifically in
 
 | Measure | Count |
 |---|---:|
-| **North American release evidence (US verified or NA listing)** | **2,351** |
-| ↳ US release specifically verified | 1,448 |
-| ↳ North American listing only (US not separately verified) | 903 |
+| **North American release evidence (US verified or NA listing)** | **2,358** |
+| ↳ US release specifically verified | 1,453 |
+| ↳ North American listing only (US not separately verified) | 905 |
 | **Confirmed international physical release** (EU/JP/Asia) | **1,817** |
-| North American and international | 1,264 |
+| North American and international | 1,271 |
 | North American only (international unknown) | 1,087 |
-| International only, **US unverified (not "import-only")**: research queue | 553 |
+| International only, **US unverified (not "import-only")**: research queue | 546 |
 | No regional evidence yet: research queue | 4 |
 
-By region confirmed: US 1,448 · NA 2,241 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
+By region confirmed: US 1,453 · NA 2,243 · EU/PAL 1,608 · JP 327 · Asia (English) 99 · Canada 0 · Other 0. These figures include both verified research intakes below. Before any intake they were 2,308 / 1,424 / 884 / 1,795 / 559 / 41; after the 041 intake 2,324 / 1,435 / 889 / 1,808 / 569 / 15.
 
 International-only (559) by market: PAL 417 · JP 76 · Asian English 28 · JP+Asia 23 · PAL+JP 10 · PAL+Asia 3 · PAL+JP+Asia 2. English: Asian English 56 (yes), PAL 427 (likely; PAL can be single-language), JP 76 (unknown, verify per game).
 
@@ -35,7 +35,7 @@ Canada is 0 because no existing source separates Canadian SKUs. Neither Canada n
 ## Research queues (for external research)
 
 - `regional/research-queue-unresolved-004.{csv,json}`: the 4 identities still without regional evidence (YIIK, Blast Brigade, Vesper: Zero Light Edition, Underhero), each with its deferred leads.
-- `regional/research-queue-us-unverified-553.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-005 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
+- `regional/research-queue-us-unverified-546.{csv,json}`: identities confirmed internationally with no US or NA evidence. Rows reviewed by research passes 001-006 without a qualifying finding carry that review as a `not_found` prior lead; they stay eligible for later research.
 
 ## Verified research intake: unresolved 041 (2026-12-17)
 
@@ -126,3 +126,11 @@ Rebuild: `node tools/regional-availability-build.mjs` (set `REGIONAL_PRICE_REFRE
 - Source: `regional/intake/research-pass-005-2026-12-18/` (ChatGPT, unmodified). 50 rows, all matching the live unreviewed queue in order and field-for-field. Decisions: `regional/research-results-pass-005-verified.json`.
 - No positive findings proposed: 50 not_found, kept as prior leads (mostly European Red Art editions; US marketplace listings of imports, NA PS5/Vita/Switch listings and ESRB metadata were correctly not treated as NA PS4 evidence). Ambiguous leads noted in the rows (The Procession to Calvary, Escape From Tethys, The Mooseman, In Rays of the Light) stay leads only.
 - Evidence layer unchanged: North America 2,351 (US-verified 1,448), World 2,908.
+
+## Verified research intake: pass 006 (2026-12-18)
+
+- Source: `regional/intake/research-pass-006-2026-12-18/` (ChatGPT, unmodified). 150 rows (larger batch), all matching the live unreviewed queue in order and field-for-field. Decisions: `regional/research-results-pass-006-verified.json`.
+- **Accepted US (5):** UFO Robot Grendizer (Microids, UPC 810066291553); Wonderland TOD-Reloaded (the Reloaded edition, localized by NIS America as Touhou Genso Wanderer Reloaded, UPC 810023030942; no alias or merge with Touhou Genso Wanderer 1343); Bratz Rhythm & Style (Outright Games, UPC 819338024745); Chef Life: A Restaurant Simulator (Al Forno Edition, Nacon, UPC 814290018672); Dark Pictures Anthology: House of Ashes (Bandai Namco, UPC 722674127288). Each has a GameFAQs US boxed release row or publisher evidence plus PriceCharting NA disc listing.
+- **Accepted NA (2):** Clash: Artifacts of Chaos (Zeno Edition, UPC 814290018788); Praetorians - HD Remaster via the existing census package Commandos 2 / Praetorians HD Remaster Double Pack (UPC 816819018217).
+- 143 not_found, kept as prior leads. ChatGPT's advisory curator flags (possible regional-name duplicates Fahrenheit 2308 / Indigo Prophecy 618, Tantei Bokumetsu 2407 / Process of Elimination 3057, Noob: Les Sans-Factions 2429 / Noob The Factionless 3051, and Touhou Genso Wanderer 1343 / Wonderland TOD-Reloaded 2410) were not acted on; census membership is unchanged.
+- North America 2,351 → 2,358 (US-verified 1,448 → 1,453). 0 evidence rows lost, 0 downgrades (Commandos 2 gained package evidence only).
