@@ -31,20 +31,20 @@ const census = await loadRuntimeCensus({ repo: REPO });
 
 // ---- publishers ------------------------------------------------------------------------------------------------
 export const PUBLISHERS = [
-  { key: 'lrg', name: 'Limited Run Games', file: 'limited-run-games.json', domains: ['limitedrungames.com'], re: /\blimited run( games)?\b|\bLRG\b/i },
-  { key: 'srg', name: 'Super Rare Games', file: 'super-rare-games.json', domains: ['superraregames.com'], re: /\bsuper rare games\b/i },
-  { key: 'slg', name: 'Strictly Limited Games', file: 'strictly-limited-games.json', domains: ['strictlylimitedgames.com'], re: /\bstrictly limited\b/i },
-  { key: 'rag', name: 'Red Art Games', file: 'red-art-games.json', domains: ['redartgames.com'], re: /\bred art games?\b/i },
-  { key: 'pxh', name: 'PixelHeart', file: 'pixelheart.json', domains: ['pixelheart.eu'], re: /\bpixel ?heart\b/i },
-  { key: 'pnl', name: "Pix'n Love", file: 'pix-n-love.json', domains: ['pixnlove.com'], re: /\bpix.?n.?love\b/i },
-  { key: 'eas', name: 'eastasiasoft', file: 'eastasiasoft.json', domains: ['eastasiasoft.com'], re: /\beast ?asia ?soft\b/i },
-  { key: 'pla', name: 'Play-Asia', file: 'play-asia.json', domains: ['play-asia.com'], re: /\bplay-?asia\b/i },
-  { key: 'fpg', name: 'First Press Games', file: 'first-press-games.json', domains: ['firstpressgames.com'], re: /\bfirst press games\b/i },
-  { key: 'peg', name: 'Premium Edition Games', file: 'premium-edition-games.json', domains: ['premiumeditiongames.com'], re: /\bpremium edition games\b/i },
-  { key: 'tes', name: 'Tesura Games', file: 'tesura-games.json', domains: ['tesuragames.com'], re: /\btesura\b/i, distributor: true },
-  { key: 'vgp', name: 'Video Games Plus', file: 'video-games-plus.json', domains: ['videogamesplus.ca'], re: /\bvideo ?games ?plus\b|\bVGP\b/, sellerUnless: /exclusiv/i },
-  { key: 'sig', name: 'Signature Edition Games', file: 'signature-edition-games.json', domains: ['signatureeditiongames.com'], re: /\bsignature edition games\b/i },
-  { key: 'srv', name: 'Special Reserve Games', file: 'special-reserve-games.json', domains: ['specialreservegames.com'], re: /\bspecial reserve games\b/i },
+  { key: 'lrg', name: 'Limited Run Games', file: 'limited-run-games.json', domains: ['limitedrungames.com'], re: /\blimited run( games)?\b|\bLRG\b/i, home: ['US','NA'] },
+  { key: 'srg', name: 'Super Rare Games', file: 'super-rare-games.json', domains: ['superraregames.com'], re: /\bsuper rare games\b/i, home: ['EU'] },
+  { key: 'slg', name: 'Strictly Limited Games', file: 'strictly-limited-games.json', domains: ['strictlylimitedgames.com'], re: /\bstrictly limited\b/i, home: ['EU'] },
+  { key: 'rag', name: 'Red Art Games', file: 'red-art-games.json', domains: ['redartgames.com'], re: /\bred art games?\b/i, home: ['EU'] },
+  { key: 'pxh', name: 'PixelHeart', file: 'pixelheart.json', domains: ['pixelheart.eu'], re: /\bpixel ?heart\b/i, home: ['EU'] },
+  { key: 'pnl', name: "Pix'n Love", file: 'pix-n-love.json', domains: ['pixnlove.com'], re: /\bpix.?n.?love\b/i, home: ['EU'] },
+  { key: 'eas', name: 'eastasiasoft', file: 'eastasiasoft.json', domains: ['eastasiasoft.com'], re: /\beast ?asia ?soft\b/i, home: ['ASIA'] },
+  { key: 'pla', name: 'Play-Asia', file: 'play-asia.json', domains: ['play-asia.com'], re: /\bplay-?asia\b/i, home: ['ASIA'] },
+  { key: 'fpg', name: 'First Press Games', file: 'first-press-games.json', domains: ['firstpressgames.com'], re: /\bfirst press games\b/i, home: ['EU'] },
+  { key: 'peg', name: 'Premium Edition Games', file: 'premium-edition-games.json', domains: ['premiumeditiongames.com'], re: /\bpremium edition games\b/i, home: ['US','NA'] },
+  { key: 'tes', name: 'Tesura Games', file: 'tesura-games.json', domains: ['tesuragames.com'], re: /\btesura\b/i, distributor: true, home: ['EU'] },
+  { key: 'vgp', name: 'Video Games Plus', file: 'video-games-plus.json', domains: ['videogamesplus.ca'], re: /\bvideo ?games ?plus\b|\bVGP\b/, sellerUnless: /exclusiv/i, home: ['NA'] },
+  { key: 'sig', name: 'Signature Edition Games', file: 'signature-edition-games.json', domains: ['signatureeditiongames.com'], re: /\bsignature edition games\b/i, home: ['EU'] },
+  { key: 'srv', name: 'Special Reserve Games', file: 'special-reserve-games.json', domains: ['specialreservegames.com'], re: /\bspecial reserve games\b/i, home: ['US','NA'] },
 ];
 const byKey = new Map(PUBLISHERS.map((p) => [p.key, p]));
 
@@ -176,8 +176,14 @@ for (const [id, r] of [...rec].sort((a, b) => a[0] - b[0])) {
   for (const v of verified.get(id) || []) retail.push({ basis: 'verified research', text: v.text, source: v.url, publisher: v.publisher, file: v.file });
   const reg = regionsById.get(id)?.regions || {};
   const confirmed = Object.entries(reg).filter(([, v]) => v.status === 'confirmed').map(([k]) => k);
-  const edRegions = new Set(r.editions.map((e) => (e.region || '').toUpperCase()).filter(Boolean));
-  const intl = confirmed.filter((k) => ['EU', 'JP', 'ASIA', 'OTHER'].includes(k) && !edRegions.has(k));
+  // Regions the limited-print editions cover: the row's stated region, else the label's home market. A confirmed
+  // physical release anywhere else is an alternative in another region (LRG title with a PAL release, Red Art title
+  // with a US release, ...). North America counts as covered by US and vice versa.
+  const covered = new Set();
+  for (const e of r.editions) { const rg = String(e.region || '').toUpperCase(); const hm = byKey.get(e.publisherKey)?.home || []; for (const c of (/^(US|NA|EU|JP|ASIA)$/.test(rg) ? [rg] : hm)) covered.add(c); }
+  for (const l of r.leads) for (const n of l.publishers) for (const c of PUBLISHERS.find((p) => p.name === n)?.home || []) covered.add(c);
+  if (covered.has('US') || covered.has('NA')) { covered.add('US'); covered.add('NA'); covered.add('CA'); }
+  const intl = confirmed.filter((k) => !covered.has(k) && !(k === 'CA' && covered.has('NA')));
   const cats = [];
   if (pubs.length) cats.push(retail.some((t) => !t.review) ? 'LIMITED_AND_RETAIL' : 'LIMITED_ONLY_VERIFIED');
   if (pubs.length > 1) cats.push('MULTIPLE_BOUTIQUE');
@@ -189,7 +195,7 @@ for (const [id, r] of [...rec].sort((a, b) => a[0] - b[0])) {
     editions: r.editions, leads: r.leads,
     retailAlternative: retail.some((t) => !t.review) ? retail.filter((t) => !t.review) : 'unknown',
     retailAlternativeLeads: [...retail.filter((t) => t.review), ...(r.distributionLeads || []).map((d) => ({ basis: d.note, text: `${d.publisher}: ${d.title} (${d.edition || 'edition not stated'})`, source: d.source, review: true }))],
-    internationalAlternative: intl.length ? { regions: intl, basis: 'regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available' } : null,
+    internationalAlternative: intl.length ? { regions: intl, basis: 'regional/availability-v001.json confirmed physical regions outside the markets the limited-print editions cover (stated region, else the label home market); price comparison not available' } : null,
     english: r.editions.some((e) => e.english === 'yes') ? 'yes' : 'unknown',
   });
 }
