@@ -1,18 +1,18 @@
 {
  "generated": "2026-12-18",
  "censusIncluded": 2903,
- "identities": 903,
+ "identities": 934,
  "byTier": {
-  "publisher-catalog": 705,
-  "reference-list": 61,
+  "publisher-catalog": 783,
+  "reference-list": 57,
   "regional-evidence": 9,
-  "dossier-note": 128
+  "dossier-note": 85
  },
  "categories": {
-  "LIMITED_ONLY_VERIFIED": 872,
+  "LIMITED_ONLY_VERIFIED": 903,
   "LIMITED_AND_RETAIL": 31,
-  "MULTIPLE_BOUTIQUE": 57,
-  "INTERNATIONAL_ALTERNATIVE": 381
+  "MULTIPLE_BOUTIQUE": 65,
+  "INTERNATIONAL_ALTERNATIVE": 392
  },
  "byPublisher": {
   "Limited Run Games": 561,
@@ -21,16 +21,16 @@
   "Red Art Games": 140,
   "PixelHeart": 12,
   "Pix'n Love": 25,
-  "eastasiasoft": 45,
+  "eastasiasoft": 71,
   "Play-Asia": 22,
   "First Press Games": 6,
   "Premium Edition Games": 1,
-  "Tesura Games": 14,
+  "Tesura Games": 29,
   "Video Games Plus": 1,
-  "Signature Edition Games": 26,
+  "Signature Edition Games": 24,
   "Special Reserve Games": 21
  },
- "numbered": 460,
+ "numbered": 479,
  "catalogs": [
   {
    "publisher": "Limited Run Games",
@@ -38,6 +38,8 @@
    "researchedAt": "2026-12-18",
    "rows": 935,
    "matched": 710,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 0,
    "blocked": 0
   },
   {
@@ -46,6 +48,8 @@
    "researchedAt": "2026-12-18",
    "rows": 5,
    "matched": 4,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 0,
    "blocked": 5
   },
   {
@@ -54,6 +58,8 @@
    "researchedAt": "2026-12-18",
    "rows": 106,
    "matched": 80,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 0,
    "blocked": 7
   },
   {
@@ -62,6 +68,8 @@
    "researchedAt": "2026-12-18",
    "rows": 172,
    "matched": 155,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 0,
    "blocked": 1
   },
   {
@@ -70,6 +78,8 @@
    "researchedAt": "2026-12-18",
    "rows": 23,
    "matched": 18,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 0,
    "blocked": 0
   },
   {
@@ -78,13 +88,19 @@
    "researchedAt": "2026-12-18",
    "rows": 80,
    "matched": 51,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 0,
    "blocked": 0
   },
   {
    "publisher": "eastasiasoft",
-   "file": null,
-   "rows": 0,
-   "note": "not yet researched"
+   "file": "limited-print/intake/catalogs/eastasiasoft.json",
+   "researchedAt": "2026-12-18",
+   "rows": 60,
+   "matched": 51,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 1,
+   "blocked": 5
   },
   {
    "publisher": "Play-Asia",
@@ -94,34 +110,52 @@
   },
   {
    "publisher": "First Press Games",
-   "file": null,
-   "rows": 0,
-   "note": "not yet researched"
+   "file": "limited-print/intake/catalogs/first-press-games.json",
+   "researchedAt": "2026-12-18",
+   "rows": 20,
+   "matched": 6,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 0,
+   "blocked": 1
   },
   {
    "publisher": "Premium Edition Games",
-   "file": null,
-   "rows": 0,
-   "note": "not yet researched"
+   "file": "limited-print/intake/catalogs/premium-edition-games.json",
+   "researchedAt": "2026-12-18",
+   "rows": 11,
+   "matched": 0,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 6,
+   "blocked": 1
   },
   {
    "publisher": "Tesura Games",
-   "file": null,
-   "rows": 0,
-   "note": "not yet researched"
+   "file": "limited-print/intake/catalogs/tesura-games.json",
+   "researchedAt": "2026-12-18",
+   "rows": 135,
+   "matched": 28,
+   "distributionLeads": 93,
+   "partnerProductsSkipped": 5,
+   "blocked": 0
   },
   {
    "publisher": "Video Games Plus",
-   "file": null,
-   "rows": 0,
-   "note": "not yet researched"
+   "file": "limited-print/intake/catalogs/video-games-plus.json",
+   "researchedAt": "2026-12-18",
+   "rows": 56,
+   "matched": 0,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 54,
+   "blocked": 5
   },
   {
    "publisher": "Signature Edition Games",
    "file": "limited-print/intake/catalogs/signature-edition-games.json",
    "researchedAt": "2026-12-18",
    "rows": 29,
-   "matched": 27,
+   "matched": 24,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 3,
    "blocked": 6
   },
   {
@@ -130,10 +164,12 @@
    "researchedAt": "2026-12-18",
    "rows": 33,
    "matched": 33,
+   "distributionLeads": 0,
+   "partnerProductsSkipped": 0,
    "blocked": 6
   }
  ],
- "unmatchedCatalogRows": 305,
+ "unmatchedCatalogRows": 343,
  "ambiguousCatalogRows": 0,
  "rules": [
   "Publisher branding is not scarcity: a category says which publishers released a game physically, not how rare it is.",
@@ -141,6 +177,7 @@
   "retailAlternative is recorded only from an explicit statement; otherwise it is \"unknown\".",
   "Unmatched catalog rows are not census changes: they are games the census may not track (PS4 title absent, or a different title form) and are listed for review."
  ],
+ "distributionOnlyIdentities": 32,
  "unmatched": [
   {
    "publisher": "Limited Run Games",
@@ -7172,6 +7209,810 @@
    "file": "limited-print/intake/catalogs/pix-n-love.json"
   },
   {
+   "publisher": "eastasiasoft",
+   "publisherKey": "eas",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Oniken + Odallus Collection",
+   "edition": "Limited",
+   "number": "EAS-P4031",
+   "numbered": null,
+   "region": null,
+   "printRun": "1200",
+   "identifiers": {},
+   "date": "March 2020",
+   "status": "shipped",
+   "english": "unknown",
+   "otherPhysicalNoted": "eastasiasoft news/25: \"Individual copies of each title will be available on PS4, with an included display box when both PS4 games are purchased. PS4 copies of each title will be manufactured to a limit of 1,200 physical copies.\" (Oniken: Unstoppable Edition and Odallus: The Dark Call)",
+   "tier": "publisher-catalog",
+   "source": "https://www.eastasiasoft.com/limited-editions",
+   "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+   "file": "limited-print/intake/catalogs/eastasiasoft.json"
+  },
+  {
+   "publisher": "eastasiasoft",
+   "publisherKey": "eas",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Bleed + Bleed 2 Bundle",
+   "edition": "Limited",
+   "number": "EAS-P4012",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "3000",
+   "identifiers": {
+    "sku": "550993"
+   },
+   "date": "January 2018",
+   "status": "shipped",
+   "english": "yes",
+   "otherPhysicalNoted": "eastasiasoft game pages for Bleed and Bleed 2 (Platforms: PS4) list \"Available as: digital, physical\"; no standalone physical product identified on fetched pages",
+   "tier": "publisher-catalog",
+   "source": "https://www.eastasiasoft.com/limited-editions",
+   "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+   "file": "limited-print/intake/catalogs/eastasiasoft.json"
+  },
+  {
+   "publisher": "eastasiasoft",
+   "publisherKey": "eas",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Pretty Girls Game Collection",
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "number": null,
+   "numbered": null,
+   "region": "UK/EU (PEGI-rated version; sold via Funbox Media Ltd online store, Amazon UK)",
+   "printRun": null,
+   "identifiers": {},
+   "date": "August 5th, 2022 (official release date per announcement)",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Nintendo Switch physical also announced (with stylus). Contents: Pretty Girls Mahjong Solitaire, Delicious! Pretty Girls Mahjong Solitaire, Pretty Girls Panic!, Pretty Girls Klondike Solitaire. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "tier": "publisher-catalog",
+   "source": "https://www.eastasiasoft.com/news/437/Popular-lewd-puzzle-series-gets-physical-for-the-first-time-with-Pretty-Girls-Game-Collection",
+   "sourceFetched": "https://www.eastasiasoft.com/news/437/Popular-lewd-puzzle-series-gets-physical-for-the-first-time-with-Pretty-Girls-Game-Collection",
+   "file": "limited-print/intake/catalogs/eastasiasoft.json"
+  },
+  {
+   "publisher": "eastasiasoft",
+   "publisherKey": "eas",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Pretty Girls Game Collection II",
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "number": null,
+   "numbered": null,
+   "region": "UK/EU (sold via Funbox Media Ltd)",
+   "printRun": null,
+   "identifiers": {},
+   "date": "September 16th, 2022 (official release date per announcement)",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced. Contents: Pretty Girls Panic! PLUS, Pretty Girls Mahjong Solitaire - Blue, Pretty Girls Mahjong Solitaire - Green, Poker Pretty Girls Battle: Fantasy World Edition. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "tier": "publisher-catalog",
+   "source": "https://www.eastasiasoft.com/news/467/Four-more-lewd-puzzlers-get-physical-for-the-first-time-in-Pretty-Girls-Game-Collection-II",
+   "sourceFetched": "https://www.eastasiasoft.com/news/467/Four-more-lewd-puzzlers-get-physical-for-the-first-time-in-Pretty-Girls-Game-Collection-II",
+   "file": "limited-print/intake/catalogs/eastasiasoft.json"
+  },
+  {
+   "publisher": "eastasiasoft",
+   "publisherKey": "eas",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Pretty Girls Game Collection III",
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "number": null,
+   "numbered": null,
+   "region": "UK/EU (sold via Funbox Media Ltd online store, Amazon UK)",
+   "printRun": null,
+   "identifiers": {},
+   "date": "May 12th, 2023 (official release date per announcement)",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced. Contents: Pretty Girls Breakers!, Pretty Girls Rivers, Pretty Girls Speed, Poker Pretty Girls Battle: Texas Hold'em. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "tier": "publisher-catalog",
+   "source": "https://www.eastasiasoft.com/news/507/Four-more-lewd-puzzlers-get-physical-for-the-first-time-in-Pretty-Girls-Game-Collection-III",
+   "sourceFetched": "https://www.eastasiasoft.com/news/507/Four-more-lewd-puzzlers-get-physical-for-the-first-time-in-Pretty-Girls-Game-Collection-III",
+   "file": "limited-print/intake/catalogs/eastasiasoft.json"
+  },
+  {
+   "publisher": "eastasiasoft",
+   "publisherKey": "eas",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Pretty Girls Game Collection IV",
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "number": null,
+   "numbered": null,
+   "region": "UK/EU (PEGI-rated; sold via Funbox Media Ltd online store, Amazon UK)",
+   "printRun": null,
+   "identifiers": {},
+   "date": "September 20th, 2024 (official release date per announcement)",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced. Contents: Pretty Girls 2048 Strike, Pretty Girls Breakers! PLUS, Pretty Girls Escape, Pretty Girls Tile Match. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "tier": "publisher-catalog",
+   "source": "https://www.eastasiasoft.com/news/616/Funbox-Media-Ltd-announce-the-upcoming-physical-release-of--Pretty-Girls-Game-Collection-IV-for-the-Nintendo-Switch-and-PlayStation-4",
+   "sourceFetched": "https://www.eastasiasoft.com/news/616/Funbox-Media-Ltd-announce-the-upcoming-physical-release-of--Pretty-Girls-Game-Collection-IV-for-the-Nintendo-Switch-and-PlayStation-4",
+   "file": "limited-print/intake/catalogs/eastasiasoft.json"
+  },
+  {
+   "publisher": "eastasiasoft",
+   "publisherKey": "eas",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Pretty Girls Game Collection V",
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "November 6th (year not stated in fetched text)",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced. Contents: Pretty Girls Escape PLUS, Pretty Girls Klondike Solitaire PLUS, Pretty Girls Pop Match, Pretty Girls Four Kings Solitaire. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "tier": "publisher-catalog",
+   "source": "https://www.eastasiasoft.com/news/784/Funbox-Media-Ltd-announce-the-upcoming-physical-release-of-Pretty-Girls-Game-Collection-V-for-the-Nintendo-Switch-and-PlayStation-4",
+   "sourceFetched": "https://www.eastasiasoft.com/news/784/Funbox-Media-Ltd-announce-the-upcoming-physical-release-of-Pretty-Girls-Game-Collection-V-for-the-Nintendo-Switch-and-PlayStation-4",
+   "file": "limited-print/intake/catalogs/eastasiasoft.json"
+  },
+  {
+   "publisher": "eastasiasoft",
+   "publisherKey": "eas",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Bishoujo Battle: Double Strike!",
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": null,
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced (with stylus). Contents: Bishoujo Battle Mahjong Solitaire + Bishoujo Battle Cyber Panic!. Partnership with UK-based publisher Funbox Media Ltd.",
+   "tier": "publisher-catalog",
+   "source": "https://www.eastasiasoft.com/news/412/Bishoujo-Battle-Double-Strike-2in1-Physical-Release-Incoming",
+   "sourceFetched": "https://www.eastasiasoft.com/news/412/Bishoujo-Battle-Double-Strike-2in1-Physical-Release-Incoming",
+   "file": "limited-print/intake/catalogs/eastasiasoft.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Rival Megagun Sony PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "number": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 2000,
+   "identifiers": {},
+   "date": null,
+   "status": "shipped",
+   "english": "unknown",
+   "otherPhysicalNoted": "Switch Regular & JP Regular editions also sold; in-stock collection lists PS4 RE (https://firstpressgames.com/collections/in-stock)",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/rival-megagun-sony-playstation-4-regular-edition",
+   "sourceFetched": "https://firstpressgames.com/products/rival-megagun-sony-playstation-4-regular-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Mulaka PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "number": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 2000,
+   "identifiers": {},
+   "date": null,
+   "status": "shipped",
+   "english": "yes",
+   "otherPhysicalNoted": "Page: 'The PS4 and Switch Editions each have unique collector coin-motives with own limitation numbering.' Print run 2000 from Triple Set #1 page. Listed in in-stock collection",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/mulaka-playstation-4-regular-edition",
+   "sourceFetched": "https://firstpressgames.com/products/mulaka-playstation-4-regular-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Psychotic Adventures Origins PlayStation 4 Regular Edition (Coming Soon)",
+   "edition": "Regular",
+   "number": "FPP4-002A",
+   "numbered": true,
+   "region": null,
+   "printRun": 1500,
+   "identifiers": {},
+   "date": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "english": "yes",
+   "otherPhysicalNoted": "Compilation of Agatha Knife + MechaNika. Product page says 1500 copies; Triple Set #1 page says Regular 1200 pcs. Switch RE/CE also planned (FPNS-006)",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/psychotic-adventures-origins-playstation-4-regular-edition",
+   "sourceFetched": "https://firstpressgames.com/products/psychotic-adventures-origins-playstation-4-regular-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Psychotic Adventures Origins PlayStation 4 Collector's Edition (Coming Soon)",
+   "edition": "Collector's",
+   "number": "FPP4-002A/B",
+   "numbered": true,
+   "region": null,
+   "printRun": 250,
+   "identifiers": {},
+   "date": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "english": "yes",
+   "otherPhysicalNoted": "Product page: limited to 250 copies; Triple Set #1 page: 'Limited Edition 500 pcs'",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/psychotic-adventures-origins-playstation-4-collectors-edition",
+   "sourceFetched": "https://firstpressgames.com/products/psychotic-adventures-origins-playstation-4-collectors-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Sony PlayStation 4 Triple Set #1 (Coming Soon)",
+   "edition": "Triple Set (Rival Megagun + Mulaka + Psychotic Adventures Origins Regular Editions)",
+   "number": "FPP4-001A, 002A, 003A",
+   "numbered": null,
+   "region": null,
+   "printRun": 200,
+   "identifiers": {},
+   "date": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "english": "unknown",
+   "otherPhysicalNoted": "Bundle of three PS4 Regular Editions; set limited to 200",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/sony-playstation-4-triple-set-1",
+   "sourceFetched": "https://firstpressgames.com/products/sony-playstation-4-triple-set-1",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Ginga Force PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "number": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 2750,
+   "identifiers": {},
+   "date": null,
+   "status": "unknown",
+   "english": "yes",
+   "otherPhysicalNoted": "Gematsu 2021-01-14: physical editions with Rising Star Games; Ginga Force had a Japan-only Xbox 360 physical release (per page)",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/ginga-force-playstation-4-regular-edition",
+   "sourceFetched": "https://firstpressgames.com/products/ginga-force-playstation-4-regular-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Natsuki Chronicles PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "number": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 2750,
+   "identifiers": {},
+   "date": null,
+   "status": "shipped",
+   "english": "yes",
+   "otherPhysicalNoted": "Listed in in-stock collection",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/natsuki-chronicles-playstation-4-regular-edition",
+   "sourceFetched": "https://firstpressgames.com/products/natsuki-chronicles-playstation-4-regular-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Ginga Force & Natsuki Chronicles PlayStation 4 Super Collector's Edition Bundle",
+   "edition": "Super Collector's Edition Bundle",
+   "number": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 250,
+   "identifiers": {},
+   "date": null,
+   "status": "unknown",
+   "english": "yes",
+   "otherPhysicalNoted": "Contains both games' contents; sold out on store",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/ginga-force-natsuki-chronicles-playstation-4-super-collectors-edition-bundle",
+   "sourceFetched": "https://firstpressgames.com/products/ginga-force-natsuki-chronicles-playstation-4-super-collectors-edition-bundle",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Underhero PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "number": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 1500,
+   "identifiers": {},
+   "date": "Blog 'Underhero PS4 Regular Edition Unboxing Video' dated 18 May (year not shown in extract) calls it 'our latest release'",
+   "status": "shipped",
+   "english": "unknown",
+   "otherPhysicalNoted": "Switch RE (EN/JP) and CE planned (FPNS-008). Source for shipped status: https://firstpressgames.com/blogs/news/underhero-ps4-regular-edition-unboxing-video",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/underhero-playstation-4-regular-edition",
+   "sourceFetched": "https://firstpressgames.com/products/underhero-playstation-4-regular-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Underhero PlayStation 4 Collector's Edition (Coming Soon)",
+   "edition": "Collector's",
+   "number": "FPP4-004A",
+   "numbered": true,
+   "region": null,
+   "printRun": 250,
+   "identifiers": {},
+   "date": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "english": "unknown",
+   "otherPhysicalNoted": "EN/JP per release-progress page",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/underhero-playstation-4-collectors-edition",
+   "sourceFetched": "https://firstpressgames.com/products/underhero-playstation-4-collectors-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Sydney Hunter and the Curse of the Mayan PlayStation 4 Regular Edition (Coming Soon)",
+   "edition": "Regular",
+   "number": "FPP4-008A (as printed on release-progress page; same code also printed for Chained Echoes)",
+   "numbered": true,
+   "region": null,
+   "printRun": 1250,
+   "identifiers": {},
+   "date": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "english": "yes",
+   "otherPhysicalNoted": "Region-free per page. Switch RE (EN/JP) and CE also planned (FPNS-011)",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/sydney-hunter-and-the-curse-of-the-mayan-playstation-4-regular-edition",
+   "sourceFetched": "https://firstpressgames.com/products/sydney-hunter-and-the-curse-of-the-mayan-playstation-4-regular-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Sydney Hunter and the Curse of the Mayan PlayStation 4 Collector's Edition (Coming Soon)",
+   "edition": "Collector's",
+   "number": "FPP4-008A/B (as printed)",
+   "numbered": true,
+   "region": null,
+   "printRun": 250,
+   "identifiers": {},
+   "date": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "english": "yes",
+   "otherPhysicalNoted": null,
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/sydney-hunter-and-the-curse-of-the-mayan-playstation-4-collectors-edition",
+   "sourceFetched": "https://firstpressgames.com/products/sydney-hunter-and-the-curse-of-the-mayan-playstation-4-collectors-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Chained Echoes PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "number": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 5000,
+   "identifiers": {},
+   "date": "Blog: 'Chained Echoes for PlayStation 4 – Regular Editions now in stock'",
+   "status": "shipped",
+   "english": "yes",
+   "otherPhysicalNoted": "Listed in in-stock collection. Switch RE/CE/SCE and PC DVD editions on release-progress page",
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/chained-echoes-playstation-4-regular-edition",
+   "sourceFetched": "https://firstpressgames.com/products/chained-echoes-playstation-4-regular-edition",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "First Press Games",
+   "publisherKey": "fpg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Chained Echoes PlayStation 4 Super Collector's Edition (Sold Out)",
+   "edition": "Super Collector's",
+   "number": "FPP4-008A/B (as printed)",
+   "numbered": true,
+   "region": null,
+   "printRun": 50,
+   "identifiers": {},
+   "date": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "english": "yes",
+   "otherPhysicalNoted": null,
+   "tier": "publisher-catalog",
+   "source": "https://firstpressgames.com/products/chained-echoes-playstation-4-super-collectors-edition-preorder",
+   "sourceFetched": "https://firstpressgames.com/products/chained-echoes-playstation-4-super-collectors-edition-preorder",
+   "file": "limited-print/intake/catalogs/first-press-games.json"
+  },
+  {
+   "publisher": "Premium Edition Games",
+   "publisherKey": "peg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Phoenotopia Awakening - PS4 Steelbook Edition & Soundtrack",
+   "edition": "Steelbook Edition",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "sku": "PE001PS4"
+   },
+   "date": "Preorders opened February 27, 2023; 'Release Date EST 2027: Coming Soon'",
+   "status": "preorder",
+   "english": "unknown",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered). Part of 'PlayStation Series 1 Preorder Mega Pack' (3 PS4 + 1 PS5)",
+   "tier": "publisher-catalog",
+   "source": "https://premiumeditiongames.com/products/phoenotopia-awakening-ps4-edition",
+   "sourceFetched": "https://premiumeditiongames.com/products/phoenotopia-awakening-ps4-edition",
+   "file": "limited-print/intake/catalogs/premium-edition-games.json"
+  },
+  {
+   "publisher": "Premium Edition Games",
+   "publisherKey": "peg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Rack N Ruin - PS4 Steelbook Edition & Soundtrack",
+   "edition": "Steelbook Edition",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "sku": "PE002PS4"
+   },
+   "date": "Preorders opened March 13, 2023; 'Release Date EST 2027: Coming Soon'",
+   "status": "preorder",
+   "english": "unknown",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered)",
+   "tier": "publisher-catalog",
+   "source": "https://premiumeditiongames.com/products/rack-n-ruin-ps4-edition",
+   "sourceFetched": "https://premiumeditiongames.com/products/rack-n-ruin-ps4-edition",
+   "file": "limited-print/intake/catalogs/premium-edition-games.json"
+  },
+  {
+   "publisher": "Premium Edition Games",
+   "publisherKey": "peg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Music Racer Ultimate - PS4 Steelbook Edition & Soundtrack",
+   "edition": "Steelbook Edition",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "Preorders opened March 27, 2023; Release Date TBD",
+   "status": "preorder",
+   "english": "unknown",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered). PS5 Steelbook Edition also listed (SKU PE003PS4 on the PS5 product)",
+   "tier": "publisher-catalog",
+   "source": "https://premiumeditiongames.com/products/music-racer-ps4-edition",
+   "sourceFetched": "https://premiumeditiongames.com/products/music-racer-ps4-edition",
+   "file": "limited-print/intake/catalogs/premium-edition-games.json"
+  },
+  {
+   "publisher": "Premium Edition Games",
+   "publisherKey": "peg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "CARL - Steelbook Edition (PS4) (PRE-ORDER)",
+   "edition": "Steelbook Edition",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "Preorders opened August 19, 2024; Release Date TBD; Series 9 Mega Pack page: estimated Q2 2025",
+   "status": "preorder",
+   "english": "unknown",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered). Series 9 also includes Retro and Standard (non-PS) editions of CARL",
+   "tier": "publisher-catalog",
+   "source": "https://premiumeditiongames.com/products/carl-steelbook-edition-ps4",
+   "sourceFetched": "https://premiumeditiongames.com/products/carl-steelbook-edition-ps4",
+   "file": "limited-print/intake/catalogs/premium-edition-games.json"
+  },
+  {
+   "publisher": "Premium Edition Games",
+   "publisherKey": "peg",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Bot Gaiden - Steelbook Edition (PS4) (PRE-ORDER)",
+   "edition": "Steelbook Edition",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "Preorders opened August 5, 2024; Release Date TBD; Series 9 Mega Pack page: estimated Q2 2025",
+   "status": "preorder",
+   "english": "unknown",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered). PS5 Steelbook Edition also listed. Homepage showed Bot Gaiden Steelbook PS4 at $59.95 with steelbook variant sold out/unavailable",
+   "tier": "publisher-catalog",
+   "source": "https://premiumeditiongames.com/products/bot-gaiden-steelbook-edition-ps4",
+   "sourceFetched": "https://premiumeditiongames.com/products/bot-gaiden-steelbook-edition-ps4",
+   "file": "limited-print/intake/catalogs/premium-edition-games.json"
+  },
+  {
+   "publisher": "Tesura Games",
+   "publisherKey": "tes",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Dead Cells: Return to Castlevania",
+   "edition": "Signature Ed.",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "11/08/2023",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5",
+   "tier": "publisher-catalog",
+   "source": "https://tesuragames.com/juegos/dead-cells-return-to-castlevania/",
+   "sourceFetched": "https://tesuragames.com/juegos/dead-cells-return-to-castlevania/",
+   "file": "limited-print/intake/catalogs/tesura-games.json"
+  },
+  {
+   "publisher": "Tesura Games",
+   "publisherKey": "tes",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Hammerwatch II: The Chronicles Edition",
+   "edition": "Chronicles Ed.",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "31/12/2023",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+   "tier": "publisher-catalog",
+   "source": "https://tesuragames.com/juegos/hammerwatch-ii-the-chronicles-edition/",
+   "sourceFetched": "https://tesuragames.com/juegos/hammerwatch-ii-the-chronicles-edition/",
+   "file": "limited-print/intake/catalogs/tesura-games.json"
+  },
+  {
+   "publisher": "Tesura Games",
+   "publisherKey": "tes",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Ankora & Deiland",
+   "edition": "Collector's Ed",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "31/03/2023",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+   "tier": "publisher-catalog",
+   "source": "https://tesuragames.com/juegos/ankora-deiland/",
+   "sourceFetched": "https://tesuragames.com/juegos/ankora-deiland/",
+   "file": "limited-print/intake/catalogs/tesura-games.json"
+  },
+  {
+   "publisher": "Tesura Games",
+   "publisherKey": "tes",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "WWI: Isonzo – Italian Front",
+   "edition": "Deluxe Ed",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "13/09/2022",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Catalogue card platform icons: ps4, ps5, xboxone, xboxseriesx",
+   "tier": "publisher-catalog",
+   "source": "https://tesuragames.com/juegos/isonzo/",
+   "sourceFetched": "https://tesuragames.com/juegos/isonzo/",
+   "file": "limited-print/intake/catalogs/tesura-games.json"
+  },
+  {
+   "publisher": "Tesura Games",
+   "publisherKey": "tes",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Doctor Who: Duo Bundle",
+   "edition": "Deluxe Ed.",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "29/11/2022",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, xboxone, xboxseriesx",
+   "tier": "publisher-catalog",
+   "source": "https://tesuragames.com/juegos/doctor-who-duo-bundle/",
+   "sourceFetched": "https://tesuragames.com/juegos/doctor-who-duo-bundle/",
+   "file": "limited-print/intake/catalogs/tesura-games.json"
+  },
+  {
+   "publisher": "Tesura Games",
+   "publisherKey": "tes",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Space Invaders Forever",
+   "edition": "Special Ed.",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "11/02/21",
+   "status": "unknown",
+   "english": "yes",
+   "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+   "tier": "publisher-catalog",
+   "source": "https://tesuragames.com/juegos/space-invaders-forever/",
+   "sourceFetched": "https://tesuragames.com/juegos/space-invaders-forever/",
+   "file": "limited-print/intake/catalogs/tesura-games.json"
+  },
+  {
+   "publisher": "Tesura Games",
+   "publisherKey": "tes",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Summer In Mara",
+   "edition": "Collector's Ed.",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "Enero 2022",
+   "status": "unknown",
+   "english": "yes",
+   "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+   "tier": "publisher-catalog",
+   "source": "https://tesuragames.com/juegos/summer-in-mara/",
+   "sourceFetched": "https://tesuragames.com/juegos/summer-in-mara/",
+   "file": "limited-print/intake/catalogs/tesura-games.json"
+  },
+  {
+   "publisher": "Tesura Games",
+   "publisherKey": "tes",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "Train Sim World 2 – Rush Hour: Deluxe Edition",
+   "edition": "Deluxe Ed.",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "19/11/21",
+   "status": "unknown",
+   "english": "yes",
+   "otherPhysicalNoted": "Catalogue card platform icons: ps4, ps5, xboxone, xboxseriesx",
+   "tier": "publisher-catalog",
+   "source": "https://tesuragames.com/juegos/train-sim-world-2-rush-hour-deluxe-edition/",
+   "sourceFetched": "https://tesuragames.com/juegos/train-sim-world-2-rush-hour-deluxe-edition/",
+   "file": "limited-print/intake/catalogs/tesura-games.json"
+  },
+  {
+   "publisher": "Tesura Games",
+   "publisherKey": "tes",
+   "distributor": null,
+   "publisherNamed": null,
+   "title": "The Catch Carp & Coarse – Collector’s Edition",
+   "edition": "Collector's Ed.",
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {},
+   "date": "25/02/21",
+   "status": "unknown",
+   "english": "yes",
+   "otherPhysicalNoted": "Catalogue card platform icons: ps4, xboxone, xboxseriesx",
+   "tier": "publisher-catalog",
+   "source": "https://tesuragames.com/juegos/the-catch-carp-coarse-collectors-edition/",
+   "sourceFetched": "https://tesuragames.com/juegos/the-catch-carp-coarse-collectors-edition/",
+   "file": "limited-print/intake/catalogs/tesura-games.json"
+  },
+  {
+   "publisher": "Video Games Plus",
+   "publisherKey": "vgp",
+   "distributor": "Video Games Plus",
+   "publisherNamed": null,
+   "title": "The Eternal Castle [REMASTERED]",
+   "edition": null,
+   "number": null,
+   "numbered": null,
+   "region": null,
+   "printRun": 1500,
+   "identifiers": {},
+   "date": "pre-order October 26th, 2022 11AM EST",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": null,
+   "tier": "reference-list",
+   "source": "https://limitedgamenews.com/2022/10/25/the-eternal-castle-remastered-playstation-4/",
+   "sourceFetched": "https://limitedgamenews.com/2022/10/25/the-eternal-castle-remastered-playstation-4/",
+   "file": "limited-print/intake/catalogs/video-games-plus.json"
+  },
+  {
+   "publisher": "Video Games Plus",
+   "publisherKey": "vgp",
+   "distributor": "Video Games Plus",
+   "publisherNamed": null,
+   "title": "Leisure Suit Larry: Wet Dreams Saga",
+   "edition": null,
+   "number": null,
+   "numbered": null,
+   "region": "US (ESRB)",
+   "printRun": null,
+   "identifiers": {},
+   "date": "Immediate (listing May 10, 2024)",
+   "status": "unknown",
+   "english": "unknown",
+   "otherPhysicalNoted": null,
+   "tier": "reference-list",
+   "source": "https://limitedgamenews.com/2024/05/25/leisure-suit-larry-wet-dreams-saga-playstation-4/",
+   "sourceFetched": "https://limitedgamenews.com/2024/05/25/leisure-suit-larry-wet-dreams-saga-playstation-4/",
+   "file": "limited-print/intake/catalogs/video-games-plus.json"
+  },
+  {
    "publisher": "Signature Edition Games",
    "publisherKey": "sig",
    "distributor": "Signature Edition Games",
@@ -7214,5 +8055,437 @@
    "file": "limited-print/intake/catalogs/signature-edition-games.json"
   }
  ],
- "ambiguous": []
+ "ambiguous": [],
+ "distributionOnly": [
+  {
+   "id": 84,
+   "title": "Aragami 2",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Aragami 2",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/aragami-2/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 278,
+   "title": "Cris Tales",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Cris Tales",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/cris-tales/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 287,
+   "title": "Curved Space",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Curved Space",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/curved-space/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 741,
+   "title": "Maid of Sker",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Maid of Sker",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/maid-of-sker/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 1325,
+   "title": "Time on Frog Island",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Time on Frog Island",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/time-on-frog-island/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 1599,
+   "title": "Deeeer Simulator",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "DEEEER SIMULATOR",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/deeeer-simulator/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2079,
+   "title": "Among Us",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Among Us",
+     "edition": "Crewmate Ed.",
+     "source": "https://tesuragames.com/juegos/among-us/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    },
+    {
+     "publisher": "Tesura Games",
+     "title": "Among Us",
+     "edition": "Impostor Ed.",
+     "source": "https://tesuragames.com/juegos/among-us/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    },
+    {
+     "publisher": "Tesura Games",
+     "title": "Among Us",
+     "edition": "Ejected Ed.",
+     "source": "https://tesuragames.com/juegos/among-us/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2268,
+   "title": "In Nightmare",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "In Nightmare",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/in-nightmare/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2278,
+   "title": "Astria Ascending",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Astria Ascending",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/astria-ascending/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2309,
+   "title": "Foreclosed",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Foreclosed",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/foreclosed/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2340,
+   "title": "Rustler",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Rustler",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/rustler/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2359,
+   "title": "Trash Sailors",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Trash Sailors",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/trash-sailors/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2534,
+   "title": "Bramble: The Mountain King",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Bramble: The Mountain King",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/bramble-the-mountain-king/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2561,
+   "title": "Dariusburst: Another Chronicle EX+",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Dariusburst: Another Chronicle EX+",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/dariusburst-another-chronicle-ex-plus/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2578,
+   "title": "FOBIA: St. Dinfna Hotel",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Fobia – St. Dinfna Hotel",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/fobia-st-dinfna-hotel/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2581,
+   "title": "G-Darius HD",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "G-Darius HD",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/g-darius-hd/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2620,
+   "title": "Jitsu Squad",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Jitsu Squad",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/jitsu-squad/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2633,
+   "title": "Kaze and the Wild Masks",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Kaze and the Wild Masks",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/kaze-and-the-wild-masks/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2654,
+   "title": "NERF Legends",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Nerf Legends",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/nerf-legends/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2738,
+   "title": "Taxi Chaos",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Taxi Chaos",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/taxi-chaos/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2789,
+   "title": "Double Dragon Gaiden: Rise of the Dragons",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Double Dragon Gaiden: Rise of the Dragons",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/double-dragon-gaiden-rise-of-the-dragons/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2925,
+   "title": "The Last Stand: Aftermath",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "The Last Stand Aftermath",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/the-last-stand-aftermath/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2965,
+   "title": "Where the Heart Leads",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Where the heart leads",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/where-the-heart-leads/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2983,
+   "title": "Severed Steel",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Severed Steel",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/severed-steel/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2993,
+   "title": "Train Sim World 3",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Train Sim World 3",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/train-sim-world-3/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2994,
+   "title": "Monster Harvest",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Monster Harvest",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/monster-harvest/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 2998,
+   "title": "Slaycation Paradise",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Slaycation Paradise",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/slaycation-paradise/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 3019,
+   "title": "Kukoos: Lost Pets",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Kukoos: Lost Pets",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/kukoos-lost-pets/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 3024,
+   "title": "Monster Crown",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Monster Crown",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/monster-crown/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 3026,
+   "title": "Can't Drive This",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Can’t Drive This",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/cant-drive-this/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 3047,
+   "title": "Them's Fightin' Herds",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Them’s Fightin’ Herds",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/thems-fightin-herds/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  },
+  {
+   "id": 3077,
+   "title": "Let's Build a Zoo",
+   "leads": [
+    {
+     "publisher": "Tesura Games",
+     "title": "Let’s Build a Zoo",
+     "edition": "Standard",
+     "source": "https://tesuragames.com/juegos/lets-build-a-zoo/",
+     "note": "standard edition in a distributor catalogue (platform from catalogue icon); verify"
+    }
+   ]
+  }
+ ]
 }

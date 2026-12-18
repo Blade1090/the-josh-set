@@ -41,8 +41,8 @@ export const PUBLISHERS = [
   { key: 'pla', name: 'Play-Asia', file: 'play-asia.json', domains: ['play-asia.com'], re: /\bplay-?asia\b/i },
   { key: 'fpg', name: 'First Press Games', file: 'first-press-games.json', domains: ['firstpressgames.com'], re: /\bfirst press games\b/i },
   { key: 'peg', name: 'Premium Edition Games', file: 'premium-edition-games.json', domains: ['premiumeditiongames.com'], re: /\bpremium edition games\b/i },
-  { key: 'tes', name: 'Tesura Games', file: 'tesura-games.json', domains: ['tesuragames.com'], re: /\btesura\b/i },
-  { key: 'vgp', name: 'Video Games Plus', file: 'video-games-plus.json', domains: ['videogamesplus.ca'], re: /\bvideo ?games ?plus\b|\bVGP\b/ },
+  { key: 'tes', name: 'Tesura Games', file: 'tesura-games.json', domains: ['tesuragames.com'], re: /\btesura\b/i, distributor: true },
+  { key: 'vgp', name: 'Video Games Plus', file: 'video-games-plus.json', domains: ['videogamesplus.ca'], re: /\bvideo ?games ?plus\b|\bVGP\b/, sellerUnless: /exclusiv/i },
   { key: 'sig', name: 'Signature Edition Games', file: 'signature-edition-games.json', domains: ['signatureeditiongames.com'], re: /\bsignature edition games\b/i },
   { key: 'srv', name: 'Special Reserve Games', file: 'special-reserve-games.json', domains: ['specialreservegames.com'], re: /\bspecial reserve games\b/i },
 ];
@@ -75,7 +75,7 @@ function match(title) {
 }
 
 // ---- collect editions ---------------------------------------------------------------------------------------------
-const rec = new Map(); // id -> { editions: [], leads: [] }
+const rec = new Map(); // id -> { editions: [], leads: [], distributionLeads? }
 const R = (id) => { if (!rec.has(id)) rec.set(id, { editions: [], leads: [] }); return rec.get(id); };
 const unmatched = [], ambiguousRows = [], catalogs = [];
 
@@ -85,7 +85,19 @@ for (const p of PUBLISHERS) {
   const doc = JSON.parse(fs.readFileSync(f, 'utf8'));
   const rows = (doc.rows || []).filter((r) => !r.platform || /ps4|playstation 4/i.test(r.platform));
   let m = 0;
+  const leadsOnly = [], skipped = [];
   for (const r of rows) {
+    // A shop's partner product (another label's release it merely sells) is not that publisher's edition.
+    const named = r.publisherStatedOnPage || r.publisherStated;
+    if (r.sourceType === 'retailer' && (!named || !p.re.test(named))) { skipped.push(r.title); continue; }
+    // A store acting only as seller/distributor of another label's release (e.g. VGP stocking Red Art discs) is skipped.
+    if (p.sellerUnless && !p.sellerUnless.test(r.vgpRole || r.edition || '')) { skipped.push(r.title); continue; }
+    // Distributor catalogues (Tesura) mix their own limited/collector editions with ordinary distribution of other
+    // publishers' standard editions, so only an edition that is itself special counts; the rest are leads.
+    if (p.distributor && !/limited|collector|special|signature|numbered|steelbook|chronicles|legacy|executive|deluxe/i.test(r.edition || '')) {
+      const res = match(r.title); if (res?.id) R(res.id).distributionLeads = [...(R(res.id).distributionLeads || []), { publisher: p.name, title: r.title, edition: r.edition || null, source: r.productUrl || r.sourceUrl, note: 'standard edition in a distributor catalogue (platform from catalogue icon); verify' }];
+      leadsOnly.push(r.title); continue;
+    }
     const res = match(r.title);
     const tier = r.sourceType === 'wiki-list' ? 'reference-list' : r.sourceType === 'publisher' ? 'publisher-catalog' : 'reference-list';
     const ed = {
@@ -105,7 +117,7 @@ for (const p of PUBLISHERS) {
     else if (res?.ambiguous) ambiguousRows.push({ ...ed, candidates: res.ambiguous.map((i) => ({ id: i, title: census.byId.get(i).title })) });
     else unmatched.push(ed);
   }
-  catalogs.push({ publisher: p.name, file: `limited-print/intake/catalogs/${p.file}`, researchedAt: doc.researchedAt || null, rows: rows.length, matched: m, blocked: (doc.blocked || []).length });
+  catalogs.push({ publisher: p.name, file: `limited-print/intake/catalogs/${p.file}`, researchedAt: doc.researchedAt || null, rows: rows.length, matched: m, distributionLeads: leadsOnly.length, partnerProductsSkipped: skipped.length, blocked: (doc.blocked || []).length });
 }
 
 // Regional-layer evidence on a publisher's own domain.
@@ -140,10 +152,11 @@ for (const f of fs.existsSync(DIR) ? fs.readdirSync(DIR).filter((n) => /^verifie
 // ---- classify -------------------------------------------------------------------------------------------------------
 const STANDARD_RETAIL = /\bstandard (?:ps4 )?(?:physical|retail)|\bretail (?:release|edition|distribution|copies|disc)|\bwide(?:ly)? retail|\bmainstream retail/i;
 const RETAIL_HINT = /\b(standard retail|retail release|retail edition|wide retail|also (?:released|available) (?:at|in) retail|published by (?!limited run)|from (?!limited run|strictly|red art|super rare|play-?asia|eastasiasoft|pixel ?heart|tesura)[A-Z][\w&.' -]+ (?:games|interactive|entertainment|digital|studios?|publishing|inc\.?)\b)/i;
-const identities = [];
+const identities = [], distributionOnly = [];
 for (const [id, r] of [...rec].sort((a, b) => a[0] - b[0])) {
   const x = census.byId.get(id);
   const pubs = [...new Set([...r.editions.map((e) => e.publisher), ...r.leads.flatMap((l) => l.publishers)])];
+  if (!pubs.length) { distributionOnly.push({ id, title: x.title, leads: r.distributionLeads || [] }); continue; }
   const strong = r.editions.filter((e) => e.tier !== 'dossier-note');
   const note = noteFor(x)?.b || null;
   // A standard retail alternative is recorded only from an explicit statement: a catalog row's otherPhysicalNoted, or
@@ -175,7 +188,7 @@ for (const [id, r] of [...rec].sort((a, b) => a[0] - b[0])) {
     numbered: r.editions.some((e) => e.numbered === true) ? true : r.editions.some((e) => e.numbered === false) ? false : null,
     editions: r.editions, leads: r.leads,
     retailAlternative: retail.some((t) => !t.review) ? retail.filter((t) => !t.review) : 'unknown',
-    retailAlternativeLeads: retail.filter((t) => t.review),
+    retailAlternativeLeads: [...retail.filter((t) => t.review), ...(r.distributionLeads || []).map((d) => ({ basis: d.note, text: `${d.publisher}: ${d.title} (${d.edition || 'edition not stated'})`, source: d.source, review: true }))],
     internationalAlternative: intl.length ? { regions: intl, basis: 'regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available' } : null,
     english: r.editions.some((e) => e.english === 'yes') ? 'yes' : 'unknown',
   });
@@ -199,7 +212,7 @@ const audit = {
 };
 fs.mkdirSync(DIR, { recursive: true });
 fs.writeFileSync(path.join(DIR, 'registry-v001.json'), JSON.stringify({ schema: 1, name: 'ShelfCheck limited-print registry', status: 'review', generated: audit.generated, publishers: PUBLISHERS.map(({ re, ...p }) => p), identities }, null, 1) + '\n');
-fs.writeFileSync(path.join(DIR, 'audit-v001.json'), JSON.stringify({ ...audit, unmatched, ambiguous: ambiguousRows }, null, 1) + '\n');
+fs.writeFileSync(path.join(DIR, 'audit-v001.json'), JSON.stringify({ ...audit, distributionOnlyIdentities: distributionOnly.length, unmatched, ambiguous: ambiguousRows, distributionOnly }, null, 1) + '\n');
 // Compact app layer: id -> [categoryBits, publisherKeys, numbered(1/0/-1), tierRank]
 const BIT = { LIMITED_ONLY_VERIFIED: 1, LIMITED_AND_RETAIL: 2, MULTIPLE_BOUTIQUE: 4, INTERNATIONAL_ALTERNATIVE: 8 };
 const TIER = { 'publisher-catalog': 3, 'reference-list': 2, 'regional-evidence': 2, 'dossier-note': 1 };

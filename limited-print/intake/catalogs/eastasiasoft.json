@@ -1,0 +1,2129 @@
+{
+ "publisher": "eastasiasoft",
+ "researchedAt": "2026-12-18",
+ "sourcesUsed": [
+  {
+   "url": "https://www.eastasiasoft.com/limited-editions",
+   "what": "Official Limited Editions list, HTML parsed in full (206 entries, 51 tagged PS4): title, units, product code, release date, Regular Edition flag, buy link. Page: releases 'available online at Playasia and selected shops in Southeast Asia'."
+  },
+  {
+   "url": "https://www.eastasiasoft.com/games/compileGameList.php",
+   "what": "Site's game-list endpoint (platform=PS4, formats=physical): 103 games; each game page fetched (fact sheet, 'Available as', where to buy)."
+  },
+  {
+   "url": "https://www.eastasiasoft.com/news/loadNews.php",
+   "what": "Site's news list (319 items); 144 physical/limited/partner posts fetched and scanned for PS4 physical statements, print runs and numbered certificates."
+  },
+  {
+   "url": "https://www.play-asia.com/<product pages, see supplementarySources>",
+   "what": "37 Play-Asia PS4 product pages fetched: region, languages, Play-Asia SKU, stock, print-run statements."
+  },
+  {
+   "url": "https://play.asia/blog/wp-json/wp/v2/posts",
+   "what": "Play-Asia blog posts (PLAY Exclusives roundups, Funbox partner release)."
+  },
+  {
+   "url": "https://www.vgnysoft.com/product-page/<title>-playstation-4",
+   "what": "VGNYsoft pages for US PS4 rows fetched; content is script-rendered, no data extracted."
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://www.play-asia.com/alchemic-jousts/13/70b5vf",
+   "why": "403"
+  },
+  {
+   "url": "https://www.play-asia.com/search/... (Smashing the Battle, odallus, Rainbow Exclusive, Unepic)",
+   "why": "403 on Play-Asia search pages"
+  },
+  {
+   "url": "https://www.play-asia.com/ (plain curl)",
+   "why": "Cloudflare challenge page (403); not bypassed"
+  },
+  {
+   "url": "https://www.play-asia.com/ (after ~45 requests)",
+   "why": "429 Too Many Requests, Retry-After ~600s"
+  },
+  {
+   "url": "https://www.ngdevdirect.com/products/gunlord-x-ps4",
+   "why": "429 Too Many Requests"
+  }
+ ],
+ "notes": [
+  "LE rows: sourceUrl is the eastasiasoft LE list; Play-Asia SKU/region/languages come from the Play-Asia product page in supplementarySources. 'english' is 'yes' only when the Play-Asia page lists English.",
+  "No UPC/EAN/JAN/CUSA/PLAS codes were stated on any fetched page; identifiers.sku holds the Play-Asia item number.",
+  "catalogNumber EAS-P4-US-xxx rows are eastasiasoft's North American physical line distributed by VGNYsoft (news/329); region filled only where a fetched page says North America.",
+  "Not recorded: Xuan Yuan Sword 7 PS4 physical (Play-Asia blog 2020-10-13 says physical release by Justdan International).",
+  "eastasiasoft PS4-platform games flagged 'physical' on eastasiasoft.com whose physical editions are Vita/Switch/PS5 per the LE list were not recorded as PS4 rows."
+ ],
+ "rows": [
+  {
+   "title": "Wife Quest",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4043",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "1250",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "718393"
+   },
+   "releaseOrShipDate": "July 2022",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Wife-Quest",
+   "retailLink": "https://www.play-asia.com/wife-quest-limited-edition/13/70febd",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/wife-quest-limited-edition/13/70febd",
+     "sourceType": "retailer",
+     "productTitle": "Wife Quest [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "Subtitles: English, French, German, Spanish, Portuguese, Japanese, Traditional Chinese",
+     "playAsiaSku": "718393",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": null
+    },
+    {
+     "url": "https://www.eastasiasoft.com/news/435/Saucy-sidescroller-Wife-Quest-gets-physical-for-PlayStation-4",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Smashing the Battle: Ghost Soul",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4042",
+   "numbered": null,
+   "region": null,
+   "printRun": "1000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "November 2021",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft news/381: \"Only 2000 Limited Editions will be available for Nintendo Switch, 1000 for PS4.\"",
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Smashing-the-Battle-Ghost-Soul",
+   "retailLink": "https://www.play-asia.com/search/Smashing+the+Battle",
+   "supplementarySources": []
+  },
+  {
+   "title": "Empire of Angels IV",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4041",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "800",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "688195"
+   },
+   "releaseOrShipDate": "July 2021",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Empire-of-Angels-IV",
+   "retailLink": "https://www.play-asia.com/empire-of-angels-iv-limited-edition/13/70er0j",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/empire-of-angels-iv-limited-edition/13/70er0j",
+     "sourceType": "retailer",
+     "productTitle": "Empire of Angels IV [Limited Edition]",
+     "region": "Asia",
+     "languages": "Mandarin audio; subtitles English, Traditional Chinese, Simplified Chinese",
+     "playAsiaSku": "688195",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO 800 COPIES"
+    },
+    {
+     "url": "https://www.eastasiasoft.com/news/376/Sense-A-Cyberpunk-Ghost-Story-and-Empire-of-Angels-IV-Get-Physical-for-PS4",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Sense - A Cyberpunk Ghost Story",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4040",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "800",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "688931"
+   },
+   "releaseOrShipDate": "July 2021",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Play-Asia lists a Standard edition separately",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Sense--A-Cyberpunk-Ghost-Story",
+   "retailLink": "https://www.play-asia.com/sense-a-cyberpunk-ghost-story-limited-edition/13/70erkz",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/sense-a-cyberpunk-ghost-story-limited-edition/13/70erkz",
+     "sourceType": "retailer",
+     "productTitle": "Sense: A Cyberpunk Ghost Story [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, Russian, Cantonese, Simplified Chinese",
+     "playAsiaSku": "688931",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": "LIMITED TO 800 COPIES"
+    },
+    {
+     "url": "https://www.eastasiasoft.com/news/376/Sense-A-Cyberpunk-Ghost-Story-and-Empire-of-Angels-IV-Get-Physical-for-PS4",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Project Starship X",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4039",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "654611"
+   },
+   "releaseOrShipDate": "January 2021",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Project-Starship-X",
+   "retailLink": "https://www.play-asia.com/project-starship-x-limited-edition/13/70e13n",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/project-starship-x-limited-edition/13/70e13n",
+     "sourceType": "retailer",
+     "productTitle": "Project Starship X [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, Japanese, Italian",
+     "playAsiaSku": "654611",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO 1000 EDITIONS"
+    }
+   ]
+  },
+  {
+   "title": "Habroxia 2",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4038",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": null,
+   "printRunNote": "eastasiasoft LE page lists units as 'Open'",
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "652809"
+   },
+   "releaseOrShipDate": "February 2021",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Habroxia-2",
+   "retailLink": "https://www.play-asia.com/habroxia-2-limited-edition/13/70dzpl",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/habroxia-2-limited-edition/13/70dzpl",
+     "sourceType": "retailer",
+     "productTitle": "Habroxia 2 [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "Subtitles: English, Japanese",
+     "playAsiaSku": "652809",
+     "stockStatus": "sold out",
+     "printRunStatement": "On sale Dec. 3 until Jan 1 2021 (sale window, no unit count)"
+    }
+   ]
+  },
+  {
+   "title": "Söldner-X 2: Final Prototype Definitive Edition",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4037",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "641205"
+   },
+   "releaseOrShipDate": "November 2020",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/SoeldnerX-2-Final-Prototype-Definitive-Edition",
+   "retailLink": "https://www.play-asia.com/sldner-x-2-final-prototype-definitive-edition-limited-edition/13/70dqr9",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/sldner-x-2-final-prototype-definitive-edition-limited-edition/13/70dqr9",
+     "sourceType": "retailer",
+     "productTitle": "Söldner-X 2: Final Prototype Definitive Edition [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, French, German, Japanese",
+     "playAsiaSku": "641205",
+     "stockStatus": "sold out",
+     "printRunStatement": "2,000 limited editions"
+    },
+    {
+     "url": "https://www.eastasiasoft.com/news/270/",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Twin Breaker: A Sacred Symbols Adventure",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4036",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": null,
+   "printRunNote": "eastasiasoft LE page lists units as 'Open'",
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "622931"
+   },
+   "releaseOrShipDate": "May 2020",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Page notes physical release for PS Vita & PS4",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Twin-Breaker-A-Sacred-Symbols-Adventure",
+   "retailLink": "https://www.play-asia.com/twin-breaker-a-sacred-symbols-adventure-limited-edition/13/70dcnn",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/twin-breaker-a-sacred-symbols-adventure-limited-edition/13/70dcnn",
+     "sourceType": "retailer",
+     "productTitle": "Twin Breaker: A Sacred Symbols Adventure [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English",
+     "playAsiaSku": "622931",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": null
+    }
+   ]
+  },
+  {
+   "title": "Ghost 1.0",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4035",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "594361"
+   },
+   "releaseOrShipDate": "September 2019",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft news/18: \"PS4 copies of Ghost 1.0 will be manufactured to a limit of 1,000 physical copies.\"",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Ghost-10",
+   "retailLink": "https://www.play-asia.com/ghost-10-limited-edition/13/70cqm1",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/ghost-10-limited-edition/13/70cqm1",
+     "sourceType": "retailer",
+     "productTitle": "Ghost 1.0 [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, French, Italian, German, Spanish, Russian, Japanese, Korean, Cantonese, Simplified Chinese",
+     "playAsiaSku": "594361",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": null
+    }
+   ]
+  },
+  {
+   "title": "Pawarumi",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4034",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "615747"
+   },
+   "releaseOrShipDate": "February 2020",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Pawarumi",
+   "retailLink": "https://www.play-asia.com/pawarumi-limited-edition/13/70d743",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/pawarumi-limited-edition/13/70d743",
+     "sourceType": "retailer",
+     "productTitle": "Pawarumi [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "Subtitles: English, French, Spanish, German, Italian, Portuguese, Russian, Japanese, Korean, Traditional Chinese, Simplified Chinese",
+     "playAsiaSku": "615747",
+     "stockStatus": "sold out",
+     "printRunStatement": "Limited to a maximum of 2,000 copies worldwide"
+    }
+   ]
+  },
+  {
+   "title": "Death Road to Canada",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4033",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1500",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "588321"
+   },
+   "releaseOrShipDate": "June 2019",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Death-Road-to-Canada",
+   "retailLink": "https://www.play-asia.com/death-road-to-canada-limited-edition/13/70cly9",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/death-road-to-canada-limited-edition/13/70cly9",
+     "sourceType": "retailer",
+     "productTitle": "Death Road to Canada [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English",
+     "playAsiaSku": "588321",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": "LIMITED TO 1,500 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Furwind",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4032",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "1000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "590093"
+   },
+   "releaseOrShipDate": "June 2019",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft news/20: \"limited to just 1000 units for PS4, and 1500 units for PS Vita\"",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Furwind",
+   "retailLink": "https://www.play-asia.com/furwind-limited-edition/13/70cnbh",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/furwind-limited-edition/13/70cnbh",
+     "sourceType": "retailer",
+     "productTitle": "Furwind [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, Spanish, Japanese, Korean, Cantonese",
+     "playAsiaSku": "590093",
+     "stockStatus": "sold out",
+     "printRunStatement": null
+    },
+    {
+     "url": "https://www.eastasiasoft.com/news/20/Colorful-action-platformer-Furwind-joining-eastasiasoft-Limited-Edition-lineup",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Oniken + Odallus Collection",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4031",
+   "numbered": null,
+   "region": null,
+   "printRun": "1200",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "March 2020",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft news/25: \"Individual copies of each title will be available on PS4, with an included display box when both PS4 games are purchased. PS4 copies of each title will be manufactured to a limit of 1,200 physical copies.\" (Oniken: Unstoppable Edition and Odallus: The Dark Call)",
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Oniken--Odallus-Collection",
+   "retailLink": "https://www.play-asia.com/search/odallus",
+   "supplementarySources": []
+  },
+  {
+   "title": "GhoulBoy",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4030",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "1000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "584809"
+   },
+   "releaseOrShipDate": "March 2019",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft news/24: \"limited to just 1000 units per platform\" (PS4 and PS Vita)",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/GhoulBoy",
+   "retailLink": "https://www.play-asia.com/ghoulboy-limited-edition/13/70cj8p",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/ghoulboy-limited-edition/13/70cj8p",
+     "sourceType": "retailer",
+     "productTitle": "GhoulBoy [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, German, Spanish, Turkish, Japanese, Korean, Cantonese",
+     "playAsiaSku": "584809",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 1,000 COPIES WORLDWIDE"
+    },
+    {
+     "url": "https://www.eastasiasoft.com/news/24/Retroinspired-action-platformer-GhoulBoy-joining-eastasiasoft-Limited-Edition-lineup",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Shadow of Loot Box",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4029",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "598147"
+   },
+   "releaseOrShipDate": "July 2019",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Physical release contains game modes not in the original digital release; a separate Standard (SE) listing exists",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Shadow-of-Loot-Box",
+   "retailLink": "https://www.play-asia.com/shadow-of-loot-box-limited-edition/13/70ctj7",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/shadow-of-loot-box-limited-edition/13/70ctj7",
+     "sourceType": "retailer",
+     "productTitle": "Shadow of Loot Box [Limited Edition] (Multi-Language) LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "Subtitles: English, French, German, Spanish, Russian, Japanese, Korean, Traditional Chinese",
+     "playAsiaSku": "598147",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": null
+    }
+   ]
+  },
+  {
+   "title": "Earth Atlantis",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4028",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1700",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "577477"
+   },
+   "releaseOrShipDate": "January 2019",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Earth-Atlantis",
+   "retailLink": "https://www.play-asia.com/earth-atlantis-limited-edition/13/70cdl1",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/earth-atlantis-limited-edition/13/70cdl1",
+     "sourceType": "retailer",
+     "productTitle": "Earth Atlantis [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, French, German, Spanish, Italian, Japanese, Korean, Thai",
+     "playAsiaSku": "577477",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 1,700 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Fast Striker",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4027",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "2200",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "576023"
+   },
+   "releaseOrShipDate": "November 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Fast-Striker",
+   "retailLink": "https://www.play-asia.com/fast-striker-limited-edition/13/70ccgn",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/fast-striker-limited-edition/13/70ccgn",
+     "sourceType": "retailer",
+     "productTitle": "Fast Striker [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English",
+     "playAsiaSku": "576023",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 2,200 PHYSICAL COPIES WORLDWIDE"
+    },
+    {
+     "url": "https://www.eastasiasoft.com/news/27/",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Rym 9000",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4026",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1600",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "577473"
+   },
+   "releaseOrShipDate": "January 2019",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Rym-9000",
+   "retailLink": "https://www.play-asia.com/rym-9000-limited-edition/13/70cdkx",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/rym-9000-limited-edition/13/70cdkx",
+     "sourceType": "retailer",
+     "productTitle": "Rym 9000 [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, Spanish, German, Japanese, Korean, Cantonese",
+     "playAsiaSku": "577473",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 1,600 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Sword & Fairy 6",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4025",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "585719"
+   },
+   "releaseOrShipDate": "April 2019",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"; Play-Asia: Play-Asia lists a Standard edition alongside",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Sword-and-Fairy-6",
+   "retailLink": "https://www.play-asia.com/sword-and-fairy-6-limited-edition/13/70cjxz",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/sword-and-fairy-6-limited-edition/13/70cjxz",
+     "sourceType": "retailer",
+     "productTitle": "Sword and Fairy 6 [Limited Edition]",
+     "region": "Asia",
+     "languages": "Chinese (Mandarin voice); subtitles English, Traditional Chinese, Simplified Chinese",
+     "playAsiaSku": "585719",
+     "stockStatus": "sold out",
+     "printRunStatement": null
+    }
+   ]
+  },
+  {
+   "title": "Leap of Fate",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4024",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1200",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "572839"
+   },
+   "releaseOrShipDate": "September 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Leap-of-Fate",
+   "retailLink": "https://www.play-asia.com/leap-of-fate-limited-edition/13/70ca07",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/leap-of-fate-limited-edition/13/70ca07",
+     "sourceType": "retailer",
+     "productTitle": "Leap of Fate [Limited Edition]",
+     "region": "Asia",
+     "languages": "Language: English; subtitles English, French, Spanish, Portuguese, Traditional Chinese, Simplified Chinese, Japanese",
+     "playAsiaSku": "572839",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": null
+    }
+   ]
+  },
+  {
+   "title": "Fall of Light: Darkest Edition",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4023",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "572845"
+   },
+   "releaseOrShipDate": "September 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Play-Asia lists a Standard edition",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Fall-of-Light-Darkest-Edition",
+   "retailLink": "https://www.play-asia.com/fall-of-light-darkest-edition-limited-edition/13/70ca0d",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/fall-of-light-darkest-edition-limited-edition/13/70ca0d",
+     "sourceType": "retailer",
+     "productTitle": "Fall of Light: Darkest Edition [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English voice; subtitles French, Italian, German, Spanish, Russian, Portuguese, Traditional Chinese, Simplified Chinese, Hungarian",
+     "playAsiaSku": "572845",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": "LIMITED TO ONLY 2,000 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Blacksea Odyssey",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4022",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1500",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "567259"
+   },
+   "releaseOrShipDate": "July 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Blacksea-Odyssey",
+   "retailLink": "https://www.play-asia.com/blacksea-odyssey-limited-edition/13/70c5p7",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/blacksea-odyssey-limited-edition/13/70c5p7",
+     "sourceType": "retailer",
+     "productTitle": "Blacksea Odyssey [Limited Edition] PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English",
+     "playAsiaSku": "567259",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": "LIMITED TO ONLY 1,500 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Shikhondo - Soul Eater",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4021",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "3000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "565979"
+   },
+   "releaseOrShipDate": "June 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Play-Asia lists a Standard edition separately",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Shikhondo--Soul-Eater",
+   "retailLink": "https://www.play-asia.com/shikhondo-soul-eater-limited-edition/13/70c4pn",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/shikhondo-soul-eater-limited-edition/13/70c4pn",
+     "sourceType": "retailer",
+     "productTitle": "Shikhondo: Soul Eater [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, Japanese, Korean, Cantonese",
+     "playAsiaSku": "565979",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 3,000 COPIES WORLDWIDE"
+    },
+    {
+     "url": "https://www.eastasiasoft.com/news/103/",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Rainbow Skies",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4020",
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "printRunNote": "eastasiasoft LE page lists units as 'Open'",
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "June 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"",
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Rainbow-Skies",
+   "retailLink": "https://www.play-asia.com/search/Rainbow+Exclusive",
+   "supplementarySources": []
+  },
+  {
+   "title": "Rainbow Moon (PS4 Edition)",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4019",
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "printRunNote": "eastasiasoft LE page lists units as 'Open'",
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "June 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"",
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Rainbow-Moon-PS4-Edition",
+   "retailLink": "https://www.play-asia.com/search/Rainbow+Exclusive",
+   "supplementarySources": []
+  },
+  {
+   "title": "X-Morph: Defense",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4018",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "3000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "555683"
+   },
+   "releaseOrShipDate": "May 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Includes European Assault DLC on disc",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/XMorph-Defense",
+   "retailLink": "https://www.play-asia.com/x-morph-defense-limited-edition/13/70bwrn",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/x-morph-defense-limited-edition/13/70bwrn",
+     "sourceType": "retailer",
+     "productTitle": "X-Morph: Defense [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, French, Italian, German, Spanish, Portuguese, Cantonese, Simplified Chinese, Japanese, Korean, Polish, Russian, Hungarian",
+     "playAsiaSku": "555683",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": "LIMITED TO ONLY 3,000 COPIES WORLDWIDE"
+    },
+    {
+     "url": "https://play.asia/blog/2018/03/26/x-morph-defense-playasia-exclusive-ps4/",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Reverie",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4017",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "3000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "544155"
+   },
+   "releaseOrShipDate": "May 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Reverie",
+   "retailLink": "https://www.play-asia.com/reverie-limited-edition/13/70bnvf",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/reverie-limited-edition/13/70bnvf",
+     "sourceType": "retailer",
+     "productTitle": "Reverie [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": null,
+     "playAsiaSku": "544155",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": null
+    },
+    {
+     "url": "https://play.asia/blog/2018/11/07/black-friday-sale-here-are-top-5-play-exclusives-for-the-week/",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Devious Dungeon",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4016",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "569245"
+   },
+   "releaseOrShipDate": "August 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Devious-Dungeon",
+   "retailLink": "https://www.play-asia.com/devious-dungeon-limited-edition/13/70c78d",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/devious-dungeon-limited-edition/13/70c78d",
+     "sourceType": "retailer",
+     "productTitle": "Devious Dungeon [Limited Edition]",
+     "region": "Asia",
+     "languages": "English, Cantonese, French, German, Spanish, Russian",
+     "playAsiaSku": "569245",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": null
+    }
+   ]
+  },
+  {
+   "title": "Dimension Drive",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4015",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "560499"
+   },
+   "releaseOrShipDate": "April 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Current stock is reserve stock previously saved for replacements; no difference in contents or numbering",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Dimension-Drive",
+   "retailLink": "https://www.play-asia.com/dimension-drive-limited-edition/13/70c0hf",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/dimension-drive-limited-edition/13/70c0hf",
+     "sourceType": "retailer",
+     "productTitle": "Dimension Drive [Limited Edition]",
+     "region": "Asia",
+     "languages": "English, Spanish, Cantonese, Japanese, Korean",
+     "playAsiaSku": "560499",
+     "stockStatus": "sold out",
+     "printRunStatement": null
+    },
+    {
+     "url": "https://www.eastasiasoft.com/news/105/Split-Screen-Shoot-em-Up-Dimension-Drive-Launching-soon-as-PS4-Limited-Edition",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "One More Dungeon",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4014",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "553959"
+   },
+   "releaseOrShipDate": "March 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Play-Asia lists a Standard edition alongside",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/One-More-Dungeon",
+   "retailLink": "https://www.play-asia.com/one-more-dungeon/13/70bvfr",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/one-more-dungeon/13/70bvfr",
+     "sourceType": "retailer",
+     "productTitle": "One More Dungeon [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, French, Spanish, German, Russian, Chinese, Japanese",
+     "playAsiaSku": "553959",
+     "stockStatus": "sold out",
+     "printRunStatement": null
+    }
+   ]
+  },
+  {
+   "title": "Defenders of Ekron",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4013",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "1500",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "552125"
+   },
+   "releaseOrShipDate": "March 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Defenders-of-Ekron",
+   "retailLink": "https://www.play-asia.com/defenders-of-ekron/13/70bu0t",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/defenders-of-ekron/13/70bu0t",
+     "sourceType": "retailer",
+     "productTitle": "Defenders of Ekron LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, Spanish",
+     "playAsiaSku": "552125",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 1,500 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Bleed + Bleed 2 Bundle",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4012",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "3000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "550993"
+   },
+   "releaseOrShipDate": "January 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft game pages for Bleed and Bleed 2 (Platforms: PS4) list \"Available as: digital, physical\"; no standalone physical product identified on fetched pages",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Bleed--Bleed-2-Bundle",
+   "retailLink": "https://www.play-asia.com/bleed-bleed-2-bundle-limited-edition/13/70bt5d",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/bleed-bleed-2-bundle-limited-edition/13/70bt5d",
+     "sourceType": "retailer",
+     "productTitle": "Bleed + Bleed 2 Bundle [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, French, Spanish, German, Italian, Portuguese",
+     "playAsiaSku": "550993",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": null
+    }
+   ]
+  },
+  {
+   "title": "The Coma: Recut",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4011",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "546781"
+   },
+   "releaseOrShipDate": "January 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/The-Coma-Recut",
+   "retailLink": "https://www.play-asia.com/the-coma-recut-limited-edition/13/70bpwd",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/the-coma-recut-limited-edition/13/70bpwd",
+     "sourceType": "retailer",
+     "productTitle": "The Coma: Recut [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, French, Simplified Chinese, Japanese, Korean",
+     "playAsiaSku": "546781",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 2,000 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Vesta",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4010",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "541865"
+   },
+   "releaseOrShipDate": "January 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Vesta",
+   "retailLink": "https://www.play-asia.com/vesta-limited-edition/13/70bm3t",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/vesta-limited-edition/13/70bm3t",
+     "sourceType": "retailer",
+     "productTitle": "Vesta [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, Spanish",
+     "playAsiaSku": "541865",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": null
+    }
+   ]
+  },
+  {
+   "title": "Unepic",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4009",
+   "numbered": null,
+   "region": null,
+   "printRun": "500",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "January 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"",
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Unepic",
+   "retailLink": "https://www.play-asia.com/search/Unepic",
+   "supplementarySources": []
+  },
+  {
+   "title": "Caveman Warriors",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4008",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "2600",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "534875"
+   },
+   "releaseOrShipDate": "November 2017",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Caveman-Warriors",
+   "retailLink": "https://www.play-asia.com/caveman-warriors-limited-edition/13/70bgpn",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/caveman-warriors-limited-edition/13/70bgpn",
+     "sourceType": "retailer",
+     "productTitle": "Caveman Warriors [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "Subtitles: English, French, Italian, German, Spanish, Portuguese",
+     "playAsiaSku": "534875",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": "LIMITED TO ONLY 2,600 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Tachyon Project",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4007",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "527805"
+   },
+   "releaseOrShipDate": "August 2017",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Tachyon-Project",
+   "retailLink": "https://www.play-asia.com/tachyon-project-limited-edition/13/70bb99",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/tachyon-project-limited-edition/13/70bb99",
+     "sourceType": "retailer",
+     "productTitle": "Tachyon Project [Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "Subtitles: English",
+     "playAsiaSku": "527805",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": "LIMITED TO ONLY 2,000 COPIES WORLDWIDE"
+    },
+    {
+     "url": "https://play.asia/blog/2018/11/13/black-friday-sale-2nd-week-for-top-5-play-exclusives/",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "RIVE",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4006",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "2500",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "527797"
+   },
+   "releaseOrShipDate": "August 2018",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Orange Box variant (1,000) stated on the Blue Box page",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/RIVE",
+   "retailLink": "https://www.play-asia.com/rive-blue-box-limited-edition/13/70bb91",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/rive-blue-box-limited-edition/13/70bb91",
+     "sourceType": "retailer",
+     "productTitle": "RIVE [Blue Box Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "Subtitles: English, Chinese, Korean, Japanese, Dutch, Portuguese, French, Spanish, Italian, Russian, Turkish",
+     "playAsiaSku": "527797",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": "Limited to 2,500 copies worldwide: 1,500 Blue Box and 1,000 Orange Box"
+    }
+   ]
+  },
+  {
+   "title": "Ghost Blade HD",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4005",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "3000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "525285"
+   },
+   "releaseOrShipDate": "July 2017",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"; Play-Asia: Play-Asia lists a Standard edition separately",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Ghost-Blade-HD",
+   "retailLink": "https://www.play-asia.com/ghost-blade-hd-limited-edition/13/70b9b9",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/ghost-blade-hd-limited-edition/13/70b9b9",
+     "sourceType": "retailer",
+     "productTitle": "Ghost Blade HD [Limited Edition]",
+     "region": "Asia",
+     "languages": "Subtitles: English, Japanese, Traditional Chinese, Korean",
+     "playAsiaSku": "525285",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 3,000 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Semispheres",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4004",
+   "numbered": true,
+   "region": "Asia",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "522513"
+   },
+   "releaseOrShipDate": "July 2017",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia: Orange Cover Limited Edition referenced on page",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Semispheres",
+   "retailLink": "https://www.play-asia.com/semispheres-blue-cover-limited-edition/13/70b769",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/semispheres-blue-cover-limited-edition/13/70b769",
+     "sourceType": "retailer",
+     "productTitle": "Semispheres [Blue Cover Limited Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "Subtitles: English, French, Italian, German, Spanish, Chinese, Japanese, Korean, Polish, Portuguese, Russian, Turkish",
+     "playAsiaSku": "522513",
+     "stockStatus": "temporarily out of stock",
+     "printRunStatement": "Limited to 1,000 copies worldwide (1000 Blue Cover)"
+    },
+    {
+     "url": "https://play.asia/blog/2018/11/20/black-friday-sale-3rd-top-play-exclusives-of-the-week/",
+     "what": "states a numbered certificate is included"
+    }
+   ]
+  },
+  {
+   "title": "Alchemic Jousts",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4003",
+   "numbered": true,
+   "region": null,
+   "printRun": "1888",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "June 2017",
+   "status": "shipped",
+   "otherPhysicalNoted": "Play-Asia blog states 1,800 copies and 2 cover variants (eastasiasoft LE page lists 1888 units). Play-Asia product page blocked (403).",
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Alchemic-Jousts",
+   "retailLink": "https://www.play-asia.com/alchemic-jousts/13/70b5vf",
+   "supplementarySources": [
+    {
+     "url": "https://play.asia/blog/2018/11/20/black-friday-sale-3rd-top-play-exclusives-of-the-week/",
+     "what": "states a numbered certificate is included"
+    },
+    {
+     "url": "https://play.asia/blog/2018/11/20/black-friday-sale-3rd-top-play-exclusives-of-the-week/",
+     "what": "Play-Asia blog: Limited Edition 'that only 1,800 people can own'; disc with 2 cover variants; numbered certificate"
+    }
+   ]
+  },
+  {
+   "title": "Cursed Castilla EX",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4002",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "3000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "517723"
+   },
+   "releaseOrShipDate": "May 2017",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Cursed-Castilla-EX",
+   "retailLink": "https://www.play-asia.com/cursed-castilla-ex-maldita-castilla-ex/13/70b3h7",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/cursed-castilla-ex-maldita-castilla-ex/13/70b3h7",
+     "sourceType": "retailer",
+     "productTitle": "Cursed Castilla EX [Maldita Castilla EX] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "English, French, German, Spanish, Japanese",
+     "playAsiaSku": "517723",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 3,000 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Blue Rider",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4001",
+   "numbered": null,
+   "region": "Asia",
+   "printRun": "2500",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "510059"
+   },
+   "releaseOrShipDate": "April 2017",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"; Play-Asia: Exclusive to Play-Asia.com",
+   "english": "yes",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Blue-Rider",
+   "retailLink": "https://www.play-asia.com/blue-rider-collectors-edition/13/70axkb",
+   "supplementarySources": [
+    {
+     "url": "https://www.play-asia.com/blue-rider-collectors-edition/13/70axkb",
+     "sourceType": "retailer",
+     "productTitle": "Blue Rider [Collector's Edition] LE PLAY EXCLUSIVES",
+     "region": "Asia",
+     "languages": "Subtitles: English, Korean, Chinese, Japanese",
+     "playAsiaSku": "510059",
+     "stockStatus": "sold out",
+     "printRunStatement": "LIMITED TO ONLY 2,500 COPIES WORLDWIDE"
+    }
+   ]
+  },
+  {
+   "title": "Risk System",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4-US-007",
+   "numbered": null,
+   "region": null,
+   "printRun": "1500",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Q3/2024",
+   "status": "unknown",
+   "otherPhysicalNoted": null,
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Risk-System",
+   "retailLink": "https://www.vgnysoft.com/product-page/risk-system-playstation-4",
+   "supplementarySources": [],
+   "statusNote": "Listed on eastasiasoft LE page with release date; no fetched page confirms shipment (VGNYsoft pages script-rendered)"
+  },
+  {
+   "title": "Super Perils of Baking",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4-US-006",
+   "numbered": null,
+   "region": null,
+   "printRun": "1000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "2023",
+   "status": "unknown",
+   "otherPhysicalNoted": null,
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Super-Perils-of-Baking",
+   "retailLink": null,
+   "supplementarySources": [],
+   "statusNote": "Listed on eastasiasoft LE page with release date; no fetched page confirms shipment (VGNYsoft pages script-rendered)"
+  },
+  {
+   "title": "Galactic Wars EX",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4-US-005",
+   "numbered": null,
+   "region": null,
+   "printRun": "1500",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Q4/2022",
+   "status": "unknown",
+   "otherPhysicalNoted": null,
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Galactic-Wars-EX",
+   "retailLink": "https://www.vgnysoft.com/product-page/galactic-wars-ex-playstation-4",
+   "supplementarySources": [],
+   "statusNote": "Listed on eastasiasoft LE page with release date; no fetched page confirms shipment (VGNYsoft pages script-rendered)"
+  },
+  {
+   "title": "Within the Blade",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4-US-004",
+   "numbered": null,
+   "region": null,
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Q4/2022",
+   "status": "unknown",
+   "otherPhysicalNoted": null,
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Within-the-Blade",
+   "retailLink": "https://www.vgnysoft.com/product-page/within-the-blade-playstation-4",
+   "supplementarySources": [],
+   "statusNote": "Listed on eastasiasoft LE page with release date; no fetched page confirms shipment (VGNYsoft pages script-rendered)"
+  },
+  {
+   "title": "Crisis Wing",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4-US-003",
+   "numbered": null,
+   "region": null,
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Q1/2023",
+   "status": "unknown",
+   "otherPhysicalNoted": null,
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Crisis-Wing",
+   "retailLink": "https://www.vgnysoft.com/product-page/crisis-wing-playstation-4",
+   "supplementarySources": [],
+   "statusNote": "Listed on eastasiasoft LE page with release date; no fetched page confirms shipment (VGNYsoft pages script-rendered)"
+  },
+  {
+   "title": "Zero Strain",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4-US-002",
+   "numbered": null,
+   "region": "North America",
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Q4/2021",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft news/364: \"Zero Strain Gets Physical PS4 Release in North America\" via VGNYsoft",
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Zero-Strain",
+   "retailLink": "https://www.vgnysoft.com/product-page/zero-strain-playstation-4",
+   "supplementarySources": []
+  },
+  {
+   "title": "One Finger Death Punch 2",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4-US-001",
+   "numbered": null,
+   "region": "North America",
+   "printRun": "1500",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Q4/2021",
+   "status": "shipped",
+   "otherPhysicalNoted": "eastasiasoft news/338: PS4 physical for North America, first in a new line of North American physical releases distributed by VGNYsoft",
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/One-Finger-Death-Punch-2",
+   "retailLink": "https://www.vgnysoft.com/product-page/one-finger-death-punch-2-playstation-4",
+   "supplementarySources": []
+  },
+  {
+   "title": "Gunlord X",
+   "edition": "Limited",
+   "platform": "PS4",
+   "catalogNumber": "EAS-P4-01",
+   "numbered": null,
+   "region": null,
+   "printRun": "2000",
+   "printRunNote": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "April 2024",
+   "status": "shipped",
+   "otherPhysicalNoted": null,
+   "english": "unknown",
+   "sourceUrl": "https://www.eastasiasoft.com/limited-editions",
+   "sourceType": "publisher",
+   "eastasiasoftGamePage": "https://www.eastasiasoft.com/games/Gunlord-X",
+   "retailLink": "https://www.ngdevdirect.com/products/gunlord-x-ps4",
+   "supplementarySources": []
+  },
+  {
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": "UK/EU (PEGI-rated version; sold via Funbox Media Ltd online store, Amazon UK)",
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "August 5th, 2022 (official release date per announcement)",
+   "status": "unknown",
+   "otherPhysicalNoted": "Nintendo Switch physical also announced (with stylus). Contents: Pretty Girls Mahjong Solitaire, Delicious! Pretty Girls Mahjong Solitaire, Pretty Girls Panic!, Pretty Girls Klondike Solitaire. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "english": "unknown",
+   "sourceType": "publisher",
+   "title": "Pretty Girls Game Collection",
+   "sourceUrl": "https://www.eastasiasoft.com/news/437/Popular-lewd-puzzle-series-gets-physical-for-the-first-time-with-Pretty-Girls-Game-Collection",
+   "partnerPublisher": "Funbox Media Ltd"
+  },
+  {
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": "UK/EU (sold via Funbox Media Ltd)",
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "September 16th, 2022 (official release date per announcement)",
+   "status": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced. Contents: Pretty Girls Panic! PLUS, Pretty Girls Mahjong Solitaire - Blue, Pretty Girls Mahjong Solitaire - Green, Poker Pretty Girls Battle: Fantasy World Edition. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "english": "unknown",
+   "sourceType": "publisher",
+   "title": "Pretty Girls Game Collection II",
+   "sourceUrl": "https://www.eastasiasoft.com/news/467/Four-more-lewd-puzzlers-get-physical-for-the-first-time-in-Pretty-Girls-Game-Collection-II",
+   "partnerPublisher": "Funbox Media Ltd"
+  },
+  {
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": "UK/EU (sold via Funbox Media Ltd online store, Amazon UK)",
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "May 12th, 2023 (official release date per announcement)",
+   "status": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced. Contents: Pretty Girls Breakers!, Pretty Girls Rivers, Pretty Girls Speed, Poker Pretty Girls Battle: Texas Hold'em. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "english": "unknown",
+   "sourceType": "publisher",
+   "title": "Pretty Girls Game Collection III",
+   "sourceUrl": "https://www.eastasiasoft.com/news/507/Four-more-lewd-puzzlers-get-physical-for-the-first-time-in-Pretty-Girls-Game-Collection-III",
+   "partnerPublisher": "Funbox Media Ltd"
+  },
+  {
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": "UK/EU (PEGI-rated; sold via Funbox Media Ltd online store, Amazon UK)",
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "September 20th, 2024 (official release date per announcement)",
+   "status": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced. Contents: Pretty Girls 2048 Strike, Pretty Girls Breakers! PLUS, Pretty Girls Escape, Pretty Girls Tile Match. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "english": "unknown",
+   "sourceType": "publisher",
+   "title": "Pretty Girls Game Collection IV",
+   "sourceUrl": "https://www.eastasiasoft.com/news/616/Funbox-Media-Ltd-announce-the-upcoming-physical-release-of--Pretty-Girls-Game-Collection-IV-for-the-Nintendo-Switch-and-PlayStation-4",
+   "partnerPublisher": "Funbox Media Ltd"
+  },
+  {
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "November 6th (year not stated in fetched text)",
+   "status": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced. Contents: Pretty Girls Escape PLUS, Pretty Girls Klondike Solitaire PLUS, Pretty Girls Pop Match, Pretty Girls Four Kings Solitaire. Physical edition published by Funbox Media Ltd; eastasiasoft is developer/digital publisher (per eastasiasoft news).",
+   "english": "unknown",
+   "sourceType": "publisher",
+   "title": "Pretty Girls Game Collection V",
+   "sourceUrl": "https://www.eastasiasoft.com/news/784/Funbox-Media-Ltd-announce-the-upcoming-physical-release-of-Pretty-Girls-Game-Collection-V-for-the-Nintendo-Switch-and-PlayStation-4",
+   "partnerPublisher": "Funbox Media Ltd"
+  },
+  {
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced (with stylus). Contents: Bishoujo Battle Mahjong Solitaire + Bishoujo Battle Cyber Panic!. Partnership with UK-based publisher Funbox Media Ltd.",
+   "english": "unknown",
+   "sourceType": "publisher",
+   "title": "Bishoujo Battle: Double Strike!",
+   "sourceUrl": "https://www.eastasiasoft.com/news/412/Bishoujo-Battle-Double-Strike-2in1-Physical-Release-Incoming",
+   "partnerPublisher": "Funbox Media Ltd"
+  },
+  {
+   "edition": "Standard (Funbox Media Ltd physical)",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "July 28th (year not stated in fetched text)",
+   "status": "unknown",
+   "otherPhysicalNoted": "PS5 physical edition also announced; preorders direct from Funbox Media Ltd.",
+   "english": "yes",
+   "sourceType": "publisher",
+   "title": "41 Hours",
+   "languagesStated": "Fact sheet: Language English; subtitles English, French, German, Spanish, Portuguese, Russian, Japanese, Simplified Chinese",
+   "sourceUrl": "https://www.eastasiasoft.com/news/537/41-Hours-getting-physical-release-from-partner-Funbox-Media-Ltd",
+   "partnerPublisher": "Funbox Media Ltd"
+  },
+  {
+   "edition": "Physical edition (Funbox Media)",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": "Europe",
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "November 26 (blog post dated 2021-09-22)",
+   "status": "unknown",
+   "otherPhysicalNoted": "Switch physical also announced. Blog: Funbox Media partnered with EastAsiaSoft to bring the game to PS4 and Switch physically in Europe. eastasiasoft game page lists 'Available as: digital' only.",
+   "english": "unknown",
+   "sourceType": "retailer",
+   "title": "Hentai Vs. Evil",
+   "sourceUrl": "https://play.asia/blog/2021/09/22/hentai-vs-evil-physical-edition-for-ps4-switch-pre-order-yours-now/",
+   "partnerPublisher": "Funbox Media"
+  },
+  {
+   "edition": "Standard (SE), PLAY EXCLUSIVES badge",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": "Asia",
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "jan": null,
+    "cusa": null,
+    "plas": null,
+    "sku": "952343"
+   },
+   "releaseOrShipDate": null,
+   "status": "in stock (Play-Asia: 'In our warehouse')",
+   "otherPhysicalNoted": "Separate Limited Edition listed (EAS-P4029). Physical release 'contains new and exclusive game modes, not found in the original digital release'. Featured in 'Playasia Exclusive Game Selects' sale (blog 2026-09-24).",
+   "english": "yes",
+   "sourceType": "retailer",
+   "title": "Shadow of Loot Box (Multi-Language)",
+   "languagesStated": "Subtitles: English, French, German, Spanish, Russian, Japanese, Korean, Traditional Chinese",
+   "sourceUrl": "https://www.play-asia.com/en/shadow-of-loot-box-multi-language/13/70ketz",
+   "publisherStated": "Eastasiasoft"
+  }
+ ]
+}

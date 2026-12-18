@@ -1,0 +1,282 @@
+{
+ "publisher": "Premium Edition Games",
+ "researchedAt": "2026-12-18",
+ "sourcesUsed": [
+  {
+   "url": "https://premiumeditiongames.com/",
+   "what": "Homepage: store of physical releases; Bot Gaiden Steelbook Edition PS4 shown as pre-order"
+  },
+  {
+   "url": "https://premiumeditiongames.com/products.json?limit=250",
+   "what": "Full Shopify product feed (259 products, 2 pages); filtered for PS4 / PlayStation 4 in title or tags"
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://premiumeditiongames.com/search?q=ps4&type=product",
+   "why": "HTTP 429 via WebFetch (rate limit); products.json via curl used instead"
+  }
+ ],
+ "notes": [
+  "Premium Edition Games' own PS4 releases are 'Steelbook Edition & Soundtrack' products (vendor 'Premium Edition Games'). None of the 5 is stated as released: all are pre-orders, two with 'Release Date EST 2027'. Treat as unshipped.",
+  "Rows with sourceType 'retailer' are partner/distribution stock sold on the PE store (Eastasiasoft/VGNYsoft, Limited Legacy Games); they are NOT Premium Edition Games publications — kept for cross-reference to other publisher catalogs. Tesura-vendor PS4 items found on the PE store were recorded in tesura-games.json instead.",
+  "The Series 9 'Get Everything' Mega Pack page once says 'The Limited Steelbook Edition of Soul Stalker (PS4)' while the standalone Soul Stalker product and Series 9 PlayStation pack say PS5 only — Soul Stalker PS4 not recorded.",
+  "Several PE store product handles do not match their titles (e.g. handle 'evil-inside-playstation-5-copy' = Within the Blade PS4); sourceUrl uses the handle that serves the titled product.",
+  "products.json lists only currently published products; earlier PE PS4 products that were unpublished from the store would not appear."
+ ],
+ "rows": [
+  {
+   "title": "Phoenotopia Awakening - PS4 Steelbook Edition & Soundtrack",
+   "edition": "Steelbook Edition",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": "PE001PS4"
+   },
+   "releaseOrShipDate": "Preorders opened February 27, 2023; 'Release Date EST 2027: Coming Soon'",
+   "status": "preorder",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered). Part of 'PlayStation Series 1 Preorder Mega Pack' (3 PS4 + 1 PS5)",
+   "english": "unknown",
+   "languagesStated": null,
+   "publisherStatedOnPage": "Premium Edition Games (vendor)",
+   "sourceUrl": "https://premiumeditiongames.com/products/phoenotopia-awakening-ps4-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Rack N Ruin - PS4 Steelbook Edition & Soundtrack",
+   "edition": "Steelbook Edition",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": "PE002PS4"
+   },
+   "releaseOrShipDate": "Preorders opened March 13, 2023; 'Release Date EST 2027: Coming Soon'",
+   "status": "preorder",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered)",
+   "english": "unknown",
+   "languagesStated": null,
+   "publisherStatedOnPage": "Premium Edition Games (vendor)",
+   "sourceUrl": "https://premiumeditiongames.com/products/rack-n-ruin-ps4-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Music Racer Ultimate - PS4 Steelbook Edition & Soundtrack",
+   "edition": "Steelbook Edition",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Preorders opened March 27, 2023; Release Date TBD",
+   "status": "preorder",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered). PS5 Steelbook Edition also listed (SKU PE003PS4 on the PS5 product)",
+   "english": "unknown",
+   "languagesStated": null,
+   "publisherStatedOnPage": "Premium Edition Games (vendor)",
+   "sourceUrl": "https://premiumeditiongames.com/products/music-racer-ps4-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "CARL - Steelbook Edition (PS4) (PRE-ORDER)",
+   "edition": "Steelbook Edition",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Preorders opened August 19, 2024; Release Date TBD; Series 9 Mega Pack page: estimated Q2 2025",
+   "status": "preorder",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered). Series 9 also includes Retro and Standard (non-PS) editions of CARL",
+   "english": "unknown",
+   "languagesStated": null,
+   "publisherStatedOnPage": "Premium Edition Games (vendor)",
+   "sourceUrl": "https://premiumeditiongames.com/products/carl-steelbook-edition-ps4",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Bot Gaiden - Steelbook Edition (PS4) (PRE-ORDER)",
+   "edition": "Steelbook Edition",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": null,
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Preorders opened August 5, 2024; Release Date TBD; Series 9 Mega Pack page: estimated Q2 2025",
+   "status": "preorder",
+   "otherPhysicalNoted": "Numbered Challenge Card included (case itself not stated as numbered). PS5 Steelbook Edition also listed. Homepage showed Bot Gaiden Steelbook PS4 at $59.95 with steelbook variant sold out/unavailable",
+   "english": "unknown",
+   "languagesStated": null,
+   "publisherStatedOnPage": "Premium Edition Games (vendor)",
+   "sourceUrl": "https://premiumeditiongames.com/products/bot-gaiden-steelbook-edition-ps4",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Within the Blade [PlayStation 4]",
+   "edition": "Standard",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": null,
+   "region": "North America (ESRB)",
+   "printRun": null,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": "PS4-WTB"
+   },
+   "releaseOrShipDate": "Q4 2022",
+   "status": "unknown",
+   "otherPhysicalNoted": "Eastasiasoft X VGNYsoft Catalog; ESRB North American production; includes exclusive flier. 'Production Size: 20...' (truncated in extract)",
+   "english": "unknown",
+   "languagesStated": null,
+   "publisherStatedOnPage": "Eastasiasoft Limited (vendor) / VGNYsoft",
+   "sourceUrl": "https://premiumeditiongames.com/products/evil-inside-playstation-5-copy",
+   "sourceType": "retailer"
+  },
+  {
+   "title": "One Finger Death Punch 2 [PlayStation 4]",
+   "edition": "Standard",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": "North America (ESRB)",
+   "printRun": 1500,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": "PS4-VGNY-OFDP2"
+   },
+   "releaseOrShipDate": null,
+   "status": "unknown",
+   "otherPhysicalNoted": "VGNYsoft release; ESRB North American production; 'PS5 Compatible'",
+   "english": "yes",
+   "languagesStated": "English",
+   "publisherStatedOnPage": "Eastasiasoft Limited & VGNYsoft (vendor)",
+   "sourceUrl": "https://premiumeditiongames.com/products/one-finger-death-punch-2-playstation-4",
+   "sourceType": "retailer"
+  },
+  {
+   "title": "Crisis Wing - Standard Edition (PlayStation 4)",
+   "edition": "Standard",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 2000,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": "PS4-CW-SE"
+   },
+   "releaseOrShipDate": "Q3 2022",
+   "status": "unknown",
+   "otherPhysicalNoted": "VGNYsoft release with exclusive flier and sticker",
+   "english": "unknown",
+   "languagesStated": null,
+   "publisherStatedOnPage": "Eastasiasoft Limited (vendor)",
+   "sourceUrl": "https://premiumeditiongames.com/products/crisis-wing-standard-edition-playstation-4",
+   "sourceType": "retailer"
+  },
+  {
+   "title": "Risk System [PlayStation 4]",
+   "edition": "Standard",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": "North America (ESRB)",
+   "printRun": 1500,
+   "identifiers": {
+    "upc": "608037466013",
+    "ean": null,
+    "cusa": null,
+    "sku": "PS4RISY"
+   },
+   "releaseOrShipDate": "Q3 2024",
+   "status": "unknown",
+   "otherPhysicalNoted": "Individual number on the physical cover; Certificate of Physicality; ESRB North American production",
+   "english": "unknown",
+   "languagesStated": null,
+   "publisherStatedOnPage": "Eastasiasoft Limited & VGNYsoft (vendor)",
+   "sourceUrl": "https://premiumeditiongames.com/products/risk-system-playstation-4",
+   "sourceType": "retailer"
+  },
+  {
+   "title": "Restless Night [PlayStation 4]",
+   "edition": "Standard",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": false,
+   "region": null,
+   "printRun": 1000,
+   "identifiers": {
+    "upc": "198715741629",
+    "ean": null,
+    "cusa": null,
+    "sku": "PS4RENIG"
+   },
+   "releaseOrShipDate": "2024",
+   "status": "unknown",
+   "otherPhysicalNoted": "'Individually Numbered: No, but limited to 1000 units.' Page labels code 'UPS: 198715741629'",
+   "english": "yes",
+   "languagesStated": "English",
+   "publisherStatedOnPage": "Limited Legacy Games",
+   "sourceUrl": "https://premiumeditiongames.com/products/what-comes-after-playstation-5-copy",
+   "sourceType": "retailer"
+  },
+  {
+   "title": "Skinny and Franko: Fist of Violence [PlayStation 4]",
+   "edition": "Standard / Limited cover (page mentions both covers)",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": false,
+   "region": null,
+   "printRun": 1000,
+   "identifiers": {
+    "upc": "0197644870134",
+    "ean": null,
+    "cusa": null,
+    "sku": "PS4SKFR"
+   },
+   "releaseOrShipDate": "2024",
+   "status": "unknown",
+   "otherPhysicalNoted": "'Available in both standard and limited edition covers'; 'Individually Numbered: No, but limited to 1000 units.' Page labels code 'UPS: 0197644870134'",
+   "english": "yes",
+   "languagesStated": "English, German, Polish, Portuguese (Portugal), Spanish, Chinese (Simplified)",
+   "publisherStatedOnPage": "Limited Legacy Games",
+   "sourceUrl": "https://premiumeditiongames.com/products/radioactive-dwarves-evil-from-the-sewers-playstation-4-copy",
+   "sourceType": "retailer"
+  }
+ ]
+}

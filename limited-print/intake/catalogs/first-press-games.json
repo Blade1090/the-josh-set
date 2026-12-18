@@ -1,0 +1,481 @@
+{
+ "publisher": "First Press Games",
+ "researchedAt": "2026-12-18",
+ "sourcesUsed": [
+  {
+   "url": "https://firstpressgames.com/products.json?limit=250",
+   "what": "Full Shopify product feed (177 products, 20 typed 'Sony PlayStation 4'); product descriptions give print runs, languages, contents"
+  },
+  {
+   "url": "https://firstpressgames.com/collections/in-stock/products.json",
+   "what": "In-stock collection (used as evidence a PS4 product has shipped/exists)"
+  },
+  {
+   "url": "https://firstpressgames.com/pages/release-progress",
+   "what": "Release Progress page (last updated 29 May 2026): product codes and approx. 2026 dates for unreleased editions"
+  },
+  {
+   "url": "https://firstpressgames.com/blogs/news/underhero-ps4-regular-edition-unboxing-video",
+   "what": "Underhero PS4 RE released"
+  },
+  {
+   "url": "https://www.gematsu.com/tag/first-press-games",
+   "what": "News: Rival Megagun PS4 (Jan 2020), Ginga Force & Natsuki Chronicles PS4 (2021) physical editions"
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://firstpressgames.com/collections/all",
+   "why": "HTTP 429 via WebFetch (rate limit); same data obtained via products.json with curl"
+  }
+ ],
+ "notes": [
+  "All FPG PS4 releases are Blu-ray with a numbered collector coin (silver for Regular, gold for CE) per product pages; 'numbered' refers to the coin/serial, not necessarily the case.",
+  "Unannounced PS4 slots on release-progress page (genre + initials only, not recorded as rows): FPP4-009 (MS) Metroidvania, FPP4-010 (JK) 2D Jump'n'Run, FPP4-011 (PO), FPP4-012 (KL) Shooting, FPP4-013 (HE) Shooting, FPP4-014 (LS) 2D Puzzle/Jump'n'Run, FPP4-016 (JM) 3D Action Adventure, FPP4-017 (BP) Shooting — all approx. 2026.",
+  "Release-progress page product codes look partly erroneous (FPP4-008 printed for both Sydney Hunter and Chained Echoes); recorded as printed.",
+  "Ginga Force RE and the Super CE Bundle are not in the in-stock collection and not on the release-progress page; status left unknown.",
+  "Rival Megagun print run per product page: 'The Playstation 4 Regular Edition is limited to 2000 copies.*' (asterisk caveat not captured)."
+ ],
+ "rows": [
+  {
+   "title": "Rival Megagun Sony PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 2000,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "shipped",
+   "otherPhysicalNoted": "Switch Regular & JP Regular editions also sold; in-stock collection lists PS4 RE (https://firstpressgames.com/collections/in-stock)",
+   "english": "unknown",
+   "languagesStated": null,
+   "sourceUrl": "https://firstpressgames.com/products/rival-megagun-sony-playstation-4-regular-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Rival Megagun PlayStation 4 Collector's Edition",
+   "edition": "Collector's",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 500,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "shipped",
+   "otherPhysicalNoted": "Listed in in-stock collection",
+   "english": "unknown",
+   "languagesStated": null,
+   "sourceUrl": "https://firstpressgames.com/products/rival-megagun-playstation-4-collectors-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Mulaka PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 2000,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "shipped",
+   "otherPhysicalNoted": "Page: 'The PS4 and Switch Editions each have unique collector coin-motives with own limitation numbering.' Print run 2000 from Triple Set #1 page. Listed in in-stock collection",
+   "english": "yes",
+   "languagesStated": "Japanese, English, Spanish, Korean, Simplified Chinese, Traditional Chinese",
+   "sourceUrl": "https://firstpressgames.com/products/mulaka-playstation-4-regular-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Mulaka PlayStation 4 Collector's Edition",
+   "edition": "Collector's",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 500,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "shipped",
+   "otherPhysicalNoted": "Print run 500 from Triple Set #1 page; listed in in-stock collection",
+   "english": "yes",
+   "languagesStated": "Japanese, English, Spanish, Korean, Simplified Chinese, Traditional Chinese",
+   "sourceUrl": "https://firstpressgames.com/products/mulaka-playstation-4-collectors-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Psychotic Adventures Origins PlayStation 4 Regular Edition (Coming Soon)",
+   "edition": "Regular",
+   "platform": "PS4",
+   "catalogNumber": "FPP4-002A",
+   "numbered": true,
+   "region": null,
+   "printRun": 1500,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "otherPhysicalNoted": "Compilation of Agatha Knife + MechaNika. Product page says 1500 copies; Triple Set #1 page says Regular 1200 pcs. Switch RE/CE also planned (FPNS-006)",
+   "english": "yes",
+   "languagesStated": "German, English, Spanish, French, Italian, Catalan, Korean, Russian, Japanese",
+   "sourceUrl": "https://firstpressgames.com/products/psychotic-adventures-origins-playstation-4-regular-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Psychotic Adventures Origins PlayStation 4 Collector's Edition (Coming Soon)",
+   "edition": "Collector's",
+   "platform": "PS4",
+   "catalogNumber": "FPP4-002A/B",
+   "numbered": true,
+   "region": null,
+   "printRun": 250,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "otherPhysicalNoted": "Product page: limited to 250 copies; Triple Set #1 page: 'Limited Edition 500 pcs'",
+   "english": "yes",
+   "languagesStated": "German, English, Spanish, French, Italian, Catalan, Korean, Russian, Japanese",
+   "sourceUrl": "https://firstpressgames.com/products/psychotic-adventures-origins-playstation-4-collectors-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Sony PlayStation 4 Triple Set #1 (Coming Soon)",
+   "edition": "Triple Set (Rival Megagun + Mulaka + Psychotic Adventures Origins Regular Editions)",
+   "platform": "PS4",
+   "catalogNumber": "FPP4-001A, 002A, 003A",
+   "numbered": null,
+   "region": null,
+   "printRun": 200,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "otherPhysicalNoted": "Bundle of three PS4 Regular Editions; set limited to 200",
+   "english": "unknown",
+   "languagesStated": null,
+   "sourceUrl": "https://firstpressgames.com/products/sony-playstation-4-triple-set-1",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Ginga Force PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 2750,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "unknown",
+   "otherPhysicalNoted": "Gematsu 2021-01-14: physical editions with Rising Star Games; Ginga Force had a Japan-only Xbox 360 physical release (per page)",
+   "english": "yes",
+   "languagesStated": "English, Japanese, German, French",
+   "sourceUrl": "https://firstpressgames.com/products/ginga-force-playstation-4-regular-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Ginga Force PlayStation 4 Collector's Edition",
+   "edition": "Collector's",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 750,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "shipped",
+   "otherPhysicalNoted": "Listed in in-stock collection",
+   "english": "yes",
+   "languagesStated": "English, Japanese, German, French",
+   "sourceUrl": "https://firstpressgames.com/products/ginga-force-playstation-4-collectors-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Natsuki Chronicles PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 2750,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "shipped",
+   "otherPhysicalNoted": "Listed in in-stock collection",
+   "english": "yes",
+   "languagesStated": "English, Japanese, German, French",
+   "sourceUrl": "https://firstpressgames.com/products/natsuki-chronicles-playstation-4-regular-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Natsuki Chronicles PlayStation 4 Collector's Edition",
+   "edition": "Collector's",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 750,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "shipped",
+   "otherPhysicalNoted": "Listed in in-stock collection",
+   "english": "yes",
+   "languagesStated": "English, Japanese, German, French",
+   "sourceUrl": "https://firstpressgames.com/products/natsuki-chronicles-playstation-4-collectors-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Ginga Force & Natsuki Chronicles PlayStation 4 Super Collector's Edition Bundle",
+   "edition": "Super Collector's Edition Bundle",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 250,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": null,
+   "status": "unknown",
+   "otherPhysicalNoted": "Contains both games' contents; sold out on store",
+   "english": "yes",
+   "languagesStated": "English, Japanese, German, French",
+   "sourceUrl": "https://firstpressgames.com/products/ginga-force-natsuki-chronicles-playstation-4-super-collectors-edition-bundle",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Underhero PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 1500,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Blog 'Underhero PS4 Regular Edition Unboxing Video' dated 18 May (year not shown in extract) calls it 'our latest release'",
+   "status": "shipped",
+   "otherPhysicalNoted": "Switch RE (EN/JP) and CE planned (FPNS-008). Source for shipped status: https://firstpressgames.com/blogs/news/underhero-ps4-regular-edition-unboxing-video",
+   "english": "unknown",
+   "languagesStated": null,
+   "sourceUrl": "https://firstpressgames.com/products/underhero-playstation-4-regular-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Underhero PlayStation 4 Collector's Edition (Coming Soon)",
+   "edition": "Collector's",
+   "platform": "PS4",
+   "catalogNumber": "FPP4-004A",
+   "numbered": true,
+   "region": null,
+   "printRun": 250,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "otherPhysicalNoted": "EN/JP per release-progress page",
+   "english": "unknown",
+   "languagesStated": null,
+   "sourceUrl": "https://firstpressgames.com/products/underhero-playstation-4-collectors-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Sydney Hunter and the Curse of the Mayan PlayStation 4 Regular Edition (Coming Soon)",
+   "edition": "Regular",
+   "platform": "PS4",
+   "catalogNumber": "FPP4-008A (as printed on release-progress page; same code also printed for Chained Echoes)",
+   "numbered": true,
+   "region": null,
+   "printRun": 1250,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "otherPhysicalNoted": "Region-free per page. Switch RE (EN/JP) and CE also planned (FPNS-011)",
+   "english": "yes",
+   "languagesStated": "English, Japanese, French, Spanish",
+   "sourceUrl": "https://firstpressgames.com/products/sydney-hunter-and-the-curse-of-the-mayan-playstation-4-regular-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Sydney Hunter and the Curse of the Mayan PlayStation 4 Collector's Edition (Coming Soon)",
+   "edition": "Collector's",
+   "platform": "PS4",
+   "catalogNumber": "FPP4-008A/B (as printed)",
+   "numbered": true,
+   "region": null,
+   "printRun": 250,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "languagesStated": "English, Japanese, French, Spanish",
+   "sourceUrl": "https://firstpressgames.com/products/sydney-hunter-and-the-curse-of-the-mayan-playstation-4-collectors-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Chained Echoes PlayStation 4 Regular Edition",
+   "edition": "Regular",
+   "platform": "PS4",
+   "catalogNumber": null,
+   "numbered": true,
+   "region": null,
+   "printRun": 5000,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Blog: 'Chained Echoes for PlayStation 4 – Regular Editions now in stock'",
+   "status": "shipped",
+   "otherPhysicalNoted": "Listed in in-stock collection. Switch RE/CE/SCE and PC DVD editions on release-progress page",
+   "english": "yes",
+   "languagesStated": "English, German, French, Japanese, Chinese",
+   "sourceUrl": "https://firstpressgames.com/products/chained-echoes-playstation-4-regular-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Chained Echoes PlayStation 4 Collector's Edition",
+   "edition": "Collector's",
+   "platform": "PS4",
+   "catalogNumber": "FPP4-008A/B (as printed)",
+   "numbered": true,
+   "region": null,
+   "printRun": 500,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "otherPhysicalNoted": "Sold out on store; still listed on release-progress page",
+   "english": "yes",
+   "languagesStated": "English, German, French, Japanese, Chinese",
+   "sourceUrl": "https://firstpressgames.com/products/chained-echoes-playstation-4-collectors-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Chained Echoes PlayStation 4 Retro Edition",
+   "edition": "Retro (Retro Collector's Edition on release-progress page)",
+   "platform": "PS4",
+   "catalogNumber": "FPP4-008A (as printed)",
+   "numbered": true,
+   "region": null,
+   "printRun": 250,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "otherPhysicalNoted": "SNES-style big box; numbered gold coin. A separate 'CE PS4 RT (reserved for Kickstarter)' product exists (handle ce-ps4-rt-reserved-for-kickstarter)",
+   "english": "yes",
+   "languagesStated": "English, German, French, Japanese, Chinese",
+   "sourceUrl": "https://firstpressgames.com/products/chained-echoes-playstation-4-retro-edition",
+   "sourceType": "publisher"
+  },
+  {
+   "title": "Chained Echoes PlayStation 4 Super Collector's Edition (Sold Out)",
+   "edition": "Super Collector's",
+   "platform": "PS4",
+   "catalogNumber": "FPP4-008A/B (as printed)",
+   "numbered": true,
+   "region": null,
+   "printRun": 50,
+   "identifiers": {
+    "upc": null,
+    "ean": null,
+    "cusa": null,
+    "sku": null
+   },
+   "releaseOrShipDate": "Approx. 2026 (release-progress page)",
+   "status": "preorder",
+   "otherPhysicalNoted": null,
+   "english": "yes",
+   "languagesStated": "English, German, French, Japanese, Chinese",
+   "sourceUrl": "https://firstpressgames.com/products/chained-echoes-playstation-4-super-collectors-edition-preorder",
+   "sourceType": "publisher"
+  }
+ ]
+}

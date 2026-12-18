@@ -90,7 +90,8 @@
    "file": "tesura-games.json",
    "domains": [
     "tesuragames.com"
-   ]
+   ],
+   "distributor": true
   },
   {
    "key": "vgp",
@@ -98,7 +99,8 @@
    "file": "video-games-plus.json",
    "domains": [
     "videogamesplus.ca"
-   ]
+   ],
+   "sellerUnless": {}
   },
   {
    "key": "sig",
@@ -674,6 +676,65 @@
    "english": "unknown"
   },
   {
+   "id": 44,
+   "title": "Afterimage [Deluxe Edition]",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Afterimage – Deluxe Edition",
+     "edition": "Deluxe Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "25/04/2023",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/afterimage-deluxe-edition/",
+     "sourceFetched": "https://tesuragames.com/juegos/afterimage-deluxe-edition/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "source": "https://tesuragames.com/juegos/afterimage-deluxe-edition/",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Deluxe Edition is a product/edition distinction; the playable game identity remains Afterimage unless disc contents prove otherwise.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
+   "english": "unknown"
+  },
+  {
    "id": 45,
    "title": "Afterparty",
    "publishers": [
@@ -720,6 +781,66 @@
     }
    ],
    "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
+   "id": 61,
+   "title": "Alchemic Jousts",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Alchemic Jousts",
+     "edition": "Limited",
+     "number": "EAS-P4003",
+     "numbered": true,
+     "region": null,
+     "printRun": "1888",
+     "identifiers": {},
+     "date": "June 2017",
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": "Play-Asia blog states 1,800 copies and 2 cover variants (eastasiasoft LE page lists 1888 units). Play-Asia product page blocked (403).",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia blog states 1,800 copies and 2 cover variants (eastasiasoft LE page lists 1888 units). Play-Asia product page blocked (403).",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Physical PS4 release is limited and region-specific; verify the exact product before buying.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU",
+     "ASIA"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
    "english": "unknown"
   },
   {
@@ -2159,6 +2280,67 @@
    "english": "unknown"
   },
   {
+   "id": 193,
+   "title": "Blue Rider",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Blue Rider",
+     "edition": "Limited",
+     "number": "EAS-P4001",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "2500",
+     "identifiers": {
+      "sku": "510059"
+     },
+     "date": "April 2017",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"; Play-Asia: Exclusive to Play-Asia.com",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft LE page: \"Regular Edition: Yes\"; Play-Asia: Exclusive to Play-Asia.com",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Physical PS4 copies are limited-release products; verify exact region and edition.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "JP"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
+   "english": "yes"
+  },
+  {
    "id": 194,
    "title": "Bomb Chicken",
    "publishers": [
@@ -2714,6 +2896,55 @@
    "english": "unknown"
   },
   {
+   "id": 238,
+   "title": "Caveman Warriors",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Caveman Warriors",
+     "edition": "Limited",
+     "number": "EAS-P4008",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "2600",
+     "identifiers": {
+      "sku": "534875"
+     },
+     "date": "November 2017",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Physical PS4 release is limited and may be import-oriented; verify region/language and exact product.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
+  },
+  {
    "id": 239,
    "title": "Celeste",
    "publishers": [
@@ -3099,6 +3330,12 @@
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 releases exist; track ordinary regional/edition differences as product metadata rather than new identities.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Cloudpunk (Standard)",
+     "source": "https://tesuragames.com/juegos/cloudpunk/",
      "review": true
     }
    ],
@@ -3509,6 +3746,71 @@
     }
    ],
    "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
+   "id": 277,
+   "title": "Creature in the Well",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Creature In The Well",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "15/03/2024",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/creature-in-the-well/",
+     "sourceFetched": "https://tesuragames.com/juegos/creature-in-the-well/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/creature-in-the-well/",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Physical PS4 copies are limited-release territory; verify the exact edition and authentic disc.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Creature In The Well (Standard)",
+     "source": "https://tesuragames.com/juegos/creature-in-the-well/",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
    "english": "unknown"
   },
   {
@@ -4342,6 +4644,55 @@
    "english": "unknown"
   },
   {
+   "id": 340,
+   "title": "Death Road to Canada",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Death Road to Canada",
+     "edition": "Limited",
+     "number": "EAS-P4033",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1500",
+     "identifiers": {
+      "sku": "588321"
+     },
+     "date": "June 2019",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Limited physical PS4 release; verify exact edition.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
+  },
+  {
    "id": 347,
    "title": "Deliver Us The Moon",
    "publishers": [
@@ -4473,6 +4824,110 @@
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
    "english": "unknown"
+  },
+  {
+   "id": 362,
+   "title": "Devious Dungeon",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Devious Dungeon",
+     "edition": "Limited",
+     "number": "EAS-P4016",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1000",
+     "identifiers": {
+      "sku": "569245"
+     },
+     "date": "August 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Physical PS4 copies are limited-release territory; verify authentic disc edition.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
+  },
+  {
+   "id": 368,
+   "title": "Dimension Drive",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Dimension Drive",
+     "edition": "Limited",
+     "number": "EAS-P4015",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "2000",
+     "identifiers": {
+      "sku": "560499"
+     },
+     "date": "April 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Current stock is reserve stock previously saved for replacements; no difference in contents or numbering",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Current stock is reserve stock previously saved for replacements; no difference in contents or numbering",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Limited physical PS4 release; verify authentic edition.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
   },
   {
    "id": 390,
@@ -4983,9 +5438,34 @@
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Earth Atlantis",
+     "edition": "Limited",
+     "number": "EAS-P4028",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1700",
+     "identifiers": {
+      "sku": "577477"
+     },
+     "date": "January 2019",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -5000,7 +5480,7 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 431,
@@ -5595,6 +6075,49 @@
      "file": "dossier-overrides-69.js"
     }
    ],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [],
+   "internationalAlternative": null,
+   "english": "yes"
+  },
+  {
+   "id": 468,
+   "title": "Fast Striker",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Fast Striker",
+     "edition": "Limited",
+     "number": "EAS-P4027",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "2200",
+     "identifiers": {
+      "sku": "576023"
+     },
+     "date": "November 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
    "internationalAlternative": null,
@@ -6457,9 +6980,34 @@
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Furwind",
+     "edition": "Limited",
+     "number": "EAS-P4032",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "1000",
+     "identifiers": {
+      "sku": "590093"
+     },
+     "date": "June 2019",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "eastasiasoft news/20: \"limited to just 1000 units for PS4, and 1500 units for PS Vita\"",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -6472,9 +7020,16 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft news/20: \"limited to just 1000 units for PS4, and 1500 units for PS Vita\"",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    }
+   ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 514,
@@ -6695,17 +7250,42 @@
    "id": 526,
    "title": "Ghost Blade HD",
    "publishers": [
-    "Limited Run Games",
     "eastasiasoft",
+    "Limited Run Games",
     "Play-Asia"
    ],
    "categories": [
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Ghost Blade HD",
+     "edition": "Limited",
+     "number": "EAS-P4005",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "3000",
+     "identifiers": {
+      "sku": "525285"
+     },
+     "date": "July 2017",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"; Play-Asia: Play-Asia lists a Standard edition separately",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -6721,13 +7301,19 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
     {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft LE page: \"Regular Edition: Yes\"; Play-Asia: Play-Asia lists a Standard edition separately",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 release exists as a Play-Asia exclusive (published by eastasiasoft) after an originally planned Limited Run Games release did not proceed.",
      "review": true
     }
    ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 531,
@@ -6740,9 +7326,34 @@
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "GhoulBoy",
+     "edition": "Limited",
+     "number": "EAS-P4030",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "1000",
+     "identifiers": {
+      "sku": "584809"
+     },
+     "date": "March 2019",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "eastasiasoft news/24: \"limited to just 1000 units per platform\" (PS4 and PS Vita)",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -6755,9 +7366,16 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft news/24: \"limited to just 1000 units per platform\" (PS4 and PS Vita)",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    }
+   ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 533,
@@ -7154,15 +7772,39 @@
    "id": 584,
    "title": "Hellpoint",
    "publishers": [
+    "Tesura Games",
     "Signature Edition Games"
    ],
    "categories": [
     "LIMITED_ONLY_VERIFIED",
+    "MULTIPLE_BOUTIQUE",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "reference-list",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
    "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Hellpoint",
+     "edition": "Signature Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "26/02/21",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/hellpoint/",
+     "sourceFetched": "https://tesuragames.com/juegos/hellpoint/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    },
     {
      "publisher": "Signature Edition Games",
      "publisherKey": "sig",
@@ -7191,6 +7833,12 @@
    "retailAlternativeLeads": [
     {
      "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/hellpoint/",
+     "review": true
+    },
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
      "text": "Switch version",
      "source": "https://limitedgamenews.com/2020/09/02/hellpoint-nintendo-switch-playstation-4/",
      "review": true
@@ -7198,6 +7846,12 @@
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 release exists.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Hellpoint (Standard)",
+     "source": "https://tesuragames.com/juegos/hellpoint/",
      "review": true
     }
    ],
@@ -7207,7 +7861,7 @@
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 601,
@@ -7882,6 +8536,12 @@
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 editions are boutique releases; verify region/edition but keep one playable identity under the Set rules.",
      "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Infernax (Standard)",
+     "source": "https://tesuragames.com/juegos/infernax/",
+     "review": true
     }
    ],
    "internationalAlternative": {
@@ -8464,6 +9124,60 @@
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
    "english": "unknown"
+  },
+  {
+   "id": 656,
+   "title": "Kena: Bridge of Spirits [Deluxe Edition]",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Kena: Bridge of Spirits – Deluxe Edition",
+     "edition": "Deluxe Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "19/11/21",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: ps4, ps5",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/kena-bridge-of-spirits-deluxe-edition/",
+     "sourceFetched": "https://tesuragames.com/juegos/kena-bridge-of-spirits-deluxe-edition/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: ps4, ps5",
+     "source": "https://tesuragames.com/juegos/kena-bridge-of-spirits-deluxe-edition/",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
+   "english": "yes"
   },
   {
    "id": 658,
@@ -11192,9 +11906,34 @@
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "One More Dungeon",
+     "edition": "Limited",
+     "number": "EAS-P4014",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1000",
+     "identifiers": {
+      "sku": "553959"
+     },
+     "date": "March 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Play-Asia lists a Standard edition alongside",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -11209,13 +11948,19 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
     {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Play-Asia lists a Standard edition alongside",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Published by eastasiasoft; physical PS4 release February 16, 2018, limited to 1,000 copies per console via a Play-Asia exclusive.",
      "review": true
     }
    ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 872,
@@ -11510,14 +12255,41 @@
    "id": 897,
    "title": "PAWARUMI",
    "publishers": [
+    "eastasiasoft",
     "Play-Asia"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_ONLY_VERIFIED",
+    "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Pawarumi",
+     "edition": "Limited",
+     "number": "EAS-P4034",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "2000",
+     "identifiers": {
+      "sku": "615747"
+     },
+     "date": "February 2020",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -11537,7 +12309,7 @@
     }
    ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 904,
@@ -11847,7 +12619,14 @@
    ],
    "leads": [],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Pocky & Rocky Reshrined (Standard)",
+     "source": "https://tesuragames.com/juegos/pocky-rocky-reshrined/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU",
@@ -11950,6 +12729,12 @@
     {
      "basis": "dossier note claims a standard retail release; verify",
      "text": "Physical PS4 release exists (published by Maximum Games/nWay) through standard retail distribution.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Power Rangers: Battle for the Grid – Super Edition (Super Edition)",
+     "source": "https://tesuragames.com/juegos/power-rangers-battle-for-the-grid-super-edition/",
      "review": true
     }
    ],
@@ -12312,6 +13097,28 @@
      "sourceFetched": "https://limitedrungames.com/products.json?limit=250&page=13",
      "file": "limited-print/intake/catalogs/limited-run-games.json",
      "match": "exact"
+    },
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Rainbow Moon (PS4 Edition)",
+     "edition": "Limited",
+     "number": "EAS-P4019",
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "June 2018",
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
     }
    ],
    "leads": [
@@ -12326,6 +13133,12 @@
    ],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft LE page: \"Regular Edition: Yes\"",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Developed by SideQuest Studios, published by EastAsiaSoft; released February 16, 2016 (North America) and February 17, 2016 (Europe/Australia) for PS4, with a limited physical release.",
@@ -12346,9 +13159,32 @@
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Rainbow Skies",
+     "edition": "Limited",
+     "number": "EAS-P4020",
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "June 2018",
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -12362,6 +13198,12 @@
    ],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft LE page: \"Regular Edition: Yes\"",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Developed by SideQuest Studios, published by EastAsiaSoft; released for PS4 June 26, 2018, with a physical release available exclusively through Play-Asia.com at launch.",
@@ -12833,16 +13675,41 @@
    "id": 991,
    "title": "Reverie",
    "publishers": [
-    "Limited Run Games",
-    "eastasiasoft"
+    "eastasiasoft",
+    "Limited Run Games"
    ],
    "categories": [
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Reverie",
+     "edition": "Limited",
+     "number": "EAS-P4017",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "3000",
+     "identifiers": {
+      "sku": "544155"
+     },
+     "date": "May 2018",
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -12977,10 +13844,12 @@
    "id": 1001,
    "title": "RIVE",
    "publishers": [
-    "Limited Run Games"
+    "Limited Run Games",
+    "eastasiasoft"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_ONLY_VERIFIED",
+    "MULTIPLE_BOUTIQUE"
    ],
    "evidenceTier": "publisher-catalog",
    "numbered": true,
@@ -13009,11 +13878,41 @@
      "sourceFetched": "https://limitedrungames.com/products.json?limit=250&page=12",
      "file": "limited-print/intake/catalogs/limited-run-games.json",
      "match": "exact"
+    },
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "RIVE",
+     "edition": "Limited",
+     "number": "EAS-P4006",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "2500",
+     "identifiers": {
+      "sku": "527797"
+     },
+     "date": "August 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Orange Box variant (1,000) stated on the Blue Box page",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
     }
    ],
    "leads": [],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Orange Box variant (1,000) stated on the Blue Box page",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
     {
      "basis": "dossier note claims a standard retail release; verify",
      "text": "Limited physical PS4 release exists through standard retail channels, so availability is somewhat tighter than for a mainstream shooter release.",
@@ -13021,7 +13920,7 @@
     }
    ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1002,
@@ -13753,6 +14652,61 @@
    ],
    "internationalAlternative": null,
    "english": "unknown"
+  },
+  {
+   "id": 1047,
+   "title": "Semispheres",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Semispheres",
+     "edition": "Limited",
+     "number": "EAS-P4004",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "2000",
+     "identifiers": {
+      "sku": "522513"
+     },
+     "date": "July 2017",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Orange Cover Limited Edition referenced on page",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Orange Cover Limited Edition referenced on page",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
+     "basis": "dossier note claims a standard retail release; verify",
+     "text": "Physical PS4 release exists in limited retail distribution, released February 14, 2017, and worth tracking before copies become harder to find.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
   },
   {
    "id": 1048,
@@ -15791,28 +16745,6 @@
      "sourceFetched": "https://limitedgamenews.com/2020/05/07/streets-of-rage-4-nintendo-switch-ps4-xbox-one-signature-edition/",
      "file": "limited-print/intake/catalogs/signature-edition-games.json",
      "match": "exact"
-    },
-    {
-     "publisher": "Signature Edition Games",
-     "publisherKey": "sig",
-     "distributor": "Just For Games (Signature Edition collection)",
-     "publisherNamed": null,
-     "title": "Streets of Rage 4 Anniversary Edition",
-     "edition": "Anniversary Edition",
-     "number": null,
-     "numbered": null,
-     "region": null,
-     "printRun": null,
-     "identifiers": {},
-     "date": null,
-     "status": "unknown",
-     "english": "unknown",
-     "otherPhysicalNoted": null,
-     "tier": "reference-list",
-     "source": "https://www.shop-justforgames.us/collections/signature-edition",
-     "sourceFetched": "https://www.shop-justforgames.us/collections/signature-edition",
-     "file": "limited-print/intake/catalogs/signature-edition-games.json",
-     "match": "exact"
     }
    ],
    "leads": [],
@@ -15827,6 +16759,12 @@
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 release exists; Anniversary/other editions may alter included DLC.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Streets of Rage 4 – Anniversary Edition (Anniversary Ed.)",
+     "source": "https://tesuragames.com/juegos/streets-of-rage-4-anniversary-edition/",
      "review": true
     }
    ],
@@ -16267,9 +17205,34 @@
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Sword & Fairy 6",
+     "edition": "Limited",
+     "number": "EAS-P4025",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "2000",
+     "identifiers": {
+      "sku": "585719"
+     },
+     "date": "April 2019",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"; Play-Asia: Play-Asia lists a Standard edition alongside",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -16284,13 +17247,68 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
     {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft LE page: \"Regular Edition: Yes\"; Play-Asia: Play-Asia lists a Standard edition alongside",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Limited physical PS4 release exists (published by Eastasiasoft, distributed via Play-Asia); confirm whether performance patches have been applied.",
      "review": true
     }
    ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
+  },
+  {
+   "id": 1196,
+   "title": "Tachyon Project",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Tachyon Project",
+     "edition": "Limited",
+     "number": "EAS-P4007",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "2000",
+     "identifiers": {
+      "sku": "527805"
+     },
+     "date": "August 2017",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note claims a standard retail release; verify",
+     "text": "Limited physical PS4 release exists through standard retail channels, so a copy may take a bit more effort to find.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
   },
   {
    "id": 1213,
@@ -16617,14 +17635,41 @@
    "id": 1228,
    "title": "The Coma: Recut",
    "publishers": [
+    "eastasiasoft",
     "Play-Asia"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_ONLY_VERIFIED",
+    "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "The Coma: Recut",
+     "edition": "Limited",
+     "number": "EAS-P4011",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "2000",
+     "identifiers": {
+      "sku": "546781"
+     },
+     "date": "January 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -16638,7 +17683,7 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1229,
@@ -17216,9 +18261,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "The Last Door: Complete Edition",
+     "edition": "Legacy Ed",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "11/11/2022",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/the-last-door-complete-edition/",
+     "sourceFetched": "https://tesuragames.com/juegos/the-last-door-complete-edition/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -17232,8 +18300,20 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
     {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/the-last-door-complete-edition/",
+     "review": true
+    },
+    {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 release exists as a European region-free release (published by Tesura Games), with Standard and Collector's Editions.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: The Last Door: Complete Edition (Complete)",
+     "source": "https://tesuragames.com/juegos/the-last-door-complete-edition/",
      "review": true
     }
    ],
@@ -17243,7 +18323,7 @@
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1276,
@@ -18289,6 +19369,61 @@
    "english": "unknown"
   },
   {
+   "id": 1375,
+   "title": "Twin Breaker: A Sacred Symbols Adventure",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Twin Breaker: A Sacred Symbols Adventure",
+     "edition": "Limited",
+     "number": "EAS-P4036",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": null,
+     "identifiers": {
+      "sku": "622931"
+     },
+     "date": "May 2020",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Page notes physical release for PS Vita & PS4",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Page notes physical release for PS Vita & PS4",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Physical PS4 release exists (also on PS Vita).",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
+  },
+  {
    "id": 1383,
    "title": "Unepic",
    "publishers": [
@@ -18297,9 +19432,32 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Unepic",
+     "edition": "Limited",
+     "number": "EAS-P4009",
+     "numbered": null,
+     "region": null,
+     "printRun": "500",
+     "identifiers": {},
+     "date": "January 2018",
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": "eastasiasoft LE page: \"Regular Edition: Yes\"",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -18312,6 +19470,12 @@
    ],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft LE page: \"Regular Edition: Yes\"",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 release exists including a Collector's Edition (published by eastasiasoft) with a soundtrack CD.",
@@ -18518,9 +19682,34 @@
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Vesta",
+     "edition": "Limited",
+     "number": "EAS-P4010",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "2000",
+     "identifiers": {
+      "sku": "541865"
+     },
+     "date": "January 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -18541,7 +19730,7 @@
     }
    ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1408,
@@ -18876,7 +20065,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Wonder Boy Collection (Standard)",
+     "source": "https://tesuragames.com/juegos/wonder-boy-collection/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -19058,6 +20254,61 @@
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
    "english": "unknown"
+  },
+  {
+   "id": 1459,
+   "title": "X-Morph: Defense",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "X-Morph: Defense",
+     "edition": "Limited",
+     "number": "EAS-P4018",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "3000",
+     "identifiers": {
+      "sku": "555683"
+     },
+     "date": "May 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Includes European Assault DLC on disc",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Includes European Assault DLC on disc",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Verify the physical PS4 edition and whether any expansion content is on disc; codes do not create qualifying identities.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
   },
   {
    "id": 1463,
@@ -20134,9 +21385,34 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Blacksea Odyssey",
+     "edition": "Limited",
+     "number": "EAS-P4022",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1500",
+     "identifiers": {
+      "sku": "567259"
+     },
+     "date": "July 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -20150,7 +21426,7 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1497,
@@ -21061,6 +22337,72 @@
    "english": "yes"
   },
   {
+   "id": 1533,
+   "title": "Sword And Fairy: Together Forever",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Sword and Fairy: Together Forever",
+     "edition": "Deluxe Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "22/03/2024",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: ps4, ps5",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/sword-and-fairy-together-forever/",
+     "sourceFetched": "https://tesuragames.com/juegos/sword-and-fairy-together-forever/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: ps4, ps5",
+     "source": "https://tesuragames.com/juegos/sword-and-fairy-together-forever/",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Verify the Asian physical edition's English support; region and language are crucial hunt fields.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Sword and Fairy: Together Forever (Standard)",
+     "source": "https://tesuragames.com/juegos/sword-and-fairy-together-forever/",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU",
+     "JP"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
+   "english": "unknown"
+  },
+  {
    "id": 1540,
    "title": "Tokyo 42",
    "publishers": [
@@ -21555,6 +22897,71 @@
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 releases are region/boutique territory, so verify the exact edition in hand; the playable identity is still A Short Hike.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
+   "english": "unknown"
+  },
+  {
+   "id": 1564,
+   "title": "AK-xolotl",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "AK-Xolotl",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "31/01/2024",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/ak-xolotl/",
+     "sourceFetched": "https://tesuragames.com/juegos/ak-xolotl/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5",
+     "source": "https://tesuragames.com/juegos/ak-xolotl/",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "The PS4 physical release satisfies this identity.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: AK-Xolotl (Standard)",
+     "source": "https://tesuragames.com/juegos/ak-xolotl/",
      "review": true
     }
    ],
@@ -22465,6 +23872,55 @@
    "english": "unknown"
   },
   {
+   "id": 1601,
+   "title": "Defenders of Ekron",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Defenders of Ekron",
+     "edition": "Limited",
+     "number": "EAS-P4013",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1500",
+     "identifiers": {
+      "sku": "552125"
+     },
+     "date": "March 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Count the qualifying playable PS4 physical release for this identity. Verify region, disc contents, required peripherals, downloads and compilation coverage before purchase; packaging or bonus codes never create an extra identity.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
+  },
+  {
    "id": 1602,
    "title": "Desert Child",
    "publishers": [
@@ -22720,6 +24176,61 @@
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
+   "english": "yes"
+  },
+  {
+   "id": 1614,
+   "title": "Fall of Light: Darkest Edition",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Fall of Light: Darkest Edition",
+     "edition": "Limited",
+     "number": "EAS-P4023",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "2000",
+     "identifiers": {
+      "sku": "572845"
+     },
+     "date": "September 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Play-Asia lists a Standard edition",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Play-Asia lists a Standard edition",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Count the qualifying playable PS4 physical release for this identity. Verify region, disc contents, required peripherals, downloads and compilation coverage before purchase; packaging or bonus codes never create an extra identity.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
    "english": "yes"
   },
   {
@@ -23041,6 +24552,59 @@
     "regions": [
      "EU",
      "JP"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
+   "english": "unknown"
+  },
+  {
+   "id": 1631,
+   "title": "GunLord X",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Gunlord X",
+     "edition": "Limited",
+     "number": "EAS-P4-01",
+     "numbered": null,
+     "region": null,
+     "printRun": "2000",
+     "identifiers": {},
+     "date": "April 2024",
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Count the qualifying playable PS4 physical release for this identity. Verify region, disc contents, required peripherals, downloads and compilation coverage before purchase; packaging or bonus codes never create an extra identity.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU"
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
@@ -23535,6 +25099,55 @@
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
    "english": "unknown"
+  },
+  {
+   "id": 1652,
+   "title": "Leap of Fate",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Leap of Fate",
+     "edition": "Limited",
+     "number": "EAS-P4024",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1200",
+     "identifiers": {
+      "sku": "572839"
+     },
+     "date": "September 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Count the qualifying playable PS4 physical release for this identity. Verify region, disc contents, required peripherals, downloads and compilation coverage before purchase; packaging or bonus codes never create an extra identity.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
   },
   {
    "id": 1653,
@@ -24973,9 +26586,34 @@
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Rym 9000",
+     "edition": "Limited",
+     "number": "EAS-P4026",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1600",
+     "identifiers": {
+      "sku": "577473"
+     },
+     "date": "January 2019",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -24990,7 +26628,7 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1720,
@@ -25107,9 +26745,59 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Shadow of Loot Box",
+     "edition": "Limited",
+     "number": "EAS-P4029",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1000",
+     "identifiers": {
+      "sku": "598147"
+     },
+     "date": "July 2019",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Physical release contains game modes not in the original digital release; a separate Standard (SE) listing exists",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    },
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Shadow of Loot Box (Multi-Language)",
+     "edition": "Standard (SE), PLAY EXCLUSIVES badge",
+     "number": null,
+     "numbered": null,
+     "region": "Asia",
+     "printRun": null,
+     "identifiers": {
+      "sku": "952343"
+     },
+     "date": null,
+     "status": "in stock (Play-Asia: 'In our warehouse')",
+     "english": "yes",
+     "otherPhysicalNoted": "Separate Limited Edition listed (EAS-P4029). Physical release 'contains new and exclusive game modes, not found in the original digital release'. Featured in 'Playasia Exclusive Game Selects' sale (blog 2026-09-24).",
+     "publisherStated": "Eastasiasoft",
+     "tier": "reference-list",
+     "source": "https://www.play-asia.com/en/shadow-of-loot-box-multi-language/13/70ketz",
+     "sourceFetched": "https://www.play-asia.com/en/shadow-of-loot-box-multi-language/13/70ketz",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -25123,13 +26811,25 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
     {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Physical release contains game modes not in the original digital release; a separate Standard (SE) listing exists",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Separate Limited Edition listed (EAS-P4029). Physical release 'contains new and exclusive game modes, not found in the original digital release'. Featured in 'Playasia Exclusive Game Selects' sale (blog 2026-09-24).",
+     "source": "https://www.play-asia.com/en/shadow-of-loot-box-multi-language/13/70ketz",
+     "review": true
+    },
+    {
      "basis": "dossier note claims a standard retail release; verify",
      "text": "A physical PS4 edition exists through boutique import distribution tied to its Ratalaika/eastasiasoft-adjacent publishing; treat it as a limited, region-imported product rather than a mainstream retail release.",
      "review": true
     }
    ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1726,
@@ -25142,9 +26842,34 @@
     "LIMITED_ONLY_VERIFIED",
     "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Shikhondo - Soul Eater",
+     "edition": "Limited",
+     "number": "EAS-P4021",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "3000",
+     "identifiers": {
+      "sku": "565979"
+     },
+     "date": "June 2018",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Play-Asia lists a Standard edition separately",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -25157,9 +26882,16 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Play-Asia lists a Standard edition separately",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    }
+   ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1728,
@@ -26586,6 +28318,59 @@
    "leads": [],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Count only a qualifying playable PS4 physical release for this identity. Verify region, language, disc contents, downloads, online dependence, peripherals and compilation coverage before purchase; codes, packaging and bonus entitlements never create another identity.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
+   "id": 1794,
+   "title": "Zero Strain",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Zero Strain",
+     "edition": "Limited",
+     "number": "EAS-P4-US-002",
+     "numbered": null,
+     "region": "North America",
+     "printRun": "2000",
+     "identifiers": {},
+     "date": "Q4/2021",
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": "eastasiasoft news/364: \"Zero Strain Gets Physical PS4 Release in North America\" via VGNYsoft",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft news/364: \"Zero Strain Gets Physical PS4 Release in North America\" via VGNYsoft",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    },
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Count only a qualifying playable PS4 physical release for this identity. Verify region, language, disc contents, downloads, online dependence, peripherals and compilation coverage before purchase; codes, packaging and bonus entitlements never create another identity.",
@@ -28299,7 +30084,7 @@
    "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
    "publishers": [
     "Limited Run Games",
-    "Signature Edition Games"
+    "Tesura Games"
    ],
    "categories": [
     "LIMITED_ONLY_VERIFIED",
@@ -28454,26 +30239,26 @@
      "match": "exact"
     },
     {
-     "publisher": "Signature Edition Games",
-     "publisherKey": "sig",
-     "distributor": "Just For Games (Signature Edition collection)",
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
      "publisherNamed": null,
-     "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge Anniversary",
-     "edition": "Anniversary",
+     "title": "Teenage Mutant Ninja Turtles: Shredder’s Revenge",
+     "edition": "Signature Ed",
      "number": null,
      "numbered": null,
      "region": null,
      "printRun": null,
      "identifiers": {},
-     "date": null,
+     "date": "29/07/2022",
      "status": "unknown",
      "english": "unknown",
-     "otherPhysicalNoted": "Switch and PS5 Anniversary versions; PS5 standard",
-     "tier": "reference-list",
-     "source": "https://www.shop-justforgames.us/collections/signature-edition",
-     "sourceFetched": "https://www.shop-justforgames.us/collections/signature-edition",
-     "file": "limited-print/intake/catalogs/signature-edition-games.json",
-     "match": "edition-stripped"
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5, xboxone, pc",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/teenage-mutant-ninja-turtles-shredders-revenge/",
+     "sourceFetched": "https://tesuragames.com/juegos/teenage-mutant-ninja-turtles-shredders-revenge/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
     }
    ],
    "leads": [],
@@ -28481,13 +30266,19 @@
    "retailAlternativeLeads": [
     {
      "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
-     "text": "Switch and PS5 Anniversary versions; PS5 standard",
-     "source": "https://www.shop-justforgames.us/collections/signature-edition",
+     "text": "Catalogue card platform icons: switch, ps4, ps5, xboxone, pc",
+     "source": "https://tesuragames.com/juegos/teenage-mutant-ninja-turtles-shredders-revenge/",
      "review": true
     },
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Count only a qualifying playable PS4 physical release for this identity. Verify region, language, disc contents, downloads, online dependence, peripherals and compilation coverage before purchase; codes, packaging and bonus entitlements never create another identity.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Teenage Mutant Ninja Turtles: Shredder’s Revenge (Standard)",
+     "source": "https://tesuragames.com/juegos/teenage-mutant-ninja-turtles-shredders-revenge/",
      "review": true
     }
    ],
@@ -35584,9 +37375,34 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Wife Quest",
+     "edition": "Limited",
+     "number": "EAS-P4043",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "1250",
+     "identifiers": {
+      "sku": "718393"
+     },
+     "date": "July 2022",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35600,7 +37416,7 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1949,
@@ -35612,9 +37428,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Smashing the Battle: Ghost Soul",
+     "edition": "Limited",
+     "number": "EAS-P4042",
+     "numbered": null,
+     "region": null,
+     "printRun": "1000",
+     "identifiers": {},
+     "date": "November 2021",
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": "eastasiasoft news/381: \"Only 2000 Limited Editions will be available for Nintendo Switch, 1000 for PS4.\"",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35626,7 +37465,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft news/381: \"Only 2000 Limited Editions will be available for Nintendo Switch, 1000 for PS4.\"",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "JP"
@@ -35634,6 +37480,55 @@
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
    "english": "unknown"
+  },
+  {
+   "id": 1950,
+   "title": "Empire of Angels IV",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Empire of Angels IV",
+     "edition": "Limited",
+     "number": "EAS-P4041",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "800",
+     "identifiers": {
+      "sku": "688195"
+     },
+     "date": "July 2021",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "A physical PS4 Limited Edition of 800 units exists, including a manual, soundtrack CD and numbered certificate.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
   },
   {
    "id": 1951,
@@ -35644,9 +37539,34 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Sense - A Cyberpunk Ghost Story",
+     "edition": "Limited",
+     "number": "EAS-P4040",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "800",
+     "identifiers": {
+      "sku": "688931"
+     },
+     "date": "July 2021",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Play-Asia: Play-Asia lists a Standard edition separately",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35658,22 +37578,56 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Play-Asia: Play-Asia lists a Standard edition separately",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    }
+   ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1952,
    "title": "Project Starship X",
    "publishers": [
+    "eastasiasoft",
     "Play-Asia"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_ONLY_VERIFIED",
+    "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Project Starship X",
+     "edition": "Limited",
+     "number": "EAS-P4039",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1000",
+     "identifiers": {
+      "sku": "654611"
+     },
+     "date": "January 2021",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35687,7 +37641,7 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1953,
@@ -35698,9 +37652,34 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Habroxia 2",
+     "edition": "Limited",
+     "number": "EAS-P4038",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": null,
+     "identifiers": {
+      "sku": "652809"
+     },
+     "date": "February 2021",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35714,21 +37693,48 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1954,
    "title": "Söldner-X 2: Final Prototype Definitive Edition",
    "publishers": [
+    "eastasiasoft",
     "Play-Asia"
    ],
    "categories": [
     "LIMITED_ONLY_VERIFIED",
+    "MULTIPLE_BOUTIQUE",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Söldner-X 2: Final Prototype Definitive Edition",
+     "edition": "Limited",
+     "number": "EAS-P4037",
+     "numbered": true,
+     "region": "Asia",
+     "printRun": "2000",
+     "identifiers": {
+      "sku": "641205"
+     },
+     "date": "November 2020",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35747,7 +37753,7 @@
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 1955,
@@ -35756,12 +37762,36 @@
     "eastasiasoft"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
-    "INTERNATIONAL_ALTERNATIVE"
+    "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Ghost 1.0",
+     "edition": "Limited",
+     "number": "EAS-P4035",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "1000",
+     "identifiers": {
+      "sku": "594361"
+     },
+     "date": "September 2019",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "eastasiasoft news/18: \"PS4 copies of Ghost 1.0 will be manufactured to a limit of 1,000 physical copies.\"",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35773,14 +37803,65 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
-   "internationalAlternative": {
-    "regions": [
-     "ASIA"
-    ],
-    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
-   },
-   "english": "unknown"
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft news/18: \"PS4 copies of Ghost 1.0 will be manufactured to a limit of 1,000 physical copies.\"",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
+  },
+  {
+   "id": 1956,
+   "title": "Cursed Castilla EX",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Cursed Castilla EX",
+     "edition": "Limited",
+     "number": "EAS-P4002",
+     "numbered": null,
+     "region": "Asia",
+     "printRun": "3000",
+     "identifiers": {
+      "sku": "517723"
+     },
+     "date": "May 2017",
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Physical PS4 releases are limited and region-sensitive; verify exact edition and language support.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
   },
   {
    "id": 1957,
@@ -35791,9 +37872,32 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Risk System",
+     "edition": "Limited",
+     "number": "EAS-P4-US-007",
+     "numbered": null,
+     "region": null,
+     "printRun": "1500",
+     "identifiers": {},
+     "date": "Q3/2024",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35810,6 +37914,147 @@
    "english": "unknown"
   },
   {
+   "id": 1958,
+   "title": "Super Perils of Baking",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Super Perils of Baking",
+     "edition": "Limited",
+     "number": "EAS-P4-US-006",
+     "numbered": null,
+     "region": null,
+     "printRun": "1000",
+     "identifiers": {},
+     "date": "2023",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "An extremely limited physical PS4 edition of just 500 copies exists, one of the scarcest releases in the platform's catalog, certified by Sony and rated by the ESRB.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
+   "id": 1959,
+   "title": "Galactic Wars EX",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Galactic Wars EX",
+     "edition": "Limited",
+     "number": "EAS-P4-US-005",
+     "numbered": null,
+     "region": null,
+     "printRun": "1500",
+     "identifiers": {},
+     "date": "Q4/2022",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "VGNYsoft published a North American physical PS4 release limited to 1,500 serialized copies.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
+   "id": 1960,
+   "title": "Within the Blade",
+   "publishers": [
+    "eastasiasoft"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Within the Blade",
+     "edition": "Limited",
+     "number": "EAS-P4-US-004",
+     "numbered": null,
+     "region": null,
+     "printRun": "2000",
+     "identifiers": {},
+     "date": "Q4/2022",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "VGNYsoft published a North American-exclusive physical PS4 release limited to 2,000 individually numbered copies.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
    "id": 1961,
    "title": "Crisis Wing",
    "publishers": [
@@ -35818,9 +38063,32 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Crisis Wing",
+     "edition": "Limited",
+     "number": "EAS-P4-US-003",
+     "numbered": null,
+     "region": null,
+     "printRun": "2000",
+     "identifiers": {},
+     "date": "Q1/2023",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35845,9 +38113,32 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "One Finger Death Punch 2",
+     "edition": "Limited",
+     "number": "EAS-P4-US-001",
+     "numbered": null,
+     "region": "North America",
+     "printRun": "1500",
+     "identifiers": {},
+     "date": "Q4/2021",
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": "eastasiasoft news/338: PS4 physical for North America, first in a new line of North American physical releases distributed by VGNYsoft",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -35859,7 +38150,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "eastasiasoft news/338: PS4 physical for North America, first in a new line of North American physical releases distributed by VGNYsoft",
+     "source": "https://www.eastasiasoft.com/limited-editions",
+     "review": true
+    }
+   ],
    "internationalAlternative": null,
    "english": "unknown"
   },
@@ -38728,6 +41026,28 @@
      "sourceFetched": "https://limitedrungames.com/products.json?limit=250&page=8",
      "file": "limited-print/intake/catalogs/limited-run-games.json",
      "match": "exact"
+    },
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Sword of the Necromancer",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "30/09/21",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/sword-of-the-necromancer/",
+     "sourceFetched": "https://tesuragames.com/juegos/sword-of-the-necromancer/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
     }
    ],
    "leads": [
@@ -38742,14 +41062,27 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/sword-of-the-necromancer/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Sword of the Necromancer (Standard)",
+     "source": "https://tesuragames.com/juegos/sword-of-the-necromancer/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 2014,
@@ -41498,9 +43831,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "41 Hours",
+     "edition": "Standard (Funbox Media Ltd physical)",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "July 28th (year not stated in fetched text)",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "PS5 physical edition also announced; preorders direct from Funbox Media Ltd.",
+     "tier": "publisher-catalog",
+     "source": "https://www.eastasiasoft.com/news/537/41-Hours-getting-physical-release-from-partner-Funbox-Media-Ltd",
+     "sourceFetched": "https://www.eastasiasoft.com/news/537/41-Hours-getting-physical-release-from-partner-Funbox-Media-Ltd",
+     "file": "limited-print/intake/catalogs/eastasiasoft.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -41514,6 +43870,12 @@
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [
     {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "PS5 physical edition also announced; preorders direct from Funbox Media Ltd.",
+     "source": "https://www.eastasiasoft.com/news/537/41-Hours-getting-physical-release-from-partner-Funbox-Media-Ltd",
+     "review": true
+    },
+    {
      "basis": "dossier note claims a standard retail release; verify",
      "text": "Funbox Media and eastasiasoft published a boxed physical PS4 retail edition across EU, ANZ, SA and Middle East territories.",
      "review": true
@@ -41525,7 +43887,7 @@
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 2075,
@@ -41801,9 +44163,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "First Press Games",
+     "publisherKey": "fpg",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Ginga Force PlayStation 4 Collector's Edition",
+     "edition": "Collector's",
+     "number": null,
+     "numbered": true,
+     "region": null,
+     "printRun": 750,
+     "identifiers": {},
+     "date": null,
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Listed in in-stock collection",
+     "tier": "publisher-catalog",
+     "source": "https://firstpressgames.com/products/ginga-force-playstation-4-collectors-edition",
+     "sourceFetched": "https://firstpressgames.com/products/ginga-force-playstation-4-collectors-edition",
+     "file": "limited-print/intake/catalogs/first-press-games.json",
+     "match": "edition-stripped"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -41815,14 +44200,21 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Listed in in-stock collection",
+     "source": "https://firstpressgames.com/products/ginga-force-playstation-4-collectors-edition",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 2085,
@@ -41923,9 +44315,54 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "First Press Games",
+     "publisherKey": "fpg",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Chained Echoes PlayStation 4 Collector's Edition",
+     "edition": "Collector's",
+     "number": "FPP4-008A/B (as printed)",
+     "numbered": true,
+     "region": null,
+     "printRun": 500,
+     "identifiers": {},
+     "date": "Approx. 2026 (release-progress page)",
+     "status": "preorder",
+     "english": "yes",
+     "otherPhysicalNoted": "Sold out on store; still listed on release-progress page",
+     "tier": "publisher-catalog",
+     "source": "https://firstpressgames.com/products/chained-echoes-playstation-4-collectors-edition",
+     "sourceFetched": "https://firstpressgames.com/products/chained-echoes-playstation-4-collectors-edition",
+     "file": "limited-print/intake/catalogs/first-press-games.json",
+     "match": "edition-stripped"
+    },
+    {
+     "publisher": "First Press Games",
+     "publisherKey": "fpg",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Chained Echoes PlayStation 4 Retro Edition",
+     "edition": "Retro (Retro Collector's Edition on release-progress page)",
+     "number": "FPP4-008A (as printed)",
+     "numbered": true,
+     "region": null,
+     "printRun": 250,
+     "identifiers": {},
+     "date": "Approx. 2026 (release-progress page)",
+     "status": "preorder",
+     "english": "yes",
+     "otherPhysicalNoted": "SNES-style big box; numbered gold coin. A separate 'CE PS4 RT (reserved for Kickstarter)' product exists (handle ce-ps4-rt-reserved-for-kickstarter)",
+     "tier": "publisher-catalog",
+     "source": "https://firstpressgames.com/products/chained-echoes-playstation-4-retro-edition",
+     "sourceFetched": "https://firstpressgames.com/products/chained-echoes-playstation-4-retro-edition",
+     "file": "limited-print/intake/catalogs/first-press-games.json",
+     "match": "edition-stripped"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -41937,14 +44374,27 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Sold out on store; still listed on release-progress page",
+     "source": "https://firstpressgames.com/products/chained-echoes-playstation-4-collectors-edition",
+     "review": true
+    },
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "SNES-style big box; numbered gold coin. A separate 'CE PS4 RT (reserved for Kickstarter)' product exists (handle ce-ps4-rt-reserved-for-kickstarter)",
+     "source": "https://firstpressgames.com/products/chained-echoes-playstation-4-retro-edition",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 2095,
@@ -41956,9 +44406,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "First Press Games",
+     "publisherKey": "fpg",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Mulaka PlayStation 4 Collector's Edition",
+     "edition": "Collector's",
+     "number": null,
+     "numbered": true,
+     "region": null,
+     "printRun": 500,
+     "identifiers": {},
+     "date": null,
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Print run 500 from Triple Set #1 page; listed in in-stock collection",
+     "tier": "publisher-catalog",
+     "source": "https://firstpressgames.com/products/mulaka-playstation-4-collectors-edition",
+     "sourceFetched": "https://firstpressgames.com/products/mulaka-playstation-4-collectors-edition",
+     "file": "limited-print/intake/catalogs/first-press-games.json",
+     "match": "edition-stripped"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -41970,14 +44443,21 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Print run 500 from Triple Set #1 page; listed in in-stock collection",
+     "source": "https://firstpressgames.com/products/mulaka-playstation-4-collectors-edition",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 2096,
@@ -41989,9 +44469,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "First Press Games",
+     "publisherKey": "fpg",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Rival Megagun PlayStation 4 Collector's Edition",
+     "edition": "Collector's",
+     "number": null,
+     "numbered": true,
+     "region": null,
+     "printRun": 500,
+     "identifiers": {},
+     "date": null,
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": "Listed in in-stock collection",
+     "tier": "publisher-catalog",
+     "source": "https://firstpressgames.com/products/rival-megagun-playstation-4-collectors-edition",
+     "sourceFetched": "https://firstpressgames.com/products/rival-megagun-playstation-4-collectors-edition",
+     "file": "limited-print/intake/catalogs/first-press-games.json",
+     "match": "edition-stripped"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -42003,7 +44506,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Listed in in-stock collection",
+     "source": "https://firstpressgames.com/products/rival-megagun-playstation-4-collectors-edition",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -42022,9 +44532,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "publisher-catalog",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "First Press Games",
+     "publisherKey": "fpg",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Natsuki Chronicles PlayStation 4 Collector's Edition",
+     "edition": "Collector's",
+     "number": null,
+     "numbered": true,
+     "region": null,
+     "printRun": 750,
+     "identifiers": {},
+     "date": null,
+     "status": "shipped",
+     "english": "yes",
+     "otherPhysicalNoted": "Listed in in-stock collection",
+     "tier": "publisher-catalog",
+     "source": "https://firstpressgames.com/products/natsuki-chronicles-playstation-4-collectors-edition",
+     "sourceFetched": "https://firstpressgames.com/products/natsuki-chronicles-playstation-4-collectors-edition",
+     "file": "limited-print/intake/catalogs/first-press-games.json",
+     "match": "edition-stripped"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -42036,14 +44569,21 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Listed in in-stock collection",
+     "source": "https://firstpressgames.com/products/natsuki-chronicles-playstation-4-collectors-edition",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 2098,
@@ -42410,7 +44950,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Puzzle Bobble 3D: Vacation Odyssey (Standard)",
+     "source": "https://tesuragames.com/juegos/puzzle-bobble-3d-vacation-odyssey/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -42662,7 +45209,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Cotton Fantasy (Standard)",
+     "source": "https://tesuragames.com/juegos/cotton-fantasy/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -42695,7 +45249,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Star Renegades (Standard)",
+     "source": "https://tesuragames.com/juegos/star-renegades/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU",
@@ -43124,7 +45685,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Cotton Reboot! (Standard)",
+     "source": "https://tesuragames.com/juegos/cotton-reboot/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU",
@@ -43497,9 +46065,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Beholgar",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "31/03/2023",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/beholgar/",
+     "sourceFetched": "https://tesuragames.com/juegos/beholgar/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -43511,7 +46102,20 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/beholgar/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Beholgar (Standard)",
+     "source": "https://tesuragames.com/juegos/beholgar/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -44120,9 +46724,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "GYLT",
+     "edition": "Collector's PlayStation",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "21/06/2024",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5; Page lists separate Switch editions: Collector's N.Switch, Estándar N.Switch",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/gylt/",
+     "sourceFetched": "https://tesuragames.com/juegos/gylt/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -44134,7 +46761,20 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5; Page lists separate Switch editions: Collector's N.Switch, Estándar N.Switch",
+     "source": "https://tesuragames.com/juegos/gylt/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: GYLT (Estándar PlayStation)",
+     "source": "https://tesuragames.com/juegos/gylt/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -44296,6 +46936,72 @@
    "retailAlternativeLeads": [],
    "internationalAlternative": null,
    "english": "unknown"
+  },
+  {
+   "id": 2330,
+   "title": "Neversong",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Neversong",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "26/11/21",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/neversong/",
+     "sourceFetched": "https://tesuragames.com/juegos/neversong/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/neversong/",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Received limited physical PS4 releases, including a Japanese import double-feature edition and other regional pressings.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Neversong (Standard)",
+     "source": "https://tesuragames.com/juegos/neversong/",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU",
+     "JP"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
+   "english": "yes"
   },
   {
    "id": 2333,
@@ -44684,6 +47390,12 @@
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Received Standard and Collector's physical PS4 editions of Silt starting October 2024, years after its original digital launch.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: SILT (Standard)",
+     "source": "https://tesuragames.com/juegos/silt/",
      "review": true
     }
    ],
@@ -45449,6 +48161,65 @@
    "english": "unknown"
   },
   {
+   "id": 2415,
+   "title": "Coffee Crisis",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Coffee Crisis – Special Edition",
+     "edition": "Special Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "13/03/21",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/coffee-crisis-special-edition/",
+     "sourceFetched": "https://tesuragames.com/juegos/coffee-crisis-special-edition/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "edition-stripped"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/coffee-crisis-special-edition/",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Developed and published by Mega Cat Studios; base PS4 release February 28, 2020, with a boxed Special/Limited Edition (manual, pin, stickers, soundtrack CD, joystick caps) sold directly by the developer.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
+   "english": "yes"
+  },
+  {
    "id": 2419,
    "title": "Eldrador Creatures",
    "publishers": [
@@ -45491,9 +48262,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Zapling Bygone",
+     "edition": "Deluxe Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "28/07/2023",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: ps4, ps5",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/zapling-bygone/",
+     "sourceFetched": "https://tesuragames.com/juegos/zapling-bygone/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -45505,14 +48299,27 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: ps4, ps5",
+     "source": "https://tesuragames.com/juegos/zapling-bygone/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Zapling Bygone (Standard)",
+     "source": "https://tesuragames.com/juegos/zapling-bygone/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 2449,
@@ -45892,15 +48699,39 @@
    "id": 2481,
    "title": "Alex Kidd in Miracle World DX",
    "publishers": [
+    "Tesura Games",
     "Signature Edition Games"
    ],
    "categories": [
     "LIMITED_ONLY_VERIFIED",
+    "MULTIPLE_BOUTIQUE",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "reference-list",
+   "evidenceTier": "publisher-catalog",
    "numbered": true,
    "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Alex Kidd in Miracle World DX",
+     "edition": "Signature Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "25/06/21",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/alex-kidd-in-miracle-world-dx/",
+     "sourceFetched": "https://tesuragames.com/juegos/alex-kidd-in-miracle-world-dx/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    },
     {
      "publisher": "Signature Edition Games",
      "publisherKey": "sig",
@@ -45929,6 +48760,12 @@
    "retailAlternativeLeads": [
     {
      "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "source": "https://tesuragames.com/juegos/alex-kidd-in-miracle-world-dx/",
+     "review": true
+    },
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
      "text": "PS5, Switch, Xbox Signature Editions; Merge Games standard edition",
      "source": "https://limitedgamenews.com/2021/04/07/alex-kidd-in-miracle-world-dx-seg-ps4-ps5-switch-xbox/",
      "review": true
@@ -45936,6 +48773,12 @@
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Merge Games published a physical PS4 disc edition at retail (GameStop, Amazon) alongside the June 2021 release, with a nostalgic graph-paper-style inner sleeve.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Alex Kidd in Miracle World DX (Standard)",
+     "source": "https://tesuragames.com/juegos/alex-kidd-in-miracle-world-dx/",
      "review": true
     }
    ],
@@ -45945,7 +48788,7 @@
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 2493,
@@ -46973,6 +49816,65 @@
    "english": "unknown"
   },
   {
+   "id": 2591,
+   "title": "Ghost Of A Tale",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Ghost of a Tale",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "20/01/21",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/ghost-of-a-tale/",
+     "sourceFetched": "https://tesuragames.com/juegos/ghost-of-a-tale/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Physical PS4 release exists in Standard and Collector's Editions, though distribution appears concentrated in the European market.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Ghost of a Tale (Standard)",
+     "source": "https://tesuragames.com/juegos/ghost-of-a-tale/",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
+   "english": "yes"
+  },
+  {
    "id": 2598,
    "title": "Hand Of Fate 2",
    "publishers": [
@@ -47777,9 +50679,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Tales of the Neon Sea",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "21/04/2023",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/tales-of-the-neon-sea/",
+     "sourceFetched": "https://tesuragames.com/juegos/tales-of-the-neon-sea/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -47791,7 +50716,20 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5",
+     "source": "https://tesuragames.com/juegos/tales-of-the-neon-sea/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Tales of the Neon Sea (Standard)",
+     "source": "https://tesuragames.com/juegos/tales-of-the-neon-sea/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -48586,9 +51524,54 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Yuppie Psycho: Executive Edition",
+     "edition": "Collector's Ed",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "30/09/2022",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/yuppie-psycho-executive-edition/",
+     "sourceFetched": "https://tesuragames.com/juegos/yuppie-psycho-executive-edition/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    },
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Yuppie Psycho: Executive Edition",
+     "edition": "Executive Ed",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "30/09/2022",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/yuppie-psycho-executive-edition/",
+     "sourceFetched": "https://tesuragames.com/juegos/yuppie-psycho-executive-edition/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -48600,14 +51583,27 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/yuppie-psycho-executive-edition/",
+     "review": true
+    },
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/yuppie-psycho-executive-edition/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
     ],
     "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
    },
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 2782,
@@ -48791,6 +51787,65 @@
    "english": "unknown"
   },
   {
+   "id": 2814,
+   "title": "Five Nights at Freddy's: Security Breach",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Five Nights at Freddy’s: Security Breach",
+     "edition": "Collector's Ed",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "11/07/23",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/five-nights-at-freddys-security-breach/",
+     "sourceFetched": "https://tesuragames.com/juegos/five-nights-at-freddys-security-breach/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "source": "https://tesuragames.com/juegos/five-nights-at-freddys-security-breach/",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Maximum Games physical PS4/PS5 edition, March 2022 (NA April); PSVR is not involved.",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Five Nights at Freddy’s: Security Breach (Standard)",
+     "source": "https://tesuragames.com/juegos/five-nights-at-freddys-security-breach/",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "yes"
+  },
+  {
    "id": 2835,
    "title": "Hitman 3",
    "publishers": [
@@ -48841,34 +51896,34 @@
    "id": 2885,
    "title": "Road 96",
    "publishers": [
-    "Signature Edition Games"
+    "Tesura Games"
    ],
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "reference-list",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
    "editions": [
     {
-     "publisher": "Signature Edition Games",
-     "publisherKey": "sig",
-     "distributor": "Just For Games (Signature Edition collection)",
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
      "publisherNamed": null,
-     "title": "Road 96",
-     "edition": null,
+     "title": "ROAD 96",
+     "edition": "Signature Ed.",
      "number": null,
      "numbered": null,
      "region": null,
      "printRun": null,
      "identifiers": {},
-     "date": null,
+     "date": "15/04/22",
      "status": "unknown",
-     "english": "unknown",
-     "otherPhysicalNoted": "LGN 'Road 96 [Signature Edition Games]' listing is Switch only",
-     "tier": "reference-list",
-     "source": "https://www.shop-justforgames.us/collections/signature-edition",
-     "sourceFetched": "https://www.shop-justforgames.us/collections/signature-edition",
-     "file": "limited-print/intake/catalogs/signature-edition-games.json",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/road-96/",
+     "sourceFetched": "https://tesuragames.com/juegos/road-96/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
      "match": "exact"
     }
    ],
@@ -48877,31 +51932,120 @@
    "retailAlternativeLeads": [
     {
      "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
-     "text": "LGN 'Road 96 [Signature Edition Games]' listing is Switch only",
-     "source": "https://www.shop-justforgames.us/collections/signature-edition",
+     "text": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "source": "https://tesuragames.com/juegos/road-96/",
      "review": true
     },
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 edition distributed at retail by Merge Games; Target lists it as a physical-format PS4 release.",
      "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: ROAD 96 (Standard)",
+     "source": "https://tesuragames.com/juegos/road-96/",
+     "review": true
     }
    ],
    "internationalAlternative": null,
+   "english": "yes"
+  },
+  {
+   "id": 2981,
+   "title": "Redout 2",
+   "publishers": [
+    "Tesura Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Redout 2",
+     "edition": "Deluxe Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "13/12/2022",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/redout-2/",
+     "sourceFetched": "https://tesuragames.com/juegos/redout-2/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5, xboxone, xboxseriesx",
+     "source": "https://tesuragames.com/juegos/redout-2/",
+     "review": true
+    },
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Physical PS4 Deluxe Edition from Saber Interactive, December 2022, including the base game and Season Pass.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": {
+    "regions": [
+     "EU"
+    ],
+    "basis": "regional/availability-v001.json confirmed regions not covered by a recorded limited-print edition; price comparison not available"
+   },
    "english": "unknown"
   },
   {
    "id": 3020,
    "title": "Skul: The Hero Slayer",
    "publishers": [
+    "Tesura Games",
     "Signature Edition Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_ONLY_VERIFIED",
+    "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "reference-list",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
    "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Skul: The Hero Slayer",
+     "edition": "Signature Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "08/04/22",
+     "status": "unknown",
+     "english": "yes",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/skul-the-hero-slayer/",
+     "sourceFetched": "https://tesuragames.com/juegos/skul-the-hero-slayer/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    },
     {
      "publisher": "Signature Edition Games",
      "publisherKey": "sig",
@@ -48930,6 +52074,12 @@
    "retailAlternativeLeads": [
     {
      "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/skul-the-hero-slayer/",
+     "review": true
+    },
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
      "text": "Switch Signature Edition",
      "source": "https://limitedgamenews.com/2021/12/17/skul-the-hero-slayer-signature-edition-playstation-4-nintendo-switch/",
      "review": true
@@ -48938,10 +52088,16 @@
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
      "text": "Physical PS4 Standard and Signature Edition from Merge Games, April 2022, mostly sold in Europe.",
      "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Skul: The Hero Slayer (Standard)",
+     "source": "https://tesuragames.com/juegos/skul-the-hero-slayer/",
+     "review": true
     }
    ],
    "internationalAlternative": null,
-   "english": "unknown"
+   "english": "yes"
   },
   {
    "id": 3061,
@@ -50855,9 +54011,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "A Space for the Unbound",
+     "edition": "Special Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "10/05/2024",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/a-space-for-the-unbound/",
+     "sourceFetched": "https://tesuragames.com/juegos/a-space-for-the-unbound/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -50869,7 +54048,20 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5",
+     "source": "https://tesuragames.com/juegos/a-space-for-the-unbound/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: A Space for the Unbound (Standard)",
+     "source": "https://tesuragames.com/juegos/a-space-for-the-unbound/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU",
@@ -51034,7 +54226,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: God of Rock (Standard)",
+     "source": "https://tesuragames.com/juegos/god-of-rock/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -51181,7 +54380,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: The Last Spell (Standard)",
+     "source": "https://tesuragames.com/juegos/the-last-spell/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -51342,7 +54548,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Gravity Circuit (Standard)",
+     "source": "https://tesuragames.com/juegos/gravity-circuit/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -52452,7 +55665,20 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Colossus Down (Destroy'Em Up Ed.)",
+     "source": "https://tesuragames.com/juegos/colossus-down/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Colossus Down (Standard)",
+     "source": "https://tesuragames.com/juegos/colossus-down/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -53021,9 +56247,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "UnMetal",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "30/06/2023",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/unmetal/",
+     "sourceFetched": "https://tesuragames.com/juegos/unmetal/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -53035,7 +56284,20 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/unmetal/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: UnMetal (Standard)",
+     "source": "https://tesuragames.com/juegos/unmetal/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -53349,9 +56611,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Stonefly",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "15/03/2024",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/stonefly/",
+     "sourceFetched": "https://tesuragames.com/juegos/stonefly/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -53363,7 +56648,20 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4",
+     "source": "https://tesuragames.com/juegos/stonefly/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Stonefly (Standard)",
+     "source": "https://tesuragames.com/juegos/stonefly/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -53382,9 +56680,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Chronicles of 2 Heroes: Amaterasu’s Wrath",
+     "edition": "Collector's Ed.",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "25/08/2023",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/chronicles-of-2-heroes-amaterasus-wrath/",
+     "sourceFetched": "https://tesuragames.com/juegos/chronicles-of-2-heroes-amaterasus-wrath/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -53396,7 +56717,20 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5",
+     "source": "https://tesuragames.com/juegos/chronicles-of-2-heroes-amaterasus-wrath/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Chronicles of 2 Heroes: Amaterasu’s Wrath (Standard)",
+     "source": "https://tesuragames.com/juegos/chronicles-of-2-heroes-amaterasus-wrath/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
@@ -53415,9 +56749,32 @@
     "LIMITED_ONLY_VERIFIED",
     "INTERNATIONAL_ALTERNATIVE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "publisher-catalog",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "Tesura Games",
+     "publisherKey": "tes",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Koa and the Five Pirates of Mara",
+     "edition": "Collector's Ed",
+     "number": null,
+     "numbered": null,
+     "region": null,
+     "printRun": null,
+     "identifiers": {},
+     "date": "27/10/2023",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "Catalogue card platform icons: switch, ps4, ps5",
+     "tier": "publisher-catalog",
+     "source": "https://tesuragames.com/juegos/koa-and-the-five-pirates-of-mara/",
+     "sourceFetched": "https://tesuragames.com/juegos/koa-and-the-five-pirates-of-mara/",
+     "file": "limited-print/intake/catalogs/tesura-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -53429,7 +56786,20 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "Catalogue card platform icons: switch, ps4, ps5",
+     "source": "https://tesuragames.com/juegos/koa-and-the-five-pirates-of-mara/",
+     "review": true
+    },
+    {
+     "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
+     "text": "Tesura Games: Koa and the Five Pirates of Mara (Standard)",
+     "source": "https://tesuragames.com/juegos/koa-and-the-five-pirates-of-mara/",
+     "review": true
+    }
+   ],
    "internationalAlternative": {
     "regions": [
      "EU"
