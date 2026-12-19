@@ -32,14 +32,14 @@ logically separated commits. Test before pushing. Review branches only.
 - [x] L01 Schema + metadata layer design (`limited-print/registry-v001.json`, keyed by census id; edition-level rows).
 - [x] L02 Seed from evidence already in the repo (regional layer Limited Run / Strictly Limited / Red Art / VGP / eastasiasoft / Play-Asia evidence, PriceCharting publisher fields).
 - [x] L03 Publisher-by-publisher verification (LRG, Super Rare, Red Art, Strictly Limited, eastasiasoft, Play-Asia, PixelHeart, First Press, Premium Edition, Pix'n Love, Tesura, VGP exclusives). Parallel research agents where useful.
-- [~] L04 Classification: only-limited-print / limited + retail / multiple boutique / cheaper international. Never infer exclusivity from absence.
+- [x] L04 Classification: only-limited-print / limited + retail / multiple boutique / cheaper international. Never infer exclusivity from absence. Done: 060ad39 (142 researched, 42 verified retail alternatives; 29 held, D-011).
 - [x] L05 (in Discover) Prototype filters in the app (behind a maintenance/prototype toggle).
 
 ## P2: regional second pass + expanded duplicate audit (brief §4, §5)
-- [~] R01 Unresolved 4 (YIIK, Blast Brigade, Vesper, Underhero) with new sources.
-- [~] R02 Strong deferred leads (Procession to Calvary, Escape From Tethys, Mooseman, In Rays of the Light, PlateUp, Animal Hospital, Adam Wolfe, Katamari REROLL+, EDF 6, Saint Seiya, EDF World Brothers 2).
+- [x] R01 Unresolved 4 (YIIK, Blast Brigade, Vesper, Underhero) with new sources. Done: Underhero EU accepted; 3 not_found (unresolved 4 -> 3).
+- [x] R02 Strong deferred leads (Procession to Calvary, Escape From Tethys, Mooseman, In Rays of the Light, PlateUp, Animal Hospital, Adam Wolfe, Katamari REROLL+, EDF 6, Saint Seiya, EDF World Brothers 2). Done: Saint Seiya Latin America accepted; PlateUp, Adam Wolfe, EDF 6 deferred (D-012); rest not_found.
 - [x] R03 (LRG feed: 71 US upgrades; see R03-lrg-feed-us-pass.md) NA-listing-only identities that may qualify as US (publisher catalogs, LRG, GameFAQs US rows).
-- [~] R04 Contradictory classifications (Odallus/Oniken, Heroes of Hammerwatch/Hammerwatch evidence audit).
+- [x] R04 Contradictory classifications (Odallus/Oniken, Heroes of Hammerwatch/Hammerwatch evidence audit). Done: audit recorded, nothing removed (D-010).
 - [x] D01 Whole-census duplicate audit (titles, aliases, JP/EU/NA names, collector's editions, compilation-as-identity). Proposals only → DECISIONS.md. Done: duplicate-audit-D01.md, 4 merge proposals + 2 reviews in DECISIONS.md.
 
 ## P3: Game Discovery + Quality Control (brief §6, §7)
@@ -54,4 +54,5 @@ logically separated commits. Test before pushing. Review branches only.
 
 ## P4: future collector features (brief §8) and report (brief §10)
 - [x] F01 Plans/prototypes: reprint tracking, restock discovery, wishlist price thresholds, import hunting lists, alternative editions, completion by publisher/region, exportable datasets.
-- [ ] M01 Monday report (`REPORT.md`), consolidated.
+- [x] F01b Completion by publisher / region in Collection Stats. Done: b383282.
+- [x] M01 Monday report (`REPORT.md`), consolidated.

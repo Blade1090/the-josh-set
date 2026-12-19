@@ -29,23 +29,8 @@
 - QC audit 6dadad0 (D-007..D-009 queued). F01 plans + dataset export bbd7354.
 - **Full suite 25/25 PASS** after bbd7354.
 
-## Session 2 (2026-12-19 ~14:10 ET, scheduled resume)
-- Relaunched three background research agents (L04 batch a, L04 batch b, regional R01/R02/R04) with the briefs below.
-  If this session ends before they write their outputs, the output files below will be missing: redo from these briefs.
-
-## Interrupted by the usage limit (redo these; the agents wrote nothing)
-1. **L04 retail-alternative research**, two batches. Inputs: `limited-print/intake/research/l04-input-a.json` and
-   `-b.json` (71 limited-only identities each, prioritised by curator notes mentioning retail/regions). Per game: does a
-   STANDARD (non-limited) shipped physical PS4 edition exist in any region? Two URLs from different sites, quotes,
-   identifiers; not_found never means absent; no Cloudflare/CAPTCHA/rate-limit bypass. Output
-   `limited-print/intake/research/l04-retail-alternatives-{a,b}.json`. Then: verify the "found" rows (spot-check sources),
-   write accepted ones to `limited-print/verified-l04.json` ({findings:[{id,kind:'retail-alternative',decision:'accepted',
-   text,source}]}), rebuild with `node tools/limited-print-build.mjs`, rerun discovery-browser test, commit.
-2. **R01/R02/R04 regional research**: rules in `regional/README-CHATGPT-QUEUES.md`. R01 = the 4 unresolved
-   (`regional/research-queue-unresolved-004.json`, read priorLeads); R02 = the 11 deferred leads in WORK_QUEUE.md; R04 =
-   Odallus/Oniken and Heroes of Hammerwatch/Hammerwatch evidence rows. Output `regional/intake/weekend-r01-r02-r04.json`;
-   verify positives, write `regional/research-results-weekend-r0x-verified.json`, rebuild, bump v=12, tests, commit.
-
-## Then
-M01: finish `REPORT.md` (draft exists) with the final numbers; push. Optional if time: completion by publisher/region
-in stats (F01 first item).
+## Session 2 result (2026-12-19 afternoon): queue complete
+- L04 done (060ad39), R01/R02/R04 done (regional commit in REPORT.md), stats completion-by-publisher/region (b383282),
+  REPORT.md final, DECISIONS D-010..D-012 added. Suite 25/25. Everything committed and pushed.
+- Nothing open in WORK_QUEUE.md. Optional follow-ups (only if Josh asks): the 11 unreached L04 ids, review rows after
+  D-011, F01 detail-sheet editions. No further scheduled run is needed.
