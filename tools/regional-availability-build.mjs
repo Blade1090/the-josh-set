@@ -164,7 +164,9 @@ function apply(res, region, ev) {
 const unmatched = { urls: new Map(), priceTuples: 0, gamestop: 0 };
 
 const tracked = execSync('git ls-files', { cwd: REPO, encoding: 'utf8', maxBuffer: 64 << 20 }).split('\n')
-  .filter((f) => f && !f.startsWith('covers/') && !f.startsWith('regional/') && /\.(js|mjs|json|csv|md|py)$/i.test(f) && !/^data\d/.test(f));
+  .filter((f) => f && !f.startsWith('covers/') && !f.startsWith('regional/') &&
+    // Limited-print research intake and its retail-alternative verdicts are not regional evidence (unverified URLs).
+    !f.startsWith('limited-print/intake/') && !/^limited-print\/verified-/.test(f) && /\.(js|mjs|json|csv|md|py)$/i.test(f) && !/^data\d/.test(f));
 
 const URL_RE = /https?:\/\/(?:www\.)?pricecharting\.com\/game\/(playstation-4|pal-playstation-4|jp-playstation-4|asian-english-playstation-4)\/([A-Za-z0-9%\-._~'!*()+]+)/g;
 const SWEEP_RE = /\[(\d+),"((?:\\.|[^"\\])*)",(\d+),"((?:PAL |JP |Asian English )?Playstation 4)","((?:\\.|[^"\\])*)"\]/g;

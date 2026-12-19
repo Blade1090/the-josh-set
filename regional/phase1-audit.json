@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "censusBuild": "shelfcheck-v248",
  "censusIncluded": 2903,
  "pricingRefreshScan": {
@@ -110,6 +110,17 @@
     "deferred": 17,
     "identitiesWithAcceptedEvidence": 26,
     "identitiesStillUnresolved": 15
+   }
+  },
+  {
+   "file": "regional/research-results-weekend-r0x-verified.json",
+   "verifiedAt": "2026-12-19",
+   "counts": {
+    "findings": 19,
+    "not_found": 10,
+    "accepted": 2,
+    "deferred": 3,
+    "audit": 4
    }
   }
  ],
@@ -230,43 +241,43 @@
   "northAmericanAvailable": 2371,
   "usVerified": 1535,
   "northAmericanListingOnly": 836,
-  "confirmedInternational": 1814,
+  "confirmedInternational": 1815,
   "northAmericanAndInternational": 1286,
-  "internationalOnlyUSUnverified": 528,
+  "internationalOnlyUSUnverified": 529,
   "northAmericanOnlyInternationalUnknown": 1085,
-  "unresolvedNoRegionalEvidence": 4,
+  "unresolvedNoRegionalEvidence": 3,
   "byRegionConfirmed": {
    "US": 1535,
    "NA": 2245,
    "CA": 0,
-   "EU": 1607,
+   "EU": 1608,
    "JP": 328,
    "ASIA": 99,
-   "OTHER": 0
+   "OTHER": 1
   },
   "englishOnInternationalOnly": {
    "asianEnglish": 61,
-   "palLikely": 393,
+   "palLikely": 394,
    "jpUnknown": 74
   },
   "excludedIdentitiesWithEvidence": 105
  },
  "evidenceBySource": {
-  "pricecharting-url": 93,
+  "pricecharting-url": 92,
   "research-ledger": 638,
   "pricecharting-census-sweep": 443,
   "pricecharting-price-record": 644,
   "pricecharting-refresh-scan": 4082,
-  "verified-research": 167,
+  "verified-research": 169,
   "gamestop-us-catalog": 1493
  },
  "evidenceByMatch": {
-  "exact": 2570,
+  "exact": 2569,
   "package": 249,
   "bound": 3778,
   "exact-included": 15,
   "edition": 770,
-  "verified": 157,
+  "verified": 159,
   "verified-package": 10,
   "merged-identity": 11
  },
@@ -498,10 +509,6 @@
   [
    1970,
    "Vesper: Zero Light Edition"
-  ],
-  [
-   2098,
-   "Underhero"
   ]
  ],
  "internationalOnlyUSUnverified": [
@@ -1813,7 +1820,7 @@
   [
    2083,
    "Saint Seiya: Soldiers' Soul",
-   "EU+JP"
+   "EU+JP+OTHER"
   ],
   [
    2085,
@@ -1853,6 +1860,11 @@
   [
    2097,
    "Natsuki Chronicles",
+   "EU"
+  ],
+  [
+   2098,
+   "Underhero",
    "EU"
   ],
   [

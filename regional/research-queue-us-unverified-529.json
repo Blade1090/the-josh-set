@@ -1,8 +1,8 @@
 {
  "queue": "international-confirmed-us-unverified",
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "censusBuild": "shelfcheck-v248",
- "count": 528,
+ "count": 529,
  "about": "INCLUDED identities confirmed physically outside North America with no US or North American evidence yet. US status is UNVERIFIED, not import-only.",
  "rules": [
   "Research only the identities listed here.",
@@ -2570,14 +2570,6 @@
     "OTHER": "unknown"
    },
    "evidence": [
-    {
-     "region": "EU",
-     "source": "pricecharting-url",
-     "market": "PAL",
-     "url": "https://www.pricecharting.com/game/pal-playstation-4/source-of-madness",
-     "match": "exact",
-     "file": "limited-print/intake/catalogs/super-rare-games.json"
-    },
     {
      "region": "EU",
      "source": "pricecharting-refresh-scan",
@@ -9409,6 +9401,19 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 005 with no qualifying finding (not verified as absent; never import-only). PAL PriceCharting sales include ambiguous eBay text labeling a copy NTSC-U/C; the relevant market is PAL and release is Red Art. Canada/Target offers and NA release-date metadata do not establish a separate pressing.",
      "file": "regional/research-results-pass-005-verified.json"
+    },
+    {
+     "finding": "1911.weekend-r0x.5",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": "https://www.target.com/p/red-art-games-the-procession-to-calvary-playstation-4/-/A-1003793237",
+     "corroborating": [
+      "https://videogamesplus.ca/products/the-procession-to-calvary-ps4-red-art-games"
+     ],
+     "identifiers": "Target A-1003793237 shows EAN 3760328370588 (GS1 France prefix 376)",
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): No US/NA-specific pressing found. The Target listing is a third-party seller carrying a French-prefix EAN, consistent with the Red Art EU product. Its ESRB T field is unverified and conflicts with another database's M. The VGP Canada listing gives no rating, region or UPC. Same situation the prior lead rejected; no new distinct NA SKU.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -9449,6 +9454,19 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 005 with no qualifying finding (not verified as absent; never import-only). GamesDB NTSC-U country metadata is not linked to a shipped disc SKU; VGP's Red Art product and retailer's PEGI 7 999-copy listing identify European pressing. No independently verified NA disc.",
      "file": "regional/research-results-pass-005-verified.json"
+    },
+    {
+     "finding": "1912.weekend-r0x.8",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": "https://vgcollect.com/item/212485",
+     "corroborating": [
+      "https://store.playstation.com/en-us/product/UP1675-CUSA23644_00-SYPS4THELIGHTREM"
+     ],
+     "identifiers": "EU disc CUSA-23645, PEGI 12 (VGCollect EU item); US PSN is CUSA23644 (digital)",
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): Only the EU Red Art disc (EU CUSA-23645) is catalogued. The NA entry is PSN only. No NA disc found.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -10025,6 +10043,19 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 005 with no qualifying finding (not verified as absent; never import-only). eBay item tags conflict: NTSC-U/C region but PEGI 7, Red Art PS4 product. Walmart marketplace and GameFAQs box data don't independently validate NA disc; keep as unresolved lead.",
      "file": "regional/research-results-pass-005-verified.json"
+    },
+    {
+     "finding": "1928.weekend-r0x.6",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": "https://www.bestbuy.ca/en-ca/product/escape-from-tethys-playstation-4/15374331",
+     "corroborating": [
+      "https://store.playstation.com/en-us/concept/10000777"
+     ],
+     "identifiers": null,
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): The only North American retail listing (Best Buy Canada marketplace, page 403, snippet only) describes the disc as a French import, i.e. the Red Art EU pressing. No ESRB/NA Red Art edition found. US PSN is digital only.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -10185,6 +10216,19 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 005 with no qualifying finding (not verified as absent; never import-only). LaunchBox North America front-cover metadata lacks physical barcode/disc confirmation. VGP and eBay identify Red Art edition and no independently verified NA PS4 pressing, US digital release not physical.",
      "file": "regional/research-results-pass-005-verified.json"
+    },
+    {
+     "finding": "1932.weekend-r0x.7",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": null,
+     "corroborating": [
+      "https://store.playstation.com/en-us/product/UP1675-CUSA12159_00-SYPS4THEMOOSEMAN/"
+     ],
+     "identifiers": null,
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): Search found only digital US PSN listings (Sometimes You). No NA disc, ESRB-rated Red Art NA edition or US UPC found. Not import-only.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -12339,7 +12383,7 @@
     "EU": "confirmed",
     "JP": "confirmed",
     "ASIA": "unknown",
-    "OTHER": "unknown"
+    "OTHER": "confirmed"
    },
    "evidence": [
     {
@@ -12359,6 +12403,19 @@
      "product": "Saint Seiya Soldiers' Soul",
      "match": "exact",
      "file": "pricing-refresh-scan 2026-09-23"
+    },
+    {
+     "region": "OTHER",
+     "source": "verified-research",
+     "market": "Latin America (Bandai Namco Entertainment America)",
+     "url": "https://www.animenewsnetwork.com/press-release/2015-10-09/bandai-namco-entertainment-america-inc-releases-saint-seiya-soldiers-soul-across-north-america-and-/.93999",
+     "product": "Saint Seiya: Soldiers' Soul",
+     "identifiers": "prior lead UPC 722674120401 (Bandai Namco Ent. America prefix), not independently tied to the LatAm disc",
+     "verified": "2026-12-19",
+     "finding": "2083.weekend-r0x.14",
+     "english": "unknown",
+     "match": "verified",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "priorLeads": [
@@ -12742,6 +12799,68 @@
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
   },
   {
+   "id": 2098,
+   "title": "Underhero",
+   "aliases": [],
+   "packages": [],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "confirmed",
+    "JP": "unknown",
+    "ASIA": "unknown",
+    "OTHER": "unknown"
+   },
+   "evidence": [
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL (First Press Games, USK 12)",
+     "url": "https://vgcollect.com/item/297635",
+     "product": "Underhero",
+     "identifiers": "CUSA-16846 (spine); USK 12; VGCollect barcode 0048753250402; spine no. 3250402; PSN EU id EP8925-CUSA16846",
+     "verified": "2026-12-19",
+     "finding": "2098.weekend-r0x.4",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-weekend-r0x-verified.json"
+    }
+   ],
+   "priorLeads": [
+    {
+     "finding": "2098.regional2.1",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": null,
+     "corroborating": [
+      "https://firstpressgames.com/blogs/news",
+      "https://firstpressgames.com/collections/underhero/products/underhero-playstation-4-regular-edition",
+      "https://limitedgamenews.com/2020/10/23/underhero-playstation-4-nintendo-switch/"
+     ],
+     "identifiers": null,
+     "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). First Press official news indicates a PS4 regular version unboxing and shipping update; product page in indexed data shows not in stock. Independent news corroborates announced physical PS4 edition, but no actual region label established; do not classify from German publisher location or region-free designation.",
+     "file": "regional/research-results-pass-001-verified.json"
+    },
+    {
+     "finding": "2098.1",
+     "decision": "deferred",
+     "proposedRegion": "EU",
+     "region": null,
+     "url": "https://firstpressgames.com/collections/underhero/products/underhero-playstation-4-regular-edition",
+     "corroborating": [
+      "https://firstpressgames.com/blogs/news",
+      "https://www.reddit.com/r/LimitedPrintGames/comments/1v89xzt/underhero_from_first_press_games/"
+     ],
+     "identifiers": null,
+     "reason": "First Press PS4 Regular Edition in stock, English only, shipping update posted; edition region not stated, so region unassigned.",
+     "file": "regional/research-results-unresolved-041-verified.json"
+    }
+   ],
+   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
+  },
+  {
    "id": 2112,
    "title": "Odallus: The Dark Call",
    "aliases": [],
@@ -12779,6 +12898,20 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). Existing Oniken + Odallus package: PriceCharting NA listing is contradicted by Eastasiasoft/Playasia Asia physical release coverage; no independent distinct NA pressing. Flag existing Oniken ID 874 NA assignment for verifier review only, not a downgrade.",
      "file": "regional/research-results-pass-006-verified.json"
+    },
+    {
+     "finding": "2112.weekend-r0x.17",
+     "decision": "audit",
+     "proposedRegion": "ASIA",
+     "region": null,
+     "url": "https://vgcollect.com/item/177436",
+     "corroborating": [
+      "https://www.eastasiasoft.com/press/48/oniken-odallus-collection-press-release",
+      "https://vgcollect.com/item/201937"
+     ],
+     "identifiers": "Odallus PS4 PLAS-10339, barcode 0080101010801, released 2020-03-31, 1,200 copies",
+     "reason": "R04 evidence audit (not evidence; see DECISIONS D-010): The existing ASIA row (PriceCharting Asian English 'Odallus: The Dark Call') is consistent with the eastasiasoft standalone PS4 disc PLAS-10339. The VGCollect [JP] item 201937 has the same barcode and PLAS code and is the same Asian product, not a separate JP release. Odallus is also inside the PS4 'Oniken + Odallus Collection' box, so any package evidence applied to Oniken should apply equally here. The contradiction lies in the Oniken NA row, not this one.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -13318,6 +13451,19 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). Epics of Hammerwatch Heroes' Edition PS4 is SLG limited product (EAN 4260650744228); NA PriceCharting and marketplace metadata do not corroborate a separate NA pressing. Existing Hammerwatch ID 2256 NA mapping merits verifier review only.",
      "file": "regional/research-results-pass-006-verified.json"
+    },
+    {
+     "finding": "2257.weekend-r0x.19",
+     "decision": "audit",
+     "proposedRegion": "EU",
+     "region": null,
+     "url": "https://strictlylimitedgames.com/products/epics-of-hammerwatch-heroes-edition-ps4",
+     "corroborating": [
+      "https://dragonbox.de/en/games-for-ps4/epics-of-hammerwatch-heroes--edition-ps4"
+     ],
+     "identifiers": "SLG ref SL-EOH-PS4; USK 12",
+     "reason": "R04 evidence audit (not evidence; see DECISIONS D-010): EU evidence correctly cites a product containing this game, but it should be match=package, not bound. No standalone physical PS4 Heroes of Hammerwatch was found. US/NA unknown is the consistent state. The NA row on Hammerwatch (2256) should not be copied here without re-verification.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -15610,6 +15756,20 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). Strong lead: Numskull/PM Studios US PS4 standard UPC 850047163288 and collector UPC 850047163295 in GameFAQs, Gameware explicit NTSC listing and Best Buy SKU 6559706. Collector PriceCharting has zero sales; Gameware collector out of stock, standard selectable listing lacks explicit in-stock/preowned evidence. Announcement plus listings insufficient under shipped rule; hold pending shipment or dated publisher retail release.",
      "file": "regional/research-results-pass-006-verified.json"
+    },
+    {
+     "finding": "2431.weekend-r0x.9",
+     "decision": "deferred",
+     "proposedRegion": "US",
+     "region": null,
+     "url": "https://thegg.net/press-releases/plateip-is-now-digitally-and-physically-available-for-consoles-worldwide/",
+     "corroborating": [
+      "https://gameware.com/product/playstation/ps4-games/plateup-2/",
+      "https://www.bestbuy.com/site/plateup-standard-edition-playstation-4/6559706.p?skuId=6559706"
+     ],
+     "identifiers": "UPC 850047163288 (standard, NTSC per Gameware); Best Buy SKU 6559706 (standard), 6559708 (collector's)",
+     "reason": "Publisher press release (re-fetched) says physically available and names Amazon US, Best Buy, GameStop, but is console-generic; Best Buy page timed out and Gameware UPC 850047163288 is snippet-only. Needs a second loaded source for the PS4 disc.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -15862,6 +16022,20 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). GameFAQs shows Nacon US PS4 UPC 814290018948/CUSA-40635, but no independent actual physical stock or sales; SpotGG catalogs NA Switch and PAL PS4. Hold this possible unshipped/cancelled SKU.",
      "file": "regional/research-results-pass-006-verified.json"
+    },
+    {
+     "finding": "2456.weekend-r0x.10",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": null,
+     "corroborating": [
+      "https://www.esrb.org/ratings/39175/animal-hospital/",
+      "https://www.familyfriendlygaming.com/Reviews/2025/Animal-Hospital.html"
+     ],
+     "identifiers": "prior lead UPC 814290018948 not found on any indexed page",
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): No US PS4 physical stock, sale or retailer page found. The UPC search returned nothing. The Best Buy US physical listing is PS5 (Maximum Games). The Family Friendly Gaming review is of Switch. ESRB lists retailers generically. The prior hold stands.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -16390,6 +16564,21 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). Strong lead: Canadian VGP GS2 Games PS4 product sold out, Walmart Canada same publisher, GameStop generic page offers PS4/PS5/Switch and pre-owned but no PS4-specific UPC/stock proof. Hold until exact physical PS4 edition shipment verified.",
      "file": "regional/research-results-pass-006-verified.json"
+    },
+    {
+     "finding": "2476.weekend-r0x.11",
+     "decision": "deferred",
+     "proposedRegion": "US",
+     "region": null,
+     "url": "https://www.gamestop.com/video-games/playstation-4/products/adam-wolfe---playstation-4/20010083-670822cd.html",
+     "corroborating": [
+      "https://gamefaqs.gamespot.com/ps4/441628-adam-wolfe/data",
+      "https://www.ebay.com/itm/267679625137",
+      "https://www.target.com/p/adam-wolfe-playstation-4/-/A-90950915"
+     ],
+     "identifiers": "UPC 850047777362 (GS2 Games, per GameFAQs/eBay/Amazon snippets); street date 2024-05-28; GameStop product 20010083-670822cd; ESRB T",
+     "reason": "GameStop US page re-fetched: PS4 listing, New $29.99 / Pre-Owned $24.99, publisher GS2 Games, clearance. Target 404, GameFAQs 403; UPC 850047777362 snippet-only. Strong lead; needs one more loaded source from a different site.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -17340,6 +17529,19 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 006 with no qualifying finding (not verified as absent; never import-only). LRG PS4 page in production and future estimated shipment window; VGCollect NA entry lacks barcode/ship proof. Do not accept preorder or announcements.",
      "file": "regional/research-results-pass-006-verified.json"
+    },
+    {
+     "finding": "2569.weekend-r0x.15",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": "https://limitedrungames.com/products/earth-defense-force-world-brothers-2-deluxe-edition-switch-ps5-ps4",
+     "corroborating": [
+      "https://store.playstation.com/en-us/concept/10008165"
+     ],
+     "identifiers": null,
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): LRG PS4 Deluxe Edition is still in production with a 2027 window, so it has not shipped. No other NA PS4 disc found.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -21192,6 +21394,19 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 007 with no qualifying finding (not verified as absent; never import-only). Conflicting lead: GameFAQs US PS4 boxed row UPC 722674127332 and box shot; PriceCharting NA-market sales but region unconfirmed. Collectors reported only Asian/Japanese PS4 imports. Can't tie exact UPC to shipped US pressing; hold.",
      "file": "regional/research-results-pass-007-verified.json"
+    },
+    {
+     "finding": "3191.weekend-r0x.12",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": "https://www.dekudeals.com/items/we-love-katamari-reroll-plus-royal-reverie?platform=all",
+     "corroborating": [
+      "https://store.playstation.com/en-us/concept/10005624"
+     ],
+     "identifiers": "prior lead UPC 722674127332 not found on any indexed page",
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): Census title confirmed as 'We Love Katamari REROLL+ Royal Reverie' (the brief's 'Katamari Damacy REROLL+' maps here; no other Katamari row is in the US-unverified queue). NA physical tracking shows PS5 (ASIN B0BVBV9T1R) and Switch only. The GameFAQs US PS4 UPC still cannot be tied to a shipped copy. Not import-only.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -22222,6 +22437,19 @@
      "identifiers": null,
      "reason": "JumpIchiban page rate-limited / rendered no content.",
      "file": "regional/research-results-unresolved-041-verified.json"
+    },
+    {
+     "finding": "3224.weekend-r0x.13",
+     "decision": "deferred",
+     "proposedRegion": "US",
+     "region": null,
+     "url": "https://limitedrungames.com/products/earth-defense-force-6-standard-edition-ps5-ps4",
+     "corroborating": [
+      "https://finalweapon.net/2026/05/22/earth-defense-force-6-physical-release-limited-run-games/"
+     ],
+     "identifiers": "Limited Run Games Standard Edition (PS5, PS4)",
+     "reason": "Limited Run page contradicts itself (\"Now Shipping\" vs \"currently in manufacturing\"; pre-orders closed 2026-06-28). Shipping unverified.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
