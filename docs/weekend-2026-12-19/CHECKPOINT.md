@@ -2,7 +2,7 @@
 
 **Read this first when resuming.** Then read `WORK_QUEUE.md` (the queue) and `DECISIONS.md`.
 
-- Last updated: 2026-12-18 ~18:30 ET (Friday evening).
+- Last updated: 2026-12-19 ~01:00 ET. Usage limit was hit at this point; all work below is committed and pushed.
 - Usage allowance resets Saturday 2026-12-19 14:00 ET. A one-time scheduled task `shelfcheck-weekend-resume` fires
   at 14:10 ET Saturday (Claude desktop app, Auto mode) and points here. Target completion: Monday 2026-12-21 morning.
 - Repository: `C:\Users\josh\Documents\the-josh-set` is the main checkout on branch `pricing/chatgpt-endgame-109`,
@@ -23,12 +23,25 @@
 - Duplicate audit D01 + decisions 146c1dd.
 - Limited Print registry 8c615c3. Discover prototype c3840d7. Roulette 7-day memory 786bab2.
 
-## In flight
-- Limited Print catalogs: eastasiasoft/Play-Asia and VGP/Signature/Special Reserve research agents were still running
-  at this checkpoint (their files land in `limited-print/intake/catalogs/`). First Press, Premium Edition and Tesura
-  catalogs arrived; the builder was updated (distributor catalogue rows become leads, partner products skipped) but
-  **that builder change and the regenerated registry are not committed yet**: run the builder, check
-  `limited-print/audit-v001.json`, commit.
+- Limited Print complete for all 14 publishers (0e16dae, 76e0849, 6dab2c4): 935 identities; LIMITED_ONLY_VERIFIED 893,
+  LIMITED_AND_RETAIL 42, MULTIPLE_BOUTIQUE 67, INTERNATIONAL_ALTERNATIVE 218.
+- R03 LRG feed US pass c5b9294: US-verified 1,464 → 1,535 (71), no downgrades, regional layer v=11.
+- QC audit 6dadad0 (D-007..D-009 queued). F01 plans + dataset export bbd7354.
+- **Full suite 25/25 PASS** after bbd7354.
 
-## Next (see WORK_QUEUE.md)
-L03 finish → L04 retail-alternative research pass → R01-R04 regional second pass → Q01-Q05 QC → F01 → M01 report.
+## Interrupted by the usage limit (redo these; the agents wrote nothing)
+1. **L04 retail-alternative research**, two batches. Inputs: `limited-print/intake/research/l04-input-a.json` and
+   `-b.json` (71 limited-only identities each, prioritised by curator notes mentioning retail/regions). Per game: does a
+   STANDARD (non-limited) shipped physical PS4 edition exist in any region? Two URLs from different sites, quotes,
+   identifiers; not_found never means absent; no Cloudflare/CAPTCHA/rate-limit bypass. Output
+   `limited-print/intake/research/l04-retail-alternatives-{a,b}.json`. Then: verify the "found" rows (spot-check sources),
+   write accepted ones to `limited-print/verified-l04.json` ({findings:[{id,kind:'retail-alternative',decision:'accepted',
+   text,source}]}), rebuild with `node tools/limited-print-build.mjs`, rerun discovery-browser test, commit.
+2. **R01/R02/R04 regional research**: rules in `regional/README-CHATGPT-QUEUES.md`. R01 = the 4 unresolved
+   (`regional/research-queue-unresolved-004.json`, read priorLeads); R02 = the 11 deferred leads in WORK_QUEUE.md; R04 =
+   Odallus/Oniken and Heroes of Hammerwatch/Hammerwatch evidence rows. Output `regional/intake/weekend-r01-r02-r04.json`;
+   verify positives, write `regional/research-results-weekend-r0x-verified.json`, rebuild, bump v=12, tests, commit.
+
+## Then
+M01: finish `REPORT.md` (draft exists) with the final numbers; push. Optional if time: completion by publisher/region
+in stats (F01 first item).

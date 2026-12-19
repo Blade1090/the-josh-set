@@ -29,29 +29,29 @@ logically separated commits. Test before pushing. Review branches only.
 - [x] W07 Full regression suite on the integration branch; record results in REPORT.md. Done: 24/24 tool tests pass on 17c2d6d+dae47d1 (2026-12-18).
 
 ## P1: Operation Limited Print (brief §3)
-- [ ] L01 Schema + metadata layer design (`limited-print/registry-v001.json`, keyed by census id; edition-level rows).
-- [ ] L02 Seed from evidence already in the repo (regional layer Limited Run / Strictly Limited / Red Art / VGP / eastasiasoft / Play-Asia evidence, PriceCharting publisher fields).
-- [~] L03 Publisher-by-publisher verification (LRG, Super Rare, Red Art, Strictly Limited, eastasiasoft, Play-Asia, PixelHeart, First Press, Premium Edition, Pix'n Love, Tesura, VGP exclusives). Parallel research agents where useful.
-- [ ] L04 Classification: only-limited-print / limited + retail / multiple boutique / cheaper international. Never infer exclusivity from absence.
-- [ ] L05 Prototype filters in the app (behind a maintenance/prototype toggle).
+- [x] L01 Schema + metadata layer design (`limited-print/registry-v001.json`, keyed by census id; edition-level rows).
+- [x] L02 Seed from evidence already in the repo (regional layer Limited Run / Strictly Limited / Red Art / VGP / eastasiasoft / Play-Asia evidence, PriceCharting publisher fields).
+- [x] L03 Publisher-by-publisher verification (LRG, Super Rare, Red Art, Strictly Limited, eastasiasoft, Play-Asia, PixelHeart, First Press, Premium Edition, Pix'n Love, Tesura, VGP exclusives). Parallel research agents where useful.
+- [~] L04 Classification: only-limited-print / limited + retail / multiple boutique / cheaper international. Never infer exclusivity from absence.
+- [x] L05 (in Discover) Prototype filters in the app (behind a maintenance/prototype toggle).
 
 ## P2: regional second pass + expanded duplicate audit (brief §4, §5)
-- [ ] R01 Unresolved 4 (YIIK, Blast Brigade, Vesper, Underhero) with new sources.
-- [ ] R02 Strong deferred leads (Procession to Calvary, Escape From Tethys, Mooseman, In Rays of the Light, PlateUp, Animal Hospital, Adam Wolfe, Katamari REROLL+, EDF 6, Saint Seiya, EDF World Brothers 2).
-- [ ] R03 NA-listing-only identities that may qualify as US (publisher catalogs, LRG, GameFAQs US rows).
-- [ ] R04 Contradictory classifications (Odallus/Oniken, Heroes of Hammerwatch/Hammerwatch evidence audit).
+- [~] R01 Unresolved 4 (YIIK, Blast Brigade, Vesper, Underhero) with new sources.
+- [~] R02 Strong deferred leads (Procession to Calvary, Escape From Tethys, Mooseman, In Rays of the Light, PlateUp, Animal Hospital, Adam Wolfe, Katamari REROLL+, EDF 6, Saint Seiya, EDF World Brothers 2).
+- [x] R03 (LRG feed: 71 US upgrades; see R03-lrg-feed-us-pass.md) NA-listing-only identities that may qualify as US (publisher catalogs, LRG, GameFAQs US rows).
+- [~] R04 Contradictory classifications (Odallus/Oniken, Heroes of Hammerwatch/Hammerwatch evidence audit).
 - [x] D01 Whole-census duplicate audit (titles, aliases, JP/EU/NA names, collector's editions, compilation-as-identity). Proposals only → DECISIONS.md. Done: duplicate-audit-D01.md, 4 merge proposals + 2 reviews in DECISIONS.md.
 
 ## P3: Game Discovery + Quality Control (brief §6, §7)
-- [ ] G01 Inventory existing data usable for discovery (dossiers, HLTB, prices, regional, genres).
-- [ ] G02 Discovery filter engine + prototype UI (unowned, genre, length, price, region, English imports, limited-print, similar games).
-- [ ] G03 Shelf Roulette with filters and repeat reduction.
-- [ ] Q01 Artwork: broken URLs, missing covers (report; never overwrite approvals).
-- [ ] Q02 Dossier / HLTB / price / alias / compilation consistency checks.
-- [ ] Q03 PWA cache/update, mobile usability, performance, regression coverage gaps.
-- [ ] Q04 3280 Trouble on Blobolonia carries a research-ledger evidence row for the 2009 A Boy and His Blob page (status unaffected; document or correct with verification).
-- [ ] Q05 The Cruel King and the Great Hero (3000) has no HLTB data.
+- [x] G01 Inventory existing data usable for discovery (dossiers, HLTB, prices, regional, genres).
+- [x] G02 Discovery filter engine + prototype UI (unowned, genre, length, price, region, English imports, limited-print, similar games).
+- [x] G03 Shelf Roulette with filters and repeat reduction.
+- [x] Q01 Artwork: broken URLs, missing covers (report; never overwrite approvals).
+- [x] Q02 Dossier / HLTB / price / alias / compilation consistency checks.
+- [x] Q03 PWA cache/update, mobile usability, performance, regression coverage gaps.
+- [x] Q04 (queued D-009) 3280 Trouble on Blobolonia carries a research-ledger evidence row for the 2009 A Boy and His Blob page (status unaffected; document or correct with verification).
+- [x] Q05 (reported; HLTB gap) The Cruel King and the Great Hero (3000) has no HLTB data.
 
 ## P4: future collector features (brief §8) and report (brief §10)
-- [ ] F01 Plans/prototypes: reprint tracking, restock discovery, wishlist price thresholds, import hunting lists, alternative editions, completion by publisher/region, exportable datasets.
+- [x] F01 Plans/prototypes: reprint tracking, restock discovery, wishlist price thresholds, import hunting lists, alternative editions, completion by publisher/region, exportable datasets.
 - [ ] M01 Monday report (`REPORT.md`), consolidated.
