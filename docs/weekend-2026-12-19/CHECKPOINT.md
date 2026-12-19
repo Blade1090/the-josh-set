@@ -29,6 +29,10 @@
 - QC audit 6dadad0 (D-007..D-009 queued). F01 plans + dataset export bbd7354.
 - **Full suite 25/25 PASS** after bbd7354.
 
+## Session 2 (2026-12-19 ~14:10 ET, scheduled resume)
+- Relaunched three background research agents (L04 batch a, L04 batch b, regional R01/R02/R04) with the briefs below.
+  If this session ends before they write their outputs, the output files below will be missing: redo from these briefs.
+
 ## Interrupted by the usage limit (redo these; the agents wrote nothing)
 1. **L04 retail-alternative research**, two batches. Inputs: `limited-print/intake/research/l04-input-a.json` and
    `-b.json` (71 limited-only identities each, prioritised by curator notes mentioning retail/regions). Per game: does a
