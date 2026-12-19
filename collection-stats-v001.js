@@ -77,10 +77,37 @@ function upsert(h,r){const i=h.findIndex(x=>x.date===r.date);if(i<0)h.push(r);el
 function current(){
  if(typeof items==='undefined'||typeof byId==='undefined'||typeof ownedSet==='undefined'||(typeof censusFinalized!=='undefined'&&!censusFinalized))return null;
  const included=items.filter(inScope);if(!included.length)return null;
- const ids=new Set([...ownedSet].filter(id=>inScope(byId.get(id))));
- if(typeof productMap!=='undefined'&&typeof productSet!=='undefined')for(const p of productMap.values())if(productSet.has(p.key))for(const id of p.ids||[])if(inScope(byId.get(id)))ids.add(id);
+ const ids=satisfiedInScope();
  const sc=typeof window!=='undefined'&&window.SHELFCHECK_SCOPE?window.SHELFCHECK_SCOPE.summary():null;
  return {owned:ids.size,total:included.length,scope:sc?sc.mode:'world',remainingValue:sc?sc.remainingValue:null,remainingPriced:sc?sc.remainingPriced:null,outside:sc?sc.outside:0,physical:Number.isSafeInteger(stateCache?.ownershipAudit?.ps4Rows)?stateCache.ownershipAudit.ps4Rows:null};
+}
+function satisfiedInScope(){
+ const ids=new Set([...ownedSet].filter(id=>inScope(byId.get(id))));
+ if(typeof productMap!=='undefined'&&typeof productSet!=='undefined')for(const p of productMap.values())if(productSet.has(p.key))for(const id of p.ids||[])if(inScope(byId.get(id)))ids.add(id);
+ return ids;
+}
+// Completion by limited-print publisher and by confirmed region (F01). Pure: games = in-scope identities, satisfied =
+// Set of satisfied ids, lp = SHELFCHECK_LIMITED_PRINT, regions = SHELFCHECK_REGIONS. A game counts under every
+// publisher and every confirmed region it has; no confirmed region is "unknown", never "not released".
+function completionBreakdown(games,satisfied,lp,regions){
+ const pubs=new Map(),regs=new Map(),add=(m,k,x)=>{const r=m.get(k)||[0,0];r[1]++;if(satisfied.has(x.id))r[0]++;m.set(k,r)};
+ const names=lp?.publishers||{},rows=lp?.ids||{},bits=regions?.bits||{},map=new Map(Array.isArray(regions?.map)?regions.map:[]);
+ const regionLabel={US:'US-verified',NA:'North American listing',CA:'Canada',EU:'Europe',JP:'Japan',ASIA:'Asia',OTHER:'Other regions'};
+ for(const x of games){
+  const r=rows[x.id];if(r)for(const c of String(r[1]||'').split(',').filter(Boolean))add(pubs,names[c]||c,x);
+  if(regions){const b=map.get(+x.id)||0,ks=Object.keys(bits).filter(k=>b&bits[k]);if(!ks.length)add(regs,'No confirmed region yet',x);for(const k of ks)add(regs,regionLabel[k]||k,x)}
+ }
+ const order=m=>[...m].map(([k,[o,t]])=>[k,o,t]).sort((a,b)=>b[2]-a[2]||a[0].localeCompare(b[0]));
+ return {publishers:order(pubs),regions:order(regs)};
+}
+function breakdownHtml(){
+ if(typeof items==='undefined'||typeof byId==='undefined'||typeof ownedSet==='undefined')return '';
+ const b=completionBreakdown(items.filter(inScope),satisfiedInScope(),window.SHELFCHECK_LIMITED_PRINT,window.SHELFCHECK_REGIONS);
+ const rows=a=>a.map(([k,o,t])=>'<div class="scstats-row"><span>'+esc(k)+'</span><b>'+num(o)+' / '+num(t)+' · '+(t?(100*o/t).toFixed(1):'0.0')+'%</b></div>').join('');
+ let h='';
+ if(b.publishers.length)h+='<h3>Completion by limited-print publisher</h3>'+rows(b.publishers)+'<p class="muted">From the limited-print registry; a game with several publishers counts under each.</p>';
+ if(b.regions.length)h+='<h3>Completion by confirmed region</h3>'+rows(b.regions)+'<p class="muted">Confirmed regional evidence only. "No confirmed region yet" means unknown, not unreleased.</p>';
+ return h;
 }
 function recordLive(){
  try{if(typeof stateCache==='undefined')return;const a=stateCache?.ownershipAudit,d=date(a?.at);if(!d||!Number.isSafeInteger(a?.ps4Rows)||a.ps4Rows<0)return;
@@ -122,6 +149,7 @@ function renderStats(){
  let html='<section class="scstats"><h2>Collection Stats</h2>'+controls+'<p class="muted">Stats imports are local and do not alter ownership, wishlist or the census. CreatedAt means recorded in GameEye, not necessarily purchased.</p><p id="scstatsNotice" class="muted">'+esc(notice)+'</p>';
  if(tab==='stats'&&c){html+='<div class="scstats-hero"><small>THE JOSH SET · PERSONAL CENSUS</small><strong>'+p.toFixed(2)+'%</strong>'+num(c.owned)+' / '+num(c.total)+' playable identities'+bar(p)+'</div><div class="scstats-grid">'+tile('GameEye PS4 records',c.physical==null?'Unknown':num(c.physical))+tile('Identities remaining',num(c.total-c.owned))+(c.remainingValue!=null?tile('Est. remaining value',money(c.remainingValue)):'')+'</div>';if(m)html+='<h3>Road to '+m+' PS4 records</h3>'+bar(c.physical/m*100)+'<p>'+num(m-c.physical)+' to go</p>'}
  if(tab==='stats'&&scope==='ps4')html+=playtimeHtml();
+ if(tab==='stats'&&c)html+=breakdownHtml();
  if(!inv)html+='<p class="muted">Import your latest full GameEye CSV to unlock dated entries, value, publishers, regions and Wrapped.</p>';
  else{
  html+='<p class="muted">Inventory: '+esc(inv.source)+' · snapshot '+esc(inv.observed)+' · '+num(rows.length)+' owned game records in selected scope. Filtered exports may be incomplete.</p>';
@@ -174,6 +202,6 @@ function rouletteRecords(){
  const products=k=>typeof productMap!=='undefined'?productMap.get(k)||null:null;
  return {ready:true,records:matchRouletteRecords(snapshot.rows,games,{normalize:norm,aliases:g=>typeof aliasesById!=='undefined'?aliasesById.get(g.id)||[]:[],products})};
 }
-window.SHELFCHECK_STATS={parse,aggregate,addInventory,date,price,current,recordLive,milestoneRows,collectionRecords,playtimeRecords,matchRouletteRecords,rouletteRecords};
+window.SHELFCHECK_STATS={completionBreakdown,parse,aggregate,addInventory,date,price,current,recordLive,milestoneRows,collectionRecords,playtimeRecords,matchRouletteRecords,rouletteRecords};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install);else install();
 })();
