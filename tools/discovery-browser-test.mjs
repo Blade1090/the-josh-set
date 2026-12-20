@@ -81,6 +81,17 @@ try {
   assert.deepEqual(rl.hand, rl.keep, 'roulette deals the three games not dealt in the last 7 days');
   assert.equal(rl.afterExpiry, 3, 'entries older than 7 days no longer hold games back');
   assert.equal(await page.evaluate(personal), before, 'Josh Set personal state untouched');
+  // Curation pass #16 (duplicate merges): personal marks on a merged duplicate move to its keeper on load;
+  // personal rejections stay where they are.
+  await page.evaluate(() => {
+    const st = JSON.parse(localStorage.getItem('joshSetState') || 'null') || stateCache;
+    localStorage.setItem('joshSetState', JSON.stringify({ ...st, owned: [...(st.owned || []), 2308], wishlist: [...(st.wishlist || []), 2407], played: [...(st.played || []), 2429], beaten: [...(st.beaten || []), 2658] }));
+  });
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.waitForFunction(() => window.SHELFCHECK_STATS?.current()?.total > 2000, {}, { timeout: 120000 });
+  await page.waitForTimeout(1500);
+  const mig = await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('joshSetState')); const has = (k, id) => (s[k] || []).includes(id); return { owned: [has('owned', 2308), has('owned', 618)], wish: [has('wishlist', 2407), has('wishlist', 3057)], played: [has('played', 2429), has('played', 3051)], beaten: [has('beaten', 2658), has('beaten', 2050)] }; });
+  assert.deepEqual(mig, { owned: [false, true], wish: [false, true], played: [false, true], beaten: [false, true] }, 'merged duplicates hand owned/wishlist/played/beaten to their keepers');
   assert.deepEqual(errors, [], 'no page errors');
-  console.log(`PASS: discover - example query ${r.eng.length} games (matches independent computation), owned/not-owned/limited-print partitions, rejections and EXCLUDED never shown, ${dealt.length} dealt without repeats from ${n}, personal state untouched; roulette prefers games not dealt in the last 7 days.`);
+  console.log(`PASS: discover - example query ${r.eng.length} games (matches independent computation), owned/not-owned/limited-print partitions, rejections and EXCLUDED never shown, ${dealt.length} dealt without repeats from ${n}, personal state untouched; roulette prefers games not dealt in the last 7 days; merge migration moves owned/wishlist/played/beaten to keepers.`);
 } finally { await browser.close(); server.close(); }

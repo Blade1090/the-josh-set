@@ -73,7 +73,7 @@
     }
     if(remapped)rebuildRuntimeProducts();
 
-    // Migrate local ownership and wishlist entries; personal rejections stay where they are.
+    // Migrate local ownership, wishlist and played/beaten entries; personal rejections stay where they are.
     if(stateCache){
       const migrate=list=>{
         if(!Array.isArray(list))return list;
@@ -82,8 +82,8 @@
         const next=[...s];
         return next.length===list.length&&next.every((id,i)=>id===list[i])?list:next;
       };
-      const owned=migrate(stateCache.owned),wishlist=migrate(stateCache.wishlist);
-      if(owned!==stateCache.owned||wishlist!==stateCache.wishlist)saveState({...stateCache,owned,wishlist});
+      const next={};for(const k of ['owned','wishlist','played','beaten'])if(Array.isArray(stateCache[k])){const v=migrate(stateCache[k]);if(v!==stateCache[k])next[k]=v;}
+      if(Object.keys(next).length)saveState({...stateCache,...next});
     }
 
     window.SHELFCHECK_IDENTITY_DEDUP_V002={merges:live.map(m=>({drop:m.drop,keep:m.keep}))};
