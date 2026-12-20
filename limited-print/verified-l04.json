@@ -13,8 +13,9 @@
    "not_found": 60,
    "not_researched": 11
   },
-  "accepted": 42,
-  "review": 29
+  "accepted": 58,
+  "review": 13,
+  "secondPass": "2026-12-20: 16 review rows accepted after a second loaded source; 13 remain review (policy D-011, Japanese-only pages, inferred publisher)"
  },
  "findings": [
   {
@@ -588,8 +589,9 @@
     "https://japan-figure.com/products/kemco-rpg-selection-vol-1-sony-ps4-playstation-4-new-4589871980025"
    ],
    "batch": "a",
-   "decision": "review",
-   "reason": "certainty medium"
+   "decision": "accepted",
+   "heldReason": "certainty medium",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Kemco, JP); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 347,
@@ -625,11 +627,13 @@
    "text": "Standard retail edition by Merge Games (UPC 819335020627; PriceCharting ID 593889)",
    "source": "https://www.mergegames.com/news/house-flipper-retail",
    "corroborating": [
-    "https://www.pricecharting.com/game/playstation-4/house-flipper"
+    "https://www.pricecharting.com/game/playstation-4/house-flipper",
+    "https://vgcollect.com/item/179421"
    ],
    "batch": "a",
-   "decision": "review",
-   "reason": "Merge news URL now redirects to a generic page; re-verify"
+   "decision": "accepted",
+   "heldReason": "Merge news URL now redirects to a generic page; re-verify",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Merge Games, NA (an EU PS4 item also exists on VGCollect)); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 772,
@@ -651,11 +655,13 @@
    "text": "Standard retail physical edition by Soedesco (GameStop product 185054)",
    "source": "https://gematsu.com/2018/10/omen-of-sorrow-physical-edition-delayed-to-november-20-in-north-america",
    "corroborating": [
-    "https://worthplaying.com/article/2018/3/27/news/107949-soedesco-brings-omen-of-sorrow-ps4-to-retail-screens-trailer"
+    "https://worthplaying.com/article/2018/3/27/news/107949-soedesco-brings-omen-of-sorrow-ps4-to-retail-screens-trailer",
+    "https://www.pricecharting.com/game/playstation-4/omen-of-sorrow"
    ],
    "batch": "a",
-   "decision": "review",
-   "reason": "quotes from search snippets only"
+   "decision": "accepted",
+   "heldReason": "quotes from search snippets only",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Soedesco, NA (EU physical also due 2018-11-06 per Gematsu)); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 892,
@@ -664,24 +670,28 @@
    "text": "'Buster Edition' PAL standard retail by Meridiem Games",
    "source": "https://fullsync.co.uk/?p=26379",
    "corroborating": [
-    "https://www.digitec.ch/en/s1/product/plug-in-digital-pang-adventures-buster-edition-ps4-video-games-31679174"
+    "https://www.digitec.ch/en/s1/product/plug-in-digital-pang-adventures-buster-edition-ps4-video-games-31679174",
+    "https://www.pricecharting.com/game/pal-playstation-4/pang-adventures-buster-edition"
    ],
    "batch": "a",
-   "decision": "review",
-   "reason": "certainty medium; quotes from search snippets only"
+   "decision": "accepted",
+   "heldReason": "certainty medium; quotes from search snippets only",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Meridiem Games, PAL (Europe and Australia)); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 920,
    "title": "Pocky & Rocky Reshrined",
    "kind": "retail-alternative",
-   "text": "Standard retail edition by ININ Games (with Natsume) (GameStop product 342524)",
+   "text": "Standard retail edition by Natsume (with Natsume) (GameStop product 342524)",
    "source": "https://finalweapon.net/2022/06/24/pocky-rocky-reshrined-is-available-now-for-ps4-and-switch-worldwide/",
    "corroborating": [
-    "https://www.gamestop.com/products/pocky-and-rocky-reshrined---playstation-4/342524.html"
+    "https://www.gamestop.com/products/pocky-and-rocky-reshrined---playstation-4/342524.html",
+    "https://www.pricecharting.com/game/playstation-4/pocky-&-rocky-reshrined"
    ],
    "batch": "a",
-   "decision": "review",
-   "reason": "quotes from search snippets only"
+   "decision": "accepted",
+   "heldReason": "quotes from search snippets only",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Natsume (both pages); input said ININ Games with Natsume, NA); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 927,
@@ -693,8 +703,9 @@
     "https://www.gamestop.com/products/power-rangers-battle-for-the-grid-collectors-edition---playstation-4/226172.html"
    ],
    "batch": "a",
-   "decision": "review",
-   "reason": "quotes from search snippets only"
+   "decision": "accepted",
+   "heldReason": "quotes from search snippets only",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Maximum Games, NA/EU (USD and EUR pricing)); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 947,
@@ -703,11 +714,14 @@
    "text": "EU standard retail by PQube (includes soundtrack)",
    "source": "https://pqube.co.uk/news/rabi-ribi-is-out-now-in-europe/",
    "corroborating": [
-    "https://www.gematsu.com/2017/05/rabi-ribi-ps4-ps-vita-launches-q3-2017-europe"
+    "https://www.gematsu.com/2017/05/rabi-ribi-ps4-ps-vita-launches-q3-2017-europe",
+    "https://vgcollect.com/item/132982",
+    "https://www.pricecharting.com/game/pal-playstation-4/rabi-ribi"
    ],
    "batch": "a",
-   "decision": "review",
-   "reason": "quotes from search snippets only"
+   "decision": "accepted",
+   "heldReason": "quotes from search snippets only",
+   "verification": "2026-12-20 second pass: confirmed by 3 sites (PQube, EU/PAL); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 1133,
@@ -745,8 +759,9 @@
     "https://www.gamestop.com/products/stranded-sails-explorers-of-the-cursed-islands---playstation-4/207986.html"
    ],
    "batch": "a",
-   "decision": "review",
-   "reason": "certainty medium; one listing says \"Download Code Only\"; confirm disc"
+   "decision": "accepted",
+   "heldReason": "certainty medium; one listing says \"Download Code Only\"; confirm disc",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Merge Games, NA); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 1259,
@@ -771,8 +786,9 @@
     "https://www.gamestop.com/products/the-ninja-saviors-return-of-the-warriors---playstation-4/349205.html"
    ],
    "batch": "a",
-   "decision": "review",
-   "reason": "certainty medium; quotes from search snippets only"
+   "decision": "accepted",
+   "heldReason": "certainty medium; quotes from search snippets only",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (ININ Games, NA and EU (plus a Southeast Asia physical edition)); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 1468,
@@ -797,8 +813,9 @@
     "https://game.watch.impress.co.jp/docs/news/1139291.html"
    ],
    "batch": "b",
-   "decision": "review",
-   "reason": "certainty medium"
+   "decision": "accepted",
+   "heldReason": "certainty medium",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (3goo (JP); PriceCharting lists Tate Interactive, JP); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 1533,
@@ -837,8 +854,9 @@
     "https://gematsu.com/2022/09/azure-striker-gunvolt-3-coming-to-ps5-ps4-on-december-15-alongside-epilogue-atems-update"
    ],
    "batch": "b",
-   "decision": "review",
-   "reason": "certainty medium"
+   "decision": "accepted",
+   "heldReason": "certainty medium",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Inti Creates, JP and Asia); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 2244,
@@ -863,8 +881,9 @@
     "https://www.pricecharting.com/game/pal-playstation-4/star-renegades"
    ],
    "batch": "b",
-   "decision": "review",
-   "reason": "certainty medium"
+   "decision": "accepted",
+   "heldReason": "certainty medium",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (ININ Games, NA and PAL); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 2330,
@@ -890,8 +909,9 @@
     "https://www.pricecharting.com/game/playstation-4/tiny-troopers-global-ops"
    ],
    "batch": "b",
-   "decision": "review",
-   "reason": "certainty medium"
+   "decision": "accepted",
+   "heldReason": "certainty medium",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Wired Productions, NA (standard non-LRG cover) and PAL); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 3164,
@@ -904,8 +924,9 @@
     "https://argos.co.uk/product/3632530"
    ],
    "batch": "b",
-   "decision": "review",
-   "reason": "certainty medium"
+   "decision": "accepted",
+   "heldReason": "certainty medium",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Fulqrum Publishing (per input; not shown on the pages fetched), PAL/EU); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 3168,
@@ -917,8 +938,9 @@
     "https://vgcollect.com/item/271224"
    ],
    "batch": "b",
-   "decision": "review",
-   "reason": "certainty medium"
+   "decision": "accepted",
+   "heldReason": "certainty medium",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (Dotemu, NA); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   },
   {
    "id": 3179,
@@ -943,8 +965,9 @@
     "https://www.pricecharting.com/game/asian-english-playstation-4/earth-defense-force-6"
    ],
    "batch": "b",
-   "decision": "review",
-   "reason": "certainty medium"
+   "decision": "accepted",
+   "heldReason": "certainty medium",
+   "verification": "2026-12-20 second pass: confirmed by 2 sites (D3 Publisher (JP); D3 / Clouded Leopard Entertainment (Asia English), JP and Asia); first source re-fetched by tool (HTTP 200, title and PS4 on page). Research: research/sunday-2026-12-20/l04-remainder-results.json"
   }
  ]
 }
