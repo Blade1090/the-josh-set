@@ -52,6 +52,21 @@ Each entry: id, question, evidence, recommendation, what happens on each answer.
   page not loadable. Adam Wolfe (2476) US: GameStop US PS4 listing (GS2 Games) confirmed; second site blocked. EDF 6
   (3224) US: Limited Run page says both "Now Shipping" and "in manufacturing". Each needs one more loaded source.
 
+- **D-013 Public collector data (public-data/v1).** It is built but not published. Choose a licence (e.g. CC BY 4.0 for
+  the compiled data; the source URLs stay their sites') and a venue (the repo, a GitHub release, or a separate data repo).
+  Recommendation: CC BY 4.0, published as a GitHub release asset, after a spot check of editions.csv.
+- **D-014 English on Japanese physical editions (47 leads).** Most rest on one Play-Asia product page per game that states
+  the languages. Play-Asia challenges plain fetches, and opening it in the built-in browser was blocked, so they could
+  not be re-read independently. Options:
+  (a) allow a browser re-check of those pages;
+  (b) accept them as single-source language statements (marked so);
+  (c) leave them as leads.
+  Recommendation: (a), then apply them as English evidence on the existing JP confirmations. This changes no region status.
+- **D-007 update.** The cover research found PriceCharting sold listings titled "Budget Cuts (VR Required)" and
+  "[PSVR Required]". That strengthens the recommendation to exclude 210 as PSVR_REQUIRED.
+- **D-011 update.** Three more Tesura-only standard discs turned up (Zapling Bygone, Stonefly, Colossus Down). They wait
+  on the same Tesura call.
+
 ## Decided (for the record)
 - 2026-12-18: Contraptions accepted (US) via the Contraptions Collection disc; Now That's What I Call Sing kept
   separate from Let's Sing 2016; Larry Wet Dreams Dry Twice accepted (NA) via Wet Dreams Saga disc; Monopoly Madness

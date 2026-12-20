@@ -1,4 +1,23 @@
-# Continuation checkpoint (update at every milestone)
+# Continuation checkpoint (read first)
+
+## Current state: 2026-12-20 (Sunday)
+- **Release candidate:** `release/rc-2026-12-21-v249` (9860bb8, pushed) = PR #165 + played/beaten migration fix + v249
+  release name + drill tool + RC doc. 25/25 tests + the PWA upgrade/rollback drill pass on 2cf7e24. **Awaiting Josh's
+  approval. Never merge or deploy without it.** Doc: `docs/maintenance/2026-12-21-release-candidate-v249.md`.
+- **Development:** `dev/collector-features-2026-12-20` (cut from the RC, pushed): reprint watch, saved searches,
+  price alerts, price batch 019, HLTB checklist, L04 second pass, public data v1, English leads. 26/26 tests.
+  Report: `docs/maintenance/2026-12-20-sunday-report.md`.
+- Worktree `C:\Users\josh\Documents\tjs-weekend` is on the dev branch.
+- **Next, if continuing:**
+  - run `node tools/reprint-watch.mjs` weekly (it diffs against the 2026-12-20 baseline);
+  - apply Josh's decisions (D-001…D-014) once given;
+  - L04: the 13 review rows;
+  - regional: the 529 international-only identities (second source needed);
+  - F01 leftovers: alternative editions in the detail sheet.
+- Blocked: Play-Asia (Cloudflare challenge to plain fetches; the built-in browser was not permitted for it). VGP is
+  rate-limited.
+
+## Earlier weekend state (history)
 
 **Read this first when resuming.** Then read `WORK_QUEUE.md` (the queue) and `DECISIONS.md`.
 
