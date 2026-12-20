@@ -81,6 +81,49 @@ try {
   assert.deepEqual(rl.hand, rl.keep, 'roulette deals the three games not dealt in the last 7 days');
   assert.equal(rl.afterExpiry, 3, 'entries older than 7 days no longer hold games back');
   assert.equal(await page.evaluate(personal), before, 'Josh Set personal state untouched');
+  // Saved searches: save, re-apply after changing filters, survive reload; presets apply; delete works; Josh Set state untouched.
+  const ss = await page.evaluate(() => {
+    const D = window.SHELFCHECK_DISCOVER, ex = { own: 'not', genres: ['platformer'], hMin: '5', hMax: '15', pMax: '30', regionHas: ['EU'], noNA: true, eng: 'likely' };
+    D.applySearch('Import hunting'); const preset = D.filters;
+    localStorage.setItem('shelfcheck.discover.filters.v1', JSON.stringify(ex));
+    return { preset: [preset.own, preset.noNA, preset.eng, preset.sort], presetRefused: D.saveSearch('Import hunting') };
+  });
+  assert.deepEqual(ss.preset, ['not', true, 'likely', 'cheapest'], 'built-in preset applies');
+  assert.equal(ss.presetRefused, false, 'a saved search cannot shadow a preset name');
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.waitForFunction(() => window.SHELFCHECK_DISCOVER && window.SHELFCHECK_STATS?.current()?.total > 2000, {}, { timeout: 120000 });
+  await page.locator('#discoverBtn').click(); await page.getByRole('heading', { name: 'Discover games' }).waitFor();
+  await page.locator('#dSaveName').fill('EU platformers'); await page.locator('#dSave').click();
+  await page.waitForFunction(() => !!document.querySelector('.disc [data-apply="EU platformers"]'));
+  await page.locator('#dReset').click(); await page.waitForFunction(() => /games match/.test(document.querySelector('.disc .sum')?.textContent || ''));
+  const resetCount = await page.evaluate(() => window.SHELFCHECK_DISCOVER.count(window.SHELFCHECK_DISCOVER.filters));
+  await page.locator('.disc [data-apply="EU platformers"]').click();
+  await page.waitForFunction(() => /^15 games match/.test(document.querySelector('.disc .sum')?.textContent || ''));
+  assert.ok(resetCount > 15, 'reset widened the results before re-applying');
+  await page.locator('.disc [data-del="EU platformers"]').click();
+  await page.waitForFunction(() => !document.querySelector('.disc [data-apply="EU platformers"]'));
+  assert.equal(await page.evaluate(personal), before, 'saved searches leave Josh Set state untouched');
+  await page.evaluate(() => document.getElementById('dlg')?.close?.());
+
+  // Wishlist price alerts: a target at or above the current price is a hit (badge + highlighted row); below is not.
+  const al = await page.evaluate(() => {
+    const W = window.SHELFCHECK_WISHLIST, D = window.SHELFCHECK_DISCOVER;
+    const pr = (x) => { const n = Number(priceFor(x)?.m); return Number.isFinite(n) && n > 0 ? n : null; };
+    const pool = items.filter((x) => x.set === 'INCLUDED' && pr(x) && !W.isWishlisted(x.id)).slice(0, 2);
+    for (const x of pool) W.addWishlist(x.id);
+    D.setAlert(pool[0].id, Math.ceil(pr(pool[0])) + 1); D.setAlert(pool[1].id, Math.max(1, Math.floor(pr(pool[1]) / 2)));
+    const hits = D.alertHits().map((x) => x.id);
+    const stored = JSON.parse(localStorage.getItem('shelfcheck.wishlist.alerts.v1'));
+    D.setAlert(pool[1].id, ''); const cleared = !(pool[1].id in D.alerts());
+    return { ids: pool.map((x) => x.id), hits, stored: Object.keys(stored).length, cleared };
+  });
+  assert.deepEqual(al.hits, [al.ids[0]], 'only the game at or under its target is a hit');
+  assert.equal(al.stored, 2, 'alerts stored under their own key'); assert.ok(al.cleared, 'empty value clears an alert');
+  await page.waitForFunction(() => /🔔 1/.test(document.querySelector('#discoverBtn .bell')?.textContent || ''));
+  await page.locator('#discoverBtn').click(); await page.getByRole('heading', { name: 'Discover games' }).waitFor();
+  assert.equal(await page.locator('.disc details.alerts .al.hit').count(), 1, 'alert section highlights the hit');
+  await page.evaluate(() => document.getElementById('dlg')?.close?.());
+
   // Curation pass #16 (duplicate merges): personal marks on a merged duplicate move to its keeper on load;
   // personal rejections stay where they are.
   await page.evaluate(() => {
@@ -93,5 +136,5 @@ try {
   const mig = await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('joshSetState')); const has = (k, id) => (s[k] || []).includes(id); return { owned: [has('owned', 2308), has('owned', 618)], wish: [has('wishlist', 2407), has('wishlist', 3057)], played: [has('played', 2429), has('played', 3051)], beaten: [has('beaten', 2658), has('beaten', 2050)] }; });
   assert.deepEqual(mig, { owned: [false, true], wish: [false, true], played: [false, true], beaten: [false, true] }, 'merged duplicates hand owned/wishlist/played/beaten to their keepers');
   assert.deepEqual(errors, [], 'no page errors');
-  console.log(`PASS: discover - example query ${r.eng.length} games (matches independent computation), owned/not-owned/limited-print partitions, rejections and EXCLUDED never shown, ${dealt.length} dealt without repeats from ${n}, personal state untouched; roulette prefers games not dealt in the last 7 days; merge migration moves owned/wishlist/played/beaten to keepers.`);
+  console.log(`PASS: discover - example query ${r.eng.length} games (matches independent computation), owned/not-owned/limited-print partitions, rejections and EXCLUDED never shown, ${dealt.length} dealt without repeats from ${n}, personal state untouched; roulette prefers games not dealt in the last 7 days; merge migration moves owned/wishlist/played/beaten to keepers; saved searches and wishlist price alerts work without touching Josh Set state.`);
 } finally { await browser.close(); server.close(); }
