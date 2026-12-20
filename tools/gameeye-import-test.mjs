@@ -276,6 +276,24 @@ async function main() {
     fail(`Ownership audit accounting failed: rowAccountingOK=${audit.rowAccountingOK} identityAccountingOK=${audit.identityAccountingOK} bonusAccountingOK=${audit.bonusAccountingOK}`);
   }
 
+  // Exact GameEye compilation label, including overlap with a separately owned game.
+  const wolfCombo='Wolfenstein: The New Order / The Old Blood combo';
+  const wolfOrder='Wolfenstein: The New Order';
+  const wolfBlood='Wolfenstein: The Old Blood';
+  const wolfTotalBefore=run('items.filter(x=>x.set==="INCLUDED").length');
+  ctx.__testFile={name:'wolfenstein-regression.csv',text:()=>Promise.resolve(csvOf([wolfOrder,wolfCombo]))};
+  await run('importCSV(__testFile)');
+  const wolfAudit=run('window.SHELFCHECK_OWNERSHIP_AUDIT');
+  const wolfRow=wolfAudit.ledger.find(r=>r.gameEye===wolfCombo);
+  if(wolfRow?.matchType!=='MULTI_IDENTITY_PRODUCT'||wolfRow.matched!=='Wolfenstein: The Two Pack'||
+     wolfRow.identities.length!==2||!wolfRow.identities.includes(wolfOrder)||!wolfRow.identities.includes(wolfBlood)||
+     wolfRow.addedUnique!==1||wolfRow.overlap!==1||wolfAudit.satisfiedIdentities!==2||wolfAudit.unresolvedRows!==0||
+     !wolfAudit.rowAccountingOK||!wolfAudit.identityAccountingOK||!wolfAudit.bonusAccountingOK)
+    fail('Wolfenstein combo import did not resolve and deduplicate correctly: '+JSON.stringify(wolfAudit));
+  if(run('items.filter(x=>x.set==="INCLUDED").length')!==wolfTotalBefore)fail('Wolfenstein alias changed the denominator');
+  if(!run('productSet.has(norm("Wolfenstein: The Two Pack"))'))fail('Wolfenstein canonical product not owned');
+  if(run('ownedSet.has(items.find(x=>norm(x.title)===norm("Wolfenstein: Youngblood"))?.id)'))fail('Unrelated Youngblood ownership granted');
+
   if (!failed) {
     console.log('PASS: current GameEye reconciliation cases resolve correctly; owned excluded games are preserved separately without affecting completion; Oct 3 census/product repairs remain valid; 0 unresolved; accounting verified.');
   }
