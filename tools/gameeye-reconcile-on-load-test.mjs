@@ -158,6 +158,22 @@ async function main() {
   console.log(`Load 2: owned INCLUDED count = ${includedOwnedCount}`);
   if (includedOwnedCount < 2) fail(`Expected progress/owned count to reflect both reconciled Shenmue identities, got owned INCLUDED count ${includedOwnedCount}`);
 
+  // Simulate an already-persisted import from before the exact Wolfenstein alias.
+  const wolfStore=makeSharedLocalStorage();
+  const {ctx:wolfCtx,run:wolfRun}=await buildContext(CENSUS_MUTATORS,wolfStore);
+  const wolfCombo='Wolfenstein: The New Order / The Old Blood combo';
+  const wolfOrder='Wolfenstein: The New Order';
+  wolfRun('ensureMergedProducts().delete(norm('+JSON.stringify(wolfCombo)+'))');
+  wolfCtx.__testFile={name:'wolfenstein-stale-regression.csv',text:()=>Promise.resolve(csvOf([wolfOrder,wolfCombo]))};
+  await wolfRun('importCSV(__testFile)');
+  const oldWolfAudit=wolfRun('window.SHELFCHECK_OWNERSHIP_AUDIT');
+  if(oldWolfAudit.unresolvedRows!==1||oldWolfAudit.satisfiedIdentities!==1)fail('Wolfenstein stale fixture did not reproduce the missing match');
+  const {run:wolfReload}=await buildContext(CENSUS_MUTATORS,wolfStore,['gameeye-reconcile-v001.js']);
+  if(wolfReload('ownedSet.size')!==2||!wolfReload('productSet.has(norm("Wolfenstein: The Two Pack"))')||
+     !wolfReload('stateCache.ownershipAudit.rowAccountingOK')||wolfReload('stateCache.ownershipAudit.unresolvedTitles.length')!==0||
+     !wolfReload('ownedSet.has(items.find(x=>norm(x.title)===norm("Wolfenstein: The Old Blood"))?.id)'))
+    fail('Wolfenstein saved unresolved row failed to repair on reload');
+
   if (!failed) {
     console.log('PASS: the real Load-1-then-Load-2 lifecycle reproduces the reported failure (Load 1: both NEEDED, UNRESOLVED) and confirms the fix (Load 2: reconciliation-on-load runs with no re-import, both Shenmue I and Shenmue II finish OWNED, progress reflects both, no title-specific code involved).');
   }
