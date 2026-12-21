@@ -1,0 +1,408 @@
+{
+ "researchedAt": "2026-12-21",
+ "items": [
+  {
+   "key": "A1",
+   "ids": [
+    210
+   ],
+   "question": "Budget Cuts: is the PS4 game PSVR-required?",
+   "answer": "Yes. The PS4 version requires PS VR headset, PS Camera and PS Move.",
+   "confidence": "high",
+   "recommendation": "exclude_psvr_required",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-gb/concept/235100",
+     "quote": "PS VR headset required"
+    },
+    {
+     "url": "https://store.playstation.com/en-gb/concept/235100",
+     "quote": "PlayStation VR and PlayStation Camera are required to play the PS4 version of this game."
+    }
+   ],
+   "notes": "PlayStation Store's PS VR field is authoritative per brief. Physical evidence in census: pricecharting NA + PAL 'Budget Cuts'. The game is a VR-native title (no flat mode); Budget Cuts Ultimate is PS5/PSVR2 only. Exclusion still needs curator approval."
+  },
+  {
+   "key": "A2",
+   "ids": [
+    2459
+   ],
+   "question": "Downward Spiral: Horus Station: is the PS4 version PSVR-required?",
+   "answer": "No. PS4 store lists 'PS VR headset enabled' and 'Playable in Flat or VR mode'; launch coverage describes PSVR as optional.",
+   "confidence": "high",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-gb/concept/231864",
+     "quote": "Playable in Flat or VR mode"
+    },
+    {
+     "url": "https://store.playstation.com/en-gb/concept/231864",
+     "quote": "PlayStation® VR and PlayStation® Camera required for VR functionality."
+    },
+    {
+     "url": "https://www.gematsu.com/2018/08/downward-spiral-horus-station-for-ps4-launches-september-18",
+     "quote": "It will have optional PlayStation VR support."
+    }
+   ],
+   "notes": "The retailer 'PS4 VR only' wording is contradicted by the store's 'PS VR headset enabled' (not 'required') field and by launch coverage."
+  },
+  {
+   "key": "A3",
+   "ids": [
+    3204
+   ],
+   "question": "Super Stardust Ultra (VR) physical: is VR optional / does the disc include the non-VR game?",
+   "answer": "No evidence the disc includes the flat game. The physical product is Super Stardust Ultra VR (CUSA06024/05951), whose store entry is PS VR required; sold listings of the disc are titled '(VR Required)'. The flat Super Stardust Ultra (CUSA00952) appears to be digital-only.",
+   "confidence": "medium",
+   "recommendation": "exclude_psvr_required",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-gb/concept/223403",
+     "quote": "PlayStation VR and PlayStation Camera are required to play the PS4 version of this game."
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/super-stardust-ultra-vr",
+     "quote": "Super Stardust Ultra (VR Required) Sony Playstation 4 PS4 new and factory sealed"
+    }
+   ],
+   "notes": "No package photo / back-of-box text was found confirming 'PS VR required' on the box itself; seller titles plus the store requirement field are consistent. If curator wants certainty, check a back-of-box photo for the VR-required badge. The identity title 'Super Stardust Ultra' should not be satisfied by a VR-only disc."
+  },
+  {
+   "key": "A4a",
+   "ids": [],
+   "question": "After The Fall: PSVR-required? Physical PS4 release? In census?",
+   "answer": "PSVR-required on PS4 (PS5 version needs PSVR2). A physical PS4 'After the Fall - Frontrunner Edition' (PS VR) exists, distributed in Europe by Koch Media/Plaion. Not present in the census file (no identity matches 'After the Fall').",
+   "confidence": "high",
+   "recommendation": "exclude_psvr_required",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-bg/concept/234839",
+     "quote": "PlayStation VR and PlayStation Camera are required to play the PS4 version of this game."
+    },
+    {
+     "url": "https://www.playstation.com/en-gb/games/after-the-fall/",
+     "quote": "PlayStation VR2 is required to play the PS5 version of this game."
+    },
+    {
+     "url": "https://www.thegamecollection.net/products/after-the-fall-frontrunner-edition-ps4-psvr",
+     "quote": "(search snippet; page returned 429) After The Fall - Frontrunner Edition (PS4 PSVR) on Physical Disc"
+    },
+    {
+     "url": "https://www.macys.com/shop/product/plaion-after-the-fall-frontrunner-edition-virtual-reality-for-playstation-vr?ID=23036016",
+     "quote": "(search-result title, not fetched) After the Fall: Frontrunner Edition PlayStation VR"
+    }
+   ],
+   "notes": "Physical existence is moot because VR is required. Search snippets give EANs 4020628683726 (eBay, Koch Media) and 4020628683603 (itemdrop.co.uk); unverified. Not in availability-v001.json, so no census action needed beyond keeping it out."
+  },
+  {
+   "key": "A4b",
+   "ids": [],
+   "question": "Project LUX: PSVR-required? Physical PS4 release? In census?",
+   "answer": "PSVR-required on PS4. Physical PS4 exists: Limited Run Games #253 (2,000 copies, March 2019). Not present in the census file.",
+   "confidence": "high",
+   "recommendation": "exclude_psvr_required",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-ar/concept/231389",
+     "quote": "PS VR headset required"
+    },
+    {
+     "url": "https://vgcollect.com/item/167544",
+     "quote": "PlayStation VR and PlayStation Camera Required."
+    },
+    {
+     "url": "https://www.limitedrungames.com/blogs/news/project-lux-gets-a-limited-run-for-the-psvr-next-wednesday-march-27",
+     "quote": "gets a Limited Run for the PSVR next Wednesday, March 27!"
+    }
+   ],
+   "notes": "Two independent sources (PS Store requirement field + VGCollect box data) agree on VR-required. Census search for 'lux' only matches id 775 Metropolis: Lux Obscura (unrelated). CLAUDE.md's curator-review note for these two can be closed as 'excluded: PSVR-required; not in census'."
+  },
+  {
+   "key": "A5",
+   "ids": [
+    1563
+   ],
+   "question": "Agatha Christie: Murder on the Orient Express - Deluxe Edition: is there a physical PS4 disc?",
+   "answer": "Yes, physical_found. A PAL PS4 Deluxe Edition retail product exists (EN/FR/IT packaging; sold by Big W, Amazon.es, Coolshop, Techinn). DoesItPlay lists disc ID CUSA-32938, version 1.00, with 'Download required: Yes' (a day-one patch, not necessarily a code-only release).",
+   "confidence": "medium",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.doesitplay.org/game/Agatha%20Christie:%20Murder%20on%20the%20Orient%20Express%20-%20Deluxe%20Edition/ps4/PS5%20BC?region=PEGI&version=Deluxe+Edition",
+     "quote": "CUSA-32938"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/agatha-christie-murder-on-the-orient-express-deluxe-edition",
+     "quote": "AGATHA CHRISTIE MURDER ON THE ORIENT EXPRESS DELUXE EDITION PS4 EURO NEW (EN/F"
+    },
+    {
+     "url": "https://www.agathachristie.com/en/games/murder-on-the-orient-express",
+     "quote": "The Deluxe Edition will be available for Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X"
+    }
+   ],
+   "notes": "No Microids statement that PS4 was digital-only was found. DoesItPlay's disc ID and version-on-disc fields indicate game data on a disc (DoesItPlay records disc versions). 'Download required: Yes' needs a curator look: if it means the disc is only a partial install, treat as on-disc with mandatory patch (usually acceptable). Galaxus listing (EAN) timed out. Search results also referenced Big W (bigw.com.au/product/.../p/317654) and an Amazon.es ASIN B0C4YP73GV; not fetched."
+  },
+  {
+   "key": "A6a",
+   "ids": [
+    161
+   ],
+   "question": "Physical PS4 existence check: Big Pharma",
+   "answer": "physical_found: PAL 'Big Pharma - Special Edition' PS4, EAN 8437020062084 (Klabater/Meridiem), sold boxed/sealed copies.",
+   "confidence": "high",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/big-pharma-special-edition",
+     "quote": "Big Pharma - Special Edition For PS4 (New & Sealed)"
+    },
+    {
+     "url": "https://www.gamershouse.cz/en/ps4-simulator-games/ps4-big-pharma-special-edition--new",
+     "quote": "EAN: 8437020062084"
+    }
+   ],
+   "notes": "Census evidence (PriceCharting PAL Special Edition) is corroborated by an independent retailer with the same EAN. The retailer lists English voice/subtitles/menu."
+  },
+  {
+   "key": "A6b",
+   "ids": [
+    1508
+   ],
+   "question": "Physical PS4 existence check: Gori: Cuddly Carnage",
+   "answer": "physical_found (medium): publisher Wired Productions sells a PS4 disc (PEGI version); UK retailer The Game Collection lists a PS4 physical. PriceCharting PAL PS4 page exists but has 0 sold listings.",
+   "confidence": "medium",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://shop.wiredproductions.com/products/gori-cuddly-carnage-playstation-4",
+     "quote": "(search snippet; page returned 429) PEGI version will work on PlayStation 4 and PlayStation 5 consoles globally"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/gori-cuddly-carnage",
+     "quote": "Loose Sold Listings (0)"
+    }
+   ],
+   "notes": "Publisher store page is a strong source but could not be fetched verbatim (429); quote is from search summary. US physical is PS5/Switch only. Zero PriceCharting sales means the census's only cited evidence is weak; recommend re-checking the Wired page later or citing a sealed listing photo."
+  },
+  {
+   "key": "A6c",
+   "ids": [
+    1849
+   ],
+   "question": "Physical PS4 existence check: BROK the InvestiGator",
+   "answer": "physical_found: Red Art Games limited physical edition announced for PS4/PS5/Switch; PAL PS4 sold listings of the 'Exclusive Edition' from Red Art Games exist.",
+   "confidence": "high",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://gamespress.com/BROK-the-InvestiGator-Introduces-Co-op-Update-and-Console-Physical",
+     "quote": "This limited run edition, accessible for PS4™, PS5™, and Nintendo Switch™"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/brok-the-investigator",
+     "quote": "Brok The Investigator EXCLUSIVE EDITION PS4 Red Art Games NEW (Multi-Language/RA"
+    }
+   ],
+   "notes": "Sold listings (8 new) confirm the PS4 version shipped. Some seller titles say 'Limited Run' loosely; publisher is Red Art Games."
+  },
+  {
+   "key": "A6d",
+   "ids": [
+    1789
+   ],
+   "question": "Physical PS4 existence check: Worlds of Magic: Planar Conquest",
+   "answer": "physical_found: PAL PS4 disc from Maximum Games, 24 CIB + 19 new sold listings.",
+   "confidence": "high",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/worlds-of-magic-planar-conquest",
+     "quote": "Worlds of Magic: Planar Conquest | Maximum Games | PlayStation 4 PS4"
+    }
+   ],
+   "notes": "Single source but with many sold listings; no extra search spent."
+  },
+  {
+   "key": "A6e",
+   "ids": [
+    1594
+   ],
+   "question": "Physical PS4 existence check: Crash Dummy",
+   "answer": "physical_found: PAL PS4 disc by Funbox Media (2019), EAN 5055377603366, 11 CIB + 14 new sold listings.",
+   "confidence": "high",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/crash-dummy",
+     "quote": "Crash Dummy Sony PlayStation 4 PS4 Boxed PAL"
+    }
+   ],
+   "notes": "Funbox Media is a known budget physical publisher; PS Store lists Funbox Media as publisher (EP4358-CUSA13799)."
+  },
+  {
+   "key": "A6f",
+   "ids": [
+    1567
+   ],
+   "question": "Physical PS4 existence check: Aokana - Four Rhythms Across the Blue",
+   "answer": "physical_found only in Japan: 'Ao no Kanata no Four Rhythm HD Edition' JP PS4 disc. The Western (English) PQube PS4 version was digital-only; PQube cited censored scenes as the reason no PS4 physical was planned.",
+   "confidence": "medium",
+   "recommendation": "keep_unresolved",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/aokana-ao-no-kanata-no-four-rhythm-across-the-blue",
+     "quote": "PS4 Aokana Ao no Kanata no Four Rhythm Across the Blue HD Edition Japan"
+    },
+    {
+     "url": "https://gematsu.com/2020/06/aokana-four-rhythms-across-the-blue-for-ps4-has-four-modified-scenes-three-removed-scenes-in-the-west",
+     "quote": "(search-summary headline, not fetched verbatim) PlayStation 4 physical edition not planned due to changes."
+    }
+   ],
+   "notes": "Physical PS4 exists (JP), so it is eligible under the physical rule; the open question is English: whether the JP disc carries English text is unverified. Treat as a regional/English question, not an exclusion. Gematsu/Siliconera pages not fetched verbatim (Siliconera 403)."
+  },
+  {
+   "key": "A6g",
+   "ids": [
+    3196
+   ],
+   "question": "Physical PS4 existence check: Manifold Garden",
+   "answer": "physical_found: JP PS4 disc (PLAYISM), 11 CIB + 5 new sold listings; seller titles say English is included. JP PS Store lists English among screen languages and refers to a PS4 disc version.",
+   "confidence": "high",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden",
+     "quote": "Manifold Garden Japanese version English Japan PS4 Sony PlayStation 4 USED"
+    },
+    {
+     "url": "https://www.playstation.com/ja-jp/games/manifold-garden/",
+     "quote": "(search summary, not fetched verbatim) page refers to owners of the PS4 disc version upgrading to PS5"
+    }
+   ],
+   "notes": "No Western physical PS4 found; JP disc is the qualifying path."
+  },
+  {
+   "key": "A6h",
+   "ids": [
+    3118
+   ],
+   "question": "Physical PS4 existence check: Death Come True",
+   "answer": "physical_found: JP PS4 disc (Izanagi Games), 24 CIB + 7 new sold listings.",
+   "confidence": "high",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/death-come-true",
+     "quote": "Death Come True PS4 PlayStation 4 Izanagi Games Adventure Game with Case Japan 9"
+    }
+   ],
+   "notes": "English availability on the JP disc not checked here (regional pass question)."
+  },
+  {
+   "key": "A6i",
+   "ids": [
+    1770
+   ],
+   "question": "Physical PS4 existence check: Transference",
+   "answer": "physical_found: JP PS4 disc from Ubisoft, PLJS-36083, EAN 4949244004589; 13 loose/8 CIB/6 new sold.",
+   "confidence": "high",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/transference",
+     "quote": "TRANSFERENCE PS4 Ubisoft Sony Playstation 4 From Japan PLJS-36083"
+    }
+   ],
+   "notes": "Not PSVR-required: PS Store search summary shows PS4 'PS VR headset enabled' and Ubisoft describes the game as fully playable on PS4 without VR (summary, not verbatim; store concept 229520). JP disc is the physical path; no Western physical found in this pass."
+  },
+  {
+   "key": "A7",
+   "ids": [
+    1793
+   ],
+   "question": "YIIK: has Limited Run Games' PS4 physical edition shipped?",
+   "answer": "Not shipped as far as can be verified. LRG 'YIIK: A Postmodern RPG Standard Edition (Switch, PS4)' pre-orders ran 20 Mar - 19 Apr 2026; the product page (per search summary) shows status 'Pre-production' and no ship date. No shipping announcement found. The 2016 LRG PS4/Vita physical announcement also has no evidence of shipping.",
+   "confidence": "medium",
+   "recommendation": "keep_unresolved",
+   "sources": [
+    {
+     "url": "https://www.ackkstudios.com/news",
+     "quote": "Pre‑orders are officially live at"
+    },
+    {
+     "url": "https://limitedrungames.com/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4",
+     "quote": "(page returned 429; search summary) status field reads Pre-production; pre-orders close Sunday, April 19, 2026"
+    }
+   ],
+   "notes": "The physical is the 'YIIK I.V' update of the same game, so if it ships it would satisfy identity 1793. Census currently cites no regional evidence for 1793. A Geekay retailer listing shows a tentative 27 Mar 2027 date (third party). Recommend holding INCLUDED status as-is but flagged pending until LRG ships; re-check the LRG page later. Do not exclude: a physical release is manufactured/announced, just not yet delivered."
+  },
+  {
+   "key": "A8",
+   "ids": [
+    1107
+   ],
+   "question": "Sonic Mania: does a physical PS4 disc of base Sonic Mania exist (not Plus)?",
+   "answer": "physical_found (medium): a separate PS4 product titled 'Sonic Mania' exists with UPC 010086632453 (Best Buy SKU 6235600, model SM-63245-3), distinct from Sonic Mania Plus UPCs 010086632286/010086632293; sold listings show loose discs and a case with an 'Encore DLC insert'. It appears to be a later (c.2018-19) NA reprint without Plus branding; whether its disc contains Plus content or Encore via code is unverified. The 2017 Collector's Edition is download-code only.",
+   "confidence": "medium",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/playstation-4/sonic-mania",
+     "quote": "Sonic Mania PS4 Tested Working Case Disc Encore DLC Insert Sega"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/playstation-4/sonic-mania-plus",
+     "quote": "010086632286,010086632293"
+    },
+    {
+     "url": "https://www.pushsquare.com/news/2016/09/sonic_manias_ps4_collectors_edition_is_a_blu-ray_short_of_brilliance",
+     "quote": "What you do get is a download code for the game, a 12-inch Sonic statue standing on a Mega Drive"
+    }
+   ],
+   "notes": "Either way, base Sonic Mania is playable from a physical PS4 disc (the Sonic Mania-titled disc, and Sonic Mania Plus which contains the base game). Best Buy US page (bestbuy.com/site/sonic-mania-ps4-playstation-4/6235600.p) matched the UPC in search results but was not fetched. Census evidence for 1107 (GameStop 172768, PriceCharting 'sonic-mania') points to this UPC-010086632453 product, not to Plus, so the evidence is not contaminated by Plus. Identity 1108 Sonic Mania Plus is separate; curator may want to confirm whether 1107 and 1108 should both stand (a Plus disc satisfies both, as a compilation would)."
+  },
+  {
+   "key": "A9",
+   "ids": [
+    1697
+   ],
+   "question": "Prototype: is the only physical PS4 path the Prototype Biohazard Bundle, and is Prototype 1 on the disc?",
+   "answer": "Yes, the only physical PS4 path found is the GameStop-exclusive Prototype Biohazard Bundle disc (UPC 047875880290). No standalone physical Prototype on PS4 (individual releases were digital). Prototype 1 appears to be on the disc: several 'disc only' sales are titled 'Prototype 1 & 2 Tested Working DISC ONLY', and no listing mentions a code.",
+   "confidence": "medium",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/playstation-4/prototype-biohazard-bundle",
+     "quote": "Prototype Biohazard Bundle PS4 Prototype 1 & 2 Tested Working DISC ONLY"
+    },
+    {
+     "url": "https://www.gamestop.com/video-games/products/prototype-biohazard-bundle---playstation-4-gamestop-exclusive/131508.html",
+     "quote": "Bundle includes Prototype® and Prototype®2 with DLC!"
+    }
+   ],
+   "notes": "Recommend keeping 1697 with the Biohazard Bundle mapped as a compilation satisfying Prototype (and Prototype 2, if that identity exists; none named 'Prototype 2' in the census, only 'Prototype'). No official statement about disc contents was found; the 'disc only, tested, 1 & 2' sales are indirect evidence. A disc-content source (DoesItPlay/PSNProfiles) would raise confidence."
+  },
+  {
+   "key": "A10",
+   "ids": [
+    737
+   ],
+   "question": "Mafia II: Definitive Edition: on the physical PS4 Mafia: Trilogy, is Mafia II on disc or a download code?",
+   "answer": "On disc. The physical PAL PS4 Mafia: Trilogy is a 3-disc set (one disc per game; EANs 5026555428262/...354/...293); sales are titled '3-Disc Set' and 'discs only'.",
+   "confidence": "medium",
+   "recommendation": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/mafia-trilogy",
+     "quote": "Mafia Trilogy PS4 PAL European Edition Complete 3 Disc Set Original Slipcase"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/mafia-trilogy",
+     "quote": "Mafia Trilogy (PS4, 2020) discs only"
+    }
+   ],
+   "notes": "Three discs for three games strongly implies Mafia II DE has its own disc. A PSNProfiles thread (403, summary only) says all three Mafia II DLCs are on disc while Mafia III DLC is downloaded; that concerns DLC, not the base games. Census remap: identity 737 evidence via the Trilogy 'package' match is valid as a compilation. A standalone physical Mafia II DE was not checked. Same Trilogy disc set also supports 739 (Mafia: Definitive Edition) and 738 (Mafia III)."
+  }
+ ]
+}

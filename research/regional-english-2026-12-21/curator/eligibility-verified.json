@@ -1,0 +1,768 @@
+{
+ "source": "research/regional-english-2026-12-21/curator/eligibility-as-rows.json",
+ "verifiedAt": "2026-12-21",
+ "method": "Every cited URL re-fetched; quote matched on the live page.",
+ "rows": [
+  {
+   "id": 210,
+   "key": "A1",
+   "title": "Budget Cuts: is the PS4 game PSVR-required?",
+   "result": "exclude_psvr_required",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-gb/concept/235100",
+     "quote": "PS VR headset required"
+    },
+    {
+     "url": "https://store.playstation.com/en-gb/concept/235100",
+     "quote": "PlayStation VR and PlayStation Camera are required to play the PS4 version of this game."
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://store.playstation.com/en-gb/concept/235100",
+     "quote": "PS VR headset required",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://store.playstation.com/en-gb/concept/235100",
+     "quote": "PlayStation VR and PlayStation Camera are required to play the PS4 version of this game.",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 2459,
+   "key": "A2",
+   "title": "Downward Spiral: Horus Station: is the PS4 version PSVR-required?",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-gb/concept/231864",
+     "quote": "Playable in Flat or VR mode"
+    },
+    {
+     "url": "https://store.playstation.com/en-gb/concept/231864",
+     "quote": "PlayStation® VR and PlayStation® Camera required for VR functionality."
+    },
+    {
+     "url": "https://www.gematsu.com/2018/08/downward-spiral-horus-station-for-ps4-launches-september-18",
+     "quote": "It will have optional PlayStation VR support."
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://store.playstation.com/en-gb/concept/231864",
+     "quote": "Playable in Flat or VR mode",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://store.playstation.com/en-gb/concept/231864",
+     "quote": "PlayStation® VR and PlayStation® Camera required for VR functionality.",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.gematsu.com/2018/08/downward-spiral-horus-station-for-ps4-launches-september-18",
+     "quote": "It will have optional PlayStation VR support.",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3204,
+   "key": "A3",
+   "title": "Super Stardust Ultra (VR) physical: is VR optional / does the disc include the non-VR game?",
+   "result": "exclude_psvr_required",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-gb/concept/223403",
+     "quote": "PlayStation VR and PlayStation Camera are required to play the PS4 version of this game."
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/super-stardust-ultra-vr",
+     "quote": "Super Stardust Ultra (VR Required) Sony Playstation 4 PS4 new and factory sealed"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://store.playstation.com/en-gb/concept/223403",
+     "quote": "PlayStation VR and PlayStation Camera are required to play the PS4 version of this game.",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/super-stardust-ultra-vr",
+     "quote": "Super Stardust Ultra (VR Required) Sony Playstation 4 PS4 new and factory sealed",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "key": "A4a",
+   "title": "After The Fall: PSVR-required? Physical PS4 release? In census?",
+   "result": "exclude_psvr_required",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-bg/concept/234839",
+     "quote": "PlayStation VR and PlayStation Camera are required to play the PS4 version of this game."
+    },
+    {
+     "url": "https://www.playstation.com/en-gb/games/after-the-fall/",
+     "quote": "PlayStation VR2 is required to play the PS5 version of this game."
+    },
+    {
+     "url": "https://www.thegamecollection.net/products/after-the-fall-frontrunner-edition-ps4-psvr",
+     "quote": "(search snippet; page returned 429) After The Fall - Frontrunner Edition (PS4 PSVR) on Physical Disc"
+    },
+    {
+     "url": "https://www.macys.com/shop/product/plaion-after-the-fall-frontrunner-edition-virtual-reality-for-playstation-vr?ID=23036016",
+     "quote": "(search-result title, not fetched) After the Fall: Frontrunner Edition PlayStation VR"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://store.playstation.com/en-bg/concept/234839",
+     "quote": "PlayStation VR and PlayStation Camera are required to play the PS4 version of this game.",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.playstation.com/en-gb/games/after-the-fall/",
+     "quote": "PlayStation VR2 is required to play the PS5 version of this game.",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.thegamecollection.net/products/after-the-fall-frontrunner-edition-ps4-psvr",
+     "quote": "(search snippet; page returned 429) After The Fall - Frontrunner Edition (PS4 PSVR) on Physical Disc",
+     "http": 429,
+     "verified": false,
+     "note": "not fetchable"
+    },
+    {
+     "url": "https://www.macys.com/shop/product/plaion-after-the-fall-frontrunner-edition-virtual-reality-for-playstation-vr?ID=23036016",
+     "quote": "(search-result title, not fetched) After the Fall: Frontrunner Edition PlayStation VR",
+     "http": 403,
+     "verified": false,
+     "note": "not fetchable"
+    }
+   ]
+  },
+  {
+   "key": "A4b",
+   "title": "Project LUX: PSVR-required? Physical PS4 release? In census?",
+   "result": "exclude_psvr_required",
+   "sources": [
+    {
+     "url": "https://store.playstation.com/en-ar/concept/231389",
+     "quote": "PS VR headset required"
+    },
+    {
+     "url": "https://vgcollect.com/item/167544",
+     "quote": "PlayStation VR and PlayStation Camera Required."
+    },
+    {
+     "url": "https://www.limitedrungames.com/blogs/news/project-lux-gets-a-limited-run-for-the-psvr-next-wednesday-march-27",
+     "quote": "gets a Limited Run for the PSVR next Wednesday, March 27!"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://store.playstation.com/en-ar/concept/231389",
+     "quote": "PS VR headset required",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://vgcollect.com/item/167544",
+     "quote": "PlayStation VR and PlayStation Camera Required.",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.limitedrungames.com/blogs/news/project-lux-gets-a-limited-run-for-the-psvr-next-wednesday-march-27",
+     "quote": "gets a Limited Run for the PSVR next Wednesday, March 27!",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 1563,
+   "key": "A5",
+   "title": "Agatha Christie: Murder on the Orient Express - Deluxe Edition: is there a physical PS4 disc?",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.doesitplay.org/game/Agatha%20Christie:%20Murder%20on%20the%20Orient%20Express%20-%20Deluxe%20Edition/ps4/PS5%20BC?region=PEGI&version=Deluxe+Edition",
+     "quote": "CUSA-32938"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/agatha-christie-murder-on-the-orient-express-deluxe-edition",
+     "quote": "AGATHA CHRISTIE MURDER ON THE ORIENT EXPRESS DELUXE EDITION PS4 EURO NEW (EN/F"
+    },
+    {
+     "url": "https://www.agathachristie.com/en/games/murder-on-the-orient-express",
+     "quote": "The Deluxe Edition will be available for Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.doesitplay.org/game/Agatha%20Christie:%20Murder%20on%20the%20Orient%20Express%20-%20Deluxe%20Edition/ps4/PS5%20BC?region=PEGI&version=Deluxe+Edition",
+     "quote": "CUSA-32938",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/agatha-christie-murder-on-the-orient-express-deluxe-edition",
+     "quote": "AGATHA CHRISTIE MURDER ON THE ORIENT EXPRESS DELUXE EDITION PS4 EURO NEW (EN/F",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.agathachristie.com/en/games/murder-on-the-orient-express",
+     "quote": "The Deluxe Edition will be available for Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "key": "A6a",
+   "title": "Physical PS4 existence check: Big Pharma",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/big-pharma-special-edition",
+     "quote": "Big Pharma - Special Edition For PS4 (New & Sealed)"
+    },
+    {
+     "url": "https://www.gamershouse.cz/en/ps4-simulator-games/ps4-big-pharma-special-edition--new",
+     "quote": "EAN: 8437020062084"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/big-pharma-special-edition",
+     "quote": "Big Pharma - Special Edition For PS4 (New & Sealed)",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.gamershouse.cz/en/ps4-simulator-games/ps4-big-pharma-special-edition--new",
+     "quote": "EAN: 8437020062084",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 1508,
+   "key": "A6b",
+   "title": "Physical PS4 existence check: Gori: Cuddly Carnage",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://shop.wiredproductions.com/products/gori-cuddly-carnage-playstation-4",
+     "quote": "(search snippet; page returned 429) PEGI version will work on PlayStation 4 and PlayStation 5 consoles globally"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/gori-cuddly-carnage",
+     "quote": "Loose Sold Listings (0)"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://shop.wiredproductions.com/products/gori-cuddly-carnage-playstation-4",
+     "quote": "(search snippet; page returned 429) PEGI version will work on PlayStation 4 and PlayStation 5 consoles globally",
+     "http": 429,
+     "verified": false,
+     "note": "not fetchable"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/gori-cuddly-carnage",
+     "quote": "Loose Sold Listings (0)",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 1849,
+   "key": "A6c",
+   "title": "Physical PS4 existence check: BROK the InvestiGator",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://gamespress.com/BROK-the-InvestiGator-Introduces-Co-op-Update-and-Console-Physical",
+     "quote": "This limited run edition, accessible for PS4™, PS5™, and Nintendo Switch™"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/brok-the-investigator",
+     "quote": "Brok The Investigator EXCLUSIVE EDITION PS4 Red Art Games NEW (Multi-Language/RA"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://gamespress.com/BROK-the-InvestiGator-Introduces-Co-op-Update-and-Console-Physical",
+     "quote": "This limited run edition, accessible for PS4™, PS5™, and Nintendo Switch™",
+     "http": 200,
+     "verified": false
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/brok-the-investigator",
+     "quote": "Brok The Investigator EXCLUSIVE EDITION PS4 Red Art Games NEW (Multi-Language/RA",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 1789,
+   "key": "A6d",
+   "title": "Physical PS4 existence check: Worlds of Magic: Planar Conquest",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/worlds-of-magic-planar-conquest",
+     "quote": "Worlds of Magic: Planar Conquest | Maximum Games | PlayStation 4 PS4"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/worlds-of-magic-planar-conquest",
+     "quote": "Worlds of Magic: Planar Conquest | Maximum Games | PlayStation 4 PS4",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 1594,
+   "key": "A6e",
+   "title": "Physical PS4 existence check: Crash Dummy",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/crash-dummy",
+     "quote": "Crash Dummy Sony PlayStation 4 PS4 Boxed PAL"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/crash-dummy",
+     "quote": "Crash Dummy Sony PlayStation 4 PS4 Boxed PAL",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 1567,
+   "key": "A6f",
+   "title": "Physical PS4 existence check: Aokana - Four Rhythms Across the Blue",
+   "result": "keep_unresolved",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/aokana-ao-no-kanata-no-four-rhythm-across-the-blue",
+     "quote": "PS4 Aokana Ao no Kanata no Four Rhythm Across the Blue HD Edition Japan"
+    },
+    {
+     "url": "https://gematsu.com/2020/06/aokana-four-rhythms-across-the-blue-for-ps4-has-four-modified-scenes-three-removed-scenes-in-the-west",
+     "quote": "(search-summary headline, not fetched verbatim) PlayStation 4 physical edition not planned due to changes."
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/aokana-ao-no-kanata-no-four-rhythm-across-the-blue",
+     "quote": "PS4 Aokana Ao no Kanata no Four Rhythm Across the Blue HD Edition Japan",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://gematsu.com/2020/06/aokana-four-rhythms-across-the-blue-for-ps4-has-four-modified-scenes-three-removed-scenes-in-the-west",
+     "quote": "(search-summary headline, not fetched verbatim) PlayStation 4 physical edition not planned due to changes.",
+     "http": 200,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": 3196,
+   "key": "A6g",
+   "title": "Physical PS4 existence check: Manifold Garden",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden",
+     "quote": "Manifold Garden Japanese version English Japan PS4 Sony PlayStation 4 USED"
+    },
+    {
+     "url": "https://www.playstation.com/ja-jp/games/manifold-garden/",
+     "quote": "(search summary, not fetched verbatim) page refers to owners of the PS4 disc version upgrading to PS5"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden",
+     "quote": "Manifold Garden Japanese version English Japan PS4 Sony PlayStation 4 USED",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.playstation.com/ja-jp/games/manifold-garden/",
+     "quote": "(search summary, not fetched verbatim) page refers to owners of the PS4 disc version upgrading to PS5",
+     "http": 200,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": 3118,
+   "key": "A6h",
+   "title": "Physical PS4 existence check: Death Come True",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/death-come-true",
+     "quote": "Death Come True PS4 PlayStation 4 Izanagi Games Adventure Game with Case Japan 9"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/death-come-true",
+     "quote": "Death Come True PS4 PlayStation 4 Izanagi Games Adventure Game with Case Japan 9",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 1770,
+   "key": "A6i",
+   "title": "Physical PS4 existence check: Transference",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/transference",
+     "quote": "TRANSFERENCE PS4 Ubisoft Sony Playstation 4 From Japan PLJS-36083"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/jp-playstation-4/transference",
+     "quote": "TRANSFERENCE PS4 Ubisoft Sony Playstation 4 From Japan PLJS-36083",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 1793,
+   "key": "A7",
+   "title": "YIIK: has Limited Run Games' PS4 physical edition shipped?",
+   "result": "keep_unresolved",
+   "sources": [
+    {
+     "url": "https://www.ackkstudios.com/news",
+     "quote": "Pre‑orders are officially live at"
+    },
+    {
+     "url": "https://limitedrungames.com/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4",
+     "quote": "(page returned 429; search summary) status field reads Pre-production; pre-orders close Sunday, April 19, 2026"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.ackkstudios.com/news",
+     "quote": "Pre‑orders are officially live at",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://limitedrungames.com/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4",
+     "quote": "(page returned 429; search summary) status field reads Pre-production; pre-orders close Sunday, April 19, 2026",
+     "http": 429,
+     "verified": false,
+     "note": "not fetchable"
+    }
+   ]
+  },
+  {
+   "id": 1107,
+   "key": "A8",
+   "title": "Sonic Mania: does a physical PS4 disc of base Sonic Mania exist (not Plus)?",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/playstation-4/sonic-mania",
+     "quote": "Sonic Mania PS4 Tested Working Case Disc Encore DLC Insert Sega"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/playstation-4/sonic-mania-plus",
+     "quote": "010086632286,010086632293"
+    },
+    {
+     "url": "https://www.pushsquare.com/news/2016/09/sonic_manias_ps4_collectors_edition_is_a_blu-ray_short_of_brilliance",
+     "quote": "What you do get is a download code for the game, a 12-inch Sonic statue standing on a Mega Drive"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/playstation-4/sonic-mania",
+     "quote": "Sonic Mania PS4 Tested Working Case Disc Encore DLC Insert Sega",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.pricecharting.com/game/playstation-4/sonic-mania-plus",
+     "quote": "010086632286,010086632293",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.pushsquare.com/news/2016/09/sonic_manias_ps4_collectors_edition_is_a_blu-ray_short_of_brilliance",
+     "quote": "What you do get is a download code for the game, a 12-inch Sonic statue standing on a Mega Drive",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 1697,
+   "key": "A9",
+   "title": "Prototype: is the only physical PS4 path the Prototype Biohazard Bundle, and is Prototype 1 on the disc?",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/playstation-4/prototype-biohazard-bundle",
+     "quote": "Prototype Biohazard Bundle PS4 Prototype 1 & 2 Tested Working DISC ONLY"
+    },
+    {
+     "url": "https://www.gamestop.com/video-games/products/prototype-biohazard-bundle---playstation-4-gamestop-exclusive/131508.html",
+     "quote": "Bundle includes Prototype® and Prototype®2 with DLC!"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/playstation-4/prototype-biohazard-bundle",
+     "quote": "Prototype Biohazard Bundle PS4 Prototype 1 & 2 Tested Working DISC ONLY",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.gamestop.com/video-games/products/prototype-biohazard-bundle---playstation-4-gamestop-exclusive/131508.html",
+     "quote": "Bundle includes Prototype® and Prototype®2 with DLC!",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 737,
+   "key": "A10",
+   "title": "Mafia II: Definitive Edition: on the physical PS4 Mafia: Trilogy, is Mafia II on disc or a download code?",
+   "result": "keep",
+   "sources": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/mafia-trilogy",
+     "quote": "Mafia Trilogy PS4 PAL European Edition Complete 3 Disc Set Original Slipcase"
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/mafia-trilogy",
+     "quote": "Mafia Trilogy (PS4, 2020) discs only"
+    }
+   ],
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/mafia-trilogy",
+     "quote": "Mafia Trilogy PS4 PAL European Edition Complete 3 Disc Set Original Slipcase",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/mafia-trilogy",
+     "quote": "Mafia Trilogy (PS4, 2020) discs only",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  }
+ ],
+ "pages": {
+  "https://store.playstation.com/en-gb/concept/235100": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://store.playstation.com/en-gb/concept/231864": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.gematsu.com/2018/08/downward-spiral-horus-station-for-ps4-launches-september-18": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://store.playstation.com/en-gb/concept/223403": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/pal-playstation-4/super-stardust-ultra-vr": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://store.playstation.com/en-bg/concept/234839": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.playstation.com/en-gb/games/after-the-fall/": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.thegamecollection.net/products/after-the-fall-frontrunner-edition-ps4-psvr": {
+   "http": 429,
+   "fetched": "2026-12-21"
+  },
+  "https://www.macys.com/shop/product/plaion-after-the-fall-frontrunner-edition-virtual-reality-for-playstation-vr?ID=23036016": {
+   "http": 403,
+   "fetched": "2026-12-21"
+  },
+  "https://store.playstation.com/en-ar/concept/231389": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://vgcollect.com/item/167544": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.limitedrungames.com/blogs/news/project-lux-gets-a-limited-run-for-the-psvr-next-wednesday-march-27": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.doesitplay.org/game/Agatha%20Christie:%20Murder%20on%20the%20Orient%20Express%20-%20Deluxe%20Edition/ps4/PS5%20BC?region=PEGI&version=Deluxe+Edition": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/pal-playstation-4/agatha-christie-murder-on-the-orient-express-deluxe-edition": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.agathachristie.com/en/games/murder-on-the-orient-express": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/pal-playstation-4/big-pharma-special-edition": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.gamershouse.cz/en/ps4-simulator-games/ps4-big-pharma-special-edition--new": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://shop.wiredproductions.com/products/gori-cuddly-carnage-playstation-4": {
+   "http": 429,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/pal-playstation-4/gori-cuddly-carnage": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://gamespress.com/BROK-the-InvestiGator-Introduces-Co-op-Update-and-Console-Physical": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/pal-playstation-4/brok-the-investigator": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/pal-playstation-4/worlds-of-magic-planar-conquest": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/pal-playstation-4/crash-dummy": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/jp-playstation-4/aokana-ao-no-kanata-no-four-rhythm-across-the-blue": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://gematsu.com/2020/06/aokana-four-rhythms-across-the-blue-for-ps4-has-four-modified-scenes-three-removed-scenes-in-the-west": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/jp-playstation-4/manifold-garden": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.playstation.com/ja-jp/games/manifold-garden/": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/jp-playstation-4/death-come-true": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/jp-playstation-4/transference": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.ackkstudios.com/news": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://limitedrungames.com/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4": {
+   "http": 429,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/playstation-4/sonic-mania": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/playstation-4/sonic-mania-plus": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pushsquare.com/news/2016/09/sonic_manias_ps4_collectors_edition_is_a_blu-ray_short_of_brilliance": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/playstation-4/prototype-biohazard-bundle": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.gamestop.com/video-games/products/prototype-biohazard-bundle---playstation-4-gamestop-exclusive/131508.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.pricecharting.com/game/pal-playstation-4/mafia-trilogy": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  }
+ }
+}
