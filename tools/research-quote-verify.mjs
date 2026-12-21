@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Independent check of researcher (agent) findings: re-fetch every cited URL and accept a source only when its quote
-// appears on the live page (HTML stripped, entities decoded, whitespace/case/punctuation normalised; a quote also
+// appears on the live page (HTML stripped, plus image alt/title text, which some retailers use for language flags; entities decoded, whitespace/case/punctuation normalised; a quote also
 // passes when 85% of its words appear in one contiguous window of the page). A finding is ACCEPTED when at least one
 // source verifies; otherwise it stays a LEAD. Nothing here edits the census or the availability layer.
 //   node tools/research-quote-verify.mjs <results.json> <verified-out.json>
@@ -21,7 +21,7 @@ async function get(url) {
     try {
       const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 ShelfCheck-research', 'Accept-Language': 'en,ja;q=0.8' }, redirect: 'follow', signal: AbortSignal.timeout(30000) });
       const h = r.ok ? await r.text() : '';
-      rec = { http: r.status, fetched: new Date().toISOString().slice(0, 10), text: norm(h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ')).slice(0, 400000) };
+      rec = { http: r.status, fetched: new Date().toISOString().slice(0, 10), text: norm(h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ') + ' ' + [...h.matchAll(/\b(?:alt|title)="([^"]{2,200})"/gi)].map((m) => m[1]).join(' \n ')).slice(0, 600000) };
     } catch (e) { rec = { http: 0, error: String(e).slice(0, 100) }; }
     await sleep(1200);
   }

@@ -1,0 +1,778 @@
+{
+ "source": "research/regional-english-2026-12-21/intake/english-results-jp2.json",
+ "verifiedAt": "2026-12-21",
+ "method": "Every cited URL re-fetched; quote matched on the live page.",
+ "rows": [
+  {
+   "id": 2399,
+   "title": "Puyo Puyo eSports",
+   "result": "unknown",
+   "edition": "JP package PLJM-16439 (Sega)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field; Asian digital listing titled Korean/Traditional Chinese (digital, not accepted).",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2409,
+   "title": "Trailmakers",
+   "result": "unknown",
+   "edition": "JP package PLJM-16744 (EXNOA)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field; only digital store language lists found (not accepted).",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2523,
+   "title": "Blade Arcus Rebellion from Shining",
+   "result": "english_no",
+   "edition": "JP package PLJM-16349 (Sega)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11771-blade-arcus-rebellion-from-shining-ps4-4974365824235.html",
+     "quote": "No English language support."
+    }
+   ],
+   "notes": "Retailer listing states Language: Japanese.",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11771-blade-arcus-rebellion-from-shining-ps4-4974365824235.html",
+     "quote": "No English language support.",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 2524,
+   "title": "Blade Arcus from Shining EX",
+   "result": "unknown",
+   "edition": "JP package PLJM-80102 (Sega)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field; Asian digital listing titled Japanese Ver. (digital, not accepted).",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2539,
+   "title": "Bunny Must Die! Chelsea and the 7 Devils",
+   "result": "english_yes",
+   "edition": "EU physical PS4 - Strictly Limited Games #5 (limited run, 2018)",
+   "sourceType": "publisher",
+   "sources": [
+    {
+     "url": "https://www.strictlylimitedgames.com/releases/bunny-must-die",
+     "quote": "fully localised in English language, of course"
+    }
+   ],
+   "notes": "JP Amazon-exclusive Mediascape package exists; no language statement found for it.",
+   "verification": "LEAD",
+   "checks": [
+    {
+     "url": "https://www.strictlylimitedgames.com/releases/bunny-must-die",
+     "quote": "fully localised in English language, of course",
+     "http": 429,
+     "verified": false,
+     "note": "not fetchable"
+    }
+   ]
+  },
+  {
+   "id": 2541,
+   "title": "Buried Stars",
+   "result": "english_yes",
+   "edition": "KR physical PS4 standard/limited editions (Line Games); no JP package confirmed",
+   "sourceType": "press",
+   "sources": [
+    {
+     "url": "https://gematsu.com/2020/07/buried-stars-launches-july-30-gameplay-trailer",
+     "quote": "as well as English, Japanese, Korean, Traditional Chinese, and Simplified Chinese subtitles"
+    }
+   ],
+   "notes": "Subtitle statement is release-wide; same article announces physical PS4 editions in Korea and notes only the KR Vita version is Korean-only. Not a JP-package statement; curator to weigh.",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://gematsu.com/2020/07/buried-stars-launches-july-30-gameplay-trailer",
+     "quote": "as well as English, Japanese, Korean, Traditional Chinese, and Simplified Chinese subtitles",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 2569,
+   "title": "Earth Defense Force: World Brothers 2",
+   "result": "unknown",
+   "edition": "JP package PLJS-36219 (D3 Publisher)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2607,
+   "title": "Hishou Same! Same! Same",
+   "result": "unknown",
+   "edition": "JP package PLJM-16982 (M2)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2613,
+   "title": "Infinity Strash: Dragon Quest The Adventure of Dai",
+   "result": "unknown",
+   "edition": "JP package PLJM-17255 (Square Enix)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field; digital store lists English but not accepted.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2666,
+   "title": "Octopath Traveler 0",
+   "result": "english_yes",
+   "edition": "JP package PLJM-17454 (Square Enix)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/41840-octopath-traveler-0-multi-language-ps4-4988601012027.html",
+     "quote": "Subtitles: Japanese, English"
+    }
+   ],
+   "notes": "Listed as (Multi-Language) PS4.",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/41840-octopath-traveler-0-multi-language-ps4-4988601012027.html",
+     "quote": "Subtitles: Japanese, English",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 2675,
+   "title": "Onechanbara Origin",
+   "result": "unknown",
+   "edition": "JP package PLJS-36094 (D3 Publisher)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2696,
+   "title": "Quintessential Quintuplets Fives Memories With You",
+   "result": "unknown",
+   "edition": "JP package PLJM-17023 (MAGES)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2703,
+   "title": "Radirgy 2",
+   "result": "unknown",
+   "edition": "JP package PLJM-17309 (Beep Japan)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2706,
+   "title": "Raiden Nova",
+   "result": "unknown",
+   "edition": "JP package PLJM-17384 (Moss)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2737,
+   "title": "Tasomachi: Behind the Twilight",
+   "result": "english_yes",
+   "edition": "JP package PLJM-16992 (PLAYISM)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/new-sealed-games/36342-tasomachi-behind-the-twilight-english-ps4-4589794580289.html",
+     "quote": "Sprache; Japanese, English, Simplified Chinese, Traditional Chinese"
+    }
+   ],
+   "notes": "",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/new-sealed-games/36342-tasomachi-behind-the-twilight-english-ps4-4589794580289.html",
+     "quote": "Sprache; Japanese, English, Simplified Chinese, Traditional Chinese",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 2778,
+   "title": "Zero Fire: Toaplan Arcade Garage",
+   "result": "unknown",
+   "edition": "JP package PLJM-17147 (M2)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 2779,
+   "title": "Zero: Tsukihami No Kamen",
+   "result": "unknown",
+   "edition": "JP package PLJM-17164 (Koei Tecmo)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3114,
+   "title": "Ace Attorney Investigations 2: Prosecutor's Gambit",
+   "result": "english_yes",
+   "edition": "JP package Ace Attorney Investigations Collection PLJM-17366 (Capcom)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/40125-ace-attorney-investigations-collection-multi-language-ps4-4976219128698.html",
+     "quote": "Sprache; Japanese, English, French, German, Korean, Traditional Chinese, Simplified Chinese"
+    }
+   ],
+   "notes": "Via the Investigations Collection disc (compilation).",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/40125-ace-attorney-investigations-collection-multi-language-ps4-4976219128698.html",
+     "quote": "Sprache; Japanese, English, French, German, Korean, Traditional Chinese, Simplified Chinese",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3115,
+   "title": "Ace Attorney Investigations: Miles Edgeworth",
+   "result": "english_yes",
+   "edition": "JP package Ace Attorney Investigations Collection PLJM-17366 (Capcom)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/40125-ace-attorney-investigations-collection-multi-language-ps4-4976219128698.html",
+     "quote": "Sprache; Japanese, English, French, German, Korean, Traditional Chinese, Simplified Chinese"
+    }
+   ],
+   "notes": "Via the Investigations Collection disc (compilation).",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/40125-ace-attorney-investigations-collection-multi-language-ps4-4976219128698.html",
+     "quote": "Sprache; Japanese, English, French, German, Korean, Traditional Chinese, Simplified Chinese",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3116,
+   "title": "BQM: BlockQuest Maker – Complete Edition",
+   "result": "english_yes",
+   "edition": "JP package PLJM-16549 (Wonderland Kazakiri)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_PRE-OWNED_GAMES/29927-bqm-blockquest-maker-complete-edition-multi-language-pre-owned-ps4-4988602172294.html",
+     "quote": "Japanese, English, Simplified Chinese, Traditional Chinese, Korean, French, Spanish"
+    }
+   ],
+   "notes": "Unlabelled language line on listing titled (Multi-Language).",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_PRE-OWNED_GAMES/29927-bqm-blockquest-maker-complete-edition-multi-language-pre-owned-ps4-4988602172294.html",
+     "quote": "Japanese, English, Simplified Chinese, Traditional Chinese, Korean, French, Spanish",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3118,
+   "title": "Death Come True",
+   "result": "unknown",
+   "edition": "no physical PS4 edition located",
+   "sourceType": "other",
+   "sources": [],
+   "notes": "No jimport.ch PS4 listing; search budget exhausted before further checks.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3138,
+   "title": "RayForce",
+   "result": "english_yes",
+   "edition": "JP package Ray'z Arcade Chronology PLJM-17088 (M2/Taito) - compilation incl. RayForce",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36495-rayz-arcade-chronology-multi-language-ps4-4988611322260.html",
+     "quote": "Sprache; Japanese, English"
+    }
+   ],
+   "notes": "Statement covers the compilation disc; curator should confirm this is the qualifying physical path for RayForce.",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36495-rayz-arcade-chronology-multi-language-ps4-4988611322260.html",
+     "quote": "Sprache; Japanese, English",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3196,
+   "title": "Manifold Garden",
+   "result": "unknown",
+   "edition": "no physical PS4 edition located (jimport.ch lists Switch only)",
+   "sourceType": "other",
+   "sources": [],
+   "notes": "",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3197,
+   "title": "Mantis Burn Racing",
+   "result": "unknown",
+   "edition": "JP package PLJM-16321 (Flyhigh Works)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3198,
+   "title": "My Girlfriend is a Mermaid!? Refine",
+   "result": "english_yes",
+   "edition": "JP package PLJM-16915 (Cosen)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36361-my-girlfriend-is-a-mermaid-refine-english-ps4-4580567440403.html",
+     "quote": "Sprache; Japanese, Korean, English, Traditional Chinese"
+    }
+   ],
+   "notes": "",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36361-my-girlfriend-is-a-mermaid-refine-english-ps4-4580567440403.html",
+     "quote": "Sprache; Japanese, Korean, English, Traditional Chinese",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3203,
+   "title": "Kizuna AI - Touch the Beat!",
+   "result": "unknown",
+   "edition": "JP package PLJM-17176 (Gemdrops)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3219,
+   "title": "Yakuza Kiwami 3",
+   "result": "english_yes",
+   "edition": "JP package Yakuza Kiwami 3 & Dark Ties PLJM-17461 (Sega)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_PRE-OWNED_GAMES/42807-yakuza-kiwami-3-dark-ties-multi-language-ps4-pre-owned-4974365826253.html",
+     "quote": "Voice: Japanese, English, Chinese"
+    }
+   ],
+   "notes": "Listing also lists English among subtitle languages.",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_PRE-OWNED_GAMES/42807-yakuza-kiwami-3-dark-ties-multi-language-ps4-pre-owned-4974365826253.html",
+     "quote": "Voice: Japanese, English, Chinese",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3224,
+   "title": "Earth Defense Force 6",
+   "result": "unknown",
+   "edition": "JP/Asia PS4 package not located",
+   "sourceType": "publisher",
+   "sources": [],
+   "notes": "Official d3p.co.jp/edf6 spec section has no language field; Asian listings with English are digital (Clouded Leopard), not accepted.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3226,
+   "title": "Kamen Rider: Memory of Heroez",
+   "result": "unknown",
+   "edition": "JP package PLJS-36146 (Bandai Namco)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch JP listing has no language field. Press (Gematsu) says SE Asia release had English subtitles but does not identify a physical PS4 edition.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3238,
+   "title": "Touhou Luna Nights",
+   "result": "english_yes",
+   "edition": "JP package PLJM-17320 (PLAYISM)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/39071-touhou-luna-nights-multi-language-ps4-4589794580555.html",
+     "quote": "Supported Languages: Japanese, English, French, German, Korean, Chinese."
+    },
+    {
+     "url": "https://playism.com/news/2024/0125/1547",
+     "quote": "対応言語： 日本語、英語、簡体字、韓国語、ドイツ語、フランス語"
+    }
+   ],
+   "notes": "Publisher package-release news lists languages (general product info).",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/39071-touhou-luna-nights-multi-language-ps4-4589794580555.html",
+     "quote": "Supported Languages: Japanese, English, French, German, Korean, Chinese.",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://playism.com/news/2024/0125/1547",
+     "quote": "対応言語： 日本語、英語、簡体字、韓国語、ドイツ語、フランス語",
+     "http": 200,
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": 3327,
+   "title": "Front Mission 3: Remake",
+   "result": "english_yes",
+   "edition": "JP package PLJM-17464 (Rainy Frog)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_PRE-OWNED_GAMES/42878-front-mission-3-remake-multi-language-ps4-pre-owned-4580650750372.html",
+     "quote": "English"
+    }
+   ],
+   "notes": "Listing's 'Supported Languages' section is a bulleted list: Japanese, English, French, Italian, German, Spanish, Portuguese, Chinese (Traditional). Quote is one list item.",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_PRE-OWNED_GAMES/42878-front-mission-3-remake-multi-language-ps4-pre-owned-4580650750372.html",
+     "quote": "English",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3328,
+   "title": "Night Slashers: Remake",
+   "result": "english_yes",
+   "edition": "JP package PLJM-17415 (Rainy Frog)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/40780-night-slashers-remake-multi-language-ps4-4580650750273.html",
+     "quote": "Language Options: Multi-language, including Japanese, English, and Chinese"
+    }
+   ],
+   "notes": "",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/40780-night-slashers-remake-multi-language-ps4-4580650750273.html",
+     "quote": "Language Options: Multi-language, including Japanese, English, and Chinese",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3330,
+   "title": "Gnosia",
+   "result": "english_yes",
+   "edition": "JP package PLJM-17310 (PLAYISM)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/38900-gnosia-multi-language-ps4-4589794580456.html",
+     "quote": "Sprache; Japanese, English, Simplified Chinese"
+    },
+    {
+     "url": "https://news.denfaminicogamer.jp/news/2309082b",
+     "quote": "言語は日本語のほか、英語、中国語（簡体字）に対応する。"
+    }
+   ],
+   "notes": "Press article also covers PS4/PS5 package release.",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/38900-gnosia-multi-language-ps4-4589794580456.html",
+     "quote": "Sprache; Japanese, English, Simplified Chinese",
+     "http": 200,
+     "verified": true
+    },
+    {
+     "url": "https://news.denfaminicogamer.jp/news/2309082b",
+     "quote": "言語は日本語のほか、英語、中国語（簡体字）に対応する。",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3331,
+   "title": "Mushoku Tensei: Jobless Reincarnation – Quest of Memories",
+   "result": "unknown",
+   "edition": "JP package PLJM-17354 (Bushiroad)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3344,
+   "title": "Pinstripe",
+   "result": "english_yes",
+   "edition": "JP package Neversong & Pinstripe PLJM-16674 (Beep Japan) - two-game disc",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/1866-neversong-pinstripe-multi-language-ps4-4580695760084.html",
+     "quote": "Japanese, English, French, Italian, German, Spanish-Spain, Russian, Simplified Chinese, Traditional Chinese"
+    }
+   ],
+   "notes": "Statement covers the compilation disc.",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/1866-neversong-pinstripe-multi-language-ps4-4580695760084.html",
+     "quote": "Japanese, English, French, Italian, German, Spanish-Spain, Russian, Simplified Chinese, Traditional Chinese",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3359,
+   "title": "Front Mission 1st: Remake",
+   "result": "english_yes",
+   "edition": "JP package PLJM-17305 (Rainy Frog / Forever Entertainment)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/38591-front-mission-1st-remake-multi-language-ps4-4580650750150.html",
+     "quote": "Sprache; Japanese, French, German, Italian, Spanish, Portuguese, Traditional Chinese, English"
+    }
+   ],
+   "notes": "",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/38591-front-mission-1st-remake-multi-language-ps4-4580650750150.html",
+     "quote": "Sprache; Japanese, French, German, Italian, Spanish, Portuguese, Traditional Chinese, English",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3360,
+   "title": "Cross Tails",
+   "result": "unknown",
+   "edition": "JP package PLJM-17252 (Kemco)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3361,
+   "title": "Melon Journey: Bittersweet Memories",
+   "result": "english_yes",
+   "edition": "JP package PLJM-17165 (Beep Japan)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36493-melon-journey-bittersweet-memories-english-ps4-4580695760473.html",
+     "quote": "Sprache; Japanese, English"
+    }
+   ],
+   "notes": "",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36493-melon-journey-bittersweet-memories-english-ps4-4580695760473.html",
+     "quote": "Sprache; Japanese, English",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": 3362,
+   "title": "Magicians Dead: Force of the Soul",
+   "result": "unknown",
+   "edition": "JP package PLJM-17218 (Oizumi Amuzio)",
+   "sourceType": "retailer",
+   "sources": [],
+   "notes": "jimport.ch listing has no language field.",
+   "verification": "LEAD",
+   "checks": []
+  },
+  {
+   "id": 3363,
+   "title": "Tokyo Psychodemic",
+   "result": "english_yes",
+   "edition": "JP package PLJM-17351 (Gravity Game Arise)",
+   "sourceType": "retailer",
+   "sources": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/39502-tokyo-psychodemic-multi-language-ps4-4595988796022.html",
+     "quote": "Sprache; Japanese, English, Simplified Chinese, Traditional Chinese, Korean"
+    }
+   ],
+   "notes": "",
+   "verification": "ACCEPTED",
+   "checks": [
+    {
+     "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/39502-tokyo-psychodemic-multi-language-ps4-4595988796022.html",
+     "quote": "Sprache; Japanese, English, Simplified Chinese, Traditional Chinese, Korean",
+     "http": 200,
+     "verified": true
+    }
+   ]
+  }
+ ],
+ "pages": {
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11771-blade-arcus-rebellion-from-shining-ps4-4974365824235.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://www.strictlylimitedgames.com/releases/bunny-must-die": {
+   "http": 429,
+   "fetched": "2026-12-21"
+  },
+  "https://gematsu.com/2020/07/buried-stars-launches-july-30-gameplay-trailer": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/41840-octopath-traveler-0-multi-language-ps4-4988601012027.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/new-sealed-games/36342-tasomachi-behind-the-twilight-english-ps4-4589794580289.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/40125-ace-attorney-investigations-collection-multi-language-ps4-4976219128698.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_PRE-OWNED_GAMES/29927-bqm-blockquest-maker-complete-edition-multi-language-pre-owned-ps4-4988602172294.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36495-rayz-arcade-chronology-multi-language-ps4-4988611322260.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36361-my-girlfriend-is-a-mermaid-refine-english-ps4-4580567440403.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_PRE-OWNED_GAMES/42807-yakuza-kiwami-3-dark-ties-multi-language-ps4-pre-owned-4974365826253.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/39071-touhou-luna-nights-multi-language-ps4-4589794580555.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://playism.com/news/2024/0125/1547": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_PRE-OWNED_GAMES/42878-front-mission-3-remake-multi-language-ps4-pre-owned-4580650750372.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/40780-night-slashers-remake-multi-language-ps4-4580650750273.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/38900-gnosia-multi-language-ps4-4589794580456.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://news.denfaminicogamer.jp/news/2309082b": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/1866-neversong-pinstripe-multi-language-ps4-4580695760084.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/38591-front-mission-1st-remake-multi-language-ps4-4580650750150.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36493-melon-journey-bittersweet-memories-english-ps4-4580695760473.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  },
+  "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/39502-tokyo-psychodemic-multi-language-ps4-4595988796022.html": {
+   "http": 200,
+   "fetched": "2026-12-21"
+  }
+ }
+}
