@@ -50,11 +50,15 @@ try {
   assert.equal(r.rejectedLeak, false, 'personal rejections never appear'); assert.equal(r.excludedLeak, false, 'EXCLUDED never appears');
 
   // UI: open, filter by a chip, deal repeatedly without repeats until the pool is exhausted.
-  await page.evaluate(() => { localStorage.removeItem('shelfcheck.discover.seen.v1'); localStorage.removeItem('shelfcheck.discover.filters.v1'); });
+  await page.evaluate(() => { localStorage.removeItem('shelfcheck.discover.seen.v1'); localStorage.removeItem('shelfcheck.discover.filters.v2'); });
   await page.locator('#discoverBtn').click();
   await page.getByRole('heading', { name: 'Discover games', exact: true }).waitFor();
+  await page.locator('.dz-cat[data-cat="own"]').click();
+  await page.locator('.disc .chip[data-g="own"][data-v="not"]').click();
+  await page.locator('.dz-cat[data-cat="genre"]').click();
   await page.locator('.disc .chip[data-g="genres"][data-v="metroidvania"]').click();
   await page.waitForFunction(() => document.querySelector('.disc .chip[data-v="metroidvania"]')?.getAttribute('aria-pressed') === 'true');
+  await page.locator('.dz-cat[data-cat="len"]').click();
   await page.locator('#dHMax').fill('8'); await page.locator('#dHMax').dispatchEvent('change');
   await page.waitForFunction(() => document.querySelector('#dHMax')?.value === '8');
   const n = Number((await page.locator('.disc .sum').textContent()).match(/[\d,]+/)[0].replace(/,/g, ''));
@@ -71,6 +75,7 @@ try {
   const rl = await page.evaluate(() => {
     const R = window.SHELFCHECK_ROULETTE, pool = R.eligiblePool().map((x) => x.id), keep = pool.slice(0, 3), now = Date.now();
     localStorage.setItem('shelfcheck.roulette.recent.v1', JSON.stringify(Object.fromEntries(pool.slice(3).map((id) => [id, now]))));
+    window.SHELFCHECK_DISCOVER.close();
     R.openShelfRoulette(); const hand = R.currentHandIds.slice().sort((a, b) => a - b);
     document.getElementById('dlg')?.close?.();
     localStorage.setItem('shelfcheck.roulette.recent.v1', JSON.stringify(Object.fromEntries(pool.map((id) => [id, now - 8 * 864e5]))));
