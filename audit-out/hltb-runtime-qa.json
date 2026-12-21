@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-17T16:21:58.565Z",
+ "generatedAt": "2026-12-21T22:06:16.749Z",
  "summary": {
-  "included": 2908,
+  "included": 2977,
   "byClass": {
-   "VERIFIED": 2423,
+   "VERIFIED": 2452,
    "EXCEPTION": 22,
-   "NO_VERIFIED_MATCH": 422,
+   "NO_VERIFIED_MATCH": 462,
    "VERIFIED_INHERITED": 40,
    "REJECTED": 1
   },
@@ -16,10 +16,10 @@
    "hltb-v105-research.js"
   ],
   "noTimingReasons": {
-   "no exact PS4 title/alias match on GameEye": 189,
-   "GameEye PS4 item exists but carries no HLTB timing": 233
+   "no exact PS4 title/alias match on GameEye": 216,
+   "GameEye PS4 item exists but carries no HLTB timing": 246
   },
-  "withTiming": 2463
+  "withTiming": 2492
  },
  "rows": [
   {
@@ -2441,6 +2441,23 @@
    "hltbKey": "archetype arcadia",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3432,
+   "title": "ArcRunner",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 2487,
@@ -13044,6 +13061,23 @@
    "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
+   "id": 3429,
+   "title": "Element4l",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 435,
    "title": "Elex",
    "class": "VERIFIED",
@@ -13851,22 +13885,6 @@
    "note": null
   },
   {
-   "id": 2308,
-   "title": "Fahrenheit",
-   "class": "VERIFIED",
-   "matchedTitle": "Fahrenheit",
-   "hltbId": null,
-   "main": 8.12,
-   "extras": 9.12,
-   "completionist": 9.97,
-   "q": "GAMEYE_HLTB",
-   "source": "hltb-v105-research.js",
-   "rule": "exact_title",
-   "hltbKey": "fahrenheit",
-   "confidence": "high",
-   "note": null
-  },
-  {
    "id": 456,
    "title": "Fairy Fencer F: Advent Dark Force",
    "class": "VERIFIED",
@@ -13911,6 +13929,22 @@
    "source": "hltb-data.txt",
    "rule": "exact_title",
    "hltbKey": "fairy tail",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3382,
+   "title": "Fairy Tail 2",
+   "class": "VERIFIED",
+   "matchedTitle": "Fairy Tail 2",
+   "hltbId": null,
+   "main": 15.01,
+   "extras": 24.79,
+   "completionist": 28.38,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "fairy tail 2",
    "confidence": "high",
    "note": null
   },
@@ -14154,6 +14188,40 @@
    "hltbKey": "far lone sails",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3391,
+   "title": "Farmer's Dynasty",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
+  },
+  {
+   "id": 3392,
+   "title": "Farmers vs. Zombies",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 2953,
@@ -14520,6 +14588,22 @@
    "source": "hltb-data.txt",
    "rule": "exact_title",
    "hltbKey": "final fantasy crystal chronicles remastered edition",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3397,
+   "title": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+   "class": "VERIFIED",
+   "matchedTitle": "Final Fantasy Tactics: The Ivalice Chronicles [Deluxe Edition]",
+   "hltbId": null,
+   "main": 36.58,
+   "extras": 46.04,
+   "completionist": 58.87,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "final fantasy tactics the ivalice chronicles",
    "confidence": "high",
    "note": null
   },
@@ -16232,6 +16316,23 @@
    "hltbKey": "ghostrunner",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3426,
+   "title": "Ghoul Patrol",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 531,
@@ -21019,6 +21120,22 @@
    "note": null
   },
   {
+   "id": 3364,
+   "title": "Kowloon High-School Chronicle",
+   "class": "VERIFIED",
+   "matchedTitle": "Kowloon High-School Chronicle",
+   "hltbId": null,
+   "main": 69.57,
+   "extras": 76.67,
+   "completionist": 135,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "kowloon high school chronicle",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 681,
    "title": "Kromaia Omega",
    "class": "VERIFIED",
@@ -21583,6 +21700,22 @@
    "note": null
   },
   {
+   "id": 3396,
+   "title": "Legendary Eleven",
+   "class": "VERIFIED",
+   "matchedTitle": "Legendary Eleven",
+   "hltbId": null,
+   "main": 2.25,
+   "extras": 6,
+   "completionist": 21.37,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "legendary eleven",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 698,
    "title": "Legendary Fishing",
    "class": "VERIFIED",
@@ -21855,6 +21988,22 @@
    "note": null
   },
   {
+   "id": 3388,
+   "title": "Leisure Suit Larry: Wet Dreams Don't Dry",
+   "class": "VERIFIED",
+   "matchedTitle": "Leisure Suit Larry: Wet Dreams Don't Dry",
+   "hltbId": null,
+   "main": 9.09,
+   "extras": 9.61,
+   "completionist": 10.13,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "leisure suit larry wet dreams dont dry",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 3166,
    "title": "Leisure Suit Larry: Wet Dreams Dry Twice",
    "class": "VERIFIED",
@@ -22030,6 +22179,23 @@
    "hltbKey": "lies of p",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3431,
+   "title": "Life Goes On: Done to Death",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 2972,
@@ -24497,6 +24663,22 @@
    "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
   },
   {
+   "id": 3414,
+   "title": "Mini Motor Racing X",
+   "class": "VERIFIED",
+   "matchedTitle": "Mini Motor Racing X",
+   "hltbId": null,
+   "main": 8.37,
+   "extras": null,
+   "completionist": 16.11,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "mini motor racing x",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 785,
    "title": "Minit",
    "class": "VERIFIED",
@@ -25216,6 +25398,22 @@
    "source": "hltb-v105-research.js",
    "rule": "exact_title",
    "hltbKey": "mount and blade ii bannerlord",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3421,
+   "title": "Mount & Blade: Warband",
+   "class": "VERIFIED",
+   "matchedTitle": "Mount & Blade: Warband",
+   "hltbId": null,
+   "main": 73.91,
+   "extras": 113.08,
+   "completionist": 228.24,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "mount and blade warband",
    "confidence": "high",
    "note": null
   },
@@ -25983,22 +26181,6 @@
    "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
-   "id": 2658,
-   "title": "Nayuta no Kiseki: Kai",
-   "class": "VERIFIED",
-   "matchedTitle": "Nayuta no Kiseki: Kai",
-   "hltbId": null,
-   "main": 18.29,
-   "extras": 26.83,
-   "completionist": 48.31,
-   "q": "GAMEYE_HLTB",
-   "source": "hltb-v105-research.js",
-   "rule": "exact_title",
-   "hltbKey": "nayuta no kiseki kai",
-   "confidence": "high",
-   "note": null
-  },
-  {
    "id": 2659,
    "title": "Necromunda: Hired Gun",
    "class": "VERIFIED",
@@ -26453,6 +26635,22 @@
    "note": null
   },
   {
+   "id": 3367,
+   "title": "Nexomon",
+   "class": "VERIFIED",
+   "matchedTitle": "Nexomon",
+   "hltbId": null,
+   "main": 15.47,
+   "extras": 22.45,
+   "completionist": 38.79,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "nexomon",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 836,
    "title": "Nexomon: Extinction",
    "class": "VERIFIED",
@@ -26774,6 +26972,23 @@
    "hltbKey": "nights of azure 2 bride of the new moon",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3430,
+   "title": "Nihilumbra",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 1816,
@@ -27114,23 +27329,6 @@
    "note": null
   },
   {
-   "id": 2429,
-   "title": "Noob: Les Sans-Factions",
-   "class": "NO_VERIFIED_MATCH",
-   "matchedTitle": null,
-   "hltbId": null,
-   "main": null,
-   "extras": null,
-   "completionist": null,
-   "q": null,
-   "source": null,
-   "rule": null,
-   "hltbKey": null,
-   "confidence": null,
-   "note": "no HLTB record resolves for title or aliases",
-   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
-  },
-  {
    "id": 3051,
    "title": "NOOB: The Factionless",
    "class": "VERIFIED",
@@ -27225,6 +27423,23 @@
    "hltbKey": "null drifter",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3371,
+   "title": "Numantia",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 1856,
@@ -29032,6 +29247,23 @@
    "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
   },
   {
+   "id": 3410,
+   "title": "Pig Eat Ball",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 1692,
    "title": "Pillar",
    "class": "VERIFIED",
@@ -29175,6 +29407,23 @@
    "hltbKey": "pixark",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3401,
+   "title": "Pixel Heroes: Byte & Magic",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 913,
@@ -29356,6 +29605,23 @@
    "note": null
   },
   {
+   "id": 3436,
+   "title": "Platform 8",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 919,
    "title": "PlayerUnknown's Battlegrounds",
    "class": "VERIFIED",
@@ -29451,6 +29717,23 @@
    "hltbKey": "poker club",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3416,
+   "title": "Police Chase",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 2860,
@@ -29822,6 +30105,23 @@
    "hltbKey": "prodeus",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3389,
+   "title": "Professional Construction: The Simulation",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 3048,
@@ -30975,6 +31275,23 @@
    "note": null
   },
   {
+   "id": 3420,
+   "title": "Realms of Arkania: Star Trail",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 1910,
    "title": "Record of Lodoss War: Deedlit in Wonder Labyrinth",
    "class": "VERIFIED",
@@ -31314,6 +31631,23 @@
    "note": null
   },
   {
+   "id": 3378,
+   "title": "Rescue HQ - The Tycoon",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 2122,
    "title": "Resident Evil 0 HD Remaster",
    "class": "VERIFIED_INHERITED",
@@ -31506,6 +31840,22 @@
    "note": null
   },
   {
+   "id": 3415,
+   "title": "Restless Night",
+   "class": "VERIFIED",
+   "matchedTitle": "Restless Night",
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": 1.28,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "restless night",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 986,
    "title": "Retro City Rampage DX",
    "class": "VERIFIED",
@@ -31520,6 +31870,40 @@
    "hltbKey": "retro city rampage dx",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3369,
+   "title": "RetroRealms: Ash vs Evil Dead",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
+   "id": 3368,
+   "title": "RetroRealms: Halloween",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 987,
@@ -31600,6 +31984,23 @@
    "hltbKey": "reverie",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3372,
+   "title": "Reverie Knights Tactics",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 1855,
@@ -32135,6 +32536,22 @@
    "note": null
   },
   {
+   "id": 3422,
+   "title": "River City: Rival Showdown",
+   "class": "VERIFIED",
+   "matchedTitle": "River City: Rival Showdown",
+   "hltbId": null,
+   "main": 6.26,
+   "extras": 10.45,
+   "completionist": 30.72,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "river city rival showdown",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 1004,
    "title": "Riverbond",
    "class": "VERIFIED",
@@ -32163,6 +32580,22 @@
    "source": "hltb-v105-research.js",
    "rule": "exact_title",
    "hltbKey": "road 96",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3373,
+   "title": "Road Maintenance Simulator",
+   "class": "VERIFIED",
+   "matchedTitle": "Road Maintenance Simulator",
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": 200,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "road maintenance simulator",
    "confidence": "high",
    "note": null
   },
@@ -33491,6 +33924,22 @@
    "note": null
   },
   {
+   "id": 3433,
+   "title": "SCHiM",
+   "class": "VERIFIED",
+   "matchedTitle": "SCHiM",
+   "hltbId": null,
+   "main": 3.56,
+   "extras": 4.58,
+   "completionist": 6.23,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "schim",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 2004,
    "title": "Scott Pilgrim vs. The World: The Game - Complete Edition",
    "class": "VERIFIED",
@@ -34505,6 +34954,22 @@
    "note": null
   },
   {
+   "id": 3423,
+   "title": "Shin chan: Me and the Professor on Summer Vacation -The Endless Seven-Day Journey-",
+   "class": "VERIFIED",
+   "matchedTitle": "Shin-chan: Me and the Professor on Summer Vacation -The Endless Seven-Day Journey-",
+   "hltbId": null,
+   "main": 9.5,
+   "extras": 11.41,
+   "completionist": 15.23,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "shin chan me and the professor on summer vacation the endless seven day journey",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 1554,
    "title": "Shin Megami Tensei III: Nocturne HD Remaster",
    "class": "VERIFIED_INHERITED",
@@ -34747,6 +35212,22 @@
    "note": null
   },
   {
+   "id": 3374,
+   "title": "Silver Chains",
+   "class": "VERIFIED",
+   "matchedTitle": "Silver Chains",
+   "hltbId": null,
+   "main": 2.84,
+   "extras": 3.46,
+   "completionist": 3.72,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "silver chains",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 1729,
    "title": "SIMULACRA",
    "class": "VERIFIED",
@@ -34856,6 +35337,22 @@
    "source": "hltb-data.txt",
    "rule": "exact_title",
    "hltbKey": "siralim 2",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3402,
+   "title": "Siralim 3",
+   "class": "VERIFIED",
+   "matchedTitle": "Siralim 3",
+   "hltbId": null,
+   "main": 29.05,
+   "extras": 1729,
+   "completionist": null,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "siralim 3",
    "confidence": "high",
    "note": null
   },
@@ -35907,6 +36404,23 @@
    "note": null
   },
   {
+   "id": 3375,
+   "title": "Space Blaze",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 3144,
    "title": "Space Elite Force",
    "class": "NO_VERIFIED_MATCH",
@@ -36106,6 +36620,22 @@
    "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
+   "id": 3393,
+   "title": "Speaking Simulator",
+   "class": "VERIFIED",
+   "matchedTitle": "Speaking Simulator",
+   "hltbId": null,
+   "main": 1.61,
+   "extras": null,
+   "completionist": 2.8,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "speaking simulator",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 3017,
    "title": "Speed 3 Grand Prix",
    "class": "VERIFIED",
@@ -36118,6 +36648,22 @@
    "source": "hltb-v105-research.js",
    "rule": "exact_title",
    "hltbKey": "speed 3 grand prix",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3406,
+   "title": "Speed Limit",
+   "class": "VERIFIED",
+   "matchedTitle": "Speed Limit",
+   "hltbId": null,
+   "main": 1.25,
+   "extras": 1.86,
+   "completionist": null,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "speed limit",
    "confidence": "high",
    "note": null
   },
@@ -36750,6 +37296,22 @@
    "note": null
   },
   {
+   "id": 3417,
+   "title": "Stardust Galaxy Warriors: Stellar Climax",
+   "class": "VERIFIED",
+   "matchedTitle": "Stardust Galaxy Warriors: Stellar Climax",
+   "hltbId": null,
+   "main": 1.51,
+   "extras": 5.6,
+   "completionist": null,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "stardust galaxy warriors stellar climax",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 1142,
    "title": "Starlink: Battle for Atlas",
    "class": "VERIFIED",
@@ -36762,6 +37324,22 @@
    "source": "hltb-data.txt",
    "rule": "exact_title",
    "hltbKey": "starlink battle for atlas",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3407,
+   "title": "Starsand",
+   "class": "VERIFIED",
+   "matchedTitle": "Starsand",
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": 57.57,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "starsand",
    "confidence": "high",
    "note": null
   },
@@ -36992,6 +37570,23 @@
    "note": "NO_FIXED_HLTB_TIME"
   },
   {
+   "id": 3379,
+   "title": "Steredenn: Binary Stars",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 1149,
    "title": "Stern Pinball Arcade",
    "class": "VERIFIED",
@@ -37068,6 +37663,22 @@
    "source": "hltb-v105-research.js",
    "rule": "exact_title",
    "hltbKey": "stonefly",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3399,
+   "title": "Story of a Gladiator",
+   "class": "VERIFIED",
+   "matchedTitle": "Story of a Gladiator",
+   "hltbId": null,
+   "main": 3.3,
+   "extras": 4.13,
+   "completionist": 5.5,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "story of a gladiator",
    "confidence": "high",
    "note": null
   },
@@ -37393,6 +38004,22 @@
    "note": null
   },
   {
+   "id": 3376,
+   "title": "Sublevel Zero Redux",
+   "class": "VERIFIED",
+   "matchedTitle": "Sublevel Zero Redux",
+   "hltbId": null,
+   "main": 5,
+   "extras": null,
+   "completionist": null,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "sublevel zero redux",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 1167,
    "title": "Subnautica",
    "class": "VERIFIED",
@@ -37437,6 +38064,22 @@
    "source": "hltb-data.txt",
    "rule": "exact_title",
    "hltbKey": "sudden strike 4",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3411,
+   "title": "Summer in Mara",
+   "class": "VERIFIED",
+   "matchedTitle": "Summer in Mara",
+   "hltbId": null,
+   "main": 20.56,
+   "extras": 23.11,
+   "completionist": 28.18,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "summer in mara",
    "confidence": "high",
    "note": null
   },
@@ -37585,6 +38228,22 @@
    "note": null
   },
   {
+   "id": 3380,
+   "title": "Super Crazy Rhythm Castle",
+   "class": "VERIFIED",
+   "matchedTitle": "Super Crazy Rhythm Castle",
+   "hltbId": null,
+   "main": 6.42,
+   "extras": 13.64,
+   "completionist": 28.91,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "super crazy rhythm castle",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 2000,
    "title": "Super Daryl Deluxe",
    "class": "VERIFIED",
@@ -37696,6 +38355,22 @@
    "source": "hltb-data.txt",
    "rule": "exact_title",
    "hltbKey": "super meat boy",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3412,
+   "title": "Super Meat Boy Forever",
+   "class": "VERIFIED",
+   "matchedTitle": "Super Meat Boy Forever",
+   "hltbId": null,
+   "main": 4.4,
+   "extras": 8.88,
+   "completionist": 16.94,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "super meat boy forever",
    "confidence": "high",
    "note": null
   },
@@ -37907,6 +38582,23 @@
    "hltbKey": "super street the game",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3408,
+   "title": "Super Toy Cars 2",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 1854,
@@ -38264,6 +38956,22 @@
    "note": null
   },
   {
+   "id": 3383,
+   "title": "Syberia: The World Before",
+   "class": "VERIFIED",
+   "matchedTitle": "Syberia: The World Before",
+   "hltbId": null,
+   "main": 13.47,
+   "extras": 14.3,
+   "completionist": 16.11,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "syberia the world before",
+   "confidence": "high",
+   "note": null
+  },
+  {
    "id": 2439,
    "title": "Symmetry",
    "class": "VERIFIED",
@@ -38422,6 +39130,22 @@
    "source": "hltb-data.txt",
    "rule": "exact_title",
    "hltbKey": "taimumari",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3409,
+   "title": "Takotan",
+   "class": "VERIFIED",
+   "matchedTitle": "Takotan",
+   "hltbId": null,
+   "main": 1.17,
+   "extras": 1.27,
+   "completionist": 1.29,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "takotan",
    "confidence": "high",
    "note": null
   },
@@ -38603,23 +39327,6 @@
    "note": null
   },
   {
-   "id": 2407,
-   "title": "Tantei Bokumetsu",
-   "class": "NO_VERIFIED_MATCH",
-   "matchedTitle": null,
-   "hltbId": null,
-   "main": null,
-   "extras": null,
-   "completionist": null,
-   "q": null,
-   "source": null,
-   "rule": null,
-   "hltbKey": null,
-   "confidence": null,
-   "note": "no HLTB record resolves for title or aliases",
-   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
-  },
-  {
    "id": 2066,
    "title": "Tanuki Justice",
    "class": "VERIFIED",
@@ -38682,6 +39389,23 @@
    "hltbKey": "taxi chaos",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3400,
+   "title": "Taxi Driver: The Simulation",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 2940,
@@ -39024,6 +39748,23 @@
    "note": null
   },
   {
+   "id": 3394,
+   "title": "The Addams Family: Mansion Mayhem",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 1215,
    "title": "The Alliance Alive HD Remastered",
    "class": "VERIFIED_INHERITED",
@@ -39186,6 +39927,23 @@
    "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
+   "id": 3398,
+   "title": "The Bluecoats: North & South",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 1224,
    "title": "The Book of Unwritten Tales 2",
    "class": "VERIFIED",
@@ -39218,6 +39976,23 @@
    "note": null
   },
   {
+   "id": 3428,
+   "title": "The Bridge Curse 2: The Extrication",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 1225,
    "title": "The Bunker",
    "class": "VERIFIED",
@@ -39248,6 +40023,23 @@
    "hltbKey": "the caligula effect overdose",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3365,
+   "title": "The Centennial Case: A Shijima Story",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 1227,
@@ -39559,6 +40351,23 @@
    "note": null
   },
   {
+   "id": 3403,
+   "title": "The Eternal Castle [REMASTERED]",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 3037,
    "title": "The Eternal Cylinder",
    "class": "NO_VERIFIED_MATCH",
@@ -39606,6 +40415,23 @@
    "hltbKey": "the evil within 2",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3435,
+   "title": "The Exit 8",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 3286,
@@ -39809,6 +40635,23 @@
    "note": null
   },
   {
+   "id": 3437,
+   "title": "The House of the Dead 2: Remake",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 2898,
    "title": "The House of the Dead Remake",
    "class": "NO_VERIFIED_MATCH",
@@ -39828,6 +40671,23 @@
   {
    "id": 2355,
    "title": "The Infectious Madness of Doctor Dekker",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
+   "id": 3419,
+   "title": "The Inner World",
    "class": "NO_VERIFIED_MATCH",
    "matchedTitle": null,
    "hltbId": null,
@@ -39889,6 +40749,23 @@
    "hltbKey": "the jackbox party pack",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3370,
+   "title": "The Jackbox Party Pack 7",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 1754,
@@ -40444,6 +41321,40 @@
    "note": null
   },
   {
+   "id": 3377,
+   "title": "The Long Journey Home",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
+   "id": 3381,
+   "title": "The Long Reach",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 1275,
    "title": "The Lost Child",
    "class": "VERIFIED",
@@ -40882,6 +41793,23 @@
    "note": null
   },
   {
+   "id": 3390,
+   "title": "The Sisters 2: Road to Fame",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 3049,
    "title": "The Sisters: Party of the Year",
    "class": "NO_VERIFIED_MATCH",
@@ -40916,8 +41844,42 @@
    "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
+   "id": 3384,
+   "title": "The Smurfs: Dreams",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 2999,
    "title": "The Smurfs: Mission Vileaf",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
+   "id": 3386,
+   "title": "The Smurfs: Village Party",
    "class": "NO_VERIFIED_MATCH",
    "matchedTitle": null,
    "hltbId": null,
@@ -41162,6 +42124,23 @@
    "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
+   "id": 3418,
+   "title": "The Touryst",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 1302,
    "title": "The Town of Light",
    "class": "VERIFIED",
@@ -41192,6 +42171,23 @@
    "hltbKey": "the walking dead a telltale games series the complete first season",
    "confidence": null,
    "note": "HLTB_NO_VERIFIED_MATCH",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
+   "id": 3395,
+   "title": "The Walking Dead: Destinies",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
    "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
@@ -41406,6 +42402,23 @@
    "hltbKey": "thems fightin herds",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3366,
+   "title": "TheNightfall",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 1847,
@@ -42456,6 +43469,23 @@
    "note": null
   },
   {
+   "id": 3385,
+   "title": "Train Sim World 4",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 3311,
    "title": "TramSim: Console Edition",
    "class": "NO_VERIFIED_MATCH",
@@ -42987,6 +44017,23 @@
    "note": null
   },
   {
+   "id": 3387,
+   "title": "Truck & Logistics Simulator",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 1373,
    "title": "Truck Driver",
    "class": "VERIFIED",
@@ -43015,6 +44062,22 @@
    "source": "hltb-v105-research.js",
    "rule": "exact_title",
    "hltbKey": "truck racing championship",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3404,
+   "title": "Trulon: The Shadow Engine",
+   "class": "VERIFIED",
+   "matchedTitle": "Trulon: The Shadow Engine",
+   "hltbId": null,
+   "main": 9.46,
+   "extras": null,
+   "completionist": null,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "trulon the shadow engine",
    "confidence": "high",
    "note": null
   },
@@ -43063,6 +44126,22 @@
    "source": "hltb-data.txt",
    "rule": "exact_title",
    "hltbKey": "tumblestone",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3413,
+   "title": "Tunche",
+   "class": "VERIFIED",
+   "matchedTitle": "Tunche",
+   "hltbId": null,
+   "main": 7.79,
+   "extras": 10.78,
+   "completionist": 17.45,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "tunche",
    "confidence": "high",
    "note": null
   },
@@ -44870,23 +45949,6 @@
    "note": null
   },
   {
-   "id": 2763,
-   "title": "Warui Ousama To Rippana Yuusha",
-   "class": "NO_VERIFIED_MATCH",
-   "matchedTitle": null,
-   "hltbId": null,
-   "main": null,
-   "extras": null,
-   "completionist": null,
-   "q": null,
-   "source": null,
-   "rule": null,
-   "hltbKey": null,
-   "confidence": null,
-   "note": "no HLTB record resolves for title or aliases",
-   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
-  },
-  {
    "id": 1424,
    "title": "Wasteland 2: Director's Cut",
    "class": "VERIFIED_INHERITED",
@@ -45334,6 +46396,22 @@
    "source": "hltb-v105-research.js",
    "rule": "exact_title",
    "hltbKey": "windjammers 2",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3434,
+   "title": "Wing of Darkness",
+   "class": "VERIFIED",
+   "matchedTitle": "Wing of Darkness",
+   "hltbId": null,
+   "main": 4,
+   "extras": null,
+   "completionist": 4.6,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "wing of darkness",
    "confidence": "high",
    "note": null
   },
@@ -45885,6 +46963,22 @@
    "source": "hltb-data.txt",
    "rule": "exact_title",
    "hltbKey": "worse than death",
+   "confidence": "high",
+   "note": null
+  },
+  {
+   "id": 3424,
+   "title": "WRATH: Aeon of Ruin",
+   "class": "VERIFIED",
+   "matchedTitle": "Wrath: Aeon Of Ruin",
+   "hltbId": null,
+   "main": 8.17,
+   "extras": 18.12,
+   "completionist": 33.67,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "wrath aeon of ruin",
    "confidence": "high",
    "note": null
   },
@@ -46630,6 +47724,23 @@
    "note": null
   },
   {
+   "id": 3427,
+   "title": "Yumeutsutsu Re:Master",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
+  },
+  {
    "id": 3273,
    "title": "Yuoni",
    "class": "VERIFIED",
@@ -46743,6 +47854,22 @@
    "confidence": null,
    "note": "no HLTB record resolves for title or aliases",
    "exceptionReason": "GameEye PS4 item exists but carries no HLTB timing; HowLongToBeat itself is not machine-accessible"
+  },
+  {
+   "id": 3405,
+   "title": "Zenith",
+   "class": "VERIFIED",
+   "matchedTitle": "Zenith",
+   "hltbId": null,
+   "main": 10.08,
+   "extras": 12.78,
+   "completionist": 15.63,
+   "q": "GAMEYE_HLTB",
+   "source": "hltb-v105-research.js",
+   "rule": "exact_title",
+   "hltbKey": "zenith",
+   "confidence": "high",
+   "note": null
   },
   {
    "id": 1486,
@@ -46939,6 +48066,23 @@
    "hltbKey": "zombieland double tap road trip",
    "confidence": "high",
    "note": null
+  },
+  {
+   "id": 3425,
+   "title": "Zombies Ate My Neighbors",
+   "class": "NO_VERIFIED_MATCH",
+   "matchedTitle": null,
+   "hltbId": null,
+   "main": null,
+   "extras": null,
+   "completionist": null,
+   "q": null,
+   "source": null,
+   "rule": null,
+   "hltbKey": null,
+   "confidence": null,
+   "note": "no HLTB record resolves for title or aliases",
+   "exceptionReason": "no exact PS4 title/alias match on GameEye; HowLongToBeat itself is not machine-accessible"
   },
   {
    "id": 1491,
