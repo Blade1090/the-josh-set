@@ -1,0 +1,2503 @@
+{
+  "publisher": "Strictly Limited Games",
+  "researchedAt": "2026-12-18",
+  "scopeNote": "Primary source is the SLG numbered release index and each linked release article (one fetch per release). Releases whose article lists no PS4 platform were excluded: #15 Velocity 2X, #14 Sayonara UmiharaKawase++ (Vita), #22 99Vidas Definitive (Switch), #34 Space Invaders Invincible Collection, #39 A Magical High-School Girl, #40 Darius Extra Version (MD), #41 Gryphon Knight Epic Definitive (Switch), #51 Abarenbo Tengu & Zombie Nation, #52 Mad Stalker (MD), #58 The First Tree, #60 Aaero, #61 EGRET II mini (hardware, platform not stated), #62 Remute, #65 Wonder Boy Returns Remix, #77 Dariusburst CS Core, #78 PuzzleBobble EveryBubble!, #79 Drainus, #80 Dezatopia & Mecha Ritz, #83 Jet Kave Adventure, #88 Akai Ito & Aoi Shiro, #89 Last Labyrinth Lucidity Lost (Switch/PS5), #92 Tiny Thor, #97 Syder Reloaded, #98 Spica Adventure, #101 Iron Meat (platform list Switch/PS5; tooltip mentions 'PlayStation 4 & 5' - ambiguous), #102-#115 (PS5/Switch/retro only). SLG numbers #99, #100, #104, #105 do not appear on the index. The PS4 collection reports 211 products but only page 1 (9 items) could be read before rate limiting, so non-numbered distributed/retail PS4 products are INCOMPLETE. Print runs are only from Limited Game News (covers #1-#24 era). Release articles state no copy counts, languages rarely, and no identifiers.",
+  "sourcesUsed": [
+    {
+      "url": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases",
+      "what": "SLG official numbered release index (titles, developers, SLG numbers, truncated platforms, dates)"
+    },
+    {
+      "url": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/<slug>",
+      "what": "~85 individual SLG release articles (one per row's sourceUrl): SLG number, platforms, pre-order/physical dates, some languages"
+    },
+    {
+      "url": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "what": "Limited Game News overview table: per-platform/per-edition print runs and dates for SLG 001-024 era"
+    },
+    {
+      "url": "https://www.strictlylimitedgames.com/",
+      "what": "SLG homepage product listing grouped by platform, incl. PS4 products currently listed"
+    },
+    {
+      "url": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "what": "SLG PlayStation 4 collection page 1 only ('Showing: 211 results')"
+    }
+  ],
+  "blocked": [
+    {
+      "url": "https://www.strictlylimitedgames.com/collections/playstation-4?page=2 .. ?page=5",
+      "why": "HTTP 429 Too Many Requests (pages 2+ of 211-product PS4 collection unreadable)"
+    },
+    {
+      "url": "https://www.strictlylimitedgames.com/collections/playstation-4/products.json?limit=250",
+      "why": "HTTP 429 Too Many Requests"
+    },
+    {
+      "url": "https://www.strictlylimitedgames.com/collections/sold-out",
+      "why": "HTTP 429 Too Many Requests"
+    },
+    {
+      "url": "https://gamefaqs.gamespot.com/games/company/200628-strictly-limited-games",
+      "why": "HTTP 403 Forbidden"
+    },
+    {
+      "url": "https://www.gamer.ne.jp/game/strictly-limited-gam/?hard=ps4",
+      "why": "HTTP 403 Forbidden"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strictly_Limited_Games",
+      "why": "HTTP 404 (no article)"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Strictly_Limited_Games",
+      "why": "HTTP 404 (no article)"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Tokyo 42",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #1",
+      "numbered": null,
+      "region": null,
+      "printRun": "2600",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 11/11/2017",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/tokyo-42",
+      "sourceType": "publisher",
+      "notes": "Platforms: Playstation 4. LGN lists 2600 units.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Gryphon Knight Epic",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #02",
+      "numbered": null,
+      "region": null,
+      "printRun": "999",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 17/12/2017",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/gryphon-knight-epic",
+      "sourceType": "publisher",
+      "notes": "Platforms: Playstation 4. Print run 999 from LGN.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "99Vidas",
+      "edition": "Limited",
+      "platform": "PS4",
+      "catalogNumber": "SLG #3",
+      "numbered": null,
+      "region": null,
+      "printRun": "1400",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 28/01/2018",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/99vidas",
+      "sourceType": "publisher",
+      "notes": "Platforms: PS4, PS Vita. Print run 1400 (PS4) from LGN.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "99Vidas",
+      "edition": "Collector's",
+      "platform": "PS4",
+      "catalogNumber": "SLG #3",
+      "numbered": null,
+      "region": null,
+      "printRun": "300",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "2018-01-28 (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "Guns, Gore & Cannoli",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #4",
+      "numbered": null,
+      "region": null,
+      "printRun": "1500",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 25/02/2018",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/guns-gore-cannoli",
+      "sourceType": "publisher",
+      "notes": "Platforms: Playstation 4. Print run 1500 from LGN.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Bunny Must Die!",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #5",
+      "numbered": null,
+      "region": null,
+      "printRun": "1600",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Physical edition pre-order 31/03/2018",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/bunny-must-die",
+      "sourceType": "publisher",
+      "notes": "Platforms: PS4, PS Vita. Page: 'fully localised in English language'. Print run 1600 (PS4) from LGN.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Immortal Redneck",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #6",
+      "numbered": null,
+      "region": null,
+      "printRun": "1600",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 29/04/2018",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/immortal-redneck",
+      "sourceType": "publisher",
+      "notes": "Platforms: Playstation 4. Print run 1600 from LGN.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Knights of Pen & Paper",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #7",
+      "numbered": null,
+      "region": null,
+      "printRun": "1600",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 27/05/2018",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/knights-of-pen-paper",
+      "sourceType": "publisher",
+      "notes": "Platforms: Playstation 4. Page describes 'Knights of Pen & Paper +1 Edition'; LGN lists 'Deluxier Edition', 1600 units.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Steredenn: Binary Stars",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #8",
+      "numbered": null,
+      "region": null,
+      "printRun": "1900",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 29/07/2018",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/steredenn-binary-stars",
+      "sourceType": "publisher",
+      "notes": "Platforms: Playstation 4. Print run 1900 from LGN.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Stardust Galaxy Warriors",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #9",
+      "numbered": null,
+      "region": null,
+      "printRun": "2000",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 26/08/2018",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/stardust-galaxy-warriors",
+      "sourceType": "publisher",
+      "notes": "Platforms: Playstation 4. Collection link titled 'Stardust Galaxy Warriors: Stellar Climax'. Print run 2000 from LGN.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Pankapu",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #10",
+      "numbered": null,
+      "region": null,
+      "printRun": "1800",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 30/09/2018",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/pankapu",
+      "sourceType": "publisher",
+      "notes": "Platforms: Playstation 4. Print run 1800 from LGN.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Gundemoniums",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #11",
+      "numbered": null,
+      "region": null,
+      "printRun": "1800",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Physical Preorder: 28/10/2018",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/gundemoniums",
+      "sourceType": "publisher",
+      "notes": "Platforms: PS4, PS Vita. Print run 1800 (PS4) from LGN.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Fox N Forests",
+      "edition": "Limited",
+      "platform": "PS4",
+      "catalogNumber": "SLG #12",
+      "numbered": null,
+      "region": null,
+      "printRun": "1700",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Physical Preorder: 18.11.2018 / 25.11.2018",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/fox-n-forests",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4. SLG # from article page. LGN: PS4 1700 units (25.11.2018).",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Fox N Forests",
+      "edition": "Collector's",
+      "platform": "PS4",
+      "catalogNumber": "SLG #12",
+      "numbered": null,
+      "region": null,
+      "printRun": "700",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "2018-11-18 (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "Hyper Sentinel",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #13",
+      "numbered": null,
+      "region": null,
+      "printRun": "1600",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 16/12/2018",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/hyper-sentinel",
+      "sourceType": "publisher",
+      "notes": "Platforms: Playstation 4. LGN: 1600 units.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Hyper Sentinel",
+      "edition": "w/ signed art book & OST",
+      "platform": "PS4",
+      "catalogNumber": "SLG #13",
+      "numbered": null,
+      "region": null,
+      "printRun": "200",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "2018-12-16 (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "Wonder Boy Returns",
+      "edition": "Limited",
+      "platform": "PS4",
+      "catalogNumber": "SLG #16",
+      "numbered": null,
+      "region": null,
+      "printRun": "1700",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 27/01/2019",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/",
+      "sourceType": "publisher",
+      "notes": "Platform 'Playstation 4' read from the SLG releases index page (article not fetched). LGN: 1700 units.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Wonder Boy Returns",
+      "edition": "Collector's",
+      "platform": "PS4",
+      "catalogNumber": "SLG #16",
+      "numbered": null,
+      "region": null,
+      "printRun": "1300",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "2019-01-27 (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "R-Type Dimensions EX",
+      "edition": "Limited",
+      "platform": "PS4",
+      "catalogNumber": "SLG #17",
+      "numbered": null,
+      "region": null,
+      "printRun": "2000",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 24/02/2019",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/r-type-dimensions-ex",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. LGN: PS4 2000 units.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "R-Type Dimensions EX",
+      "edition": "Collector's",
+      "platform": "PS4",
+      "catalogNumber": "SLG #17",
+      "numbered": null,
+      "region": null,
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "2019-02-24 (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "Raging Justice",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #18",
+      "numbered": null,
+      "region": null,
+      "printRun": "1700",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 31/03/2019",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/raging-justice",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4. LGN: PS4 1700 units.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Raging Justice",
+      "edition": "Switch & PS4 bundle (PS4 copies)",
+      "platform": "PS4",
+      "catalogNumber": "SLG #18",
+      "numbered": null,
+      "region": null,
+      "printRun": "800",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "2019-03-31 (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "VASARA Collection",
+      "edition": "Limited",
+      "platform": "PS4",
+      "catalogNumber": "SLG #19",
+      "numbered": null,
+      "region": null,
+      "printRun": "1200",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 28/07/2019",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/vasara-collection",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PS4, PS Vita. SLG page says #19; LGN numbers it 024. LGN PS4: 1200 units.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "VASARA Collection",
+      "edition": "Collector's",
+      "platform": "PS4",
+      "catalogNumber": "SLG #024",
+      "numbered": null,
+      "region": null,
+      "printRun": "800",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "2019-07-28 (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "Necrosphere Deluxe",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #20",
+      "numbered": null,
+      "region": null,
+      "printRun": "1400",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 26/05/2019",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/necrosphere-deluxe",
+      "sourceType": "publisher",
+      "notes": "Platforms: PS4, PS Vita. LGN PS4: 1400 units.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Ultracore",
+      "edition": "Limited",
+      "platform": "PS4",
+      "catalogNumber": "SLG #21",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Physical pre-order 28/04/2019",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/ultracore",
+      "sourceType": "publisher",
+      "notes": "Platforms: 'Nintendo Switch, PS4, PS Vita (digital), Sega Mega Drive/Genesis and more…?'. LGN PS4 standard units n/a.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "Ultracore",
+      "edition": "Collector's",
+      "platform": "PS4",
+      "catalogNumber": "SLG #21",
+      "numbered": null,
+      "region": null,
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "2019-04-28 (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "The Ninja Saviors: Return of the Warriors",
+      "edition": "Strictly Limited Edition",
+      "platform": "PS4",
+      "catalogNumber": "SLG #23",
+      "numbered": true,
+      "region": null,
+      "printRun": "1200",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Limited Edition pre-order 30/06/2019",
+      "status": "unknown",
+      "otherPhysicalNoted": "ININ Games will release a regular retail version 'at a later date'.",
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/the-ninja-saviors-return-of-the-warriors",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Page: 'strictly limited in quantity and individually numbered'. LGN PS4: 1200 units.",
+      "corroboratingUrls": [
+        "https://limitedgamenews.com/strictly-limited-games-release-overview/"
+      ]
+    },
+    {
+      "title": "The Ninja Saviors",
+      "edition": "Collector's",
+      "platform": "PS4",
+      "catalogNumber": "SLG #23",
+      "numbered": null,
+      "region": null,
+      "printRun": "600",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "2019-06-30 (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "The Ninja Saviors",
+      "edition": "Tuned Collector's",
+      "platform": "PS4",
+      "catalogNumber": "SLG #23",
+      "numbered": null,
+      "region": null,
+      "printRun": "400",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "n/a (LGN 'date sold')",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://limitedgamenews.com/strictly-limited-games-release-overview/",
+      "sourceType": "database",
+      "notes": "Edition/print-run row from Limited Game News overview table (LGN numbering shown as catalog number may differ from SLG blog numbering)."
+    },
+    {
+      "title": "Bud Spencer & Terence Hill: Slaps and Beans",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #24",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Published Physically: 25/08/2019",
+      "status": "shipped",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/bud-spencer-terence-hill-slaps-and-beans",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, PC DVD-ROM. Languages incl. English."
+    },
+    {
+      "title": "Door Kickers: Action Squad",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #25",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Physical Edition Pre Order Date: 29/09/2019",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/door-kickers-action-squad",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4. Languages incl. English."
+    },
+    {
+      "title": "Bubble Bobble 4 Friends: The Baron is Back!",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #26",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre Order Date: 25.10.2020 (PS4)",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/bubble-bobble-4-friends-the-baron-is-back",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4 (NSW pre-order 27.10.2019). Homepage lists 'Bubble Bobble 4 Friends CE' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Darius Cozmic Collection",
+      "edition": "DARIUS COZMIC INTERNATIONAL COLLECTOR'S EDITION",
+      "platform": "PS4",
+      "catalogNumber": "SLG #27",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG physical edition pre-order 24.11.2019",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/darius-cozmic-collection",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Lode Runner Legacy",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #28",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 22.12.2019",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/lode-runner-legacy",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Xeno Crisis",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #29",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 26.01.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/xeno-crisis",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4."
+    },
+    {
+      "title": "Sisters Royale",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #30",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order 23.02.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/sisters-royale",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4."
+    },
+    {
+      "title": "Guns, Gore & Cannoli 2",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #31",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 29.03.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/guns-gore-cannoli-2",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4."
+    },
+    {
+      "title": "Coffee Talk",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #32",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 26.04.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/coffee-talk",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Bite the Bullet",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #33",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 31.05.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/bite-the-bullet",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4."
+    },
+    {
+      "title": "No Heroes Here",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #35",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 28.06.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/no-heroes-here",
+      "sourceType": "publisher",
+      "notes": "Platforms: PlayStation 4 only. Homepage lists 'No Heroes Here Soundtrack Bundle' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Pressure Overdrive",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #36",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 26.07.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/pressure-overdrive",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Homepage lists 'Pressure Overdrive CE' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Turrican Anthology Vol. 1 / Vol. 2 (Collector's Edition / Ultra Collector's Edition)",
+      "edition": "Collector's Edition / Ultra Collector's Edition",
+      "platform": "PS4",
+      "catalogNumber": "SLG #37",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 27.08.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/turrican",
+      "sourceType": "publisher",
+      "notes": "PLATFORM AMBIGUOUS: page 'Platforms' field lists only Nintendo Switch, but the Collector's and Ultra Collector's Edition descriptions say they include Vol. 1 and Vol. 2 games 'for PlayStation 4 or Nintendo Switch'. Standard Vol. 1/Vol. 2 platform not stated. Needs verification."
+    },
+    {
+      "title": "Darius Cozmic Revelation",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #38",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 27.09.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/darius-cozmic-revelation",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Last Labyrinth",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #42",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG physical pre-order 11/29/2020",
+      "status": "unknown",
+      "otherPhysicalNoted": "SLG #89 (pre-order 06/25/2023) is a separate Switch/PS5 physical edition.",
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/last-labyrinth",
+      "sourceType": "publisher",
+      "psvrRequired": false,
+      "notes": "Platforms listed: 'PS4 (VR)'; page says 'PlayStation players can even work together with Katia in a unique, one-of-a-kind experience in VR (optional)'. Page states VR optional; curator should verify whether the PS4 version is playable without PS VR. Later #89 is Switch/PS5 ('-Lucidity Lost-')."
+    },
+    {
+      "title": "Clockwork Aquario",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #43",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order 29.11.2020",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/clockwork-aquario",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Homepage lists 'Clockwork Aquario Ultra CE' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Speed Limit",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #44",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order 21.02.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/speed-limit",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4."
+    },
+    {
+      "title": "Spelunker HD Deluxe",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #45",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 06.06.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/spelunker-hd-deluxe",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Star Hunter DX & Space Moth: Lunar Edition",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #46",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 11.07.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/star-hunter-dx-space-moth-lunar-edition",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Rolling Gunner",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #47",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 18.07.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/rolling-gunner",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "The King's Bird",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #48",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 15.08.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/the-kings-bird",
+      "sourceType": "publisher",
+      "notes": "Platforms: PlayStation 4 only."
+    },
+    {
+      "title": "Wild Guns Reloaded",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Physical Edition pre-order 03.10.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": "Retro cartridge version of the original game for the SNES.",
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/wild-guns-reloaded",
+      "sourceType": "publisher",
+      "notes": "SLG number not stated. Platforms: Nintendo Switch, PlayStation 4, SNES."
+    },
+    {
+      "title": "Cotton Guardian Force Saturn Tribute",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #53",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 17.10.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/cotton-guardian-force-saturn-tribute",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Cotton 100%",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #54",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 24.10.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/cotton-100",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, SNES. Homepage lists 'Cotton 100% CE' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Panorama Cotton",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #55",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 24.10.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/panorama-cotton",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, Mega Drive/Genesis compatible game.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Deathsmiles I + II",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #56",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 07.11.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/deathsmiles-i-ii",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Includes Deathsmiles, Mega Black Label Edition and Deathsmiles 2 (per page)."
+    },
+    {
+      "title": "Super Life of Pixel",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #57",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order 21.11.2021",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/super-life-of-pixel",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Rising Hell",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #59",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order start 12 December 2021; 'SLG aspired shipping' April 2022 (TBC)",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/rising-hell",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "7th Sector",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #63",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG pre-order start 27.02.2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/7th-sector",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Wonder Boy Anniversary Collection",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #64",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 06.03.2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/wonder-boy-anniversary-collection",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Homepage lists PS4 standard, CE and Ultra CE.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Epics of Hammerwatch: Heroes' Edition",
+      "edition": "Heroes' Edition",
+      "platform": "PS4",
+      "catalogNumber": "SLG #66",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG pre-order start 17 April 2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/epics-of-hammerwatch",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Bundles both games and DLC. Homepage lists 'Epics of Hammerwatch Special Limited Heroes' Edition' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Zero Tolerance Collection",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #67",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 24 April 2022",
+      "status": "unknown",
+      "otherPhysicalNoted": "Zero Tolerance Origins on retro cartridges.",
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/zero-tolerance",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, Other (Retro). Collection includes Zero Tolerance, Zero Tolerance Underground and Beyond Zero Tolerance prototype. Homepage lists PS4 standard and Special LE.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Breakers Collection",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #68",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order start 22 May 2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/breakers-collection",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, PlayStation 5."
+    },
+    {
+      "title": "Jim Power: The Lost Dimension",
+      "edition": "strictly limited boxed edition",
+      "platform": "PS4",
+      "catalogNumber": "SLG #69",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 29 May 2022",
+      "status": "unknown",
+      "otherPhysicalNoted": "Retro cartridges compatible with SEGA Mega Drive/Genesis, NES and SNES.",
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/jim-power-the-lost-dimension",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, Retro Cartridges. Homepage lists PS4 standard and Special LE.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Heaven's Vault",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #70",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 12 June 2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/heavens-vault",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4."
+    },
+    {
+      "title": "Ray'z Arcade Chronology",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #71",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order start 31.07.2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/ray-z-arcade-chronology",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4. '5 Versions of 3 titles in a box'."
+    },
+    {
+      "title": "Ninja JaJaMaru (collection)",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #72",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 21.08.2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/ninja-jajamaru",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Page: Japan-only RPGs 'translated into English language'. Homepage lists 'Ninja JaJaMaru CE' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Vesper: Zero Light Edition",
+      "edition": "Zero Light Edition",
+      "platform": "PS4",
+      "catalogNumber": "SLG #73",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 28.08.2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/vesper-zero-light-edition",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, PlayStation 5."
+    },
+    {
+      "title": "The Journey Down Trilogy",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #74",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 4 September 2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/the-journey-down-trilogy",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Cannon Dancer",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #75",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order start 18.09.2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/cannon-dancer",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, PlayStation 5. In-game language ENG or JAP. Homepage lists 'Cannon Dancer – Osman CE' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Snow Battle Princess Sayuki",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #76",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 02.10.2022",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/snow-battle-princess-sayuki",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, Playstation 4."
+    },
+    {
+      "title": "Infinite – Beyond the Mind",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #81",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG pre-order start 15.01.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/infinite-beyond-the-mind",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Homepage lists 'Infinite Tanya and Olga Editions' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Shinobi non Grata",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #82",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order start 29.01.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/shinobi-non-grata",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch and PlayStation 4. Languages: English, Japanese, Chinese, Simplified Chinese."
+    },
+    {
+      "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #84",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 05.03.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/blast-brigade-vs-the-evil-legion-of-dr-cread",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, PlayStation 5. Languages incl. English."
+    },
+    {
+      "title": "Steel Empire Chronicles",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #85",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order start 09.04.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/steel-empire-chronicles",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Homepage lists 'Steel Empire Chronicles Special LE' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Irem Collection Volume 1",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #86",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order start 30.04.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/irem-collection-vol-1",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, PlayStation 5."
+    },
+    {
+      "title": "Eschatos",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #87",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "Pre-order start 21.05.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/eschatos",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4. Image filenames reference 'CE' (not stated in text)."
+    },
+    {
+      "title": "Irem Collection Volume 2",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #90",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 16.07.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/irem-collection-volume-2",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, PlayStation 5."
+    },
+    {
+      "title": "Parasol Stars: The Story of Bubble Bobble III",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #91",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Physical Edition Pre Order Date 30.07.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/parasol-stars-the-story-of-bubble-bobble-iii",
+      "sourceType": "publisher",
+      "notes": "Platforms: PS4, PS5, NSW. Image filenames reference LE and XLE (not explained in text)."
+    },
+    {
+      "title": "Rainbow Cotton",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #93",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 21.09.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/rainbow-cotton",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 5, PlayStation 4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Irem Collection Volume 3",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #94",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start 12.10.2023",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/irem-collection-volume-3",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, PlayStation 5."
+    },
+    {
+      "title": "Shadow of the Ninja Reborn",
+      "edition": null,
+      "platform": "PS4",
+      "catalogNumber": "SLG #95",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "SLG Pre Order Start January 25, 2024",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/shadow-of-the-ninja-reborn-1",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 5, PlayStation 4. Audio EN/JP; subtitles incl. English."
+    },
+    {
+      "title": "Air Twister",
+      "edition": "Limited Edition / Collector's Edition",
+      "platform": "PS4",
+      "catalogNumber": "SLG #96",
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": "11/01/2023 (LE) / Early 2024 (CE)",
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/blogs/strictly-limited-games-releases/air-twister",
+      "sourceType": "publisher",
+      "notes": "Platforms: Nintendo Switch, PlayStation 4, PlayStation 5; which editions apply to which platform not stated. Homepage lists 'Yu Suzuki: Air Twister CE' under PS4.",
+      "corroboratingUrls": [
+        "https://www.strictlylimitedgames.com/"
+      ]
+    },
+    {
+      "title": "Trouble Witches Final: Episode 1 - Daughters of Amalgam",
+      "edition": "Special Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "sourceType": "publisher",
+      "notes": "PS4 collection page: 'Sold out' (fetched 2026-12-18). Not in SLG numbered release index."
+    },
+    {
+      "title": "Trouble Witches Final: Episode 1 - Daughters of Amalgam",
+      "edition": "Limited Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "sourceType": "publisher",
+      "notes": "PS4 collection page: 'In Stock' (fetched 2026-12-18). Not in SLG numbered release index."
+    },
+    {
+      "title": "Cotton Fantasy",
+      "edition": "Nendoroid LE Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Cotton Modern",
+      "edition": "LE Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Puzzle Bobble 3D: Vacation Odyssey",
+      "edition": "CE",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "SuperEpic: The Entertainment War",
+      "edition": "Standard",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "SuperEpic: The Entertainment War",
+      "edition": "Special LE",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Pocky & Rocky Reshrined",
+      "edition": "Standard",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Pocky & Rocky Reshrined",
+      "edition": "CE",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Pocky & Rocky Reshrined",
+      "edition": "Plushie Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Asterix & Obelix",
+      "edition": "Ultra CE",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "ConnecTank",
+      "edition": "Noble LE",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Wonder Boy: Asha in Monster World",
+      "edition": "Standard",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Wonder Boy: Asha in Monster World",
+      "edition": "CE",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Wonder Boy: Asha in Monster World",
+      "edition": "Mega CE",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Umihara Kawase BaZooKa",
+      "edition": "SteelBook",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/",
+      "sourceType": "publisher",
+      "notes": "Listed under PlayStation 4 (PS4) on the SLG homepage product listing (fetched 2026-12-18; titles as summarized by the fetch tool, may be abbreviated). Not in SLG numbered release index; may be a distributed/retail product rather than an SLG limited run. Bundle contents not stated."
+    },
+    {
+      "title": "Darius Extra Cozmic Bundle (PS4/SG)",
+      "edition": "Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "sourceType": "publisher",
+      "notes": "PS4 collection page product (Sold out). Bundle of other products; contents not stated. Likely duplicates other rows; not a separate game identity."
+    },
+    {
+      "title": "Indie Action RPG Bundle (PS4)",
+      "edition": "Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "sourceType": "publisher",
+      "notes": "PS4 collection page product (Sold out). Bundle of other products; contents not stated. Likely duplicates other rows; not a separate game identity."
+    },
+    {
+      "title": "Super Meta LE Bundle (PS4)",
+      "edition": "Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "sourceType": "publisher",
+      "notes": "PS4 collection page product (Sold out). Bundle of other products; contents not stated. Likely duplicates other rows; not a separate game identity."
+    },
+    {
+      "title": "Couch Co-Op Fun LE Bundle (PS4)",
+      "edition": "Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "sourceType": "publisher",
+      "notes": "PS4 collection page product (Sold out). Bundle of other products; contents not stated. Likely duplicates other rows; not a separate game identity."
+    },
+    {
+      "title": "Darius Extra Cozmic Bundle (PS4/SMD)",
+      "edition": "Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "sourceType": "publisher",
+      "notes": "PS4 collection page product (Sold out). Bundle of other products; contents not stated. Likely duplicates other rows; not a separate game identity."
+    },
+    {
+      "title": "Super Meta XLE Bundle (PS4)",
+      "edition": "Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "sourceType": "publisher",
+      "notes": "PS4 collection page product (Sold out). Bundle of other products; contents not stated. Likely duplicates other rows; not a separate game identity."
+    },
+    {
+      "title": "Taito CE Bundle (PS4)",
+      "edition": "Bundle",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": null,
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": null
+      },
+      "releaseOrShipDate": null,
+      "status": "unknown",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "sourceUrl": "https://www.strictlylimitedgames.com/collections/playstation-4",
+      "sourceType": "publisher",
+      "notes": "PS4 collection page product (Sold out). Bundle of other products; contents not stated. Likely duplicates other rows; not a separate game identity."
+    }
+  ]
+}

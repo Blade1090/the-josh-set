@@ -46,3 +46,11 @@ for(const [id,expected] of Object.entries({classic:[1,2,3,4,5],dumpster:[2],crit
 assert.deepEqual(mode('dumpster',false),[]);assert.deepEqual(mode('quick',false),[1]);
 assert.deepEqual(Array.from(rr.filterMode('blind',ps,ps,meta,x=>x.h,()=>true,true),x=>x.id),[4]);
 console.log('roulette modes: all ten rules, missing data, exact identity matching and compilation isolation passed');
+
+const cb=s.completionBreakdown([{id:1},{id:2},{id:3},{id:4}],new Set([1,3]),
+ {publishers:{lrg:'Limited Run Games',rag:'Red Art Games'},ids:{1:[1,'lrg',1,3],2:[5,'lrg,rag',0,3],4:[1,'rag',-1,3]}},
+ {bits:{US:1,NA:2,EU:8},map:[[1,1],[2,10],[3,8]]});
+assert.deepEqual(JSON.parse(JSON.stringify(cb.publishers)),[['Limited Run Games',1,2],['Red Art Games',0,2]]);
+assert.deepEqual(JSON.parse(JSON.stringify(cb.regions)),[['Europe',1,2],['No confirmed region yet',0,1],['North American listing',0,1],['US-verified',1,1]]);
+assert.deepEqual(JSON.parse(JSON.stringify(s.completionBreakdown([{id:1}],new Set(),null,null))),{publishers:[],regions:[]});
+console.log('completion breakdown: multi-publisher, multi-region, unknown region and missing layers passed');

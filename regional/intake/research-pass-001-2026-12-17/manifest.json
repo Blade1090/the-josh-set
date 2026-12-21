@@ -1,0 +1,31 @@
+{
+  "source": "shelfcheck-regional-queues-2026-12-17.zip",
+  "source_sha256": "ad5fe83f86f13c1b2eb1b54ae79bdfa71c55cee67ad7849324d203464611f7de",
+  "summary": {
+    "unresolved-015": {
+      "input_queue": 15,
+      "reviewed": 15,
+      "identities_with_proposals": 11,
+      "proposed_findings": 13,
+      "reviewed_not_found": 4,
+      "unreviewed": 0
+    },
+    "us-unverified-569": {
+      "input_queue": 569,
+      "reviewed": 49,
+      "identities_with_proposals": 16,
+      "proposed_findings": 16,
+      "reviewed_not_found": 33,
+      "unreviewed": 520
+    }
+  },
+  "proposed_by_region": {
+    "JP": 6,
+    "ASIA": 3,
+    "EU": 2,
+    "US": 8,
+    "NA": 10
+  },
+  "census_build": "shelfcheck-v248",
+  "review_status": "research only; pending independent verification"
+}

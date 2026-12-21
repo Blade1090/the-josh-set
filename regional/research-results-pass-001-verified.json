@@ -1,0 +1,1773 @@
+{
+  "schema": "shelfcheck.regional.verified-research.v1",
+  "name": "Regional research handoff 2, pass 001: independent verification",
+  "verifiedAt": "2026-12-17",
+  "censusBuild": "shelfcheck-v248",
+  "intake": "regional/intake/research-pass-001-2026-12-17/",
+  "method": "Each positive finding checked against its cited pages in the built-in browser; Cloudflare/403 pages were not bypassed and were replaced by other cited sources or not relied on. US requires a US-specific marker (US publisher/arm UPC or announcement, Limited Run, US SKU); otherwise NA.",
+  "counts": {
+    "findings": 66,
+    "accepted": 29,
+    "notFound": 37,
+    "downgraded": 1,
+    "identifierCorrected": 1
+  },
+  "findings": [
+    {
+      "n": "226.regional2.1",
+      "queue": "unresolved-015",
+      "id": 226,
+      "title": "Capcom Beat 'Em Up Bundle",
+      "package": null,
+      "decision": "accepted",
+      "region": "JP",
+      "market": "Japan",
+      "english": "unknown",
+      "identifiers": "PLJM-16308; JAN 4976219099028",
+      "proposed": {
+        "result_code": "intl_confirmed",
+        "region": "JP",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "PLJM-16308; JAN 4976219099028; Surugaya 107002330",
+        "product": "Capcom Belt Action Collection (PS4 Japanese standard)"
+      },
+      "url": "https://www.suruga-ya.jp/product/detail/107002330",
+      "corroborating": [
+        "https://www.gematsu.com/2018/09/capcom-beat-em-up-bundle-announced-for-ps4-xbox-one-switch-and-pc",
+        "https://item.rakuten.co.jp/surugaya-a-too/62641719-1/"
+      ],
+      "reason": "Rakuten (Surugaya store) used PS4 \"Capcom Belt Action Collection [standard]\" with release 2018-12-06, PLJM-16308 and JAN shown; Gematsu confirms it is the Japanese title of Capcom Beat 'Em Up Bundle with a PS4 retail release. Suruga-ya page itself is behind Cloudflare (not bypassed)."
+    },
+    {
+      "n": "393.regional2.1",
+      "queue": "unresolved-015",
+      "id": 393,
+      "title": "Double Dragon & Kunio-kun Retro Brawler Bundle",
+      "package": null,
+      "decision": "accepted",
+      "region": "JP",
+      "market": "Japan",
+      "english": "unknown",
+      "identifiers": "PLJS-36054; JAN 4510772180153",
+      "proposed": {
+        "result_code": "intl_confirmed",
+        "region": "JP",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "PLJS-36054; JAN 4510772180153",
+        "product": "Kunio-kun: The World Classics Collection (PS4 Japanese)"
+      },
+      "url": "https://www.suruga-ya.jp/product/detail/107002343",
+      "corroborating": [
+        "https://www.gematsu.com/2020/02/double-dragon-kunio-kun-retro-brawler-bundle-coming-west-for-ps4-and-switch-on-february-20",
+        "https://books.rakuten.co.jp/rb/15629158/?l-id=search-c-item-text-18",
+        "https://www.arcsystemworks.com/game/double-dragon-kunio-kun-retro-brawler-bundle/"
+      ],
+      "reason": "Rakuten Books lists the PS4 Kunio-kun The World Classics Collection (release 2018-12-20, CERO B, PLJS-36054, JAN 4510772180153, 18 titles). Gematsu states the western Double Dragon & Kunio-kun Retro Brawler Bundle originally launched in Japan as this collection. Suruga-ya page behind Cloudflare."
+    },
+    {
+      "n": "393.regional2.2",
+      "queue": "unresolved-015",
+      "id": 393,
+      "title": "Double Dragon & Kunio-kun Retro Brawler Bundle",
+      "package": null,
+      "decision": "accepted",
+      "region": "ASIA",
+      "market": "Asia",
+      "english": "unknown",
+      "identifiers": "PriceCharting 1109366",
+      "proposed": {
+        "result_code": "intl_confirmed",
+        "region": "ASIA",
+        "english": "yes",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "Play-Asia 70cd8r (prior catalog 577035)",
+        "product": "Kunio-kun: The World Classics Collection (PS4 Asian multilingual)"
+      },
+      "url": "https://www.pricecharting.com/game/asian-english-playstation-4/kunio-kun-the-world-classics-collection",
+      "corroborating": [
+        "https://www.play-asia.com/en/kunio-kun-the-world-classics-multi-language/13/70cd8r",
+        "https://www.gematsu.com/2020/02/double-dragon-kunio-kun-retro-brawler-bundle-coming-west-for-ps4-and-switch-on-february-20",
+        "https://store.playstation.com/en-hk/product/JP0036-CUSA11418_00-ASIA000000000000"
+      ],
+      "reason": "PriceCharting Asian English PS4 market page exists with completed CIB/new sales; alias tie from Gematsu. English not stated for the exact edition on the pages read, so left unknown."
+    },
+    {
+      "n": "985.regional2.1",
+      "queue": "unresolved-015",
+      "id": 985,
+      "title": "Resonance of Fate 4K / HD Edition",
+      "package": null,
+      "decision": "accepted",
+      "region": "ASIA",
+      "market": "Asia",
+      "english": "yes",
+      "identifiers": "EAN 8809560330891 (DataBlitz R3 SKU); Play-Asia 70d47t",
+      "proposed": {
+        "result_code": "intl_confirmed",
+        "region": "ASIA",
+        "english": "yes",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "EAN 8809560330891 (DataBlitz R3 listing); eBay item 395427402086",
+        "product": "End of Eternity 4K/HD Edition (PS4 Korean/Asian)"
+      },
+      "url": "https://www.ebay.com/itm/395427402086",
+      "corroborating": [
+        "https://www.ruten.com.tw/item/22650374248980/",
+        "https://ecommerce.datablitz.com.ph/products/ps4-end-of-eternity-4k-hd-edition-reg-3",
+        "https://www.play-asia.com/en/end-of-eternity-4khd-edition-multi-language/13/70d47t",
+        "https://www.gematsu.com/2019/11/resonance-of-fate-4k-hd-edition-ps4-physical-editions-launch-in-december-in-asia"
+      ],
+      "reason": "Gematsu reports Arc System Works physical PS4 standard/collector editions for Southeast Asia in December 2019 with English and Chinese support; DataBlitz (Philippines retail chain) has the PS4 End of Eternity 4K/HD Edition Reg.3 product with SKU 8809560330891 (now sold out); Play-Asia lists the Asia edition. Cited eBay sold listing returned 403 (not used)."
+    },
+    {
+      "n": "1638.regional2.1",
+      "queue": "unresolved-015",
+      "id": 1638,
+      "title": "Hidden Through Time",
+      "package": null,
+      "decision": "accepted",
+      "region": "EU",
+      "market": "Europe/PAL",
+      "english": "yes",
+      "identifiers": "EAN 4260650744198",
+      "proposed": {
+        "result_code": "intl_confirmed",
+        "region": "EU",
+        "english": "yes",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "EAN 4260650744198; CUSA 35936",
+        "product": "Hidden Through Time: Definitive Edition (UK PS4)"
+      },
+      "url": "https://www.tradergames.fr/fr/playstation-4/168228-hidden-through-time-definitive-edition-ps4-uk-new-enfrdeesitpt-4260650744198.html",
+      "corroborating": [
+        "https://iningames.com/products/hidden-through-time-definitive-edition-playstation-4",
+        "https://geedie.com/en/sony-playstation-4-hidden-through-time-definitive-edition-2",
+        "https://www.proshop.de/Spiele/Hidden-Through-Time-Definitive-Edition-Sony-PlayStation-4-Puzzle-PEGI-3/3096821"
+      ],
+      "reason": "Publisher ININ Games store sells Hidden Through Time: Definitive Edition PS4 \"UK Version\" (in stock). Trader Games page behind Cloudflare (not used)."
+    },
+    {
+      "n": "1793.regional2.1",
+      "queue": "unresolved-015",
+      "id": 1793,
+      "title": "YIIK: A Postmodern RPG",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://limitedrungames.com/collections/all-in-production/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4",
+        "https://www.ackkstudios.com/news"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Limited Run current indexed page says In Production, estimated Oct 1–Dec 31 2026; no manufactured/shipped or in-hand PS4 proof. Do not infer launch from elapsed date."
+    },
+    {
+      "n": "1964.regional2.1",
+      "queue": "unresolved-015",
+      "id": 1964,
+      "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.strictlylimitedgames.com/en-es/collections/blast-brigade-vs-the-evil-legion-of-dr-cread",
+        "https://www.reddit.com/r/LimitedPrintGames/comments/1rfqw08/blast_brigade_received/",
+        "https://www.reddit.com/r/LimitedPrintGames/comments/1vnjxsa/what_do_you_think_will_happen_to_all_the/"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Publisher PS4 editions sold out with no fulfillment proof; collector discussion reports PS5 copies and specifically says PS4 had not printed as of the discussion. Do not treat other platforms or preorders as PS4 shipments."
+    },
+    {
+      "n": "1970.regional2.1",
+      "queue": "unresolved-015",
+      "id": 1970,
+      "title": "Vesper: Zero Light Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.strictlylimitedgames.com/collections/vesper-zero-light-edition",
+        "https://pixelhort.shop/products/strictly-limited-special-limited-edition-vesper-zero-light-ps4-spiel-box/",
+        "https://printrunindex.com/release/slg-vesper-ps4-zero-light-edition",
+        "https://www.reddit.com/r/LimitedPrintGames/comments/1rfqw08/blast_brigade_received/"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Publisher category shows both PS4 variants sold out, 'In Stock' applies to art card, not disc. Pixelhort purported in-stock listing has no independent corroborated shipment and questionable inventory claims; do not use as proof. No actual PS4 completed sale or fulfillment found."
+    },
+    {
+      "n": "2098.regional2.1",
+      "queue": "unresolved-015",
+      "id": 2098,
+      "title": "Underhero",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://firstpressgames.com/blogs/news",
+        "https://firstpressgames.com/collections/underhero/products/underhero-playstation-4-regular-edition",
+        "https://limitedgamenews.com/2020/10/23/underhero-playstation-4-nintendo-switch/"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). First Press official news indicates a PS4 regular version unboxing and shipping update; product page in indexed data shows not in stock. Independent news corroborates announced physical PS4 edition, but no actual region label established; do not classify from German publisher location or region-free designation."
+    },
+    {
+      "n": "2113.regional2.1",
+      "queue": "unresolved-015",
+      "id": 2113,
+      "title": "Robotics;Notes Elite",
+      "package": "Robotics;Notes Double Pack",
+      "decision": "accepted",
+      "region": "US",
+      "market": "US edition",
+      "english": "unknown",
+      "identifiers": "UPC 811800030216; PriceCharting 593904",
+      "proposed": {
+        "result_code": "package_only",
+        "region": "US",
+        "english": "yes",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "eStarland product 62401; TheGamesDB 78457; CUSA19328 (digital product reference only)",
+        "product": "Robotics;Notes Double Pack Day One Edition (PS4)"
+      },
+      "url": "https://www.spike-chunsoft.com/ROBOTICSNOTES/",
+      "corroborating": [
+        "https://thegamesdb.net/game.php?id=78457",
+        "https://www.pricecharting.com/game/playstation-4/robotics-notes-elite-and-dash-double-pack-day-one-edition",
+        "https://www.estarland.com/product-description/Playstation4/ROBOTICSNOTES-ELITE--DaSH-Double-Pack-Day-One-Edition/62401",
+        "https://www.spike-chunsoft.com/news/double-the-story-double-the-gameplay-meet-the-characters-from-roboticsnotes-double-pack-in-the-new-character-trailer/"
+      ],
+      "reason": "Spike Chunsoft (US publisher) site lists the physical Robotics;Notes Double Pack for PS4, on sale October 13, 2020; PriceCharting NA market has completed CIB/new sales with UPC 811800030216. English not re-verified for the package."
+    },
+    {
+      "n": "2114.regional2.1",
+      "queue": "unresolved-015",
+      "id": 2114,
+      "title": "Robotics;Notes DaSH",
+      "package": "Robotics;Notes Double Pack",
+      "decision": "accepted",
+      "region": "US",
+      "market": "US edition",
+      "english": "unknown",
+      "identifiers": "UPC 811800030216; PriceCharting 593904",
+      "proposed": {
+        "result_code": "package_only",
+        "region": "US",
+        "english": "yes",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "eStarland product 62401; TheGamesDB 78457; CUSA19328 (digital product reference only)",
+        "product": "Robotics;Notes Double Pack Day One Edition (PS4)"
+      },
+      "url": "https://www.spike-chunsoft.com/ROBOTICSNOTES/",
+      "corroborating": [
+        "https://thegamesdb.net/game.php?id=78457",
+        "https://www.pricecharting.com/game/playstation-4/robotics-notes-elite-and-dash-double-pack-day-one-edition",
+        "https://www.estarland.com/product-description/Playstation4/ROBOTICSNOTES-ELITE--DaSH-Double-Pack-Day-One-Edition/62401",
+        "https://www.spike-chunsoft.com/news/double-the-story-double-the-gameplay-meet-the-characters-from-roboticsnotes-double-pack-in-the-new-character-trailer/"
+      ],
+      "reason": "Same package as 2113.regional2.1 (Robotics;Notes Double Pack)."
+    },
+    {
+      "n": "3224.regional2.1",
+      "queue": "unresolved-015",
+      "id": 3224,
+      "title": "Earth Defense Force 6",
+      "package": null,
+      "decision": "accepted",
+      "region": "JP",
+      "market": "Japan",
+      "english": "unknown",
+      "identifiers": "PLJS-36186; JAN 4527823998612",
+      "proposed": {
+        "result_code": "intl_confirmed",
+        "region": "JP",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "PLJS-36186; JAN 4527823998612",
+        "product": "Earth Defense Force 6 (Japanese PS4)"
+      },
+      "url": "https://mediaworld.co.jp/products/10442612001",
+      "corroborating": [
+        "https://takayama78online.jp/shop/g/g4527823998613/",
+        "https://gamefaqs.gamespot.com/ps4/293783-earth-defense-force-6/data"
+      ],
+      "reason": "GameFAQs release data lists the JP PS4 retail Chikyuu Boueigun 6 (D3Publisher, PLJS-36186, barcode 4527823998612, 08/25/22) separately from the PS Store release."
+    },
+    {
+      "n": "3226.regional2.1",
+      "queue": "unresolved-015",
+      "id": 3226,
+      "title": "Kamen Rider: Memory of Heroez",
+      "package": null,
+      "decision": "accepted",
+      "region": "JP",
+      "market": "Japan",
+      "english": "unknown",
+      "identifiers": "PLJS-36146",
+      "proposed": {
+        "result_code": "intl_confirmed",
+        "region": "JP",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "PLJS-36146; Surugaya 107004070",
+        "product": "Kamen Rider: Memory of Heroez (Japanese PS4 standard)"
+      },
+      "url": "https://www.suruga-ya.jp/product/detail/107004070",
+      "corroborating": [
+        "https://www.4gamer.net/games/521/G052131/",
+        "https://serialstation.com/games/27ea4dc2-3cce-4443-9759-144d2ce350d5"
+      ],
+      "reason": "4Gamer lists the PS4 KAMEN RIDER memory of heroez retail release (Bandai Namco, 2020-10-29, standard edition and Premium Sound Edition prices, CERO B). Suruga-ya behind Cloudflare. Separate from the rejected Asia claim (3226.1)."
+    },
+    {
+      "n": "3251.regional2.1",
+      "queue": "unresolved-015",
+      "id": 3251,
+      "title": "Vampire: The Masquerade - Shadows of New York",
+      "package": "Vampire: The Masquerade - The New York Bundle",
+      "decision": "accepted",
+      "region": "EU",
+      "market": "Europe/PAL",
+      "english": "unknown",
+      "identifiers": "EAN 5056607400212",
+      "proposed": {
+        "result_code": "package_only",
+        "region": "EU",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "EAN 5056607400212",
+        "product": "Vampire: The Masquerade - The New York Bundle (PS4 Collector's Edition)"
+      },
+      "url": "https://www.cultura.com/p-vampire-the-masquerade-the-new-york-bundle-5056607400212.html",
+      "corroborating": [
+        "https://www.ebay.co.uk/p/13059671886",
+        "https://www.youtube.com/watch?v=SldMG5Fv_is",
+        "https://nichegamer.com/vampire-the-masquerade-the-new-york-bundle-gets-physical-release/"
+      ],
+      "reason": "eBay UK catalogue: Vampire the Masquerade Coteries and Shadows of New York Collector's (PS4), Region Code PAL, GTIN 5056607400212, with live sealed listings; Niche Gamer reports the New York Bundle physical release for PS4 and Switch now available. Cultura behind Cloudflare."
+    },
+    {
+      "n": "3271.regional2.1",
+      "queue": "unresolved-015",
+      "id": 3271,
+      "title": "Kamen Rider: Climax Fighters",
+      "package": null,
+      "decision": "accepted",
+      "region": "JP",
+      "market": "Japan",
+      "english": "unknown",
+      "identifiers": "PriceCharting 2158206",
+      "proposed": {
+        "result_code": "intl_confirmed",
+        "region": "JP",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "PLJS-36019; JAN 4573173322546",
+        "product": "Kamen Rider: Climax Fighters (PS4 Japanese)"
+      },
+      "url": "https://www.nin-nin-game.com/en/playstation-4/25833-kamen-rider-climax-fighters-ps4-used-good-condition-en.html",
+      "corroborating": [
+        "https://gamefaqs.gamespot.com/ps4/220133-kamen-rider-climax-fighters/data",
+        "https://www.pricecharting.com/game/jp-playstation-4/kamen-rider-climax-fighters"
+      ],
+      "reason": "PriceCharting JP PS4 market page with completed loose/CIB/new sales."
+    },
+    {
+      "n": "3271.regional2.2",
+      "queue": "unresolved-015",
+      "id": 3271,
+      "title": "Kamen Rider: Climax Fighters",
+      "package": null,
+      "decision": "accepted",
+      "region": "ASIA",
+      "market": "Asia",
+      "english": "yes",
+      "identifiers": "eBay 376998549271",
+      "proposed": {
+        "result_code": "intl_confirmed",
+        "region": "ASIA",
+        "english": "yes",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "eStarland 74023; Play-Asia 70bjlp; eBay 376998549271",
+        "product": "Kamen Rider: Climax Fighters (PS4 Asia English version)"
+      },
+      "url": "https://www.estarland.com/product-description/Playstation4/Kamen-Rider-Climax-Fighters-Imported-Playstation4/74023",
+      "corroborating": [
+        "https://www.ebay.com/itm/376998549271"
+      ],
+      "reason": "eBay listing \"Kamen Rider Climax Fighters (PS4) Asia English Version (USED CIB)\" with 3 sold. eStarland page behind Cloudflare (not used)."
+    },
+    {
+      "n": "3344.regional2.1",
+      "queue": "unresolved-015",
+      "id": 3344,
+      "title": "Pinstripe",
+      "package": "Neversong & Pinstripe",
+      "decision": "accepted",
+      "region": "JP",
+      "market": "Japan",
+      "english": "unknown",
+      "identifiers": "PLJM-16674; JAN 4580695760084",
+      "proposed": {
+        "result_code": "package_only",
+        "region": "JP",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "PLJM-16674; JAN 4580695760084",
+        "product": "Neversong & Pinstripe (PS4 JP)"
+      },
+      "url": "https://beep-company.com/store/neversong-pinstripe-ps4/",
+      "corroborating": [
+        "https://item.rakuten.co.jp/specunion/4580695760084/",
+        "https://books.rakuten.co.jp/rb/16376498/?l-id=search-c-item-img-03",
+        "https://beep-company.com/2020/10/22/elementor-48/",
+        "https://play.asia/blog/2020/07/13/neversong-pinstripe-jp-version-with-multi-language-support-now-available-for-pre-order/"
+      ],
+      "reason": "Publisher Beep store page for the Neversong & Pinstripe PS4 package describing both games; Rakuten (spec union) new PS4 copy with release 2020-10-22, PLJM-16674, JAN 4580695760084."
+    },
+    {
+      "n": "4.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 4,
+      "title": "11-11: Memories Retold",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://retrocharting.com/games/11-11-memories-retold-playstation-4-price-guide-values",
+        "https://www.truetrophies.com/game/11-11-Memories-Retold/price"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). No qualifying NA disc. Price comparator points to PAL/EU CUSA-10148/EANs and US seller redirects; digital US listing does not establish region."
+    },
+    {
+      "n": "8.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 8,
+      "title": "2Dark",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.playstationlifestyle.net/2017/02/15/2dark-brings-stealth-horror-ps4-xbox-one-pc-march-10",
+        "https://www.esrb.org/ratings/34655/2dark/"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Contemporary coverage explicitly describes NA digital launch; ESRB rating and US digital storefront are not physical proof."
+    },
+    {
+      "n": "30.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 30,
+      "title": "Accel World vs. Sword Art Online: Millennium Twilight",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.bandainamcoent.com/news/accel-world-vs-sao-coming-july-7-2017",
+        "https://www.gematsu.com/2017/01/accel-world-vs-sword-art-online-coming-west-summer"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Bandai Namco America described Americas digital release; contemporary reporting explicitly distinguishes European physical PS4 edition. No later NA disc verified."
+    },
+    {
+      "n": "41.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 41,
+      "title": "AER: Memories of Old",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.esrb.org/ratings/10033192/aer-memories-of-old/",
+        "https://store.playstation.com/en-us/product/UP1440-CUSA09210_00-DAENAAER00000001/",
+        "https://www.mobygames.com/game/97503/aer-memories-of-old/releases/playstation-4/"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). ESRB/digital US listing and general release registry; no NA physical PS4 product identification or shipment proof."
+    },
+    {
+      "n": "65.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 65,
+      "title": "Alienation",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://store.playstation.com/en-us/product/UP9000-CUSA04181_00-ALIENATIONGAMEUS?scope=true",
+        "https://serialstation.com/releases/9f0a4a97-d445-4bbd-a172-4fa754d1b955",
+        "https://www.dekudeals.com/items/alienation"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). US digital entry and Asian PCAS physical release; deal listing does not identify a NA disc."
+    },
+    {
+      "n": "75.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 75,
+      "title": "Anima: Gate of Memories",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 853191007019, 853191007002; PriceCharting 37349",
+      "proposed": {
+        "result_code": "us_verified",
+        "region": "US",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 853191007019 / 853191007002; eStarland 52807",
+        "product": "Anima: Gate of Memories Beyond Fantasy Edition PS4"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/anima-gate-of-memories-beyond-fantasy-edition",
+      "corroborating": [
+        "https://www.gematsu.com/2016/12/anima-gate-memories-ps4-limited-edition-physical-version-launches-early-2017-north-america",
+        "https://www.youtube.com/watch?v=W-vXDAi_Leo",
+        "https://gamefaqs.gamespot.com/ps4/179440-anima-gate-of-memories/data"
+      ],
+      "reason": "PriceCharting NA market page with completed sales (CIB 30). DOWNGRADED from proposed US: PriceCharting gives the publisher as Sega while the proposal says NIS America, and no US-specific edition marker was verified."
+    },
+    {
+      "n": "76.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 76,
+      "title": "Anima: Gate of Memories - The Nameless Chronicles",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.gamespress.com/The-special-Collectors-Edition-of-Anima-Gate-of-Memories-Arcane-Editio",
+        "https://www.esrb.org/ratings/10035144/anima-gate-of-memories-the-nameless-chronicles/",
+        "https://store.playstation.com/en-us/product/UP1340-CUSA12142_00-ANIMAARCANEEDITI/"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Arcane Edition physically includes both titles but available collector press does not establish NA disc edition. Beyond Fantasy contains the original only; do not transfer evidence for identity 75."
+    },
+    {
+      "n": "92.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 92,
+      "title": "ArmaGallant: Decks of Destiny",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 814290013929; PriceCharting 37384",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 814290013929; VGCollect 122450; item 2102481",
+        "product": "Arma Gallant: Decks of Destiny PS4"
+      },
+      "url": "https://www.vgcollect.com/item/122450",
+      "corroborating": [
+        "https://www.pricecharting.com/game/playstation-4/arma-gallant-decks-of-destiny",
+        "https://www.dkoldies.com/armagallant-decks-of-destiny-ps4-game/"
+      ],
+      "reason": "PriceCharting NA market page (Maximum Games, UPC 814290013929) with completed sales."
+    },
+    {
+      "n": "135.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 135,
+      "title": "Batman: The Enemy Within - The Telltale Series",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 883929603503",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 883929603503; MPN 1000653117; Bull Moose 25572245",
+        "product": "Batman: The Enemy Within - The Telltale Series (PS4 Season Pass Disc)"
+      },
+      "url": "https://www.bullmoose.com/p/25572245",
+      "corroborating": [
+        "https://www.bestbuy.com/product/batman-the-enemy-within-the-telltale-series-playstation-4/J3KZRYKQQ2",
+        "https://www.ebay.com/itm/384445730823"
+      ],
+      "reason": "Bull Moose (US retailer) lists PS4 Batman: Telltale Series Enemy Within, UPC 883929603503, release 10/3/2017. Season-pass disc; curation unchanged."
+    },
+    {
+      "n": "148.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 148,
+      "title": "bayala - the game",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.igdb.com/games/bayala-the-game/",
+        "https://www.pricecharting.com/game/pal-playstation-4/bayala"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Search yields ESRB/digital context and PAL PS4 physical market. No qualifying NA edition."
+    },
+    {
+      "n": "149.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 149,
+      "title": "Bayonetta",
+      "package": "Bayonetta & Vanquish",
+      "decision": "accepted",
+      "region": "US",
+      "market": "US edition",
+      "english": "unknown",
+      "identifiers": "UPC 010086632514; PriceCharting 6055272",
+      "proposed": {
+        "result_code": "package_only",
+        "region": "US",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 010086632514 (launch); UPC 0010086632507 / CUSA-18491 (standard)",
+        "product": "Bayonetta & Vanquish 10th Anniversary Bundle PS4"
+      },
+      "url": "https://blog.playstation.com/2019/12/09/bayonetta-vanquish-10th-anniversary-bundle-comes-to-ps4-on-february-18-2020/",
+      "corroborating": [
+        "https://www.platinumgames.com/official-blog/article/10858",
+        "https://gamefaqs.gamespot.com/ps4/279133-bayonetta-and-vanquish/data",
+        "https://www.pricecharting.com/game/playstation-4/bayonetta-%26-vanquish-10th-anniversary-bundle-launch-edition"
+      ],
+      "reason": "PlayStation Blog post by Sega of America shows the physical SteelBook Bayonetta & Vanquish 10th Anniversary Bundle for PS4 (Feb 18, 2020); PriceCharting NA market Launch Edition with sales and UPC 010086632514."
+    },
+    {
+      "n": "154.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 154,
+      "title": "Beholder: Complete Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://gamingcypher.com/beholder-complete-edition-physical-version-available-now-for-playstation-4/",
+        "https://www.esrb.org/ratings/10034165/beholder-complete-edition/",
+        "https://store.playstation.com/en-us/concept/229755/"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Physical release reported by European publisher/PR; US ESRB/digital references don't distinguish NA physical edition."
+    },
+    {
+      "n": "161.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 161,
+      "title": "Big Pharma",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.nostalgiabit.com/playstation-4/big-pharma",
+        "https://www.vgcatalog.app/en/console/playstation-4/big-pharma-24396",
+        "https://store.playstation.com/en-id/product/UP4713-CUSA17332_00-BIGPHARMA0000000"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Region release registries lacked physical confirmation or product barcode; digital listing does not establish NA physical."
+    },
+    {
+      "n": "201.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 201,
+      "title": "Braveland Trilogy",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.redartgames.com/playstation-4/172-braveland-trilogy-pre-order-ps4.html",
+        "https://www.target.com/p/-/A-1003463905"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Red Art Games edition and US marketplace listing do not independently establish a separate NA physical release. Keep known EU release."
+    },
+    {
+      "n": "298.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 298,
+      "title": "Darius Cozmic Collection: Arcade",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.strictlylimitedgames.com/products/darius-cozmic-collection-arcade-ps4-preorder",
+        "https://www.pricecharting.com/game/pal-playstation-4/darius-cozmic-collection-arcade"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Strictly Limited PS4 edition and PAL sold listings; no distinct NA edition verified."
+    },
+    {
+      "n": "299.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 299,
+      "title": "Darius Cozmic Collection: Console",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://printrunindex.com/release/slg-darius-cozmic-collection-console-ps4-standard",
+        "https://www.pricecharting.com/game/pal-playstation-4/darius-cozmic-collection-console",
+        "https://store.playstation.com/en-us/product/UP8012-CUSA18663_00-DARIUSCCCONSOLE0"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Strictly Limited PS4 edition and PAL sold listings; US digital store does not establish NA release."
+    },
+    {
+      "n": "331.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 331,
+      "title": "Dead or Alive Xtreme 3: Fortune",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.walmart.com/ip/678432413",
+        "https://serialstation.com/games/155c9144-a6fe-445e-8cdb-7684d1c4e924",
+        "https://www.pricecharting.com/game/asian-english-playstation-4/dead-or-alive-xtreme-3-fortune"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Asian English physical release evidenced, Walmart import listing is not NA-specific even if retailer metadata says ESRB M; serial/Asian market evidence corroborates import."
+    },
+    {
+      "n": "427.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 427,
+      "title": "Earth Defense Force: Iron Rain",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.gamerevolution.com/guides/523985-earth-defense-force-iron-rain-release-date-us-uk/xwp_curated_content",
+        "https://realotakugamer.com/admit-the-dominance-of-the-bugs-earth-defense-force-iron-rain-review-ps4/",
+        "https://www.gematsu.com/2019/01/earth-defense-force-iron-rain-japanese-box-art"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). 2019 reporting specifically describes absence of physical US/UK release at the time; no later NA physical edition found in this pass."
+    },
+    {
+      "n": "449.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 449,
+      "title": "Evoland: Legendary Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.cosmocover.com/newsroom/evoland-legendary-edition-receives-a-limited-edition-physical-playstation-4-release/",
+        "https://www.ebay.com/itm/287588987264"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Red Art Games physical PS4 announcement and resale listing; no distinct NA physical proof."
+    },
+    {
+      "n": "477.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 477,
+      "title": "Final Fantasy Crystal Chronicles: Remastered Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.nintendolife.com/news/2018/09/final_fantasy_crystal_chronicles_remastered_will_be_digital-only_in_north_america",
+        "https://gamefaqs.gamespot.com/ps4/247609-final-fantasy-crystal-chronicles-remastered-edition/data"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Contemporary coverage says NA digital-only; platform mix in data references not proof of US PS4 disc."
+    },
+    {
+      "n": "481.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 481,
+      "title": "Final Fantasy VIII Remastered",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://press.na.square-enix.com/en-US/SQUARE-ENIXS-FINAL-FANTASY-VIII-REMASTERED-AVAILABLE-NOW",
+        "https://www.pushsquare.com/news/2020/10/grab_a_physical_copy_of_final_fantasy_viii_remastered_on_ps4",
+        "https://kotaku.com/decades-later-final-fantasy-viii-is-getting-a-physical-1845390858"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Physical PS4 disc coverage identifies Europe/other territories; NA launch press and store do not establish North American PS4 disc."
+    },
+    {
+      "n": "536.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 536,
+      "title": "Goat Simulator: The Bundle",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.palletfly.com/product/418466/goat-simulator-the-bundle-ps4",
+        "https://www.walmart.com/ip/791872259",
+        "https://itemdrop.co.uk/goat-simulator-the-bundle-ps4"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). US marketplace/wholesale offers show EAN 4020628838287 consistent with Koch Media European package; no corroborated NA release."
+    },
+    {
+      "n": "557.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 557,
+      "title": "Gryphon Knight Epic",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.strictlylimitedgames.com/products/gryphon-knight-epic-ps4",
+        "https://limitedgamenews.com/2017/12/16/gryphon-knight-epic-ps4/"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Strictly Limited publisher's physical release and independent launch press; no NA physical edition verified."
+    },
+    {
+      "n": "568.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 568,
+      "title": "Halloween Forever",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.redartgames.com/playstation-4/65-halloween-forever-ps4-3770011615506.html",
+        "https://store.playstation.com/en-us/product/UP0994-CUSA12205_00-HALLOWEENFOREVNA",
+        "https://gamefaqs.gamespot.com/ps4/250009-halloween-forever/data"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Red Art Games EU physical and US digital storefront; no qualifying NA physical."
+    },
+    {
+      "n": "589.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 589,
+      "title": "Hitman",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 662248916996, 662248916910; PriceCharting 37241",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 662248916996; 662248916910",
+        "product": "Hitman: The Complete First Season (PS4 2016 game, retail edition 2017)"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/hitman-the-complete-first-season",
+      "corroborating": [
+        "https://www.lukiegames.com/hitman-the-complete-first-season-playstation-4-game"
+      ],
+      "reason": "PriceCharting NA market Hitman The Complete First Season (one disc) with completed sales."
+    },
+    {
+      "n": "634.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 634,
+      "title": "JackQuest: The Tale of the Sword",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.pricecharting.com/fr/game/playstation-4/jackquest-tale-of-the-sword",
+        "https://www.redartgames.com/playstation-4/34-jack-quest-the-tale-of-the-sword-playstation-4-3770011615346.html",
+        "https://spotgg.com/ps4/pal/jackquest-the-tale-of-the-sword",
+        "https://www.ebay.com/itm/327383183623"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). PriceCharting generic market lists title, but physical product is Red Art Games 3770011615346 with corroboration as European edition and marketplace import. Do not let generic market grouping misclassify the known EU disc."
+    },
+    {
+      "n": "643.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 643,
+      "title": "JoJo's Bizarre Adventure: Eyes of Heaven",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.playstation.com/en-us/games/jojos-bizarre-adventure-eyes-of-heaven/",
+        "https://www.esrb.org/ratings/10031181/jojos-bizarre-adventure-eyes-of-heaven/",
+        "https://www.gamespress.com/ENTER-THE-UNIVERSE-OF-DIAMOND-IS-UNBREAKABLE-WITH-JOJOS-BIZARRE-ADVENT"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). US digital/ESRB and publisher release news; no qualifying NA physical edition. No inference from ESRB alone."
+    },
+    {
+      "n": "645.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 645,
+      "title": "Journey",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://gameranx.com/updates/id/30723/article/journey-collector-s-edition-now-available-on-ps4/",
+        "https://videogamesnewyork.com/journey-collectors-edition-playstation-4/",
+        "https://www.ebay.com/p/1241974762"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Contemporary PS4 Collector's Edition coverage explicitly says physical Europe versus digital NA. US retailer and eBay product page do not prove separate NA disc; existing row has no named compilation package. No addition proposed."
+    },
+    {
+      "n": "690.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 690,
+      "title": "Lapis x Labyrinth",
+      "package": null,
+      "decision": "accepted",
+      "region": "US",
+      "market": "US edition",
+      "english": "unknown",
+      "identifiers": "UPC 810023032892; PriceCharting 58643",
+      "proposed": {
+        "result_code": "us_verified",
+        "region": "US",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 810023032892; Best Buy SKU 6323191; model LL-03289-2",
+        "product": "Lapis x Labyrinth x Limited Edition PS4"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/lapis-x-labyrinth-limited-edition",
+      "corroborating": [
+        "https://www.bestbuy.com/product/lapis-x-labyrinth-x-limited-edition-playstation-4/J3GT4LVCQT/sku/6323191/reviews",
+        "https://rokthereaper.com/2019/01/lxlreleasedateinformation/"
+      ],
+      "reason": "PriceCharting NA market Lapis x Labyrinth Limited Edition: publisher NIS America (US), UPC 810023032892, completed sales."
+    },
+    {
+      "n": "737.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 737,
+      "title": "Mafia II: Definitive Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.playstation.com/en-us/games/mafia-trilogy/?pdpr=1&pid=UP1001-CUSA03652_00-MAFIATRILOGYDEFI",
+        "https://www.pushsquare.com/news/2020/05/mafia_definitive_edition_grabs_a_physical_release"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). 2K launch and contemporary coverage of regional Mafia: Trilogy physical versions; no proof of NA PS4 physical package containing Mafia II. NA Mafia I standalone not equivalent."
+    },
+    {
+      "n": "775.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 775,
+      "title": "Metropolis: Lux Obscura",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://limitedgamenews.com/2020/11/11/metropolis-lux-obscura-playstation-4/",
+        "https://videogamesplus.ca/collections/limited-print?page=6"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Physical limited-edition report and VGP Red Art listing; no verified NA physical edition separate from imported EU copy."
+    },
+    {
+      "n": "895.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 895,
+      "title": "Patapon",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://blog.playstation.com/?p=193322",
+        "https://www.nostalgiabit.com/playstation-4/patapon-remastered",
+        "https://www.mobygames.com/game/33072/patapon/releases/"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). The US PS4 launch and ESRB references are digital; Japan/Asia physical not evidence of NA disc."
+    },
+    {
+      "n": "968.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 968,
+      "title": "Redeemer: Enhanced Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.esrb.org/ratings/10035471/redeemer-enhanced-edition/",
+        "https://store.playstation.com/en-us/product/UP2047-CUSA15976_00-REDEEMERENHANCUS/",
+        "https://gamefaqs.gamespot.com/ps4/243809-redeemer-enhanced-edition/data"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). US digital and ESRB references plus release registry, without actual NA PS4 physical identifier/fulfillment."
+    },
+    {
+      "n": "998.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 998,
+      "title": "Risen 3: Titan Lords - Enhanced Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.gematsu.com/2015/05/risen-3-enhanced-edition-announced-ps4",
+        "https://www.playstationlifestyle.net/2015/05/07/risen-3-titan-lords-ps4-enhanced-edition-on-ps4-includes-all-dlc-1080p-solid-30fps",
+        "https://gamefaqs.gamespot.com/ps4/155739-risen-3-titan-lords-enhanced-edition/data"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Publisher press reported worldwide digital and selected European physical PS4 retail versions; no qualifying NA PS4 physical edition."
+    },
+    {
+      "n": "1083.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1083,
+      "title": "Skylanders Imaginators",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 047875878808; PriceCharting 37011",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 047875878808; Best Buy SKU 5370900; model 87880",
+        "product": "Skylanders Imaginators Starter Pack PS4"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/skylanders-imaginators-starter-pack",
+      "corroborating": [
+        "https://www.bestbuy.com/product/skylanders-imaginators-starter-pack-standard-edition-playstation-4/5370900",
+        "https://www.ebay.com/p/28070887866"
+      ],
+      "reason": "PriceCharting NA market Skylanders Imaginators Starter Pack (1 game disc) with completed sales."
+    },
+    {
+      "n": "1084.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1084,
+      "title": "Skylanders SuperChargers",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 047875875029; PriceCharting 35988",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 047875875029 (PriceCharting); Best Buy SKU 8420018",
+        "product": "Skylanders SuperChargers Starter Pack PS4"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/skylanders-superchargers-starter-pack",
+      "corroborating": [
+        "https://www.bestbuy.com/product/skylanders-superchargers-starter-pack-standard-edition-playstation-4/J7G4C987JX",
+        "https://spotgg.com/game/skylanders-superchargers-starter-pack"
+      ],
+      "reason": "PriceCharting NA market Skylanders SuperChargers Starter Pack (1 game disc) with completed sales."
+    },
+    {
+      "n": "1148.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1148,
+      "title": "Stellaris: Console Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.esrb.org/ratings/10035693/stellaris-console-edition/",
+        "https://psdeals.net/us-store/game/1705184/stellaris-console-edition",
+        "https://www.pricecharting.com/search-products?exclude-variants=false&publisher=Paradox+Interactive&region-name=all&type=prices&view=grid"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). ESRB/digital references and PAL physical market; no qualifying NA PS4 disc identified."
+    },
+    {
+      "n": "1214.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1214,
+      "title": "The 25th Ward: The Silver Case",
+      "package": null,
+      "decision": "accepted",
+      "region": "US",
+      "market": "US edition",
+      "english": "unknown",
+      "identifiers": "UPC 810023030218; PriceCharting 45136",
+      "proposed": {
+        "result_code": "us_verified",
+        "region": "US",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 810023030225; sales sheet SKU TW-03022-5; PriceCharting product 45136",
+        "product": "The 25th Ward: The Silver Case (PS4)"
+      },
+      "url": "https://files.bbystatic.com/GjDRVZKR2q7wx41QGaIfLA%3D%3D/45e590de-d1f6-4b1e-adef-e04adfbddc3b#page=1",
+      "corroborating": [
+        "https://www.pricecharting.com/game/playstation-4/25th-ward-silver-case",
+        "https://www.gematsu.com/2018/02/25th-ward-silver-case-launches-march-13-north-america-march-16-europe",
+        "https://www.pricecharting.com/offers?product=45136"
+      ],
+      "reason": "PriceCharting NA market 25th Ward: Silver Case, publisher NIS America (US), release March 13, 2018, completed sales. Identifier corrected: PriceCharting UPC is 810023030218 (proposal cited 810023030225 from a sales sheet, not checked)."
+    },
+    {
+      "n": "1221.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1221,
+      "title": "The Bard's Tale: Remastered and Resnarkled",
+      "package": null,
+      "decision": "accepted",
+      "region": "US",
+      "market": "US edition",
+      "english": "unknown",
+      "identifiers": "UPC 819976022981; PriceCharting 66579",
+      "proposed": {
+        "result_code": "us_verified",
+        "region": "US",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "LRG #289 (page title / sales listings); CUSA-06499 (VGCollect)",
+        "product": "The Bard's Tale ARPG: Remastered and Resnarkled PS4 Limited Run"
+      },
+      "url": "https://limitedrungames.com/collections/all/products/limited-run-289-bards-tale-arpg-remastered-and-resnarkled-ps4",
+      "corroborating": [
+        "https://vgcollect.com/item/168346",
+        "https://www.pricecharting.com/game/playstation-4/bard%27s-tale-arpg-remastered-and-resnarkled"
+      ],
+      "reason": "PriceCharting NA market: publisher Limited Run Games, UPC 819976022981 (Limited Run prefix), completed sales."
+    },
+    {
+      "n": "1222.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1222,
+      "title": "The Binding of Isaac: Afterbirth+",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 867528000314; PriceCharting 39659",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 867528000314; GameStop product 153871",
+        "product": "The Binding of Isaac: Afterbirth+ PS4"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/binding-of-isaac-afterbirth%2B",
+      "corroborating": [
+        "https://www.gamestop.com/video-games/playstation-4/products/the-binding-of-isaac-afterbirth-plus---playstation-4/153871.html",
+        "https://www.gematsu.com/2017/09/binding-isaac-afterbirth-ps4-launches-september-19"
+      ],
+      "reason": "PriceCharting NA market (Nicalis, UPC 867528000314) with completed sales."
+    },
+    {
+      "n": "1259.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1259,
+      "title": "The Last Door: Complete Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://emails.thegamekitchen.com/w/G9AKJLUvIjUMypx1NAUFjQ/SFA892MV892KU2PfxERlMryRBA/UTp9hZ6LNqPLd3hamM5sTg",
+        "https://www.youtube.com/watch?v=IVod0fZTKfk"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Tesura Spanish physical PS4 edition and physical launch material; no distinct NA edition verified."
+    },
+    {
+      "n": "1321.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1321,
+      "title": "This is the Police 2",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 811994021526; PriceCharting 50757",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 811994021526; PriceCharting 50757; GameStop 178686",
+        "product": "This Is the Police II PS4"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/this-is-the-police-ii",
+      "corroborating": [
+        "https://www.gamestop.com/video-games/playstation-4/products/this-is-the-police-ii---playstation-4/178686.html",
+        "https://www.esrb.org/ratings/35795/this-is-the-police-2/",
+        "https://1me.com/game/this-is-the-police-2"
+      ],
+      "reason": "PriceCharting NA market (THQ Nordic, UPC 811994021526) with completed sales."
+    },
+    {
+      "n": "1340.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1340,
+      "title": "Tony Hawk's Pro Skater 1 + 2",
+      "package": null,
+      "decision": "accepted",
+      "region": "US",
+      "market": "US edition",
+      "english": "unknown",
+      "identifiers": "UPC 047875884731, 047875884748; model 88473206US; PriceCharting 155159",
+      "proposed": {
+        "result_code": "us_verified",
+        "region": "US",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 047875884731 / 047875884748; model 88473206US; PriceCharting 155159",
+        "product": "Tony Hawk's Pro Skater 1 + 2 PS4"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/tony-hawk%27s-pro-skater-1-and-2",
+      "corroborating": [
+        "https://www.bullmoose.com/p/34532960/ps4-tony-hawks-pro-skater-12-playstation-4-playstation-5-compatible-game",
+        "https://investor.activision.com/node/33651/pdf#page=1"
+      ],
+      "reason": "PriceCharting NA market lists model number 88473206US (US SKU), one disc, completed sales."
+    },
+    {
+      "n": "1347.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1347,
+      "title": "Tower of Guns",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 852103006119; PriceCharting 46464",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 852103006119; GameStop 163349",
+        "product": "Tower of Guns Special Edition (PS4)"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/tower-of-guns-special-edition",
+      "corroborating": [
+        "https://www.gamestop.com/video-games/playstation-4/products/tower-of-guns-special-edition---playstation-4/163349.html"
+      ],
+      "reason": "PriceCharting NA market Tower of Guns Special Edition (Soedesco) with completed sales."
+    },
+    {
+      "n": "1348.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1348,
+      "title": "Toy Soldiers: War Chest",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 0887256001339",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 0887256001339; MPN UBP30501043; ePID 691340224",
+        "product": "Toy Soldiers: War Chest Hall of Fame Edition PS4"
+      },
+      "url": "https://news.ubisoft.com/en-us/article/2NuCA2eGkykTHZ6Tm5QWSf/toy-soldiers-war-chest-is-out-now",
+      "corroborating": [
+        "https://www.macys.com/shop/product/ubisoft-toy-soldiers-war-chest-hall-of-fame-playstation-4?ID=15532272",
+        "https://www.ebay.com/p/691340224"
+      ],
+      "reason": "Ubisoft US news: the Hall of Fame Edition is available digitally and at retail (standard edition download-only)."
+    },
+    {
+      "n": "1356.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1356,
+      "title": "Travis Strikes Again: No More Heroes - Complete Edition",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://marvelous-usa.com/2019/08/16/xseed-games-opens-digital-pre-orders-for-travis-strikes-again-no-more-heroes-complete-edition-on-playstation4/",
+        "https://store.playstation.com/en-us/concept/233528/",
+        "https://gamefaqs.gamespot.com/pc/264906-travis-strikes-again-no-more-heroes-complete-edition/data"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Marvelous USA explicitly announces digital PS4 edition; physical Switch releases aren't proof of PS4 NA copy."
+    },
+    {
+      "n": "1399.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1399,
+      "title": "Vasara Collection",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.qubyteinteractive.com/games/vasara_old/news/news-01292019.html",
+        "https://www.gematsu.com/2019/01/vasara-collection-ps4-switch-and-ps-vita-limited-run-physical-edition-announced",
+        "https://store.playstation.com/en-us/product/UP2158-CUSA13316_00-VASARAHDCOLLEPS4"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). QUByte physical PS4 release partner was Strictly Limited; generic US PS store/third-party physical search isn't distinct NA disc."
+    },
+    {
+      "n": "1433.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1433,
+      "title": "White Day: A Labyrinth Named School",
+      "package": null,
+      "decision": "accepted",
+      "region": "NA",
+      "market": "North American listing (NTSC-U/C)",
+      "english": "unknown",
+      "identifiers": "UPC 814737020312; PriceCharting 39981",
+      "proposed": {
+        "result_code": "na_listing",
+        "region": "NA",
+        "english": "unknown",
+        "certainty": "candidate_confirmed",
+        "product_identifier": "UPC 814737020312",
+        "product": "White Day: A Labyrinth Named School (PS4)"
+      },
+      "url": "https://www.pricecharting.com/game/playstation-4/white-day",
+      "corroborating": [
+        "https://www.esrb.org/ratings/34918/white-day-a-labyrinth-named-school/",
+        "https://www.mobygames.com/game/94813/white-day-a-labyrinth-named-school/stores/",
+        "https://cartfolio.app/games/ps4-white-day-a-labyrinth-named-school"
+      ],
+      "reason": "PriceCharting NA market White Day (PQube) with completed sales."
+    },
+    {
+      "n": "1448.regional2.1",
+      "queue": "us-unverified-569",
+      "id": 1448,
+      "title": "World End Syndrome",
+      "package": null,
+      "decision": "not_found",
+      "region": null,
+      "market": null,
+      "english": null,
+      "identifiers": null,
+      "proposed": {
+        "result_code": "not_found",
+        "region": null,
+        "english": "unknown",
+        "certainty": "not_verified_this_pass",
+        "product_identifier": null,
+        "product": null
+      },
+      "url": null,
+      "corroborating": [
+        "https://www.gematsu.com/2019/03/world-end-syndrome-launches-may-2-in-north-america",
+        "https://www.arcsystemworks.com/world-end-syndrome-now-available-on-playstation-4-and-nintendo-switch/",
+        "https://store.playstation.com/en-us/product/UP0036-CUSA14530_00-WESUSGAME0000000?smcid=web%3Apsn%3Aprimary+nav%3Asearch%3Aworldend"
+      ],
+      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Contemporary NA release report explicitly says digital; Arc System Works launch post does not identify a North American disc."
+    }
+  ]
+}

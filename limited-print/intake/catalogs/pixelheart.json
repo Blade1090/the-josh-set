@@ -1,0 +1,1093 @@
+{
+  "publisher": "PixelHeart",
+  "researchedAt": "2026-12-18",
+  "sourcesUsed": [
+    {
+      "url": "https://www.pixelheart.eu/wp-json/wc/store/v1/products?search=PS4&per_page=100",
+      "what": "Public WooCommerce Store API backing the shop product pages: 53 PS4 product records (FR+EN duplicates of the same products); attributes give EAN, edition, print run (Limited to), game languages, release year"
+    },
+    {
+      "url": "https://www.pixelheart.eu/wp-json/wc/store/v1/products?category=2310&per_page=100",
+      "what": "PlayStation 4 product category (44 records)"
+    },
+    {
+      "url": "https://www.pixelheart.eu/wp-json/wc/store/v1/products?category=513&per_page=100",
+      "what": "Second PlayStation 4 category (9 records)"
+    },
+    {
+      "url": "https://www.pixelheart.eu/wp-json/wc/store/v1/products?search=PXM&per_page=100",
+      "what": "All PX Mission products: PXM #12-#17 present; PS4 versions exist for #12, #13, #14, #16, #17 (PXM #15 Kingdom of Asteborg listed only for PS5/Switch)"
+    },
+    {
+      "url": "https://www.pixelheart.eu/en/shop/?ph_universe=jeux",
+      "what": "Shop game listing (314 game references across platforms; platform filter includes PlayStation 4)"
+    },
+    {
+      "url": "https://www.pixelheart.eu/en/produit/visco-collection-ps4-eur/",
+      "what": "Visco Collection PS4 product page (included games, availability date TBC)"
+    }
+  ],
+  "blocked": [],
+  "coverageNotes": [
+    "Catalog reflects products still present on pixelheart.eu (including sold-out ones). PixelHeart PS4 releases removed from the shop, if any, are not covered; PXM numbers below #12 do not appear in the shop and were not verified.",
+    "Visco Collection PS4 record has almost no attributes (no EAN/print run/languages); its short_description on the shop is copy for a different game (Chronicles of the Wolf). Status is pre-order/available on order.",
+    "Chronicles of the Wolf PS4 page still says \"Scheduled for release in late October 2026\" and is listed as available on order as of 2026-12-18.",
+    "Several titles have multiple PS4 SKUs (standard, PXM exclusive cover, Limited Edition Box with FuturePak, collector). Each is its own row; they are the same game identity.",
+    "Products not published by PixelHeart (tagged \"Other products\", publisher attribute lacks PixelHeart) are listed under otherPs4ProductsSoldByShop for context only."
+  ],
+  "rows": [
+    {
+      "title": "Andro Dunos 2 Limited Edition Box PS4 [EUR]",
+      "edition": "Limited Edition Box",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993810567",
+        "cusa": null,
+        "sku": "160740"
+      },
+      "releaseOrShipDate": "release year 2022",
+      "status": "shipped",
+      "availabilityText": "5 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "EN"
+      ],
+      "printRunStatement": "Limited to 1000 numbered copies",
+      "shopAllocationStatement": "500 copies available on our site",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Picorinne soft.",
+        "PixelHeart",
+        "Visco"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/andro-dunos-2-limited-edition-box-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/160739",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Andro Dunos 2 MVS Edition PS4 [EUR]",
+      "edition": "MVS Edition (collector)",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "500",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993810581",
+        "cusa": null,
+        "sku": "160742"
+      },
+      "releaseOrShipDate": "release year 2022",
+      "status": "shipped",
+      "availabilityText": "2 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "EN"
+      ],
+      "printRunStatement": "MVS Edition Limited to 500 numbered copies",
+      "shopAllocationStatement": "250 copies available on our site",
+      "publisherAttribute": [
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Picorinne soft.",
+        "PixelHeart",
+        "Visco"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/andro-dunos-2-mvs-edition-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/160741",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Andro Dunos 2 PS4 [EUR]",
+      "edition": "Standard Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": "0800265940048",
+        "cusa": null,
+        "sku": "247238"
+      },
+      "releaseOrShipDate": "release year 2022",
+      "status": "shipped",
+      "availabilityText": "50 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "EN"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": null,
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Picorinne soft.",
+        "PixelHeart",
+        "Visco"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/andro-dunos-2-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/247237",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Andro Dunos 2 PS4 [EUR] – PXM #12",
+      "edition": "PX Mission #12 limited edition (PixelHeart exclusive cover)",
+      "platform": "PS4",
+      "catalogNumber": "PXM #12",
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993810574",
+        "cusa": null,
+        "sku": "160738"
+      },
+      "releaseOrShipDate": "release year 2022",
+      "status": "shipped",
+      "availabilityText": "71 en stock",
+      "otherPhysicalNoted": "PixelHeart shop (search=PXM) also lists PXM #12 for: SWITCH",
+      "english": "yes",
+      "languagesStated": [
+        "EN"
+      ],
+      "printRunStatement": "Limited to 1000 numbered copies",
+      "shopAllocationStatement": "1000 copies of this edition only available on our website",
+      "publisherAttribute": [
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Picorinne soft.",
+        "PixelHeart",
+        "Visco"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/andro-dunos-2-ps4-eur-pxm12/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/160737",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Astebros PS4 [EUR]",
+      "edition": "Standard Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": false,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993811281",
+        "cusa": null,
+        "sku": "207962"
+      },
+      "releaseOrShipDate": "release year 2024",
+      "status": "shipped",
+      "availabilityText": "176 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "EN"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": null,
+      "publisherAttribute": [
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Neofid Studios"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/astebros-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/207962",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Beyond the Ice Palace 2 PS4 [EUR] – PXM #16",
+      "edition": "PX Mission #16 limited edition (PixelHeart exclusive cover)",
+      "platform": "PS4",
+      "catalogNumber": "PXM #16",
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993811434",
+        "cusa": null,
+        "sku": "239824"
+      },
+      "releaseOrShipDate": "release year 2025",
+      "status": "shipped",
+      "availabilityText": "577 en stock",
+      "otherPhysicalNoted": "PixelHeart shop (search=PXM) also lists PXM #16 for: PS5, SWITCH",
+      "english": "yes",
+      "languagesStated": [
+        "BR",
+        "CH",
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "KO",
+        "PT",
+        "RU"
+      ],
+      "printRunStatement": "Limited to 1000 numbered copies",
+      "shopAllocationStatement": "700 copies of this edition only available on our website",
+      "publisherAttribute": [
+        "PixelHeart",
+        "Pqube"
+      ],
+      "developerAttribute": [
+        "Elite Systems",
+        "Storybird"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/beyond-the-ice-palace-2-ps4-eur-pxm-16/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/239745",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Chronicles of the Wolf PS4 [EUR] – PXM #17",
+      "edition": "PX Mission #17 limited edition (PixelHeart exclusive cover)",
+      "platform": "PS4",
+      "catalogNumber": "PXM #17",
+      "numbered": null,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993811502",
+        "cusa": null,
+        "sku": "248499"
+      },
+      "releaseOrShipDate": "Scheduled for release in late October 2026",
+      "status": "preorder",
+      "availabilityText": "Disponible sur commande",
+      "otherPhysicalNoted": "PixelHeart shop (search=PXM) also lists PXM #17 for: SWITCH, PS5",
+      "english": "yes",
+      "languagesStated": [
+        "BR",
+        "CH",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "JA"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": null,
+      "publisherAttribute": [
+        "PixelHeart",
+        "Pqube"
+      ],
+      "developerAttribute": [
+        "Migami Games"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/chronicles-of-the-wolf-ps4-eur-pxm-17/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/248497",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Demons of Asteborg PS4 [EUR]",
+      "edition": "Standard Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": false,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993811243",
+        "cusa": null,
+        "sku": "207959"
+      },
+      "releaseOrShipDate": "release year 2023",
+      "status": "shipped",
+      "availabilityText": "35 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "BR",
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": null,
+      "publisherAttribute": [
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Neofid Studios"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/demons-of-asteborg-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/207958",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Ganryu 2: Hakuma Kojirō PS4 [EUR]",
+      "edition": "Standard Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": false,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": "3700664530024",
+        "cusa": null,
+        "sku": "247240"
+      },
+      "releaseOrShipDate": "release year 2022",
+      "status": "shipped",
+      "availabilityText": "78 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "JA",
+        "PT"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": null,
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Storybird",
+        "Visco"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/ganryu-2-hakuma-kojiro-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/247239",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Ganryu 2: Hakuma Kojirō PS4 [EUR] – PXM #13",
+      "edition": "PX Mission #13 limited edition (PixelHeart exclusive cover)",
+      "platform": "PS4",
+      "catalogNumber": "PXM #13",
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993811014",
+        "cusa": null,
+        "sku": "178654"
+      },
+      "releaseOrShipDate": "release year 2022",
+      "status": "shipped",
+      "availabilityText": "124 en stock",
+      "otherPhysicalNoted": "PixelHeart shop (search=PXM) also lists PXM #13 for: SWITCH",
+      "english": "yes",
+      "languagesStated": [
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "JA",
+        "PT"
+      ],
+      "printRunStatement": "Limited to 1000 numbered copies",
+      "shopAllocationStatement": "1000 copies of this edition only available on our website",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Storybird",
+        "Visco"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/ganryu-2-hakuma-kojiro-ps4-eur-pxm13/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/178574",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Golden Force Limited Edition Box PS4 [EUR]",
+      "edition": "Limited Edition Box",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "4000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993810529",
+        "cusa": null,
+        "sku": "151931"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "shipped",
+      "availabilityText": "195 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "EN"
+      ],
+      "printRunStatement": "Limited to 4000 numbered copies",
+      "shopAllocationStatement": "2000 copies available on our site",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Storybird"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/golden-force-limited-edition-box-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/151930",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Golden Force Mercenary Edition PS4 [EUR]",
+      "edition": "Mercenary Edition (collector)",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993810659",
+        "cusa": null,
+        "sku": "151934"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "unknown",
+      "availabilityText": "En rupture de stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "EN"
+      ],
+      "printRunStatement": "Wooden Limited box to 1000 numbered copies worldwide",
+      "shopAllocationStatement": "500 copies available on our site",
+      "publisherAttribute": [
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Storybird"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/golden-force-mercenary-edition-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/151933",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Golden Force PS4 [EUR]",
+      "edition": "Limited Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "20000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0800265940055",
+        "cusa": null,
+        "sku": "151929"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "shipped",
+      "availabilityText": "141 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "EN"
+      ],
+      "printRunStatement": "Limited to 20,000 numbered copies",
+      "shopAllocationStatement": "5000 copies available on our site",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Storybird"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/golden-force-standard-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/151927",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Guns N’ Runs PS4 [EUR] – PXM #14",
+      "edition": "PX Mission #14 limited edition (PixelHeart exclusive cover)",
+      "platform": "PS4",
+      "catalogNumber": "PXM #14",
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993811113",
+        "cusa": null,
+        "sku": "190221"
+      },
+      "releaseOrShipDate": "release year 2023",
+      "status": "shipped",
+      "availabilityText": "472 en stock",
+      "otherPhysicalNoted": "PixelHeart shop (search=PXM) also lists PXM #14 for: SWITCH",
+      "english": "yes",
+      "languagesStated": [
+        "EN",
+        "FR"
+      ],
+      "printRunStatement": "Limited to 1000 numbered copies",
+      "shopAllocationStatement": "1000 copies of this edition only available on our website",
+      "publisherAttribute": [
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Statera Studio"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/guns-n-runs-ps4-eur-pxm-14/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/190123",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Okinawa Rush Black Mantis Edition PS4 [EUR]",
+      "edition": "Black Mantis Edition (collector)",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993810505",
+        "cusa": null,
+        "sku": "156291"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "shipped",
+      "availabilityText": "29 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "JA",
+        "PT"
+      ],
+      "printRunStatement": "Limited box to 1000 copies worldwide",
+      "shopAllocationStatement": "500 copies available on our site",
+      "publisherAttribute": [
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Sokaikan"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/okinawa-rush-black-mantis-edition-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/156290",
+      "sourceType": "publisher",
+      "notes": "Page: limited box to 1000 copies worldwide; collector boxes not numbered directly; FuturePak inside has specific numbering."
+    },
+    {
+      "title": "Okinawa Rush Limited Edition Box PS4 [EUR]",
+      "edition": "Limited Edition Box",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "3000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993810482",
+        "cusa": null,
+        "sku": "156289"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "shipped",
+      "availabilityText": "18 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "JA",
+        "PT"
+      ],
+      "printRunStatement": "Limited to 3000 numbered copies",
+      "shopAllocationStatement": "1000 copies available on our site",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Sokaikan"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/okinawa-rush-limited-edition-box-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/156288",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Okinawa Rush PS4 [EUR]",
+      "edition": "Limited Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "20000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0800265939950",
+        "cusa": null,
+        "sku": "156287"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "shipped",
+      "availabilityText": "47 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "JA",
+        "PT"
+      ],
+      "printRunStatement": "Limited to 20,000 numbered copies",
+      "shopAllocationStatement": "5000 copies available on our site",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Sokaikan"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/okinawa-rush-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/156286",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Shing! Limited Edition Box PS4 [EUR]",
+      "edition": "Limited Edition Box",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "1000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993810727",
+        "cusa": null,
+        "sku": "157730"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "shipped",
+      "availabilityText": "31 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "PL",
+        "PT",
+        "RU",
+        "ZH"
+      ],
+      "printRunStatement": "Limited to 1000 numbered copies",
+      "shopAllocationStatement": "500 copies available on our site",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Mass Creation"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/shing-limited-edition-box-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/157729",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Shing! PS4 [EUR]",
+      "edition": "Limited Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "2000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0789993810710",
+        "cusa": null,
+        "sku": "157732"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "shipped",
+      "availabilityText": "97 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "PL",
+        "PT",
+        "RU",
+        "ZH"
+      ],
+      "printRunStatement": "Limited to 2000 numbered copies",
+      "shopAllocationStatement": "1000 copies available on our site",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Mass Creation"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/shing-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/157731",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Tanuki Justice PS4 [EUR]",
+      "edition": "Limited Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "5000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0800265940031",
+        "cusa": null,
+        "sku": "159459"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "shipped",
+      "availabilityText": "28 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "EN"
+      ],
+      "printRunStatement": "Limited to 5000 numbered copies",
+      "shopAllocationStatement": "2000 copies available on our site",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Wonderboy Bobi"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/tanuki-justice-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/159455",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Visco Collection PS4 [EUR]",
+      "edition": "physical edition (cover art by Mr Garcin); no edition name stated",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": "EUR packaging",
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": "256109"
+      },
+      "releaseOrShipDate": "Date de disponibilite a confirmer pour cet article (availability date to be confirmed)",
+      "status": "preorder",
+      "availabilityText": "Disponible sur commande",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "languagesStated": [
+        "Multilingue (no languages named)"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": null,
+      "publisherAttribute": [
+        "PixelHeart",
+        "Pqube"
+      ],
+      "developerAttribute": null,
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/visco-collection-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/256090",
+      "sourceType": "publisher",
+      "notes": "Description lists 7 included games: Andro Dunos, Neo Drift Out, Captain Tomaday, Battle Flipshot, Bang Bead, Goal Goal Goal, Ganryu. Compilation."
+    },
+    {
+      "title": "Wallachia: Reign of Dracula OST BUNDLE PS4",
+      "edition": "OST Bundle (game + 2LP vinyl + 2CD + art print)",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": "EUR packaging",
+      "printRun": "50",
+      "identifiers": {
+        "upc": null,
+        "ean": null,
+        "cusa": null,
+        "sku": "177835"
+      },
+      "releaseOrShipDate": "release year 2022",
+      "status": "unknown",
+      "availabilityText": "En rupture de stock",
+      "otherPhysicalNoted": null,
+      "english": "unknown",
+      "languagesStated": null,
+      "printRunStatement": null,
+      "shopAllocationStatement": "50 bundles available on our site",
+      "publisherAttribute": [
+        "PixelHeart"
+      ],
+      "developerAttribute": [
+        "Migami Games"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/wallachia-reign-of-dracula-ost-bundle-ps4/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/177835",
+      "sourceType": "publisher",
+      "notes": "Page states the bundle includes the Wallachia: Reign of Dracula PS4 [EUR] game; 50 bundles on the site."
+    },
+    {
+      "title": "Wallachia: Reign of Dracula PS4 [EUR]",
+      "edition": "Limited Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": true,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": "5000",
+      "identifiers": {
+        "upc": null,
+        "ean": "0800265940024",
+        "cusa": null,
+        "sku": "159464"
+      },
+      "releaseOrShipDate": "release year 2021",
+      "status": "shipped",
+      "availabilityText": "643 en stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "printRunStatement": "Limited to 5000 numbered copies",
+      "shopAllocationStatement": "2000 copies available on our site",
+      "publisherAttribute": [
+        "Just For Games",
+        "PixelHeart",
+        "Storybird Studio"
+      ],
+      "developerAttribute": [
+        "Migami Games"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/wallachia-reign-of-dracula-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/159463",
+      "sourceType": "publisher"
+    }
+  ],
+  "otherPs4ProductsSoldByShop": [
+    {
+      "title": "Aggelos PS4 [EUR]",
+      "edition": "Standard Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": "5060201659877",
+        "cusa": null,
+        "sku": "114320"
+      },
+      "releaseOrShipDate": "release year 2019",
+      "status": "unknown",
+      "availabilityText": "En rupture de stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "BR",
+        "CN",
+        "DE",
+        "EN",
+        "ES",
+        "IT",
+        "JA",
+        "KO",
+        "PT",
+        "RU"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": "50 copies of this game available on our site",
+      "publisherAttribute": [
+        "Look At My Game",
+        "PQube Limited"
+      ],
+      "developerAttribute": [
+        "Storybird"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/aggelos-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/114320",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Cyberpunk 2077 Collector Edition PS4 [EUR]",
+      "edition": "Bundles/Collectors",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": "3391892006056",
+        "cusa": null,
+        "sku": "171121"
+      },
+      "releaseOrShipDate": "release year 2020",
+      "status": "unknown",
+      "availabilityText": "En rupture de stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "KO",
+        "PL"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": "250 copies of this collector game available on our site",
+      "publisherAttribute": [
+        "CD Projekt"
+      ],
+      "developerAttribute": [
+        "CD Projekt"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/cyberpunk-2077-collector-edition-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/171121",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "The Ninja Saviors: Return of the Warriors PS4 [EUR]",
+      "edition": "Standard Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": "4260558699125",
+        "cusa": null,
+        "sku": "114413"
+      },
+      "releaseOrShipDate": "release year 2019",
+      "status": "unknown",
+      "availabilityText": "En rupture de stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "CN",
+        "EN",
+        "JA",
+        "KO"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": "50 copies of this game available on our site",
+      "publisherAttribute": [
+        "ININ Games",
+        "Just For Games"
+      ],
+      "developerAttribute": [
+        "Taito Corporation",
+        "Tengo Project"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/the-ninja-saviors-return-of-the-warriors-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/114375",
+      "sourceType": "publisher"
+    },
+    {
+      "title": "Toki PS4 [EUR]",
+      "edition": "Standard Edition",
+      "platform": "PS4",
+      "catalogNumber": null,
+      "numbered": null,
+      "region": "EUR packaging; format: FREE REGION",
+      "printRun": null,
+      "identifiers": {
+        "upc": null,
+        "ean": "3760156482866",
+        "cusa": null,
+        "sku": "114347"
+      },
+      "releaseOrShipDate": "release year 2019",
+      "status": "unknown",
+      "availabilityText": "En rupture de stock",
+      "otherPhysicalNoted": null,
+      "english": "yes",
+      "languagesStated": [
+        "DE",
+        "EN",
+        "ES",
+        "FR",
+        "IT",
+        "NL",
+        "PT"
+      ],
+      "printRunStatement": null,
+      "shopAllocationStatement": "50 copies of this game available on our site",
+      "publisherAttribute": [
+        "Microids"
+      ],
+      "developerAttribute": [
+        "Golgoth Studio"
+      ],
+      "sourceUrl": "https://www.pixelheart.eu/en/produit/toki-ps4-eur/",
+      "apiUrl": "https://www.pixelheart.eu/wp-json/wc/store/v1/products/114347",
+      "sourceType": "publisher"
+    }
+  ]
+}

@@ -31,6 +31,10 @@ try{
  await page.getByRole('heading',{name:'Collection Stats',exact:true}).waitFor();
  await page.getByRole('heading',{name:'Collection records · PS4 playtime',exact:true}).waitFor();
  await page.locator('.scstats-tile').filter({hasText:'Longest game'}).waitFor();
+ await page.getByRole('heading',{name:'Completion by limited-print publisher',exact:true}).waitFor();
+ await page.getByRole('heading',{name:'Completion by confirmed region',exact:true}).waitFor();
+ const lrgRow=await page.locator('.scstats-row').filter({hasText:'Limited Run Games'}).first().innerText();
+ if(!/\d[\d,]* \/ \d[\d,]* · \d+\.\d%/.test(lrgRow))throw Error('publisher completion row malformed: '+lrgRow);
  await page.locator('#scstatsYear').selectOption('2026');
  const csv=['Platform,Category,UserRecordType,Title,Country,Publisher,Genre,CreatedAt,Ownership,YourPrice,PricePaid','Sony PlayStation 4,Games,Owned,Game A,USA,Publisher,Action,"Jun 3, 2026",CIB,20,10','Sony PlayStation 4,Games,Owned,Game B,USA,Publisher,Action,"Nov 3, 2025",New,30,0','Nintendo Switch,Games,Owned,Game C,USA,Publisher,RPG,"Jun 4, 2026",CIB,40,?','Sony PlayStation 4,Games,Wishlist,Wish,USA,Publisher,Action,"Jun 3, 2026",CIB,50,?'].join('\r\n');
  await page.locator('#scstatsFile').setInputFiles({name:'2026_12_14_ge_collection.csv',mimeType:'text/csv',buffer:Buffer.from(csv)});

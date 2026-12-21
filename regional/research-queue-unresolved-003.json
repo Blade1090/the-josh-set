@@ -1,0 +1,207 @@
+{
+ "queue": "unresolved-no-regional-evidence",
+ "generated": "2026-12-19",
+ "censusBuild": "shelfcheck-v248",
+ "count": 3,
+ "about": "INCLUDED identities with no regional evidence in any existing repository source.",
+ "rules": [
+  "Research only the identities listed here.",
+  "Keep every existing evidence row; add new evidence with source URLs and product identifiers (PriceCharting id, UPC/EAN/JAN, retailer SKU).",
+  "Distinguish a North American (NTSC-U/C) listing from a specifically verified US release.",
+  "priorLeads are earlier findings that were REJECTED or DEFERRED on independent verification (reason given). They are not evidence; resolve the stated gap or find a different source.",
+  "Never classify a game as import-only because a US match is missing; record not_found instead.",
+  "Do not change Josh Set INCLUDED/EXCLUDED; regional availability is separate from curation."
+ ],
+ "resultCodes": {
+  "us_verified": "US-specific physical release found (US retailer listing, US SKU/UPC, US publisher page). Cite URL.",
+  "na_listing": "North American (NTSC-U/C) physical listing found but US-specific release not verified. Cite URL.",
+  "intl_confirmed": "Physical release confirmed in another region (give region: EU/JP/ASIA/OTHER, English yes/no/unknown). Cite URL.",
+  "package_only": "Playable physically only inside a compilation/bundle (name the package and its regions).",
+  "not_found": "No physical record found after searching. This is NOT a finding of import-only or non-release."
+ },
+ "identities": [
+  {
+   "id": 1793,
+   "title": "YIIK: A Postmodern RPG",
+   "aliases": [
+    "yiik a postmodern rpg"
+   ],
+   "packages": [],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "unknown",
+    "JP": "unknown",
+    "ASIA": "unknown",
+    "OTHER": "unknown"
+   },
+   "evidence": [],
+   "priorLeads": [
+    {
+     "finding": "1793.regional2.1",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": null,
+     "corroborating": [
+      "https://limitedrungames.com/collections/all-in-production/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4",
+      "https://www.ackkstudios.com/news"
+     ],
+     "identifiers": null,
+     "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Limited Run current indexed page says In Production, estimated Oct 1–Dec 31 2026; no manufactured/shipped or in-hand PS4 proof. Do not infer launch from elapsed date.",
+     "file": "regional/research-results-pass-001-verified.json"
+    },
+    {
+     "finding": "1793.1",
+     "decision": "deferred",
+     "proposedRegion": null,
+     "region": null,
+     "url": "https://limitedrungames.com/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4",
+     "corroborating": [
+      "https://www.ackkstudios.com/news"
+     ],
+     "identifiers": null,
+     "reason": "YIIK PS4 physical pre-orders ran Mar-Apr 2026 with no shipping date; Limited Run page shows no fulfillment. Kept unresolved for curator per handoff.",
+     "file": "regional/research-results-unresolved-041-verified.json"
+    },
+    {
+     "finding": "1793.weekend-r0x.1",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": "https://limitedrungames.com/products/yiik-a-postmodern-rpg-standard-edition-switch-ps4",
+     "corroborating": [
+      "https://www.ackkstudios.com/news"
+     ],
+     "identifiers": null,
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): Gap not closed. LRG PS4/Switch Standard Edition still shows In Production (fetched 2026-12-19); Ackk news has only the 2026-03-20 pre-order post, no shipping post. The 2016 LRG PS4/Vita announcement never produced a found release. No compilation found. Not a finding of import-only.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
+    }
+   ],
+   "ask": "Find any physical PS4 release in any region (check compilations/bundles first)."
+  },
+  {
+   "id": 1964,
+   "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+   "aliases": [],
+   "packages": [],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "unknown",
+    "JP": "unknown",
+    "ASIA": "unknown",
+    "OTHER": "unknown"
+   },
+   "evidence": [],
+   "priorLeads": [
+    {
+     "finding": "1964.regional2.1",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": null,
+     "corroborating": [
+      "https://www.strictlylimitedgames.com/en-es/collections/blast-brigade-vs-the-evil-legion-of-dr-cread",
+      "https://www.reddit.com/r/LimitedPrintGames/comments/1rfqw08/blast_brigade_received/",
+      "https://www.reddit.com/r/LimitedPrintGames/comments/1vnjxsa/what_do_you_think_will_happen_to_all_the/"
+     ],
+     "identifiers": null,
+     "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Publisher PS4 editions sold out with no fulfillment proof; collector discussion reports PS5 copies and specifically says PS4 had not printed as of the discussion. Do not treat other platforms or preorders as PS4 shipments.",
+     "file": "regional/research-results-pass-001-verified.json"
+    },
+    {
+     "finding": "1964.1",
+     "decision": "deferred",
+     "proposedRegion": "EU",
+     "region": "EU",
+     "url": "https://pixelhort.shop/products/strictly-limited-blast-brigade-ps4-spiel-limited-edition/",
+     "corroborating": [
+      "https://www.strictlylimitedgames.com/en-gb/collections/strictly-limited/products/blast-brigade-vs-the-evil-legion-of-dr-cread-playstation-4",
+      "https://usk.de/en/usktitle/53087/"
+     ],
+     "identifiers": "USK 53087/23",
+     "reason": "Strictly Limited PS4 page: sold out, release date 2026; shipment unproven (built-in browser).",
+     "file": "regional/research-results-unresolved-041-verified.json"
+    },
+    {
+     "finding": "1964.weekend-r0x.2",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": "https://www.strictlylimitedgames.com/collections/blast-brigade-vs-the-evil-legion-of-dr-cread/products/blast-brigade-vs-the-evil-legion-of-dr-cread-playstation-4",
+     "corroborating": [
+      "https://www.strictlylimitedgames.com/collections/coming-soon"
+     ],
+     "identifiers": "USK 53087/23 (from prior lead)",
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): Still no PS4 shipment proof. SLG's 'Now Shipping' banner names PS5 only; PS4 page remains sold out with a 2026 date. Search snippets of a PSNProfiles thread (403, not read) say SLG told a buyer the PS4 edition is 'still coming', which points to not yet shipped.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
+    }
+   ],
+   "ask": "Find any physical PS4 release in any region (check compilations/bundles first)."
+  },
+  {
+   "id": 1970,
+   "title": "Vesper: Zero Light Edition",
+   "aliases": [],
+   "packages": [],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "unknown",
+    "JP": "unknown",
+    "ASIA": "unknown",
+    "OTHER": "unknown"
+   },
+   "evidence": [],
+   "priorLeads": [
+    {
+     "finding": "1970.regional2.1",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": null,
+     "corroborating": [
+      "https://www.strictlylimitedgames.com/collections/vesper-zero-light-edition",
+      "https://pixelhort.shop/products/strictly-limited-special-limited-edition-vesper-zero-light-ps4-spiel-box/",
+      "https://printrunindex.com/release/slg-vesper-ps4-zero-light-edition",
+      "https://www.reddit.com/r/LimitedPrintGames/comments/1rfqw08/blast_brigade_received/"
+     ],
+     "identifiers": null,
+     "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Publisher category shows both PS4 variants sold out, 'In Stock' applies to art card, not disc. Pixelhort purported in-stock listing has no independent corroborated shipment and questionable inventory claims; do not use as proof. No actual PS4 completed sale or fulfillment found.",
+     "file": "regional/research-results-pass-001-verified.json"
+    },
+    {
+     "finding": "1970.1",
+     "decision": "deferred",
+     "proposedRegion": "EU",
+     "region": "EU",
+     "url": "https://www.strictlylimitedgames.com/collections/all/products/vesper-zero-light-edition-ps4",
+     "corroborating": [
+      "https://www.strictlylimitedgames.com/en-gb/products/vesper-zero-light-edition-special-limited-edition-ps4"
+     ],
+     "identifiers": null,
+     "reason": "Strictly Limited PS4 page: sold out, release Winter 2024/25; sold out is not proof of shipment (built-in browser).",
+     "file": "regional/research-results-unresolved-041-verified.json"
+    },
+    {
+     "finding": "1970.weekend-r0x.3",
+     "decision": "not_found",
+     "proposedRegion": null,
+     "region": null,
+     "url": "https://www.strictlylimitedgames.com/products/vesper-zero-light-edition-ps4",
+     "corroborating": [
+      "https://www.strictlylimitedgames.com/collections/vesper-zero-light-edition"
+     ],
+     "identifiers": null,
+     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): No new shipment evidence. PS4 pages are unchanged (sold out, stale date). Retail stock found only for PS5 (Target, Best Buy CA, VGP). PSNProfiles snippet (403, not read) says SLG says the PS4 edition is still coming and is delayed for patches.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
+    }
+   ],
+   "ask": "Find any physical PS4 release in any region (check compilations/bundles first)."
+  }
+ ]
+}
