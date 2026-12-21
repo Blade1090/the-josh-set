@@ -38,4 +38,25 @@
 
 ## Verification
 
-Results: see "Release verification" below. It is filled in after the tests, the drill and the production check.
+**Release head 164dc52 (clean tree):**
+
+- Test suite: 27/27 passed.
+- Upgrade and rollback drill: v251 → v252 → offline → rollback to v251 → v252 passed. Personal state stayed byte-identical through every step, with 0 page errors. Seeded state: owned 49/50/51, wishlist 53/54, rejected 55; stats 232 of 2,903.
+
+**Deploy:** main a1db2c8 → **3932315**, the merge of release/v252, pushed 2026-12-21. Its merge tree is identical to the tested 164dc52. The GitHub Pages deploy succeeded, and production `version.json` reports `shelfcheck-v252`.
+
+**Production check (2026-12-21):**
+
+- 238 of 238 precached files are byte-identical (sha256) to `git show 3932315:<file>`.
+- Live Chromium:
+  - The service worker is `sw.js?build=shelfcheck-v252`, with the regional layer dated 2026-12-21.
+  - The English tier lists 384 games (109 in v251).
+  - The six grid buttons are in v251 order.
+  - The count check gives 2,903 of 2,903 with 0 unexplained.
+  - Discover opens on `#discover` and shows 2,674 games with no horizontal overflow.
+  - An offline reload works, with 0 console errors.
+- Spot checks:
+  - 201, 2378 and 1546 show "No verified North American physical release" and "English-playable import confirmed".
+  - 1385 shows neither flag.
+
+**Rollback:** `git revert -m 1 3932315`, then push main. v251 clients upgrade back through the normal update prompt, which the drill rehearsed.
