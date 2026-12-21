@@ -9,11 +9,11 @@
 // with a result count, an active-filter summary and Clear all. Defaults are unrestricted (all games, no curator-picks
 // filter). Every v1 filter is kept with the same semantics; readable labels replace raw tags.
 (()=>{
-  const FKEY='shelfcheck.discover.filters.v2',SEEN='shelfcheck.discover.seen.v1',PAGE=40;
+  const FKEY='shelfcheck.discover.filters.v3',SEEN='shelfcheck.discover.seen.v1',PAGE=40;
   const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
   const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-  const DEF={own:'any',genres:[],mechs:[],hMin:'',hMax:'',pMax:'',regionHas:[],noNA:false,regionUnknown:false,eng:'any',lp:'any',pick:false,similar:'',sort:'shuffle'};
+  const DEF={own:'not',genres:[],mechs:[],hMin:'',hMax:'',pMax:'',regionHas:[],noNA:false,regionUnknown:false,eng:'any',lp:'any',pick:false,similar:'',sort:'shuffle'};
   let F={...DEF,...load(FKEY,{})};
   const T=()=>window.SHELFCHECK_DISCOVERY_TAGS||{ids:{},kinds:{}};
   const LP=()=>window.SHELFCHECK_LIMITED_PRINT||{ids:{},publishers:{}};
@@ -36,8 +36,8 @@
     relaxing:'Relaxing',physics:'Physics-based',crafting:'Crafting'};
   const label=t=>LABEL[t]||t.replace(/-/g,' ').replace(/^./,c=>c.toUpperCase());
   const REGION={US:'United States',NA:'North America',EU:'Europe',JP:'Japan',ASIA:'Asia'};
-  const OWN={any:'All games',not:'Not owned',owned:'Owned'};
-  const ENG={any:'Any',likely:'Confirmed or likely (PAL)',stated:'Confirmed only'};
+  const OWN={not:'Not owned',any:'All games',owned:'Owned'};
+  const ENG={any:'Any',stated:'English confirmed for the edition'};
   const LPL={any:'Any','any-lp':'Has a limited-print edition','only-lp':'Limited print only (no verified standard retail)',numbered:'Numbered limited print',none:'No limited-print edition on record'};
   const SORT={shuffle:'Shuffle (unseen first)',shortest:'Shortest first',cheapest:'Cheapest first',verdict:'Curator verdict',title:'Title A–Z'};
 
@@ -55,7 +55,9 @@
     if(f.noNA&&(!r||(r&(RB.US|RB.NA|RB.CA))))return false;
     if(f.regionUnknown&&r)return false;
     const eng=T().ids[x.id]?.[2]||0;
-    if(f.eng==='stated'&&eng<2)return false; if(f.eng==='likely'&&eng<1)return false;
+    // English counts only with edition-specific evidence (2). A PAL release alone (1) is unverified, never English;
+    // the legacy 'likely' value is treated as 'stated'.
+    if((f.eng==='stated'||f.eng==='likely')&&eng<2)return false;
     const lp=LP().ids[x.id];
     if(f.lp==='any-lp'&&!lp)return false;
     if(f.lp==='only-lp'&&!(lp&&(lp[0]&1)&&!(lp[0]&2)))return false;
@@ -91,8 +93,8 @@
 .dz-top h2{margin:0;font-size:1.15rem;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dz-count{flex:0 0 auto;padding:5px 10px;border-radius:999px;background:#1f3150;color:#cfe3ff;font-size:.78rem;font-weight:900;font-variant-numeric:tabular-nums}
 .dz-wrap{max-width:720px;margin:0 auto;padding:12px 14px 80px}
-.dz-cats{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.dz-cats::-webkit-scrollbar{display:none}
-.dz-cat{flex:0 0 auto;display:flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid #3a4558;border-radius:999px;background:#171c25;color:#dfe7f5;font-size:.82rem;font-weight:850;cursor:pointer;white-space:nowrap}
+.dz-cats{display:flex;flex-wrap:wrap;gap:7px;padding:2px 0 8px}
+.dz-cat{flex:0 1 auto;display:flex;align-items:center;gap:5px;padding:8px 11px;border:1px solid #3a4558;border-radius:999px;background:#171c25;color:#dfe7f5;font-size:.82rem;font-weight:850;cursor:pointer;white-space:nowrap}
 .dz-cat[aria-expanded="true"]{background:#28415d;border-color:#80b2ff;color:#fff}.dz-cat .n{min-width:18px;padding:1px 6px;border-radius:999px;background:#68a7ff;color:#04162e;font-size:.7rem;font-weight:950;text-align:center}
 .dz-cat .caret{font-size:.7rem;opacity:.7}
 .dz-panel{margin:2px 0 10px;padding:12px;border:1px solid #2f3a4b;border-radius:14px;background:#141a24}
@@ -112,19 +114,16 @@
 .disc .sum{margin:0;font-weight:900;font-size:1rem}
 .disc .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 4px}.disc .acts button{padding:11px;border-radius:12px;border:1px solid #46556d;background:#1b2230;color:#e1e9f7;font-weight:900;cursor:pointer}
 .disc .acts button[aria-pressed="true"]{background:#28415d;border-color:#80b2ff}
-.disc .res .card{cursor:pointer}.disc .res .card .sub{display:flex;flex-direction:column;gap:4px;color:#aab6c8;font-size:.8rem;line-height:1.3}
-.disc .res .card .ln{display:block}.disc .res .card .tg{color:#8bdcca}.disc .res .card .lp{color:#e9c98a}
-.disc .res .card .fl{display:inline-block;margin:0 4px 0 0;padding:2px 7px;border-radius:6px;font-size:.7rem;font-weight:800;border:1px dashed #46556d;color:#c9d4e5}
-.disc .res .card .fl{margin-bottom:3px}.disc .res .card .fl.nona{border-style:solid;border-color:#7a6a2a;color:#ffe08a}.disc .res .card .fl.eng{border-style:solid;border-color:#2d6344;color:#87efaa}
+.disc .res .card{cursor:pointer}.disc .res .card .sub{display:flex;flex-direction:column;gap:6px}.disc .res .card .facts{display:flex;gap:12px;align-items:baseline}.disc .res .card .pr{font-size:1.02rem;font-weight:900;color:#f4f6fa}.disc .res .card .hr{font-size:.86rem;font-weight:800;color:#aab6c8}.disc .res .card .rg{font-size:.78rem;color:#8e9aad;font-weight:700}.disc .res .card .rg.imp{color:#ffe08a}
 .disc .empty{padding:24px 8px;text-align:center;color:#8e9aad}
 .disc .more{width:100%;margin:12px 0;padding:13px;border-radius:12px;border:1px solid #46556d;background:#1b2230;color:#e1e9f7;font-weight:900;cursor:pointer}
-@media(min-width:900px){.dz-wrap{max-width:1100px}.dz-cats{flex-wrap:wrap;overflow:visible}.disc .res{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}.disc .res .card{margin:7px 0}}`;
+@media(min-width:900px){.dz-wrap{max-width:1100px}.disc .res{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}.disc .res .card{margin:7px 0}}`;
   document.head.appendChild(st);
 
   let screen=null,openCat=null,hand=null,shown=PAGE,lastList=[];
-  const CATS=[['own','Collection'],['genre','Genre'],['play','Gameplay'],['len','Length & price'],['region','Region & language'],['lp','Limited print'],['sim','Similar to']];
+  const CATS=[['own','Collection'],['genre','Genre'],['play','Gameplay'],['len','Length & price'],['region','Region & English'],['lp','Limited print'],['sim','Similar to']];
   const chip=(group,val,text,on)=>`<button type="button" class="chip" data-g="${group}" data-v="${E(val)}" aria-pressed="${on}">${E(text)}</button>`;
-  const catCount=k=>({own:(F.own!=='any'?1:0)+(F.pick?1:0),genre:F.genres.length,play:F.mechs.length,len:(F.hMin!==''||F.hMax!==''?1:0)+(F.pMax!==''?1:0),
+  const catCount=k=>({own:(F.own!==DEF.own?1:0)+(F.pick?1:0),genre:F.genres.length,play:F.mechs.length,len:(F.hMin!==''||F.hMax!==''?1:0)+(F.pMax!==''?1:0),
     region:F.regionHas.length+(F.noNA?1:0)+(F.regionUnknown?1:0)+(F.eng!=='any'?1:0),lp:F.lp!=='any'?1:0,sim:F.similar?1:0}[k]);
   function panels(){
     const kinds=T().kinds,byLabel=(a,b)=>label(a).localeCompare(label(b));
@@ -137,7 +136,7 @@
 <h4>Price</h4><div class="row">Under $<input type="number" min="0" id="dPMax" value="${E(F.pMax)}" placeholder="any" aria-label="Maximum price"></div><p class="hint">Games without a known length or price are left out while these are set.</p>`,
       region:`<h4>Confirmed physical release in</h4><div class="chips">${Object.entries(REGION).map(([k,l])=>chip('regionHas',k,l,F.regionHas.includes(k))).join('')}</div>
 <h4>Evidence</h4><div class="chips">${chip('noNA','1','No verified North American physical release',F.noNA)}${chip('regionUnknown','1','Regional information unknown',F.regionUnknown)}</div>
-<h4>English on the import edition</h4><div class="chips">${Object.entries(ENG).map(([v,l])=>chip('eng',v,l,F.eng===v)).join('')}</div>
+<h4>English</h4><div class="chips">${Object.entries(ENG).map(([v,l])=>chip('eng',v,l,F.eng===v)).join('')}</div><p class="hint">English counts as confirmed only where it is stated for that specific edition. A European (PAL) release alone is English unverified.</p>
 <p class="hint">Regions list confirmed physical PS4 releases only. A missing region means it is not verified yet, not that the game was never released there, and no filter here means “exclusive”.</p>`,
       lp:`<h4>Limited-print editions</h4><div class="chips">${Object.entries(LPL).map(([v,l])=>chip('lp',v,l,F.lp===v)).join('')}</div><p class="hint">“Limited print only” means no standard retail edition has been verified yet.</p>`,
       sim:`<h4>Games similar to</h4><input type="search" id="dSim" list="dSimList" value="${E(F.similar)}" placeholder="Type a game title"><datalist id="dSimList">${items.filter(x=>x.set==='INCLUDED').map(x=>`<option value="${E(x.title)}">`).join('')}</datalist><p class="hint" id="dSimWhy"></p>`
@@ -145,7 +144,7 @@
   }
   function activeChips(base){
     const a=[];const add=(text,undo)=>a.push([text,undo]);
-    if(F.own!=='any')add(OWN[F.own],()=>F.own='any');
+    if(F.own!==DEF.own)add(OWN[F.own],()=>F.own=DEF.own);
     if(F.pick)add('Curator picks',()=>F.pick=false);
     for(const g of F.genres)add(label(g),()=>F.genres=F.genres.filter(x=>x!==g));
     for(const m of F.mechs)add(label(m),()=>F.mechs=F.mechs.filter(x=>x!==m));
@@ -154,7 +153,7 @@
     for(const k of F.regionHas)add(`Physical in ${REGION[k]}`,()=>F.regionHas=F.regionHas.filter(x=>x!==k));
     if(F.noNA)add('No verified N. American release',()=>F.noNA=false);
     if(F.regionUnknown)add('Region unknown',()=>F.regionUnknown=false);
-    if(F.eng!=='any')add(`English: ${ENG[F.eng].toLowerCase()}`,()=>F.eng='any');
+    if(F.eng!=='any')add('English confirmed',()=>F.eng='any');
     if(F.lp!=='any')add(LPL[F.lp],()=>F.lp='any');
     if(F.similar)add(`Similar to ${base?base.title:F.similar}`,()=>F.similar='');
     return a;
@@ -162,14 +161,12 @@
   function card(x){
     const c=window.SHELFCHECK_COVER_POLICY?.displayCoverFor?window.SHELFCHECK_COVER_POLICY.displayCoverFor(x).url:window.SHELFCHECK_COVER_ART?.coverFor?.(x);
     const h=hours(x),p=price(x),o=owned(x),I=window.SHELFCHECK_EDITION_INFO?.info?.(x);
-    const facts=[h?`~${h.toFixed(h<10?1:0)}h main story`:'Length unknown',p?`CIB $${p.toFixed(2)}`:'Price unknown'].join(' · ');
-    const reg=I?.regions?.length?'Physical: '+I.regions.map(g=>g.name+(g.via?' (bundle/edition)':'')).join(', '):'Physical release regions: unknown';
-    const flags=(I?.status||[]).filter(s=>s.k!=='englikely'||!(I?.regions||[]).some(g=>g.k==='US'||g.k==='NA')).map(s=>`<span class="fl ${s.k}">${E(s.text)}</span>`).join('');
-    const L=I?.limited;const lp=L?`Limited print: ${L.publishers.join(' / ')}${L.numbered?' (numbered)':''} · ${L.retail?'standard retail edition also verified':L.onlyLimited?(L.otherRegions.length?`other physical releases confirmed in ${L.otherRegions.join(', ')}`:'no standard retail edition verified'):'retail status unknown'}`:'';
-    const tg=tagsOf(x).slice(0,4).map(label).join(' · ');
+    const facts=[h?`~${h.toFixed(h<10?1:0)}h`:'Length ?',p?`$${p.toFixed(2)}`:'Price ?'];
+    const R=I?.regions||[],na=R.some(g=>g.k==='US'||g.k==='NA'),SHORT={US:'US',NA:'N. America',EU:'Europe',JP:'Japan',ASIA:'Asia',OTHER:'Other'};
+    const reg=!R.length?'Region unknown':(na?'':'Import \u00b7 ')+R.map(g=>SHORT[g.k]).join(' \u00b7 ');
     return `<article class="card dcard${o?' cover-owned':''}" data-id="${x.id}" tabindex="0" role="button" aria-label="${E(x.title)}"><div class="cover-shell">${c?`<img src="${E(c)}" alt="" loading="lazy">`:'<div class="cover-fallback">COVER<br>NEEDED</div>'}</div>
 <div class="top"><b>${E(x.title)}</b><span class="badge ${o?'OWNED':'NEEDED'}">${o?'OWNED':'NEEDED'}</span></div>
-<div class="sub"><span class="ln">${E(facts)}</span><span class="ln">${E(reg)}</span>${flags?`<span class="ln">${flags}</span>`:''}${lp?`<span class="ln lp">${E(lp)}</span>`:''}${tg?`<span class="ln tg">${E(tg)}</span>`:''}</div></article>`;
+<div class="sub"><span class="facts"><span class="pr">${E(facts[1])}</span><span class="hr">${E(facts[0])}</span></span><span class="rg${na?'':' imp'}">${E(reg)}</span></div></article>`;
   }
   function build(){
     screen=document.createElement('section');screen.id='discoverScreen';screen.className='disc disc-screen';screen.hidden=true;
@@ -199,7 +196,7 @@ ${CATS.map(([k])=>`<div class="dz-panel" id="dzp-${k}" ${openCat===k?'':'hidden'
     set('#dHMin',F.hMin);set('#dHMax',F.hMax);set('#dPMax',F.pMax);set('#dSim',F.similar);set('#dSort',F.sort);
     const why=screen.querySelector('#dSimWhy');if(why)why.textContent=base?`Ranked by shared tags with ${base.title}: ${tagsOf(base).map(label).join(', ')||'no tags'}`:F.similar?'No matching game title.':'';
     const act=activeChips(base);
-    screen.querySelector('#dActive').innerHTML=act.length?act.map(([t],i)=>`<button type="button" class="on" data-undo="${i}" aria-label="Remove filter ${E(t)}">${E(t)} <b aria-hidden="true">×</b></button>`).join('')+`<button type="button" class="dz-clear" id="dReset">Clear all</button>`:'<span class="none">No filters: showing every game in your collection scope.</span>';
+    screen.querySelector('#dActive').innerHTML=act.length?act.map(([t],i)=>`<button type="button" class="on" data-undo="${i}" aria-label="Remove filter ${E(t)}">${E(t)} <b aria-hidden="true">×</b></button>`).join('')+`<button type="button" class="dz-clear" id="dReset">Clear all</button>`:`<span class="none">${F.own==='not'?'Showing every game you don’t own yet.':F.own==='owned'?'Showing games you own.':'Showing every game in your collection scope.'}</span>`;
     screen._undo=act.map(a=>a[1]);
     const n=list.length.toLocaleString();
     screen.querySelector('#dCount').textContent=n;

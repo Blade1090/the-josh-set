@@ -137,3 +137,21 @@ The layout:
 1. **Approve the visuals?** Merge and deploy only on your yes.
 2. **Discover default:** "All games" now, per the brief. Should it instead open on *Not owned* (the v250 default), still without Curator Picks?
 3. **The 98-row regional queue:** confirm or reject the PriceCharting-page-only Japan/Asia releases and the bundle-only regions.
+
+## Revision 2 (after Josh's review, 2026-12-21)
+
+- **Approved as built:** the homepage grid and the Physical Editions panel. Both are unchanged.
+- **Discover cards simplified:**
+  - Each card shows artwork, title, OWNED/NEEDED, price, playtime and one short region line (e.g. `US · Europe`, or `Import · Japan` in amber when there's no North American evidence).
+  - Evidence flags, limited-print status, tags and bundle notes moved to the game detail panel.
+- **Filter categories** wrap onto three rows on mobile, with no horizontal scrolling (the test checks this). "Region & language" is now "Region & English".
+- **Defaults:**
+  - Discover opens on **Not owned**, with **Curator Picks off**. Filters are saved under a new key, `filters.v3`, so earlier choices don't carry over.
+  - The active-filter summary lists only changes from the default, and Clear all returns to it.
+- **English:**
+  - A PAL release no longer counts as English. Without edition-specific evidence, games show **English unverified**.
+  - The Discover English filter now offers only "English confirmed for the edition". The old "likely" value behaves the same as "confirmed".
+  - Effect: the brief's example query (unowned English-playable European platformers, no North American release) now returns 0 games, where PAL inference returned 15.
+  - The data file is unchanged. Its PAL "likely" value (1) is simply no longer read as English.
+- **Price note:** no longer calls a listing "North American" just because PriceCharting's console name is "Playstation 4". It now says, e.g., *Price is for the listing "Endocrisis"*.
+- **Regional research queue (98 rows):** deferred to a separate task.

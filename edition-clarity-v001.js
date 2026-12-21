@@ -4,7 +4,8 @@
 //     region is confirmed only through a bundle or special edition;
 //   - "No verified North American physical release" only as a statement about evidence, never as "not released" or
 //     "exclusive";
-//   - English: confirmed for an import edition, likely (PAL default), or unknown;
+//   - English: confirmed only with edition-specific evidence, otherwise "English unverified" (a PAL release alone is
+//     never treated as English);
 //   - limited-print editions on record versus verified standard retail alternatives (publisher, and region where the
 //     source states one);
 //   - which listing the displayed price belongs to, so it is not read as the price of every edition.
@@ -29,8 +30,7 @@
     else if(!na)status.push({k:'nona',text:'No verified North American physical release'});
     if(r&&!na){
       if(eng===2)status.push({k:'eng',text:'English-playable import confirmed'});
-      else if(eng===1)status.push({k:'englikely',text:'English likely (PAL release) — check the edition'});
-      else status.push({k:'engunknown',text:'English support unknown'});
+      else status.push({k:'engunverified',text:'English unverified'});
     }
     const lp=window.SHELFCHECK_LIMITED_PRINT?.ids?.[id]||null,ed=window.SHELFCHECK_EDITIONS?.lp?.[id]||null;
     let limited=null;
@@ -48,7 +48,8 @@
     if(!p||!(Number(p.m)>0))return '';
     const n=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
     const listing=p.pc&&!/shelfcheck online/i.test(p.pc)?p.pc:(p.t||x.title);
-    const market=/^playstation 4$/i.test(p.c||'')?'North American ':/pal/i.test(p.c||'')?'PAL ':/jp|japan/i.test(p.c||'')?'Japanese ':'';
+    // PriceCharting's plain "Playstation 4" console name is not treated as proof of a North American edition.
+    const market=/pal/i.test(p.c||'')?'PAL ':/jp|japan/i.test(p.c||'')?'Japanese ':'';
     const differs=n(listing)!==n(x.title);
     if(!lim&&!differs)return '';
     return `Price is for the ${market}listing “${listing}”${lim?'. Limited-print and standard retail copies sell at different prices, so it does not apply to every edition.':'; other editions may differ.'}`;
@@ -77,7 +78,7 @@ ${lpHtml}<p class="ed-foot">A missing region means it is not verified yet, not t
 .ed-row{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}.ed-chip{padding:5px 9px;border-radius:999px;background:#1f2a3b;border:1px solid #3a4a63;font-size:.76rem;font-weight:800;color:#e1e9f7}
 .ed-flag{padding:5px 9px;border-radius:8px;font-size:.74rem;font-weight:800;background:#1b2230;color:#c9d4e5;border:1px dashed #46556d}
 .ed-flag.ed-nona{border-style:solid;border-color:#7a6a2a;color:#ffe08a;background:#2a2410}.ed-flag.ed-eng{border-style:solid;border-color:#2d6344;color:#87efaa;background:#13281d}
-.ed-flag.ed-englikely{color:#cfe3ff}.ed-price-note{margin:-4px 0 10px;font-size:.76rem;color:#9fb0c6;line-height:1.35}`;
+.ed-price-note{margin:-4px 0 10px;font-size:.76rem;color:#9fb0c6;line-height:1.35}`;
   document.head.appendChild(st);
   window.SHELFCHECK_EDITION_INFO={info,panel,priceNote};
   if(typeof detail!=='function')return;

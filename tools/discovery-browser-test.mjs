@@ -31,18 +31,21 @@ try {
     const h = (x) => { const n = Number(hltbFor(x)?.a); return Number.isFinite(n) && n > 0 ? n : null; };
     const p = (x) => { const n = Number(priceFor(x)?.m); return Number.isFinite(n) && n > 0 ? n : null; };
     // Brief example: unowned, English-playable European physical platformers lasting 5-15 hours, under $30, with no
-    // verified North American physical release.
-    const ex = { own: 'not', genres: ['platformer'], hMin: '5', hMax: '15', pMax: '30', regionHas: ['EU'], noNA: true, eng: 'likely' };
+    // verified North American physical release. English needs edition-specific evidence (2); PAL alone (1) does not count.
+    const ex = { own: 'not', genres: ['platformer'], hMin: '5', hMax: '15', pMax: '30', regionHas: ['EU'], noNA: true, eng: 'stated' };
+    const legacyLikely = inc.filter((x) => D.matches(x, { ...ex, eng: 'likely' })).length, palOnly = inc.filter((x) => D.matches(x, { regionHas: ['EU'], noNA: true, eng: 'stated' }) && (T[x.id]?.[2] || 0) < 2).length;
     const indep = inc.filter((x) => !own(x) && (T[x.id]?.[0] || []).includes('platformer') && h(x) != null && h(x) >= 5 && h(x) <= 15 && p(x) != null && p(x) <= 30
-      && (RM.get(x.id) || 0) & RB.EU && !((RM.get(x.id) || 0) & (RB.US | RB.NA | RB.CA)) && (T[x.id]?.[2] || 0) >= 1).map((x) => x.id).sort((a, b) => a - b);
+      && (RM.get(x.id) || 0) & RB.EU && !((RM.get(x.id) || 0) & (RB.US | RB.NA | RB.CA)) && (T[x.id]?.[2] || 0) >= 2).map((x) => x.id).sort((a, b) => a - b);
     const eng = inc.filter((x) => D.matches(x, ex)).map((x) => x.id).sort((a, b) => a - b);
     const notOwned = D.count({ own: 'not' }), all = D.count({ own: 'any' }), ownedN = D.count({ own: 'owned' });
     const lpOnly = D.count({ own: 'any', lp: 'only-lp' }), lpAny = D.count({ own: 'any', lp: 'any-lp' }), lpNone = D.count({ own: 'any', lp: 'none' });
     const rejectedLeak = items.filter((x) => window.SHELFCHECK_REJECT?.isRejected?.(x.id)).some((x) => D.matches(x, { own: 'any' }));
     const excludedLeak = items.filter((x) => x.set !== 'INCLUDED').some((x) => D.matches(x, { own: 'any' }));
-    return { indep, eng, notOwned, all, ownedN, lpOnly, lpAny, lpNone, rejectedLeak, excludedLeak, inc: inc.length };
+    return { legacyLikely, palOnly, indep, eng, notOwned, all, ownedN, lpOnly, lpAny, lpNone, rejectedLeak, excludedLeak, inc: inc.length };
   });
   assert.deepEqual(r.eng, r.indep, 'brief example query matches an independent computation');
+  assert.equal(r.legacyLikely, r.eng.length, 'legacy "likely" English filter no longer infers English from PAL');
+  assert.equal(r.palOnly, 0, 'English filter never admits a game without edition-specific English evidence');
   assert.equal(r.notOwned + r.ownedN, r.all, 'owned + not owned = any');
   assert.equal(r.all, r.inc, 'any = in-scope INCLUDED minus personal rejections');
   assert.equal(r.lpAny + r.lpNone, r.all, 'limited-print partition');
@@ -50,7 +53,7 @@ try {
   assert.equal(r.rejectedLeak, false, 'personal rejections never appear'); assert.equal(r.excludedLeak, false, 'EXCLUDED never appears');
 
   // UI: open, filter by a chip, deal repeatedly without repeats until the pool is exhausted.
-  await page.evaluate(() => { localStorage.removeItem('shelfcheck.discover.seen.v1'); localStorage.removeItem('shelfcheck.discover.filters.v2'); });
+  await page.evaluate(() => { localStorage.removeItem('shelfcheck.discover.seen.v1'); localStorage.removeItem('shelfcheck.discover.filters.v3'); });
   await page.locator('#discoverBtn').click();
   await page.getByRole('heading', { name: 'Discover games', exact: true }).waitFor();
   await page.locator('.dz-cat[data-cat="own"]').click();
