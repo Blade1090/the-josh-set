@@ -62,7 +62,8 @@ try {
   console.log(`drill ${B_OLD} -> ${B_NEW} -> ${B_OLD} -> ${B_NEW}`);
   await page.goto(base, { waitUntil: 'domcontentloaded' }); await ready();
   const s0 = await settleOn(B_OLD); log('installed', B_OLD, JSON.stringify(s0));
-  assert.equal(s0.discoverButton, false, 'production build has no Discover button');
+  // The old build's own UI fingerprint (Discover button present? which app-update file?), compared after rollback.
+  // No assumption about which release the old build is (v248 had no Discover button; v249+ do).
 
   // Seed personal state through the production build's own APIs.
   const seeded = await page.evaluate(() => {
@@ -81,6 +82,7 @@ try {
 
   root = NEW; const s1 = await settleOn(B_NEW); log('upgraded to', B_NEW, JSON.stringify(s1));
   assert.equal(s1.discoverButton, true, 'release candidate UI is live after the upgrade');
+  assert.notEqual(s1.appUpdate, s0.appUpdate, 'the new build serves its own app-update file');
   assert.equal(await personal(), before, 'personal state identical after upgrade');
   // Use the new features, then confirm they did not write personal state.
   await page.evaluate(() => { window.SHELFCHECK_DISCOVER?.open?.(); document.getElementById('dlg')?.close?.(); window.SHELFCHECK_ROULETTE?.openShelfRoulette?.(); document.getElementById('dlg')?.close?.(); });
@@ -98,7 +100,7 @@ try {
   await ctx.setOffline(false);
 
   root = OLD; const s2 = await settleOn(B_OLD); log('rolled back to', B_OLD, JSON.stringify(s2));
-  assert.equal(s2.discoverButton, false, 'production UI is back after rollback');
+  assert.deepEqual([s2.discoverButton, s2.appUpdate], [s0.discoverButton, s0.appUpdate], 'production UI is back after rollback');
   assert.equal(await personal(), before, 'personal state identical after rollback');
 
   root = NEW; const s3 = await settleOn(B_NEW); log('re-upgraded to', B_NEW, JSON.stringify(s3));

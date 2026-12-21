@@ -1,10 +1,11 @@
 # Release candidate v249 (prepared 2026-12-20)
 
-**Branch `release/rc-2026-12-21-v249`, commit 2cf7e24.** It contains PR #165 (`weekend/integration-2026-12-19`,
-a5b2338) plus four RC commits. **Not merged, not deployed.** Merging to `main` deploys, because Pages publishes every
+**Branch `release/rc-2026-12-21-v249`.** It contains PR #165 (`weekend/integration-2026-12-19`,
+a5b2338) plus the RC commits below. **Not merged, not deployed.** Merging to `main` deploys, because Pages publishes every
 push to main, so it waits for Josh's explicit approval.
 
-- Base: production `main` c096381 (v248). The RC is 41 commits ahead and 0 behind. No pricing, census or artwork
+- Base: production `main` c096381 (v248). The final RC head is 44 commits ahead and 0 behind: 41 at 2cf7e24, then
+  this doc (9860bb8), the GameEye Wolfenstein alias (929a329) and this doc update. No pricing, census or artwork
   branch holds approved work beyond main: the pricing branches are all already in main.
 
 ## Release notes (what users see)
@@ -31,6 +32,7 @@ push to main, so it waits for Josh's explicit approval.
 | 022378d | **Fix (from the independent audit):** pass #16 moved owned and wishlist marks, but not played/beaten. A duplicate marked played or beaten lost that mark on its keeper. Now all four move. A new browser check fails on the old code and passes on the fix. |
 | 4ec8c3c | Stale "not wired" header on the limited-print layer (cosmetic). |
 | f437484 | `tools/pwa-upgrade-rollback-drill.mjs`: a real upgrade/rollback drill. |
+| 929a329 | **GameEye import alias (Josh, 2026-12-20):** GameEye's "Wolfenstein: The New Order / The Old Blood" now imports as the existing product Wolfenstein: The Two Pack (1442 + 1443) instead of landing in the unresolved list. Lookup alias only; no census change. A separately owned The New Order still counts once. New test `gameeye-wolfenstein-alias-test` uses the original GameEye title and fails without the alias. **An earlier import that left this row unresolved is fixed by re-importing the GameEye CSV.** |
 | 2cf7e24 | One release name, `shelfcheck-v249`, in `sw.js`, `version.json` (released 2026-12-21) and app-update BUILD. Cache-bust values: app-update `v=9`, pass v008 `v=2`, limited-print layer `v=3`. |
 
 ## Independent audit of PR #165 (separate reviewer, runtime files only)
@@ -46,7 +48,10 @@ push to main, so it waits for Josh's explicit approval.
   - Each Discover chip click re-renders a datalist of about 2,900 entries.
   - The progress handler scans products for the 532 identities outside the North America scope.
 
-## Verification on the exact RC commit (2cf7e24, clean tree)
+## Verification on 2cf7e24 (clean tree)
+The full suite and the PWA drill were rerun on the final branch head before merging. That head's hash and results
+are recorded in the merge commit message.
+
 - **Regression suite: 25/25 PASS.** Includes:
   - census determinism: 20/20 runs, INCLUDED 2903;
   - collection scope: World 2903 default, North America 2371;
