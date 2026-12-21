@@ -22,7 +22,7 @@
 // Nothing in this file reads, writes or clears localStorage, sessionStorage keys other than its own
 // reload guard, or IndexedDB.
 (()=>{
-  const BUILD='shelfcheck-v250';
+  const BUILD='shelfcheck-v251';
   window.SHELFCHECK_BUILD=BUILD;
   const sw='serviceWorker' in navigator?navigator.serviceWorker:null;
   const WORKER_URL='sw.js?build='+BUILD;
