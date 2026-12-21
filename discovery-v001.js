@@ -116,7 +116,7 @@
 .disc .acts button[aria-pressed="true"]{background:#28415d;border-color:#80b2ff}
 .disc .res .card{cursor:pointer}.disc .res .card .sub{display:flex;flex-direction:column;gap:6px}.disc .res .card .facts{display:flex;gap:12px;align-items:baseline}.disc .res .card .pr{font-size:1.02rem;font-weight:900;color:#f4f6fa}.disc .res .card .hr{font-size:.86rem;font-weight:800;color:#aab6c8}.disc .res .card .rg{font-size:.78rem;color:#8e9aad;font-weight:700}.disc .res .card .rg.imp{color:#ffe08a}
 .disc .empty{padding:24px 8px;text-align:center;color:#8e9aad}
-.disc .chip.preset{border-style:dashed}.disc .chip.del{padding:6px 9px;color:#ff9b9b}.disc .saved-row{display:inline-flex;gap:2px}
+.disc .chip.preset{border-style:dashed}.disc .chip.del{padding:6px 12px;min-width:38px;min-height:36px;color:#ff9b9b;flex:none}.disc .saved-row{display:inline-flex;gap:2px;max-width:100%;min-width:0}.disc .saved-row .chip:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .disc .al{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;font-size:.8rem;padding:6px 0;border-bottom:1px solid #263142}.disc .al.hit{color:#f5c542;font-weight:850}.disc .al input{width:70px}
 .discover-entry-btn .bell{margin-left:6px;padding:1px 7px;border-radius:999px;background:#04121f;color:#f5c542;font-size:.8rem}
 .disc .more{width:100%;margin:12px 0;padding:13px;border-radius:12px;border:1px solid #46556d;background:#1b2230;color:#e1e9f7;font-weight:900;cursor:pointer}
