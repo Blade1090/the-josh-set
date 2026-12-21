@@ -163,7 +163,7 @@
     const h=hours(x),p=price(x),o=owned(x),I=window.SHELFCHECK_EDITION_INFO?.info?.(x);
     const facts=[h?`~${h.toFixed(h<10?1:0)}h`:'Length ?',p?`$${p.toFixed(2)}`:'Price ?'];
     const R=I?.regions||[],na=R.some(g=>g.k==='US'||g.k==='NA'),SHORT={US:'US',NA:'N. America',EU:'Europe',JP:'Japan',ASIA:'Asia',OTHER:'Other'};
-    const reg=!R.length?'Region unknown':(na?'':'Import \u00b7 ')+R.map(g=>SHORT[g.k]).join(' \u00b7 ');
+    const reg=!R.length?'Region unknown':R.map(g=>SHORT[g.k]).join(' \u00b7 ')+(na?'':' \u00b7 NA unverified');
     return `<article class="card dcard${o?' cover-owned':''}" data-id="${x.id}" tabindex="0" role="button" aria-label="${E(x.title)}"><div class="cover-shell">${c?`<img src="${E(c)}" alt="" loading="lazy">`:'<div class="cover-fallback">COVER<br>NEEDED</div>'}</div>
 <div class="top"><b>${E(x.title)}</b><span class="badge ${o?'OWNED':'NEEDED'}">${o?'OWNED':'NEEDED'}</span></div>
 <div class="sub"><span class="facts"><span class="pr">${E(facts[1])}</span><span class="hr">${E(facts[0])}</span></span><span class="rg${na?'':' imp'}">${E(reg)}</span></div></article>`;

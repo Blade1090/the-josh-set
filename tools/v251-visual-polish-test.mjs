@@ -93,6 +93,7 @@ for (const [name, viewport] of [['mobile', { width: 390, height: 844 }], ['deskt
       count: Number(document.getElementById('dCount').textContent.replace(/,/g, '')), unrestricted: D.count({}), any: D.count({ own: 'any' }), notOwned: D.count({ own: 'not' }), defaults: [D.defaults.own, D.defaults.pick],
       catsOverflow: (() => { const c = s.querySelector('.dz-cats'); return c.scrollWidth - c.clientWidth; })(), catsInView: [...s.querySelectorAll('.dz-cat')].every((b) => { const r = b.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth; }),
       cardLines: [...s.querySelectorAll('.res .card.dcard')].slice(0, 20).map((c) => [c.querySelectorAll('.sub > span').length, !!c.querySelector('.pr'), !!c.querySelector('.hr'), !!c.querySelector('.rg'), c.querySelectorAll('.fl,.lp,.tg').length]),
+      regionLines: [...s.querySelectorAll('.res .card.dcard .rg')].map((r) => [r.textContent, r.classList.contains('imp')]),
       openPanels: [...s.querySelectorAll('.dz-panel')].filter((p) => !p.hidden).length, none: !!s.querySelector('.dz-active .none'),
       chipText: [...s.querySelectorAll('.chip')].map((c) => c.textContent.trim()), cards: s.querySelectorAll('.res .card.dcard .cover-shell').length };
   });
@@ -103,6 +104,7 @@ for (const [name, viewport] of [['mobile', { width: 390, height: 844 }], ['deskt
   assert.ok(d.count < d.any && d.any === cc.personalWorld, 'All games = personal World count');
   assert.ok(d.catsOverflow <= 0 && d.catsInView, 'filter categories wrap: no horizontal scrolling');
   for (const l of d.cardLines) assert.deepEqual(l, [2, true, true, true, 0], 'card shows price, playtime and one concise region line only');
+  for (const [t, imp] of d.regionLines) { assert.doesNotMatch(t, /Import/, 'no "Import" wording'); if (imp) assert.match(t, / · NA unverified$/, `non-NA line reads "[region] · NA unverified": ${t}`); }
   assert.equal(d.openPanels, 0, 'filter categories start collapsed'); assert.ok(d.none, 'no active filters');
   assert.ok(d.cards >= 20, 'results use the ShelfCheck game cards with artwork');
   const raw = d.chipText.filter((t) => /^[a-z]+(-[a-z]+)+$/.test(t) || /^[a-z]/.test(t));

@@ -142,7 +142,7 @@ The layout:
 
 - **Approved as built:** the homepage grid and the Physical Editions panel. Both are unchanged.
 - **Discover cards simplified:**
-  - Each card shows artwork, title, OWNED/NEEDED, price, playtime and one short region line (e.g. `US · Europe`, or `Import · Japan` in amber when there's no North American evidence).
+  - Each card shows artwork, title, OWNED/NEEDED, price, playtime and one short region line (e.g. `US · Europe`, or `Japan · NA unverified` in amber when there's no North American evidence, so the line never implies exclusivity).
   - Evidence flags, limited-print status, tags and bundle notes moved to the game detail panel.
 - **Filter categories** wrap onto three rows on mobile, with no horizontal scrolling (the test checks this). "Region & language" is now "Region & English".
 - **Defaults:**
