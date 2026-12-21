@@ -20,7 +20,23 @@
   - **183 remain** (140 Europe, 43 Japan), in `rerun-queue.json`. 46 of them were never reached, mostly Strictly Limited, Super Rare, Signature Edition and First Press titles behind HTTP 429.
 - **Curator decisions:** all consolidated in `docs/curator-review-queue.md`.
 
-## Resume (pass 3)
+## Pass 3 and v252 (2026-12-21)
+
+- **F1 approved and deployed as v252** (main 3932315). The 275 identities from passes 1–2 are live.
+- **Pass 3: DONE** on branch `research/english-pass3-2026-12-21`.
+  - Three batches (`english-verified-r3-{eu,boutique,jp}.json`): 22 English yes, 21 of them verified. Ninja JaJaMaru stays a lead because its page returned 429.
+  - Second check: 299 of 308 English proposals pass. Two of the failures were transient Tesura fetch errors, and both pages were re-read live.
+- **Pass-3 integration: prepared, NOT merged.**
+  - Branch `integration/english-pass3-2026-12-21`, from main v252.
+  - It adds `regional/research-results-english-pass3-2026-12-21-verified.json`: 21 findings, **additive**.
+    - The v252 file is untouched.
+    - A later fetch failure does not revoke evidence that already verified. A full fresh rebuild would have dropped 2–3 live findings on network errors alone.
+  - Semantic diff against main: 21 EU likely→yes, 0 regressions, membership 0, status 0.
+- **Still open:** 162 targets (`rerun-queue.json` minus pass 3). These are mostly behind 429 or CAPTCHA (Strictly Limited, Super Rare, LRG, Galaxus), or have shop pages that list only a local language.
+- **Curator:** recommendations with live-quote checks are in `docs/curator-recommendations-2026-12-21.md`.
+- **Known v252 card bug:** a "Region unknown" card in Discover is styled as an import. It is fixed on the dev branch (7862c4c) and ships with the next release.
+
+## Resume (pass 3, kept for reference)
 
 1. Research `rerun-queue.json` into `intake/english-results-r3-*.json`. Do the `notReached` rows first, and retry the boutique shops slowly.
 2. Run `node tools/research-quote-verify.mjs <in> research/regional-english-2026-12-21/english-verified-r3-*.json`.

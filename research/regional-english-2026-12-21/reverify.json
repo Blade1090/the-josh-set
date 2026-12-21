@@ -2,8 +2,8 @@
  "checkedAt": "2026-12-21",
  "method": "Fresh fetch; quote on page, PS4 product on page, English named in the quote (English proposals).",
  "counts": {
-  "english:PASS": 280,
-  "english:FAIL": 7,
+  "english:PASS": 298,
+  "english:FAIL": 10,
   "standalone:PASS": 17,
   "corroborate:PASS": 26
  },
@@ -2066,10 +2066,9 @@
     {
      "url": "https://tesuragames.com/juegos/coffee-crisis-special-edition/",
      "quote": "Idiomas:\n\r\n Inglés",
-     "pageTitle": "Coffee Crisis – Special Edition - Tesura Games",
      "pass": false,
      "why": [
-      "page does not identify a PS4 product"
+      "http 0 TypeError: fetch failed"
      ]
     }
    ]
@@ -2079,14 +2078,15 @@
    "title": "Zapling Bygone",
    "change": "english",
    "region": "EU",
-   "verdict": "PASS",
+   "verdict": "FAIL",
    "checks": [
     {
      "url": "https://tesuragames.com/juegos/zapling-bygone/",
      "quote": "Idiomas:\n\r\n Inglés",
-     "pageTitle": "Zapling Bygone - Tesura Games",
-     "pass": true,
-     "why": []
+     "pass": false,
+     "why": [
+      "http 0 TypeError: fetch failed"
+     ]
     }
    ]
   },
@@ -2209,14 +2209,15 @@
    "title": "GYLT",
    "change": "english",
    "region": "EU",
-   "verdict": "PASS",
+   "verdict": "FAIL",
    "checks": [
     {
      "url": "https://tesuragames.com/juegos/gylt/",
      "quote": "IDIOMAS*: Español, Inglés, Francés, Italiano, Alemán, Coreano, Danés, Finés, Japonés, Noruego, Portugués, Ruso y Sueco.",
-     "pageTitle": "GYLT - Tesura Games",
-     "pass": true,
-     "why": []
+     "pass": false,
+     "why": [
+      "http 0 TypeError: fetch failed"
+     ]
     }
    ]
   },
@@ -2266,10 +2267,9 @@
     {
      "url": "https://tesuragames.com/juegos/stonefly/",
      "quote": "IDIOMAS*: Español, Inglés, Francés, Alemán, Japonés, Coreano, Chino (Simplificado)",
-     "pageTitle": "Stonefly - Tesura Games",
      "pass": false,
      "why": [
-      "page does not identify a PS4 product"
+      "http 0 TypeError: fetch failed"
      ]
     }
    ]
@@ -2279,14 +2279,15 @@
    "title": "Chronicles of 2 Heroes: Amaterasu's Wrath",
    "change": "english",
    "region": "EU",
-   "verdict": "PASS",
+   "verdict": "FAIL",
    "checks": [
     {
      "url": "https://tesuragames.com/juegos/chronicles-of-2-heroes-amaterasus-wrath/",
      "quote": "IDIOMAS*: Español, Inglés, Italiano, Catalán, Francés, Alemán, Coreano, Chino Simplificado, Portugués (Brasil), Ruso, Japonés",
-     "pageTitle": "Chronicles of 2 Heroes: Amaterasu’s Wrath - Tesura Games",
-     "pass": true,
-     "why": []
+     "pass": false,
+     "why": [
+      "http 0 TypeError: fetch failed"
+     ]
     }
    ]
   },
@@ -2300,10 +2301,9 @@
     {
      "url": "https://tesuragames.com/juegos/koa-and-the-five-pirates-of-mara/",
      "quote": "IDIOMAS*: Español, Inglés, Francés, Alemán, Catalán, Gallego, Coreano, Japonés, Chino",
-     "pageTitle": "Koa and the Five Pirates of Mara - Tesura Games",
      "pass": false,
      "why": [
-      "page does not identify a PS4 product"
+      "http 0 TypeError: fetch failed"
      ]
     }
    ]
@@ -5661,6 +5661,384 @@
      "url": "https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36472-loopers-multi-language-ps4-4580206271085.html",
      "quote": "Sprache; English, Japanese, Simplified Chinese",
      "pageTitle": "LOOPERS (Multi-Language) PS4",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 1448,
+   "title": "World End Syndrome",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://pqube.co.uk/games/world-end-syndrome/",
+     "quote": "LANGUAGES English, Japanese",
+     "pageTitle": "World End Syndrome | Visual Novel | Out Now",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.redartgames.com/games/646-brok-the-investigator-ps4-exclusive-edition.html",
+     "quote": "Languages : French, English, Italian, German, Spanish (Spain), Japanese, Brazilian Portuguese, Russian, Polish, Traditional Chinese, Simplified Chinese",
+     "pageTitle": "BROK: The InvestiGator PS4™ (Exclusive Edition)",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 2418,
+   "title": "Dreamfall Chapters",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.xzone.cz/dreamfall-chapters-ps4",
+     "quote": "Jazyk : Angličtina",
+     "pageTitle": "Dreamfall Chapters (PS4) - Xzone.cz",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 2458,
+   "title": "Do Not Open",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.xzone.cz/do-not-open-ps4",
+     "quote": "Jazyk : Angličtina",
+     "pageTitle": "Do Not Open (PS4) - Xzone.cz",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 2602,
+   "title": "Heart & Slash",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.xzone.cz/heart-slash-ps4",
+     "quote": "Jazyk : Angličtina",
+     "pageTitle": "Heart & Slash (PS4) - Xzone.cz",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 2745,
+   "title": "Unbound: Worlds Apart",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.xzone.cz/unbound-worlds-apart-ps4",
+     "quote": "Jazyk : Angličtina",
+     "pageTitle": "Unbound: Worlds Apart (PS4) - Xzone.cz",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 3142,
+   "title": "Songbird Symphony",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://pqube.co.uk/games/songbird-symphony/",
+     "quote": "LANGUAGES English, French, German, Spanish, Russian, Simplified Chinese",
+     "pageTitle": "Songbird Symphony | A heart-warming journey of discovery!",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 3144,
+   "title": "Space Elite Force",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.redartgames.com/playstation-4/424-space-elite-force-2-in-1-pre-order-ps4.html",
+     "quote": "Languages : English, Portuguese (Brazil)",
+     "pageTitle": "Space Elite Force 2 in 1 PS4™",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 3145,
+   "title": "Space Elite Force II",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.redartgames.com/playstation-4/424-space-elite-force-2-in-1-pre-order-ps4.html",
+     "quote": "Languages : English, Portuguese (Brazil)",
+     "pageTitle": "Space Elite Force 2 in 1 PS4™",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 3252,
+   "title": "Alpine - The Simulation Game",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.xzone.cz/alpine-the-simulation-game-ps4",
+     "quote": "Jazyk : Angličtina",
+     "pageTitle": "Alpine the Simulation Game (PS4) - Xzone.cz",
+     "pass": true,
+     "why": []
+    },
+    {
+     "url": "https://meridiem-games.com/en/game/alpine-the-simulation-game",
+     "quote": "Subtitles: Spanish Voices: English",
+     "pageTitle": "Meridiem Games | Alpine The Simulation Game",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 3318,
+   "title": "ENCODYA",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://meridiem-games.com/en/game/encodya",
+     "quote": "Subtitles: Chinese, Korean, Spanish, French, English, Italian, Japanese, Russian Voices: English",
+     "pageTitle": "Meridiem Games | ENCODYA",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 1977,
+   "title": "Air Twister",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.coolshop.co.uk/product/air-twister-collectors-edition/23Z5HM/",
+     "quote": "Language in-game: English",
+     "pageTitle": "Buy Air Twister (Collector's Edition)\n\n        \n          - PlayStation 4\n        \n          - English\n        \n          - Collector's Edition\n        \n\n      ",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 1978,
+   "title": "Rainbow Cotton",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.coolshop.co.uk/product/rainbow-cotton-limited-edition/23Z5HS/",
+     "quote": "Language in-game: English",
+     "pageTitle": "Buy Rainbow Cotton (Limited Edition)\n\n        \n          - PlayStation 4\n        \n          - English\n        \n          - Limited Edition",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 2255,
+   "title": "Wonder Boy Anniversary Collection",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.coolshop.co.uk/product/wonder-boy-anniversary-collection-collectors-edition/23QW7R/",
+     "quote": "Language in-game: English",
+     "pageTitle": "Buy Wonder Boy Anniversary Collection (Collector's Edition)\n\n        \n          - PlayStation 4\n        \n          - English\n        \n          - Collector's Ed",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 2286,
+   "title": "Beholgar",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.vgnysoft.com/product-page/beholgar-playstation-4",
+     "quote": "Languages: English, Spanish, French, German, Russian, Japanese, Chinese",
+     "pageTitle": "Beholgar [PlayStation 4] | VGNYsoft Games",
+     "pass": true,
+     "why": []
+    },
+    {
+     "url": "https://www.vgnysoft.com/product-page/beholgar-collector-s-edition-playstation-4",
+     "quote": "Languages: English, Spanish, French, German, Russian, Japanese, Chinese",
+     "pageTitle": "Beholgar Collector's Edition [PlayStation 4] | VGNYsoft Games",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 2733,
+   "title": "Tales of the Neon Sea",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.vgnysoft.com/product-page/tales-of-the-neon-sea-playstation-4",
+     "quote": "Languages: English, Italian, Russian, Simplified Chinese, Spanish",
+     "pageTitle": "Tales of the Neon Sea [PlayStation 4] | VGNYsoft Games",
+     "pass": true,
+     "why": []
+    },
+    {
+     "url": "https://www.vgnysoft.com/product-page/tales-of-the-neon-sea-collector-s-edition-playstation-4",
+     "quote": "Languages: English, Italian, Russian, Simplified Chinese, Spanish",
+     "pageTitle": "Tales of the Neon Sea Collector's Edition [PlayStation 4] | VGNYsoft Games",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 3253,
+   "title": "Ankora: Lost Days",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.vgnysoft.com/product-page/ankora",
+     "quote": "Languages: English, Spanish, French, German.",
+     "pageTitle": "Ankora: Lost Days and Deiland: Pocket Planet [PlayStation 4] | VGNYsoft Games",
+     "pass": true,
+     "why": []
+    },
+    {
+     "url": "https://www.vgnysoft.com/product-page/ankora-lost-days-and-deiland-pocket-planet-collector-s-edition-playstation-4",
+     "quote": "Languages: English, Spanish, French, German.",
+     "pageTitle": "Ankora: Lost Days and Deiland: Pocket Planet Collector's Edition [PlayStation 4] | VGNYsoft Games",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 3333,
+   "title": "UnMetal",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.vgnysoft.com/product-page/unmetal-playstation-4",
+     "quote": "Languages: English, Spanish, French, German,Italian, Potuguese,Japanese, Chinese (simplified), Korean.",
+     "pageTitle": "UnMetal  [PlayStation 4] | VGNYsoft Games",
+     "pass": true,
+     "why": []
+    },
+    {
+     "url": "https://www.vgnysoft.com/product-page/unmetal-collector-s-edition-playstation-4",
+     "quote": "Languages: English, Spanish, French, German,Italian, Potuguese,Japanese, Chinese (simplified), Korean.",
+     "pageTitle": "UnMetal Collector's Edition [PlayStation 4] | VGNYsoft Games",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 3340,
+   "title": "Stonefly",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.coolshop.co.uk/product/stonefly/23G7CB/",
+     "quote": "Language in-game: English",
+     "pageTitle": "Buy Stonefly\n\n        \n          - PlayStation 4\n        \n          - English\n        \n          - Standard\n        \n\n        \n          \n            \n         ",
+     "pass": true,
+     "why": []
+    },
+    {
+     "url": "https://www.coolshop.co.uk/product/stonefly-collectors-edition/23G7CD/",
+     "quote": "Language in-game: English",
+     "pageTitle": "Buy Stonefly (Collectors Edition)\n\n        \n          - PlayStation 4\n        \n          - English\n        \n          - Collector's Edition\n        \n\n        \n ",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 3343,
+   "title": "Koa and the Five Pirates of Mara",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.xzone.cz/koa-and-the-five-pirates-of-mara-collectors-edition-ps4",
+     "quote": "Jazyk: Angličtina",
+     "pageTitle": "Koa and the Five Pirates of Mara - Collector's Edition (PS4)",
+     "pass": true,
+     "why": []
+    }
+   ]
+  },
+  {
+   "id": 2539,
+   "title": "Bunny Must Die! Chelsea and the 7 Devils",
+   "change": "english",
+   "region": "EU",
+   "verdict": "PASS",
+   "checks": [
+    {
+     "url": "https://www.strictlylimitedgames.com/releases/bunny-must-die",
+     "quote": "fully localised in English language, of course",
+     "pageTitle": "Bunny Must Die! &ndash; Strictly Limited Games",
      "pass": true,
      "why": []
     }
