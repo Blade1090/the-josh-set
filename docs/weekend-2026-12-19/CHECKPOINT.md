@@ -1,10 +1,18 @@
 # Continuation checkpoint (read first)
 
 ## Current state: 2026-12-20 (Sunday)
-- **Release candidate:** `release/rc-2026-12-21-v249` (9860bb8, pushed) = PR #165 + played/beaten migration fix + v249
-  release name + drill tool + RC doc. 25/25 tests + the PWA upgrade/rollback drill pass on 2cf7e24. **Awaiting Josh's
-  approval. Never merge or deploy without it.** Doc: `docs/maintenance/2026-12-21-release-candidate-v249.md`.
-- **Development:** `dev/collector-features-2026-12-20` (cut from the RC, pushed): reprint watch, saved searches,
+- **v249 is LIVE (deployed 2026-12-20, Josh approved).**
+  - main 4fe22bf is the merge commit of `release/rc-2026-12-21-v249` head 0b38f7e.
+  - Head 0b38f7e was tested on a clean tree before the merge: 26/26 tests plus the PWA drill.
+  - The RC added the GameEye alias "Wolfenstein: The New Order / The Old Blood" -> Wolfenstein: The Two Pack, with a
+    regression test. A GameEye row that an earlier import left unresolved needs a re-import of the CSV.
+  - Production checks:
+    - all 237 precached files byte-identical to 4fe22bf;
+    - the v249 worker controls the page, and offline works;
+    - INCLUDED 2,903, merges in place, alias applied.
+  - Known, pre-existing since v248: the 8-Bit Adventure Anthology GameFAQs cover is blocked by that site's CORP header.
+  - Rollback: revert 4fe22bf with `git revert -m 1`.
+- **Development:** `dev/collector-features-2026-12-20` (cut from RC 9860bb8, pushed; for a future release: merge main into it first, since it lacks the Wolfenstein alias): reprint watch, saved searches,
   price alerts, price batch 019, HLTB checklist, L04 second pass, public data v1, English leads. 26/26 tests.
   Report: `docs/maintenance/2026-12-20-sunday-report.md`.
 - Worktree `C:\Users\josh\Documents\tjs-weekend` is on the dev branch.
