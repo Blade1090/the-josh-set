@@ -166,7 +166,11 @@ const unmatched = { urls: new Map(), priceTuples: 0, gamestop: 0 };
 const tracked = execSync('git ls-files', { cwd: REPO, encoding: 'utf8', maxBuffer: 64 << 20 }).split('\n')
   .filter((f) => f && !f.startsWith('covers/') && !f.startsWith('regional/') &&
     // Limited-print research intake and its retail-alternative verdicts are not regional evidence (unverified URLs).
-    !f.startsWith('limited-print/intake/') && !/^limited-print\/verified-/.test(f) && /\.(js|mjs|json|csv|md|py)$/i.test(f) && !/^data\d/.test(f));
+    !f.startsWith('limited-print/intake/') && !/^limited-print\/verified-/.test(f) &&
+    // Audit outputs and review queues cite URLs in order to question them; they are not evidence. Research-campaign
+    // intake reaches the layer only through its regional/research-results-*-verified.json file.
+    !f.startsWith('audit-out/regional-audit-') && !f.startsWith('research/regional-english-') &&
+    /\.(js|mjs|json|csv|md|py)$/i.test(f) && !/^data\d/.test(f));
 
 const URL_RE = /https?:\/\/(?:www\.)?pricecharting\.com\/game\/(playstation-4|pal-playstation-4|jp-playstation-4|asian-english-playstation-4)\/([A-Za-z0-9%\-._~'!*()+]+)/g;
 const SWEEP_RE = /\[(\d+),"((?:\\.|[^"\\])*)",(\d+),"((?:PAL |JP |Asian English )?Playstation 4)","((?:\\.|[^"\\])*)"\]/g;

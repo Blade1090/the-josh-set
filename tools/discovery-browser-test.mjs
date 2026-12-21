@@ -31,18 +31,21 @@ try {
     const h = (x) => { const n = Number(hltbFor(x)?.a); return Number.isFinite(n) && n > 0 ? n : null; };
     const p = (x) => { const n = Number(priceFor(x)?.m); return Number.isFinite(n) && n > 0 ? n : null; };
     // Brief example: unowned, English-playable European physical platformers lasting 5-15 hours, under $30, with no
-    // verified North American physical release.
-    const ex = { own: 'not', genres: ['platformer'], hMin: '5', hMax: '15', pMax: '30', regionHas: ['EU'], noNA: true, eng: 'likely' };
+    // verified North American physical release. English needs edition-specific evidence (2); PAL alone (1) does not count.
+    const ex = { own: 'not', genres: ['platformer'], hMin: '5', hMax: '15', pMax: '30', regionHas: ['EU'], noNA: true, eng: 'stated' };
+    const legacyLikely = inc.filter((x) => D.matches(x, { ...ex, eng: 'likely' })).length, palOnly = inc.filter((x) => D.matches(x, { regionHas: ['EU'], noNA: true, eng: 'stated' }) && (T[x.id]?.[2] || 0) < 2).length;
     const indep = inc.filter((x) => !own(x) && (T[x.id]?.[0] || []).includes('platformer') && h(x) != null && h(x) >= 5 && h(x) <= 15 && p(x) != null && p(x) <= 30
-      && (RM.get(x.id) || 0) & RB.EU && !((RM.get(x.id) || 0) & (RB.US | RB.NA | RB.CA)) && (T[x.id]?.[2] || 0) >= 1).map((x) => x.id).sort((a, b) => a - b);
+      && (RM.get(x.id) || 0) & RB.EU && !((RM.get(x.id) || 0) & (RB.US | RB.NA | RB.CA)) && (T[x.id]?.[2] || 0) >= 2).map((x) => x.id).sort((a, b) => a - b);
     const eng = inc.filter((x) => D.matches(x, ex)).map((x) => x.id).sort((a, b) => a - b);
     const notOwned = D.count({ own: 'not' }), all = D.count({ own: 'any' }), ownedN = D.count({ own: 'owned' });
     const lpOnly = D.count({ own: 'any', lp: 'only-lp' }), lpAny = D.count({ own: 'any', lp: 'any-lp' }), lpNone = D.count({ own: 'any', lp: 'none' });
     const rejectedLeak = items.filter((x) => window.SHELFCHECK_REJECT?.isRejected?.(x.id)).some((x) => D.matches(x, { own: 'any' }));
     const excludedLeak = items.filter((x) => x.set !== 'INCLUDED').some((x) => D.matches(x, { own: 'any' }));
-    return { indep, eng, notOwned, all, ownedN, lpOnly, lpAny, lpNone, rejectedLeak, excludedLeak, inc: inc.length };
+    return { legacyLikely, palOnly, indep, eng, notOwned, all, ownedN, lpOnly, lpAny, lpNone, rejectedLeak, excludedLeak, inc: inc.length };
   });
   assert.deepEqual(r.eng, r.indep, 'brief example query matches an independent computation');
+  assert.equal(r.legacyLikely, r.eng.length, 'legacy "likely" English filter no longer infers English from PAL');
+  assert.equal(r.palOnly, 0, 'English filter never admits a game without edition-specific English evidence');
   assert.equal(r.notOwned + r.ownedN, r.all, 'owned + not owned = any');
   assert.equal(r.all, r.inc, 'any = in-scope INCLUDED minus personal rejections');
   assert.equal(r.lpAny + r.lpNone, r.all, 'limited-print partition');
@@ -50,11 +53,15 @@ try {
   assert.equal(r.rejectedLeak, false, 'personal rejections never appear'); assert.equal(r.excludedLeak, false, 'EXCLUDED never appears');
 
   // UI: open, filter by a chip, deal repeatedly without repeats until the pool is exhausted.
-  await page.evaluate(() => { localStorage.removeItem('shelfcheck.discover.seen.v1'); localStorage.removeItem('shelfcheck.discover.filters.v1'); });
+  await page.evaluate(() => { localStorage.removeItem('shelfcheck.discover.seen.v1'); localStorage.removeItem('shelfcheck.discover.filters.v3'); });
   await page.locator('#discoverBtn').click();
   await page.getByRole('heading', { name: 'Discover games', exact: true }).waitFor();
+  await page.locator('.dz-cat[data-cat="own"]').click();
+  await page.locator('.disc .chip[data-g="own"][data-v="not"]').click();
+  await page.locator('.dz-cat[data-cat="genre"]').click();
   await page.locator('.disc .chip[data-g="genres"][data-v="metroidvania"]').click();
   await page.waitForFunction(() => document.querySelector('.disc .chip[data-v="metroidvania"]')?.getAttribute('aria-pressed') === 'true');
+  await page.locator('.dz-cat[data-cat="len"]').click();
   await page.locator('#dHMax').fill('8'); await page.locator('#dHMax').dispatchEvent('change');
   await page.waitForFunction(() => document.querySelector('#dHMax')?.value === '8');
   const n = Number((await page.locator('.disc .sum').textContent()).match(/[\d,]+/)[0].replace(/,/g, ''));
@@ -71,6 +78,7 @@ try {
   const rl = await page.evaluate(() => {
     const R = window.SHELFCHECK_ROULETTE, pool = R.eligiblePool().map((x) => x.id), keep = pool.slice(0, 3), now = Date.now();
     localStorage.setItem('shelfcheck.roulette.recent.v1', JSON.stringify(Object.fromEntries(pool.slice(3).map((id) => [id, now]))));
+    window.SHELFCHECK_DISCOVER.close();
     R.openShelfRoulette(); const hand = R.currentHandIds.slice().sort((a, b) => a - b);
     document.getElementById('dlg')?.close?.();
     localStorage.setItem('shelfcheck.roulette.recent.v1', JSON.stringify(Object.fromEntries(pool.map((id) => [id, now - 8 * 864e5]))));
@@ -83,27 +91,29 @@ try {
   assert.equal(await page.evaluate(personal), before, 'Josh Set personal state untouched');
   // Saved searches: save, re-apply after changing filters, survive reload; presets apply; delete works; Josh Set state untouched.
   const ss = await page.evaluate(() => {
-    const D = window.SHELFCHECK_DISCOVER, ex = { own: 'not', genres: ['platformer'], hMin: '5', hMax: '15', pMax: '30', regionHas: ['EU'], noNA: true, eng: 'likely' };
+    const D = window.SHELFCHECK_DISCOVER, ex = { own: 'not', genres: ['platformer'], hMin: '5', hMax: '15', pMax: '30', regionHas: ['EU'], noNA: true, eng: 'stated' };
     D.applySearch('Import hunting'); const preset = D.filters;
-    localStorage.setItem('shelfcheck.discover.filters.v1', JSON.stringify(ex));
-    return { preset: [preset.own, preset.noNA, preset.eng, preset.sort], presetRefused: D.saveSearch('Import hunting') };
+    localStorage.setItem('shelfcheck.discover.filters.v3', JSON.stringify(ex));
+    return { preset: [preset.own, preset.noNA, preset.eng, preset.sort], presetRefused: D.saveSearch('Import hunting'), want: D.count(ex) };
   });
-  assert.deepEqual(ss.preset, ['not', true, 'likely', 'cheapest'], 'built-in preset applies');
+  assert.deepEqual(ss.preset, ['not', true, 'stated', 'cheapest'], 'built-in preset applies (English = stated for the edition)');
   assert.equal(ss.presetRefused, false, 'a saved search cannot shadow a preset name');
   await page.reload({ waitUntil: 'domcontentloaded' });
   await page.waitForFunction(() => window.SHELFCHECK_DISCOVER && window.SHELFCHECK_STATS?.current()?.total > 2000, {}, { timeout: 120000 });
   await page.locator('#discoverBtn').click(); await page.getByRole('heading', { name: 'Discover games' }).waitFor();
+  await page.locator('.dz-cat[data-cat="saved"]').click();
   await page.locator('#dSaveName').fill('EU platformers'); await page.locator('#dSave').click();
   await page.waitForFunction(() => !!document.querySelector('.disc [data-apply="EU platformers"]'));
   await page.locator('#dReset').click(); await page.waitForFunction(() => /games match/.test(document.querySelector('.disc .sum')?.textContent || ''));
   const resetCount = await page.evaluate(() => window.SHELFCHECK_DISCOVER.count(window.SHELFCHECK_DISCOVER.filters));
   await page.locator('.disc [data-apply="EU platformers"]').click();
-  await page.waitForFunction(() => /^15 games match/.test(document.querySelector('.disc .sum')?.textContent || ''));
-  assert.ok(resetCount > 15, 'reset widened the results before re-applying');
+  await page.waitForFunction((n) => new RegExp('^' + n.toLocaleString() + ' games? match').test(document.querySelector('.disc .sum')?.textContent || ''), ss.want);
+  assert.ok(resetCount > ss.want, 'reset widened the results before re-applying');
   await page.locator('.disc [data-del="EU platformers"]').click();
   await page.waitForFunction(() => !document.querySelector('.disc [data-apply="EU platformers"]'));
   assert.equal(await page.evaluate(personal), before, 'saved searches leave Josh Set state untouched');
-  await page.evaluate(() => document.getElementById('dlg')?.close?.());
+  await page.evaluate(() => window.SHELFCHECK_DISCOVER.close());
+  await page.waitForFunction(() => !window.SHELFCHECK_DISCOVER.isOpen());
 
   // Wishlist price alerts: a target at or above the current price is a hit (badge + highlighted row); below is not.
   const al = await page.evaluate(() => {
@@ -121,8 +131,10 @@ try {
   assert.equal(al.stored, 2, 'alerts stored under their own key'); assert.ok(al.cleared, 'empty value clears an alert');
   await page.waitForFunction(() => /🔔 1/.test(document.querySelector('#discoverBtn .bell')?.textContent || ''));
   await page.locator('#discoverBtn').click(); await page.getByRole('heading', { name: 'Discover games' }).waitFor();
+  assert.equal(await page.locator('.dz-cat[data-cat="alerts"] [data-n]').textContent(), '1', 'Price alerts category shows the hit count');
+  await page.locator('.dz-cat[data-cat="alerts"]').click();
   assert.equal(await page.locator('.disc details.alerts .al.hit').count(), 1, 'alert section highlights the hit');
-  await page.evaluate(() => document.getElementById('dlg')?.close?.());
+  await page.evaluate(() => window.SHELFCHECK_DISCOVER.close());
 
   // Curation pass #16 (duplicate merges): personal marks on a merged duplicate move to its keeper on load;
   // personal rejections stay where they are.
