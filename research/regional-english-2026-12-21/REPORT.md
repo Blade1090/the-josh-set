@@ -1,5 +1,13 @@
 # Regional + English verification report (2026-12-21)
 
+> **Update after pass 2 and the independent second check:**
+> - 275 of the 460 targets now have verified English (238 Europe, 37 Japan); 2 discs are confirmed without English; 183 remain.
+> - 280 of 287 English proposals passed the second check.
+> - The integration branch is `integration/english-2026-12-21` (see `INTEGRATION.md`).
+> - Every curator flag has moved to `docs/curator-review-queue.md`.
+>
+> The pass-1 text below is kept as written.
+
 - **Branch:** `research/regional-english-2026-12-21` (from `main` a1db2c8, v251).
 - **Status:** research only. Nothing has been applied to `regional/availability-v001.json` and nothing has been deployed.
 - **Proposed changes:** `proposed-changes.json`. They need Josh's approval before they are applied.

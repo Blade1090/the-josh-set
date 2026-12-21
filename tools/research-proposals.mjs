@@ -34,7 +34,7 @@ for (const n of [1, 2]) for (const r of J(`${DIR}/queue-verified-${n}.json`)?.ro
   if (r.english === 'yes' && ['JP', 'ASIA', 'EU'].includes(r.region)) add({ id: r.id, phase: 'B', change: 'english', region: r.region, to: 'yes', basis: `Edition-specific language statement: ${r.edition}`, evidence: ev });
 }
 // Phase C: English research (agent research, quote re-fetched).
-for (const p of ['eu1', 'eu2', 'eu3', 'eu4', 'jp1', 'jp2']) for (const r of J(`${DIR}/english-verified-${p}.json`)?.rows || []) {
+for (const p of ['eu1', 'eu2', 'eu3', 'eu4', 'jp1', 'jp2', 'r2-euA', 'r2-euB', 'r2-jp']) for (const r of J(`${DIR}/english-verified-${p}.json`)?.rows || []) {
   if (r.verification !== 'ACCEPTED' || !/english_(yes|no)/.test(r.result)) continue;
   const region = regionFor(r.id, r.edition || ''); if (!region) continue;
   add({ id: r.id, phase: 'C', change: 'english', region, to: r.result === 'english_yes' ? 'yes' : 'no (this edition)', basis: `${r.sourceType || 'source'} statement for ${r.edition}`, evidence: r.checks.filter((c) => c.verified).map((c) => ({ url: c.url, quote: c.quote })) });

@@ -1,6 +1,7 @@
 {
- "note": "Targets still without accepted edition-specific English evidence. Leads = a source claimed English but the page could not be re-fetched (403/429).",
- "count": 255,
+ "note": "After pass 2. Targets without accepted edition-specific English. notReached = never researched (mostly rate-limited boutique publishers).",
+ "count": 183,
+ "notReached": 46,
  "remaining": [
   {
    "id": 4,
@@ -8,15 +9,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 8,
-   "title": "2Dark",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Not re-researched this pass (pass 1: Pix'n Love Collector's Edition page states no languages). not reached",
+   "notReached": true
   },
   {
    "id": 30,
@@ -24,7 +18,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop UK and DK PS4 listings give only Region English, no in-game or subtitle language field; not counted. No Millennium Twilight-specific page found.",
+   "notReached": false
   },
   {
    "id": 41,
@@ -32,23 +27,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 76,
-   "title": "Anima: Gate of Memories - The Nameless Chronicles",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 148,
-   "title": "bayala - the game",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Coolshop.dk PS4 listing states only cover language (Sprog på omslag: Engelsk) and Region; no in-game/subtitle language, not counted.",
+   "notReached": false
   },
   {
    "id": 154,
@@ -56,7 +36,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop.dk PS4 listing gives only cover language English; description mentions Complete Edition with Blissful Sleep DLC but does not tie it to this product. Not counted.",
+   "notReached": false
   },
   {
    "id": 161,
@@ -64,7 +45,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Xzone lists Big Pharma only as PC digital and Switch Special Edition; no PS4 physical listing found. Curator may wish to verify a physical PS4 release exists.",
+   "notReached": false
   },
   {
    "id": 298,
@@ -72,7 +54,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "No Coolshop/Xzone listing for Darius Cozmic Collection found (only Darius Cozmic Revelation, a different product). SLG shop HTTP 429.",
+   "notReached": false
   },
   {
    "id": 299,
@@ -80,7 +63,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "No Coolshop/Xzone listing for Darius Cozmic Collection found (only Darius Cozmic Revelation, a different product). SLG shop HTTP 429.",
+   "notReached": false
   },
   {
    "id": 477,
@@ -88,23 +72,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 481,
-   "title": "Final Fantasy VIII Remastered",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 536,
-   "title": "Goat Simulator: The Bundle",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/1970-final-fantasy-crystal-chronicles-remastered-edition-ps4-4988601010498.html",
+   "notReached": false
   },
   {
    "id": 557,
@@ -112,23 +81,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 643,
-   "title": "JoJo's Bizarre Adventure: Eyes of Heaven",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 645,
-   "title": "Journey",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 737,
@@ -136,7 +90,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Xzone only sells standalone Mafia II DE as digital PC. Mafia Trilogy PS4 box lists English, but page does not say whether Mafia II DE is on disc or a download code; curator review of qualifying physical path.",
+   "notReached": false
   },
   {
    "id": 968,
@@ -144,23 +99,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 998,
-   "title": "Risen 3: Titan Lords - Enhanced Edition",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 1148,
-   "title": "Stellaris: Console Edition",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "No Xzone/Coolshop PS4 listing found via search.",
+   "notReached": false
   },
   {
    "id": 1356,
@@ -168,7 +108,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11635-travis-strikes-again-no-more-heroes-complete-edition-ps4-4535506303028.html",
+   "notReached": false
   },
   {
    "id": 1399,
@@ -176,7 +117,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1448,
@@ -184,15 +126,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 1498,
-   "title": "Deadlight: Director's Cut",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Coolshop.dk PS4 listing gives only cover language English and Region; no in-game/subtitle field. Not counted.",
+   "notReached": false
   },
   {
    "id": 1499,
@@ -200,7 +135,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "No Coolshop/Xzone PS4 listing found (xzone slug dex-ps4 404).",
+   "notReached": false
   },
   {
    "id": 1508,
@@ -208,7 +144,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop has only a PS5 listing (Wired Productions); no PS4 physical listing found. Curator may want to verify a physical PS4 release exists.",
+   "notReached": false
   },
   {
    "id": 1514,
@@ -216,15 +153,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 1524,
-   "title": "Romancing SaGa 2: Revenge of the Seven",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
+   "pass2": "Xzone PS4 page lists only Czech subtitles (Czech-localized edition); English not stated, list looks shop-local.",
+   "notReached": false
   },
   {
    "id": 1527,
@@ -232,7 +162,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Xzone PS4 page lists only Czech subtitles in its Jazyk field; list looks shop-local/incomplete, so English not confirmed.",
+   "notReached": false
   },
   {
    "id": 1530,
@@ -240,7 +171,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Signature Edition Games not tried; not reached",
+   "notReached": true
   },
   {
    "id": 1531,
@@ -248,7 +180,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Super Rare Games shop HTTP 429 (A Short Hike attempt); not separately researched. not reached",
+   "notReached": true
   },
   {
    "id": 1537,
@@ -256,15 +189,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 1539,
-   "title": "This War of Mine: The Little Ones",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36363-the-forgotten-city-ps4-4571331333045.html",
+   "notReached": false
   },
   {
    "id": 1540,
@@ -272,15 +198,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 1546,
-   "title": "World of Horror",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
+   "pass2": "SLG release blog page fetched: lists publisher, date, platform but no languages. SLG shop collection page HTTP 429.",
+   "notReached": false
   },
   {
    "id": 1558,
@@ -288,7 +207,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1559,
@@ -296,7 +216,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1560,
@@ -304,7 +225,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Super Rare Games shop HTTP 429 (one attempt); no alternative source found.",
+   "notReached": false
   },
   {
    "id": 1563,
@@ -312,7 +234,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Not re-researched this pass. Pass 1 CONFLICT stands: Microids lists retail as Switch and PS5 with PS4 digital only; curator review of physical PS4 eligibility.",
+   "notReached": false
   },
   {
    "id": 1567,
@@ -320,7 +243,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch search returns only Switch Aokana packages; no physical PS4 edition located - census mapping/physical status doubtful.",
+   "notReached": false
   },
   {
    "id": 1584,
@@ -328,23 +252,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 1589,
-   "title": "Chocobo's Mystery Dungeon: Every Buddy!",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
-  },
-  {
-   "id": 1591,
-   "title": "Clannad",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1594,
@@ -352,7 +261,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop lists Crash Dummy (AB32FX) only for Nintendo Switch (Funbox Media); no PS4 physical listing found.",
+   "notReached": false
   },
   {
    "id": 1603,
@@ -360,7 +270,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "No Coolshop/Xzone PS4 listing found.",
+   "notReached": false
   },
   {
    "id": 1605,
@@ -368,39 +279,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 1616,
-   "title": "Fatal Twelve",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
-  },
-  {
-   "id": 1618,
-   "title": "Fimbul",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 1619,
-   "title": "Flockers",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 1622,
-   "title": "Fury Unleashed",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1630,
@@ -409,7 +289,8 @@
     "EU",
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch search: no PS4 product. SLG EU edition languages not stated (pass1).",
+   "notReached": false
   },
   {
    "id": 1632,
@@ -417,7 +298,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1633,
@@ -425,15 +307,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 1634,
-   "title": "Heaven's Vault",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Census title is 'Future Tone'; JP physical is the DX version - mapping worth curator check. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/12941-hatsune-miku-project-diva-future-tone-dx-ps4-4974365823412.html",
+   "notReached": false
   },
   {
    "id": 1640,
@@ -441,7 +316,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1642,
@@ -449,7 +325,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1650,
@@ -457,7 +334,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11689-labyrinth-life-ps4-4527823998421.html",
+   "notReached": false
   },
   {
    "id": 1651,
@@ -466,7 +344,8 @@
     "EU",
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/1814-last-labyrinth-ps4-4573562680028.html",
+   "notReached": false
   },
   {
    "id": 1655,
@@ -474,15 +353,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 1658,
-   "title": "Little Nightmares III",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "jimport.ch listing states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11663-lethal-league-blaze-ps4-4571331332680.html",
+   "notReached": false
   },
   {
    "id": 1661,
@@ -490,15 +362,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 1668,
-   "title": "Matterfall",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1677,
@@ -506,15 +371,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 1680,
-   "title": "Nightmare Boy",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1681,
@@ -522,7 +380,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop PS4 listing has no language field. SLG shop HTTP 429.",
+   "notReached": false
   },
   {
    "id": 1682,
@@ -530,7 +389,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop only surfaced a Now That's What I Call Sing 2 PS4 listing (AG25U3, different title, page content not confirmed); no listing for the first game found.",
+   "notReached": false
   },
   {
    "id": 1689,
@@ -538,7 +398,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1695,
@@ -546,7 +407,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1698,
@@ -554,7 +416,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1700,
@@ -562,7 +425,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1738,
@@ -570,15 +434,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 1740,
-   "title": "Syndrome",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Coolshop PS4 listing has no language field. SLG shop HTTP 429.",
+   "notReached": false
   },
   {
    "id": 1750,
@@ -586,31 +443,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 1754,
-   "title": "The Journey Down: Chapter One",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 1755,
-   "title": "The Journey Down: Chapter Three",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 1756,
-   "title": "The Journey Down: Chapter Two",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Signature Edition Games not tried; not reached",
+   "notReached": true
   },
   {
    "id": 1757,
@@ -618,7 +452,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1770,
@@ -626,7 +461,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch search: no Transference PS4 product found; physical PS4 edition not located.",
+   "notReached": false
   },
   {
    "id": 1773,
@@ -634,7 +470,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1777,
@@ -642,7 +479,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11674-vambrace-cold-soul-ps4-4988602171846.html",
+   "notReached": false
   },
   {
    "id": 1787,
@@ -650,7 +488,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1789,
@@ -658,7 +497,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop only lists the Xbox One version (Maximum Games, AF37CK); no PS4 physical listing found.",
+   "notReached": false
   },
   {
    "id": 1792,
@@ -666,7 +506,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "No Coolshop/Xzone PS4 listing found.",
+   "notReached": false
   },
   {
    "id": 1796,
@@ -674,7 +515,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/1769-aleste-collection-ps4-4589664270074.html",
+   "notReached": false
   },
   {
    "id": 1849,
@@ -682,7 +524,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Meridiem Games' BROK page lists only PS5 and Switch (subtitles include English); no PS4 physical edition located. Curator may want to verify a physical PS4 release exists.",
+   "notReached": false
   },
   {
    "id": 1966,
@@ -690,7 +533,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1968,
@@ -698,7 +542,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1972,
@@ -706,7 +551,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1974,
@@ -714,7 +560,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1975,
@@ -722,7 +569,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1976,
@@ -731,7 +579,8 @@
     "EU",
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11553-sisters-royale-im-being-harassed-by-5-sisters-and-it-sucks-ps4-4988602172331.html",
+   "notReached": false
   },
   {
    "id": 1977,
@@ -739,7 +588,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1978,
@@ -747,7 +597,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1979,
@@ -755,7 +606,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 1980,
@@ -763,32 +615,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2054,
-   "title": "Samurai Maiden",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2055,
-   "title": "Hamidashi Creative",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2058,
-   "title": "ENDER MAGNOLIA: Bloom in the Mist",
-   "regions": [
-    "EU",
-    "JP"
-   ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 2083,
@@ -798,7 +626,8 @@
     "JP",
     "OTHER"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. EU disc languages also unverified. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/13394-saint-seiya-soldiers-soul-ps4-4560467049692.html",
+   "notReached": false
   },
   {
    "id": 2085,
@@ -806,31 +635,17 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11871-yuuna-and-the-haunted-hot-springs-steam-dungeon-ps4-4562240236619.html",
+   "notReached": false
   },
   {
-   "id": 2088,
-   "title": "S.T.A.L.K.E.R.: Shadow of Chornobyl",
+   "id": 2095,
+   "title": "Mulaka",
    "regions": [
-    "JP"
+    "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2089,
-   "title": "S.T.A.L.K.E.R.: Clear Sky",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2090,
-   "title": "S.T.A.L.K.E.R.: Call of Prypiat",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
+   "pass2": null,
+   "notReached": false
   },
   {
    "id": 2096,
@@ -838,7 +653,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "First Press Games product page HTTP 429 (one attempt); no alternative source found.",
+   "notReached": false
   },
   {
    "id": 2097,
@@ -846,7 +662,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "First Press Games returned HTTP 429 (tried once on sister product); not separately researched. not reached",
+   "notReached": true
   },
   {
    "id": 2239,
@@ -854,7 +671,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 2241,
@@ -862,7 +680,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 2242,
@@ -870,7 +689,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop UK and DK PS4 listings give only Region English, no in-game/subtitle language field; not counted. SLG shop HTTP 429.",
+   "notReached": false
   },
   {
    "id": 2243,
@@ -878,7 +698,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 2245,
@@ -886,16 +707,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2248,
-   "title": "Cotton Guardian Force Saturn Tribute",
-   "regions": [
-    "EU",
-    "JP"
-   ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 2249,
@@ -903,7 +716,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 2255,
@@ -911,7 +725,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 2257,
@@ -919,7 +734,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "No Xzone/Coolshop PS4 listing found via search (only PC digital and Hammerwatch II).",
+   "notReached": false
   },
   {
    "id": 2258,
@@ -927,23 +743,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2262,
-   "title": "Turrican Anthology Vol. 1",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2263,
-   "title": "Turrican Anthology Vol. 2",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Strictly Limited Games shop returned HTTP 429 (one attempt); SLG release blog page (checked for Tokyo 42) has no language field. Not present in Coolshop UK/DK Strictly Limited Games brand listings; not individually searched (search budget). not reached",
+   "notReached": true
   },
   {
    "id": 2272,
@@ -951,7 +752,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Xzone search shows a PS4 filter hit but no Aeterna Noctis product page could be located; no Coolshop listing found.",
+   "notReached": false
   },
   {
    "id": 2281,
@@ -959,7 +761,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/1892-atomicrops-ps4-4580544940308.html",
+   "notReached": false
   },
   {
    "id": 2286,
@@ -967,7 +770,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "tesuragames.com connection reset again (ECONNRESET).",
+   "notReached": false
   },
   {
    "id": 2288,
@@ -975,31 +779,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2292,
-   "title": "Breathedge",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2320,
-   "title": "Lake",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2323,
-   "title": "Mato Anomalies",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "No Xzone PS4 listing (slug blazing-beaks-ps4 404), Meridiem page 404, no Coolshop listing found.",
+   "notReached": false
   },
   {
    "id": 2324,
@@ -1007,40 +788,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 2329,
-   "title": "NeverAwake",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2330,
-   "title": "Neversong",
-   "regions": [
-    "EU",
-    "JP"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2345,
-   "title": "Skabma Snowfall",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2366,
-   "title": "Wobbledogs",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11586-megaquarium-ps4-4988602172362.html",
+   "notReached": false
   },
   {
    "id": 2375,
@@ -1048,15 +797,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 2378,
-   "title": "Everyone Spelunker",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36544-buccanyar-ps4-4944076005339.html",
+   "notReached": false
   },
   {
    "id": 2385,
@@ -1064,31 +806,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 2386,
-   "title": "Idol Manager",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2389,
-   "title": "Liberated",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2390,
-   "title": "Loopers",
-   "regions": [
-    "JP"
-   ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11585-headliner-novinews-ps4-4988602172348.html",
+   "notReached": false
   },
   {
    "id": 2392,
@@ -1096,7 +815,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/1755-maerchen-forest-mylne-and-the-forest-gift-ps4-4570005940268.html",
+   "notReached": false
   },
   {
    "id": 2397,
@@ -1104,7 +824,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11714-obduction-ps4-4907940690246.html",
+   "notReached": false
   },
   {
    "id": 2399,
@@ -1112,7 +833,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/11721-puyo-puyo-esports-ps4-4974365824464.html",
+   "notReached": false
   },
   {
    "id": 2409,
@@ -1120,15 +842,17 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "not reached",
+   "notReached": true
   },
   {
-   "id": 2414,
-   "title": "Chimparty",
+   "id": 2415,
+   "title": "Coffee Crisis",
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": null,
+   "notReached": false
   },
   {
    "id": 2416,
@@ -1136,7 +860,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop DK PS4 page lists only cover language (English) and region; no in-game/subtitle language. Not sufficient.",
+   "notReached": false
   },
   {
    "id": 2417,
@@ -1144,7 +869,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2418,
@@ -1152,15 +878,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2419,
-   "title": "Eldrador Creatures",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Coolshop-scoped search found no PS4 Dreamfall Chapters listing.",
+   "notReached": false
   },
   {
    "id": 2420,
@@ -1168,7 +887,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2422,
@@ -1176,7 +896,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2428,
@@ -1184,15 +905,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2431,
-   "title": "PlateUp",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Coolshop-scoped search found only a Switch Code-in-a-Box listing; Xzone slug guess 404.",
+   "notReached": false
   },
   {
    "id": 2436,
@@ -1200,7 +914,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2437,
@@ -1208,7 +923,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search found only a PC/Steam Skyhill listing at Coolshop DK; no PS4 page.",
+   "notReached": false
   },
   {
    "id": 2439,
@@ -1216,7 +932,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop DK 'Symmetry PS4' page has no language fields.",
+   "notReached": false
   },
   {
    "id": 2457,
@@ -1224,7 +941,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop Circuit Breakers listings found are PC / now category redirect; no PS4 language page.",
+   "notReached": false
   },
   {
    "id": 2458,
@@ -1232,7 +950,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2459,
@@ -1240,7 +959,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search returned nothing. Pass-1 flag stands: MediaMarkt DE title said 'PS4 VR only' - possible PSVR-required, curator check.",
+   "notReached": false
   },
   {
    "id": 2460,
@@ -1248,7 +968,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing (Spanish Meridiem-type release).",
+   "notReached": false
   },
   {
    "id": 2462,
@@ -1256,7 +977,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2463,
@@ -1264,7 +986,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2465,
@@ -1272,7 +995,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search returned nothing; strictlylimitedgames.com 429 this run.",
+   "notReached": false
   },
   {
    "id": 2466,
@@ -1280,7 +1004,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search found only a Tadeo Jones film DVD; no PS4 page.",
+   "notReached": false
   },
   {
    "id": 2467,
@@ -1288,7 +1013,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop UK/DK list a PS4 'United Assault - Normandy '44' (search snippets only) but no product URL could be obtained; no verified language statement.",
+   "notReached": false
   },
   {
    "id": 2476,
@@ -1296,33 +1022,8 @@
    "regions": [
     "EU"
    ],
-   "lead": [
-    "https://www.mediamarkt.es/es/product/_playstation-4-adam-wolfe-145832890.html"
-   ]
-  },
-  {
-   "id": 2496,
-   "title": "Ash of Gods: Redemption",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2498,
-   "title": "Asterix & Obelix: Heroes",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2504,
-   "title": "Atelier Yumia: The Alchemist Of Memories & The Envisioned Land",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing; pass-1 MediaMarkt ES lead (bot-blocked) not re-fetched.",
+   "notReached": false
   },
   {
    "id": 2518,
@@ -1330,7 +1031,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search found only an Xzone digital Steam listing.",
+   "notReached": false
   },
   {
    "id": 2524,
@@ -1338,33 +1040,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 2529,
-   "title": "Bleach: Rebirth Of Souls",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 2533,
-   "title": "Bounty Battle",
-   "regions": [
-    "EU"
-   ],
-   "lead": [
-    "https://www.mediamarkt.de/de/product/_ps4-bounty-battle-playstation-4-176314194.html"
-   ]
-  },
-  {
-   "id": 2537,
-   "title": "Broken Sword 5 The Serpent's Curse",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "not reached",
+   "notReached": true
   },
   {
    "id": 2539,
@@ -1373,9 +1050,8 @@
     "EU",
     "JP"
    ],
-   "lead": [
-    "https://www.strictlylimitedgames.com/releases/bunny-must-die"
-   ]
+   "pass2": "not reached",
+   "notReached": true
   },
   {
    "id": 2542,
@@ -1383,7 +1059,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing relevant.",
+   "notReached": false
   },
   {
    "id": 2546,
@@ -1391,7 +1068,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "limitedgamenews announcement has no language statement; scoped search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2552,
@@ -1399,7 +1077,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2569,
@@ -1407,7 +1086,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. LRG English edition is a known edition but its languages unverified here. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/39500-earth-defense-force-world-brothers-2-ps4-4527823999237.html",
+   "notReached": false
   },
   {
    "id": 2577,
@@ -1415,23 +1095,17 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
-   "id": 2585,
-   "title": "Garden Life: A Cozy Simulator",
+   "id": 2591,
+   "title": "Ghost Of A Tale",
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2586,
-   "title": "Garden Simulator",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": null,
+   "notReached": false
   },
   {
    "id": 2596,
@@ -1439,15 +1113,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2599,
-   "title": "Harry Potter: Quidditch Champions",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Coolshop page found (AH46JW) is Nintendo Switch only; no PS4 page found.",
+   "notReached": false
   },
   {
    "id": 2602,
@@ -1455,7 +1122,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop DK PS4 page lists only cover language (English); no game-language field.",
+   "notReached": false
   },
   {
    "id": 2604,
@@ -1463,7 +1131,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2607,
@@ -1471,7 +1140,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted).",
+   "notReached": false
   },
   {
    "id": 2613,
@@ -1479,7 +1149,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted). jimport.ch JP listing found again via code search; no language field per pass1.",
+   "notReached": false
   },
   {
    "id": 2616,
@@ -1487,7 +1158,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2652,
@@ -1495,7 +1167,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop-scoped search found no PS4 listing.",
+   "notReached": false
   },
   {
    "id": 2653,
@@ -1503,15 +1176,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2657,
-   "title": "Naught: Extended Edition",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 2673,
@@ -1519,7 +1185,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop DK listings found only for Vita (A9H5SK) and Switch Deluxe (AG3YD4); no PS4 page.",
+   "notReached": false
   },
   {
    "id": 2675,
@@ -1527,7 +1194,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted). Gematsu 2020/09 Asia article lists English subtitles but does not identify a physical PS4 SKU; Asia English physical only claimed on play-asia (excluded).",
+   "notReached": false
   },
   {
    "id": 2696,
@@ -1535,7 +1203,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted). MAPPING DOUBT: 'Five Memories Spent With You' is the English title of 五等分の花嫁∬ ~夏の思い出も五等分~, while a later PS4 game is 'Five Promises Made with Her' - confirm PLJM-17023 matches the census identity.",
+   "notReached": false
   },
   {
    "id": 2703,
@@ -1543,7 +1212,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "not reached",
+   "notReached": true
   },
   {
    "id": 2706,
@@ -1551,7 +1221,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted). 4Gamer confirms JP package (standard and limited) but no language statement.",
+   "notReached": false
   },
   {
    "id": 2729,
@@ -1559,15 +1230,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2731,
-   "title": "Tales Of Graces F Remastered",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Scoped search found only a Tadeo Jones film DVD; no PS4 page.",
+   "notReached": false
   },
   {
    "id": 2733,
@@ -1575,7 +1239,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop has only the Switch Collector's Edition (English); Xzone only digital. No PS4 language page.",
+   "notReached": false
   },
   {
    "id": 2745,
@@ -1583,7 +1248,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop has only a PS5 page (23x English listed) with no PS4 variant; not used.",
+   "notReached": false
   },
   {
    "id": 2758,
@@ -1591,25 +1257,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 2774,
-   "title": "Youtubers Life OMG",
-   "regions": [
-    "EU"
-   ],
-   "lead": [
-    "https://www.mediamarkt.de/de/product/_youtubers-life-playstation-4-164602787.html"
-   ]
-  },
-  {
-   "id": 2776,
-   "title": "Yuppie Psycho: Executive Edition",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Coolshop DK PS4 page lists only cover language (English); no game-language field.",
+   "notReached": false
   },
   {
    "id": 2778,
@@ -1617,7 +1266,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted). Sega Retro (not acceptable) lists Japanese only; unresolved.",
+   "notReached": false
   },
   {
    "id": 2779,
@@ -1625,15 +1275,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 3112,
-   "title": "Monopoly Madness",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "not reached",
+   "notReached": true
   },
   {
    "id": 3118,
@@ -1641,23 +1284,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 3125,
-   "title": "Klonoa 2: Lunatea's Veil",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 3126,
-   "title": "Klonoa: Door to Phantomile",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "jimport.ch search finds no Death Come True PS4 package; physical PS4 edition not located.",
+   "notReached": false
   },
   {
    "id": 3127,
@@ -1665,7 +1293,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop DK PS4 page lists only cover language (English); no game-language field.",
+   "notReached": false
   },
   {
    "id": 3142,
@@ -1673,7 +1302,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search found only Switch Code-in-a-Box (Coolshop) and PC Steam (Xzone) listings; no PS4 page.",
+   "notReached": false
   },
   {
    "id": 3144,
@@ -1681,7 +1311,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3145,
@@ -1689,17 +1320,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 3149,
-   "title": "Autobahn Police Simulator 2",
-   "regions": [
-    "EU"
-   ],
-   "lead": [
-    "https://www.mediamarkt.de/de/product/_autobahn-polizei-simulator-2-playstation-4-97463658.html"
-   ]
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3151,
@@ -1707,41 +1329,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 3153,
-   "title": "Chaos on Deponia",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 3156,
-   "title": "Dead or School",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 3158,
-   "title": "Doraemon Story of Seasons",
-   "regions": [
-    "EU"
-   ],
-   "lead": [
-    "https://www.mediamarkt.de/de/product/_doraemon-story-of-seasons-playstation-4-96641319.html"
-   ]
-  },
-  {
-   "id": 3163,
-   "title": "Get Even",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Scoped search found only a digital Xzone listing.",
+   "notReached": false
   },
   {
    "id": 3174,
@@ -1749,7 +1338,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3180,
@@ -1757,7 +1347,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "strictlylimitedgames.com returned HTTP 429 again; not retried.",
+   "notReached": false
   },
   {
    "id": 3181,
@@ -1765,7 +1356,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "strictlylimitedgames.com returned HTTP 429 again; not retried.",
+   "notReached": false
   },
   {
    "id": 3182,
@@ -1773,7 +1365,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop DK PS4 page shows only 'Region: Engelsk', no in-game/subtitle language field; not sufficient.",
+   "notReached": false
   },
   {
    "id": 3190,
@@ -1781,7 +1374,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search found only Switch/PC Unravel Two listings.",
+   "notReached": false
   },
   {
    "id": 3196,
@@ -1789,7 +1383,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "jimport.ch search shows only Switch Manifold Garden packages; no physical PS4 edition located - physical status doubtful.",
+   "notReached": false
   },
   {
    "id": 3197,
@@ -1797,7 +1392,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "CONFLICT: limitedgamenews.com (2018/12/29) says JP/Asia multi-language releases have English text but also cites a blog saying a PS4 retail release does NOT contain English; secondhand, not edition-specific. Needs curator check.",
+   "notReached": false
   },
   {
    "id": 3201,
@@ -1805,7 +1401,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop-scoped search found only PC listings for Silence; no PS4 page.",
+   "notReached": false
   },
   {
    "id": 3202,
@@ -1813,7 +1410,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3203,
@@ -1821,31 +1419,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 3204,
-   "title": "Super Stardust Ultra",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 3207,
-   "title": "ZOMBI",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 3216,
-   "title": "Super Kickers League",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "jimport.ch listing identifies JP package but states no game languages. Checked: https://jimport.ch/en/JAPANESE_PS4_GAMES_NEW_SEALED/36565-kizuna-ai-touch-the-beat-ps4-4570045990094.html",
+   "notReached": false
   },
   {
    "id": 3224,
@@ -1853,7 +1428,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted). Gematsu 2023/09 gives Asia-version languages incl. English but doesn't say physical; CLE site has no PS4 package info.",
+   "notReached": false
   },
   {
    "id": 3226,
@@ -1861,15 +1437,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
-  },
-  {
-   "id": 3251,
-   "title": "Vampire: The Masquerade - Shadows of New York",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted). NintendoSoup/GoNintendo cover an Asia English physical release for Switch only; PS4 Asia physical not confirmed.",
+   "notReached": false
   },
   {
    "id": 3252,
@@ -1877,7 +1446,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing relevant.",
+   "notReached": false
   },
   {
    "id": 3253,
@@ -1885,7 +1455,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "not reached (search budget exhausted); pass 1 found only Switch listings.",
+   "notReached": true
   },
   {
    "id": 3261,
@@ -1893,7 +1464,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3267,
@@ -1901,7 +1473,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3268,
@@ -1909,7 +1482,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3287,
@@ -1917,7 +1491,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop-scoped search found only a PC Goodbye Deponia listing (DK URL now 404); no PS4 page.",
+   "notReached": false
   },
   {
    "id": 3288,
@@ -1925,7 +1500,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Coolshop-scoped search found no Deponia Doomsday PS4 listing.",
+   "notReached": false
   },
   {
    "id": 3289,
@@ -1933,7 +1509,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search found only a PC Coolshop listing.",
+   "notReached": false
   },
   {
    "id": 3299,
@@ -1941,7 +1518,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing for PS4; Xzone slug guess 404.",
+   "notReached": false
   },
   {
    "id": 3301,
@@ -1949,31 +1527,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
-  },
-  {
-   "id": 3310,
-   "title": "Exit the Gungeon",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 3311,
-   "title": "TramSim: Console Edition",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
-  },
-  {
-   "id": 3315,
-   "title": "Red Wings: Aces of the Sky",
-   "regions": [
-    "EU"
-   ],
-   "lead": null
+   "pass2": "superraregames.com returned HTTP 429 again; scoped search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3318,
@@ -1981,7 +1536,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing; Xzone search no results.",
+   "notReached": false
   },
   {
    "id": 3321,
@@ -1989,7 +1545,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3323,
@@ -1997,7 +1554,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3331,
@@ -2005,7 +1563,17 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted). Official JP site URL returned 404.",
+   "notReached": false
+  },
+  {
+   "id": 3333,
+   "title": "UnMetal",
+   "regions": [
+    "EU"
+   ],
+   "pass2": null,
+   "notReached": false
   },
   {
    "id": 3334,
@@ -2013,7 +1581,26 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search returned nothing; superraregames.com 429 this run.",
+   "notReached": false
+  },
+  {
+   "id": 3340,
+   "title": "Stonefly",
+   "regions": [
+    "EU"
+   ],
+   "pass2": null,
+   "notReached": false
+  },
+  {
+   "id": 3343,
+   "title": "Koa and the Five Pirates of Mara",
+   "regions": [
+    "EU"
+   ],
+   "pass2": null,
+   "notReached": false
   },
   {
    "id": 3345,
@@ -2021,7 +1608,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped Coolshop/Xzone search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3352,
@@ -2029,7 +1617,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search found only Xzone digital listings; no physical PS4 language page.",
+   "notReached": false
   },
   {
    "id": 3355,
@@ -2037,7 +1626,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "Scoped search found Xzone digital PS4 and XSX used listings only; no physical PS4 language page.",
+   "notReached": false
   },
   {
    "id": 3356,
@@ -2045,7 +1635,8 @@
    "regions": [
     "EU"
    ],
-   "lead": null
+   "pass2": "limitedgamenews announcement has no language statement; scoped search returned nothing.",
+   "notReached": false
   },
   {
    "id": 3360,
@@ -2053,7 +1644,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "Searched in pass 2; only digital PS Store language listings found (not accepted).",
+   "notReached": false
   },
   {
    "id": 3362,
@@ -2061,7 +1653,8 @@
    "regions": [
     "JP"
    ],
-   "lead": null
+   "pass2": "not reached",
+   "notReached": true
   }
  ]
 }
