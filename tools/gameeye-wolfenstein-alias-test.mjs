@@ -3,11 +3,13 @@
 // Runs the REAL app.js, every census mutator from index.html (including
 // ownership-gameeye-wolfenstein-v001.js), census-finalize.js, model-fix.js and the in-effect
 // importCSV (ownership-audit-v068.js) in a Node vm, then imports GameEye CSVs that use the
-// original, unmodified GameEye title and proves:
+// original, unmodified GameEye export title (checked against Josh's real CSV) and proves:
 //   1. the combo row is matched (not unresolved) and owns 1442 The New Order + 1443 The Old Blood,
 //      through the existing product "Wolfenstein: The Two Pack";
 //   2. owning The New Order separately as well still counts it once (2 identities, not 3);
-//   3. a real Two Pack row plus the combo row records one product and the same 2 identities.
+//   3. a real Two Pack row plus the combo row records one product and the same 2 identities;
+//   4. the v249 spelling without "combo" still imports the same way;
+//   5. every spelling plus The New Order and The Two Pack together: 2 identities, 1 product.
 // Usage: node tools/gameeye-wolfenstein-alias-test.mjs (exits 1 on failure)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,7 +18,8 @@ import { fileURLToPath } from 'node:url';
 import { censusMutators } from './lib/runtime-census.mjs';
 
 const REPO = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const GAMEEYE_TITLE = 'Wolfenstein: The New Order / The Old Blood'; // exactly as GameEye exports it
+const GAMEEYE_TITLE = 'Wolfenstein: The New Order / The Old Blood combo'; // exact, unmodified GameEye export title
+const V249_TITLE = 'Wolfenstein: The New Order / The Old Blood'; // spelling v249 shipped; kept
 const NEW_ORDER = 1442, OLD_BLOOD = 1443;
 const read = (n) => fs.readFileSync(path.join(REPO, n), 'utf8');
 
@@ -82,7 +85,18 @@ async function main() {
   r = await importTitles(['Wolfenstein: The Two Pack', GAMEEYE_TITLE]);
   if (r.owned.length !== 2 || r.products.length !== 1) fail(`Two Pack + combo should give 2 identities / 1 product, got ${r.owned.length} / ${JSON.stringify(r.products)}`);
 
-  if (!failed) console.log(`PASS: "${GAMEEYE_TITLE}" imports as Wolfenstein: The Two Pack (1442 + 1443); a separately owned The New Order counts once; Two Pack + combo stays one product.`);
+  // 4) The v249 spelling still works.
+  r = await importTitles([V249_TITLE]);
+  if (r.audit.unresolvedTitles.includes(V249_TITLE)) fail('v249 spelling is unresolved');
+  if (r.owned.length !== 2 || !r.owned.includes(NEW_ORDER) || !r.owned.includes(OLD_BLOOD) || r.products.length !== 1) fail(`v249 spelling should own 1442 + 1443 via one product, got ${JSON.stringify(r)}`);
+
+  // 5) Everything at once: still 2 identities, 1 product, nothing unresolved.
+  r = await importTitles([GAMEEYE_TITLE, V249_TITLE, 'Wolfenstein: The New Order', 'Wolfenstein: The Two Pack']);
+  if (r.audit.unresolved !== 0) fail(`expected no unresolved rows, got ${JSON.stringify(r.audit.unresolvedTitles)}`);
+  if (count(r.owned, NEW_ORDER) !== 1 || count(r.owned, OLD_BLOOD) !== 1 || r.owned.length !== 2 || r.audit.satisfied !== 2) fail(`all rows together should satisfy exactly 1442 + 1443 once each, owned=${JSON.stringify(r.owned)} satisfied=${r.audit.satisfied}`);
+  if (r.products.length !== 1) fail(`all rows together should record one product, got ${JSON.stringify(r.products)}`);
+
+  if (!failed) console.log(`PASS: "${GAMEEYE_TITLE}" imports as Wolfenstein: The Two Pack (1442 + 1443); a separately owned The New Order counts once; Two Pack + combo stays one product; v249 spelling kept; all rows together give 2 identities / 1 product.`);
   process.exit(failed ? 1 : 0);
 }
 
