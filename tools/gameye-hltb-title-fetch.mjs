@@ -19,6 +19,8 @@ const qaPath = process.argv[2] || 'audit-out/hltb-runtime-qa.json';
 const outPath = process.argv[3] || 'audit-out/gameye-hltb-candidates.json';
 const TARGET = new Set(['NO_VERIFIED_MATCH', 'LIKELY', 'SUSPICIOUS']);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// GameEye drops leading articles ("The Inner World" is "Inner World"), so both sides are compared, and searched, without them.
+const bare = (s) => String(s ?? '').replace(/^(the|a|an)\s+/i, '');
 const strip = (s) => String(s ?? '').replace(/\s*\[[^\]]+\]\s*/g, ' ').replace(/\s*\((?:ps4|playstation 4)\)\s*$/i, '').trim();
 const hours = (s) => (Number.isFinite(Number(s)) && Number(s) > 0 ? Math.round(Number(s) / 36) / 100 : null);
 
@@ -43,12 +45,12 @@ let n = 0, quotaHit = false;
 for (const t of targets) {
   if (out[t.id]?.done && !out[t.id].error) continue;
   const names = [t.title, ...(census.aliasesById.get(t.id) || [])];
-  const want = new Set(names.map((x) => norm(strip(x))));
+  const want = new Set(names.map((x) => norm(bare(strip(x)))));
   const seen = new Map(); let error = null;
-  for (const q of [...new Set([strip(t.title), ...names.slice(1)])].slice(0, 3)) {
+  for (const q of [...new Set([bare(strip(t.title)), ...names.slice(1)])].slice(0, 3)) {
     try {
       const j = await json(`${BASE}/deep_search?title=${encodeURIComponent(q)}&limit=40&offset=0`);
-      for (const r of j.records || []) if (r.platform_id === PS4 && want.has(norm(strip(r.title)))) seen.set(r.id, r.title);
+      for (const r of j.records || []) if (r.platform_id === PS4 && want.has(norm(bare(strip(r.title))))) seen.set(r.id, r.title);
     } catch (e) { error = String(e).slice(0, 120); }
     await sleep(300);
     if (seen.size) break;

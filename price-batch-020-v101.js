@@ -12,6 +12,7 @@
     ["Kowloon High-School Chronicle",19.65,"Kowloon High-School Chronicle","PAL Playstation 4"], // thin: 2 CIB sales
     ["TheNightfall",30.9,"The Truth Is Out There: Mystery Adventure Pack","PAL Playstation 4"],
     ["The Jackbox Party Pack 7",9.97,"The Jackbox Party Pack 7","Playstation 4"],
+    ["Starsand",12.76,"Starsand","Playstation 4"], // added 2026-12-22: US edition (UPC 850047777096, sold by GameStop US), 7 CIB sales
     ["Numantia",13.65,"Numantia","PAL Playstation 4"],
     ["Reverie Knights Tactics",4.73,"Reverie Knights Tactics","PAL Playstation 4"],
     ["Road Maintenance Simulator",22.93,"Road Maintenance Simulator","PAL Playstation 4"],
