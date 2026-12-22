@@ -156,7 +156,8 @@
       got.push({name,f,savedAt:typeof x.savedAt==='string'?x.savedAt.slice(0,40):new Date().toISOString()});
     }
     if(got.length){save(SAVED,[...got,...savedSearches().filter(x=>!got.some(g=>g.name===x.name))].slice(0,MAX_SAVED));res.searches=got.length}
-    const t=d.priceTargets;
+    // Targets saved for an entry that was since merged belong to the entry that was kept.
+    const t=window.SHELFCHECK_IDENTITY_MERGE_V003?.canonicalTargets(d.priceTargets)??d.priceTargets;
     if(t&&typeof t==='object'&&!Array.isArray(t)){
       const a=alerts();
       for(const [k,v] of Object.entries(t))if(/^\d{1,6}$/.test(k)&&byId.has(Number(k))&&typeof v==='number'&&v>0&&v<=MAX_TARGET){a[Number(k)]=Math.round(v*100)/100;res.targets++}

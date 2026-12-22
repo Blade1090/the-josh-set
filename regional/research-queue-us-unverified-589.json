@@ -2,7 +2,7 @@
  "queue": "international-confirmed-us-unverified",
  "generated": "2026-12-22",
  "censusBuild": "shelfcheck-v254",
- "count": 587,
+ "count": 589,
  "about": "INCLUDED identities confirmed physically outside North America with no US or North American evidence yet. US status is UNVERIFIED, not import-only.",
  "rules": [
   "Research only the identities listed here.",
@@ -1681,6 +1681,69 @@
      "identifiers": null,
      "reason": "Reviewed by ChatGPT pass 001 with no qualifying finding (not verified as absent; never import-only). Physical limited-edition report and VGP Red Art listing; no verified NA physical edition separate from imported EU copy.",
      "file": "regional/research-results-pass-001-verified.json"
+    }
+   ],
+   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
+  },
+  {
+   "id": 874,
+   "title": "Oniken: Unstoppable Edition",
+   "aliases": [
+    "oniken unstoppable edition"
+   ],
+   "packages": [
+    "Oniken + Odallus Collection"
+   ],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "unknown",
+    "JP": "unknown",
+    "ASIA": "confirmed",
+    "OTHER": "unknown"
+   },
+   "evidence": [
+    {
+     "region": "ASIA",
+     "source": "pricecharting-refresh-scan",
+     "market": "Asia (eastasiasoft, PLAS-10339/10341)",
+     "url": "https://www.pricecharting.com/game/playstation-4/oniken-+-odallus-collection?q=oniken+%2B+odallus+collection+playstation+4",
+     "product": "Oniken + Odallus Collection",
+     "match": "package",
+     "correctedFrom": "NA",
+     "file": "pricing-refresh-scan 2026-09-23"
+    },
+    {
+     "region": "ASIA",
+     "source": "verified-research",
+     "market": "Asia",
+     "url": "https://www.eastasiasoft.com/press/25/20190117",
+     "product": "Oniken: Unstoppable Edition",
+     "identifiers": "PLAS-10339",
+     "verified": "2026-12-22",
+     "finding": "874.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "edition-source",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
+    }
+   ],
+   "priorLeads": [
+    {
+     "finding": "874.weekend-r0x.16",
+     "decision": "audit",
+     "proposedRegion": "ASIA",
+     "region": null,
+     "url": "https://www.eastasiasoft.com/news/25/8-bit-Action-Duo-Oniken-andamp-Odallus-Coming-to-PS4-and-Nintendo-Switch",
+     "corroborating": [
+      "https://vgcollect.com/item/177435",
+      "https://vgcollect.com/item/196409",
+      "https://www.eastasiasoft.com/press/48/oniken-odallus-collection-press-release"
+     ],
+     "identifiers": "Oniken PS4 PLAS-10341, barcode 0080101010788, released 2020-03-31, 1,200 copies; collection box spine EAS-P4031 holding PLAS-10339 + PLAS-10341",
+     "reason": "R04 evidence audit (not evidence; see DECISIONS D-010): FLAG: the existing NA evidence row (PriceCharting NTSC-U/C 'Oniken + Odallus Collection', match=package) cites the eastasiasoft Asian PS4 set (PLAS codes, sold via Play-Asia), not an NA product. No NA physical PS4 edition of either game was found. Outside Asia, Digerati published digital only. If the row stands, it is a package containing BOTH games, yet Odallus (2112) lacks it, so the two rows contradict each other. Recommend: Oniken ASIA = confirmed via standalone PLAS-10341 (missing from the file); re-check the NA row (PriceCharting 403 this pass). The Switch-only 'Oniken + Odallus Collection' cart is a different product.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
     }
    ],
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
@@ -4927,6 +4990,20 @@
      "file": "pricing-refresh-scan 2026-09-23"
     },
     {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://redump.info/disc/102349",
+     "product": "Gundemoniums",
+     "identifiers": "CUSA-13032; EAN 4260558696469",
+     "verified": "2026-12-22",
+     "finding": "1630.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "disc-record",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
+    },
+    {
      "region": "JP",
      "source": "pricecharting-refresh-scan",
      "market": "NTSC-J",
@@ -5950,7 +6027,7 @@
     "CA": "unknown",
     "EU": "confirmed",
     "JP": "unknown",
-    "ASIA": "unknown",
+    "ASIA": "confirmed",
     "OTHER": "unknown"
    },
    "evidence": [
@@ -5975,6 +6052,19 @@
      "languageBasis": "edition-source",
      "match": "verified",
      "file": "regional/research-results-english-2026-12-21-verified.json"
+    },
+    {
+     "region": "ASIA",
+     "source": "verified-research",
+     "market": "Asia (Sony Interactive Entertainment Hong Kong, Singapore branch)",
+     "url": "https://hungrygeeks.com.ph/scroll-shooter-matterfall-released-august-16-ps4",
+     "product": "Matterfall",
+     "verified": "2026-12-22",
+     "finding": "1668.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "edition-source",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [
@@ -7892,6 +7982,20 @@
      "product": "Wonder Boy Returns",
      "match": "bound",
      "file": "pricing-refresh-scan 2026-09-23"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://redump.info/disc/128712",
+     "product": "Wonder Boy Returns",
+     "identifiers": "CUSA-07488; EAN 4260558697589",
+     "verified": "2026-12-22",
+     "finding": "1787.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "disc-record",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [
@@ -15840,6 +15944,51 @@
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
   },
   {
+   "id": 2256,
+   "title": "Hammerwatch",
+   "aliases": [],
+   "packages": [
+    "Epics of Hammerwatch: Heroes' Edition"
+   ],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "confirmed",
+    "JP": "unknown",
+    "ASIA": "unknown",
+    "OTHER": "unknown"
+   },
+   "evidence": [
+    {
+     "region": "EU",
+     "source": "pricecharting-refresh-scan",
+     "market": "PAL",
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/epics-of-hammerwatch-heroes-edition",
+     "product": "Epics Of Hammerwatch: Heroes Edition",
+     "match": "bound",
+     "file": "pricing-refresh-scan 2026-09-23"
+    }
+   ],
+   "priorLeads": [
+    {
+     "finding": "2256.weekend-r0x.18",
+     "decision": "audit",
+     "proposedRegion": "EU",
+     "region": null,
+     "url": "https://strictlylimitedgames.com/products/epics-of-hammerwatch-heroes-edition-ps4",
+     "corroborating": [
+      "https://dragonbox.de/en/games-for-ps4/epics-of-hammerwatch-heroes--edition-ps4",
+      "https://www.ebay.com/itm/266901029256"
+     ],
+     "identifiers": "SLG ref SL-EOH-PS4; EAN 4260650744228 (German 426 prefix, eBay snippet); USK 12; 1,200 copies worldwide",
+     "reason": "R04 evidence audit (not evidence; see DECISIONS D-010): The product cited by both rows contains both games, so it is correct for this game as a package. FLAGS: (1) the EU row is labelled match=bound but should be match=package. (2) The NA row (PriceCharting NTSC-U/C 'Epics of Hammerwatch: Heroes Edition') cites a German SLG product (USK, EAN 426…). No NA/ESRB edition was found, so the NA row looks like a PriceCharting market misfile and should be re-checked (PriceCharting 403 this pass). (3) The NA row is applied to Hammerwatch but not to Heroes of Hammerwatch, although the product holds both. No standalone physical PS4 Hammerwatch was found.",
+     "file": "regional/research-results-weekend-r0x-verified.json"
+    }
+   ],
+   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
+  },
+  {
    "id": 2257,
    "title": "Heroes of Hammerwatch - Ultimate Edition",
    "aliases": [],
@@ -17775,6 +17924,20 @@
      "product": "Marchen Forest",
      "match": "bound",
      "file": "census-v053-pricecharting-regional-sweep.js"
+    },
+    {
+     "region": "JP",
+     "source": "verified-research",
+     "market": "NTSC-J",
+     "url": "https://www.nin-nin-game.com/en/ps4-used-games/166626-marchen-forest-mylne-and-the-forest-gift-multi-language-ps4-used-good-condition-.html",
+     "product": "Marchen Forest",
+     "identifiers": "JAN 4570005940268",
+     "verified": "2026-12-22",
+     "finding": "2392.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "edition-source",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [
@@ -18046,6 +18209,20 @@
      "product": "Coffee Crisis [Special Edition]",
      "match": "edition",
      "file": "pricing-refresh-scan 2026-09-23"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://redump.info/disc/105222",
+     "product": "Coffee Crisis",
+     "identifiers": "CUSA-16512; EAN 8436016710725",
+     "verified": "2026-12-22",
+     "finding": "2415.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "disc-record",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [
@@ -20218,24 +20395,38 @@
     "NA": "unknown",
     "CA": "unknown",
     "EU": "unknown",
-    "JP": "confirmed",
+    "JP": "unknown",
     "ASIA": "unknown",
-    "OTHER": "unknown"
+    "OTHER": "confirmed"
    },
    "evidence": [
     {
-     "region": "JP",
+     "region": "OTHER",
      "source": "pricecharting-refresh-scan",
-     "market": "NTSC-J",
+     "market": "Korea",
      "url": "https://www.pricecharting.com/game/jp-playstation-4/buried-stars?q=buried+stars+playstation+4",
      "product": "Buried Stars",
      "match": "exact",
+     "correctedFrom": "JP",
      "file": "pricing-refresh-scan 2026-09-23"
     },
     {
-     "region": "JP",
+     "region": "OTHER",
      "source": "verified-research",
-     "market": "Japan",
+     "market": "Korea",
+     "url": "https://gematsu.com/2020/06/survival-adventure-game-buried-stars-launches-in-july-for-ps4-switch-in-korea-with-english-subtitles",
+     "product": "Buried Stars",
+     "verified": "2026-12-22",
+     "finding": "2541.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "edition-source",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
+    },
+    {
+     "region": "OTHER",
+     "source": "verified-research",
+     "market": "Korea",
      "url": "https://gematsu.com/2020/07/buried-stars-launches-july-30-gameplay-trailer",
      "product": "Buried Stars",
      "verified": "2026-12-21",
@@ -20243,6 +20434,7 @@
      "english": "yes",
      "languageBasis": "edition-source",
      "match": "verified",
+     "correctedFrom": "JP",
      "file": "regional/research-results-english-2026-12-21-verified.json"
     }
    ],
@@ -20863,6 +21055,20 @@
      "product": "Ghost Of A Tale",
      "match": "bound",
      "file": "pricing-refresh-scan 2026-09-23"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://redump.info/disc/139271",
+     "product": "Ghost Of A Tale",
+     "identifiers": "CUSA-14370; EAN 8720256139027",
+     "verified": "2026-12-22",
+     "finding": "2591.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "disc-record",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [
@@ -22210,6 +22416,20 @@
      "product": "Tadeo Jones: La Tabla Esmeralda",
      "match": "bound",
      "file": "pricing-refresh-scan 2026-09-23"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://www.wog.ch/en/index.cfm/details/product/156933-Tad-the-Lost-Explorer",
+     "product": "Tadeo Jones: La Tabla Esmeralda",
+     "identifiers": "EAN 8424365723893",
+     "verified": "2026-12-22",
+     "finding": "2729.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "edition-source",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [
@@ -23286,7 +23506,7 @@
     "CA": "unknown",
     "EU": "unknown",
     "JP": "confirmed",
-    "ASIA": "unknown",
+    "ASIA": "confirmed",
     "OTHER": "unknown"
    },
    "evidence": [
@@ -23307,6 +23527,20 @@
      "product": "Zero: Tsukihami No Kamen",
      "match": "exact",
      "file": "pricing-refresh-scan 2026-09-23"
+    },
+    {
+     "region": "ASIA",
+     "source": "verified-research",
+     "market": "Asia",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=152228",
+     "product": "Zero: Tsukihami No Kamen",
+     "identifiers": "Barcode 4710782158986; PLAS-11373",
+     "verified": "2026-12-22",
+     "finding": "2779.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "edition-source",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [
@@ -26403,7 +26637,7 @@
     "CA": "unknown",
     "EU": "unknown",
     "JP": "confirmed",
-    "ASIA": "unknown",
+    "ASIA": "confirmed",
     "OTHER": "unknown"
    },
    "evidence": [
@@ -26419,6 +26653,20 @@
      "english": "unknown",
      "match": "verified",
      "file": "regional/research-results-pass-001-verified.json"
+    },
+    {
+     "region": "ASIA",
+     "source": "verified-research",
+     "market": "Asia",
+     "url": "https://tokyogamestory.com/en/playstation-4-ps4-all/3050-kamen-rider-memory-of-heroez-ps4-asian-gamecover-in-english-newsealed-playstation4ps5-8885011014763.html",
+     "product": "Kamen Rider: Memory of Heroez",
+     "identifiers": "Barcode 8885011014763; PLAS-10736",
+     "verified": "2026-12-22",
+     "finding": "3226.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "edition-source",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [
@@ -28872,6 +29120,20 @@
      "url": "https://www.pricecharting.com/game/jp-playstation-4/mushoku-tensei-jobless-reincarnation-quest-of-memories",
      "match": "bound",
      "file": "audit-out/data-batches-020-037-2026-12-17-ledger.json"
+    },
+    {
+     "region": "JP",
+     "source": "verified-research",
+     "market": "NTSC-J",
+     "url": "https://www.nin-nin-game.com/en/ps4-new-games/167949-mushoku-tensei-jobless-reincarnation-quest-of-memories-multi-language-ps4-.html",
+     "product": "Mushoku Tensei: Jobless Reincarnation – Quest of Memories",
+     "identifiers": "JAN 4573592701878",
+     "verified": "2026-12-22",
+     "finding": "3331.curator2026-12-22.1",
+     "english": "yes",
+     "languageBasis": "edition-source",
+     "match": "verified",
+     "file": "regional/research-results-curator-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [

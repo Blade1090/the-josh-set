@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-22",
  "censusBuild": "shelfcheck-v254",
- "censusIncluded": 2982,
+ "censusIncluded": 2977,
  "pricingRefreshScan": {
   "file": "C:/Users/josh/Documents/the-josh-set/audit-out/price-refresh-report.json",
   "generatedAt": "2026-09-23T20:48:34.006Z",
@@ -15,6 +15,15 @@
     "findings": 2,
     "accepted": 1,
     "rejected": 1
+   }
+  },
+  {
+   "file": "regional/research-results-curator-2026-12-22-verified.json",
+   "verifiedAt": "2026-12-22",
+   "counts": {
+    "findings": 16,
+    "identities": 15,
+    "englishYes": 15
    }
   },
   {
@@ -224,11 +233,43 @@
    "leads": 0
   },
   {
+   "from": 1610,
+   "fromTitle": "Earthlock",
+   "into": 430,
+   "intoTitle": "Earthlock: Festival of Magic",
+   "evidence": 2,
+   "leads": 0
+  },
+  {
+   "from": 1665,
+   "fromTitle": "Maldita Castilla EX: Cursed Castilla",
+   "into": 1956,
+   "intoTitle": "Cursed Castilla EX",
+   "evidence": 2,
+   "leads": 0
+  },
+  {
+   "from": 1670,
+   "fromTitle": "Mighty Gunvolt Burst",
+   "into": 514,
+   "intoTitle": "Gal Gunvolt Burst",
+   "evidence": 1,
+   "leads": 0
+  },
+  {
    "from": 1703,
    "fromTitle": "Redout: Lightspeed Edition",
    "into": 969,
    "intoTitle": "Redout",
    "evidence": 0,
+   "leads": 0
+  },
+  {
+   "from": 1761,
+   "fromTitle": "The Swords of Ditto",
+   "into": 1299,
+   "intoTitle": "The Swords of Ditto: Mormo's Curse",
+   "evidence": 2,
    "leads": 0
   },
   {
@@ -288,6 +329,40 @@
    "leads": 1
   }
  ],
+ "curatorCorrections": [
+  {
+   "id": 874,
+   "title": "Oniken: Unstoppable Edition",
+   "url": "https://www.pricecharting.com/game/playstation-4/oniken-+-odallus-collection?q=oniken+%2B+odallus+collection+playstation+4",
+   "from": "NA",
+   "to": "ASIA",
+   "curatorItem": 8
+  },
+  {
+   "id": 2256,
+   "title": "Hammerwatch",
+   "url": "https://www.pricecharting.com/game/playstation-4/epics-of-hammerwatch-heroes-edition",
+   "from": "NA",
+   "to": null,
+   "curatorItem": 9
+  },
+  {
+   "id": 2541,
+   "title": "Buried Stars",
+   "url": "https://www.pricecharting.com/game/jp-playstation-4/buried-stars?q=buried+stars+playstation+4",
+   "from": "JP",
+   "to": "OTHER",
+   "curatorItem": 11
+  },
+  {
+   "id": 2541,
+   "title": "Buried Stars",
+   "url": "https://gematsu.com/2020/07/buried-stars-launches-july-30-gameplay-trailer",
+   "from": "JP",
+   "to": "OTHER",
+   "curatorItem": 11
+  }
+ ],
  "sourcesInspectedNotUsed": {
   "price-online-v041.js": "labels every snapshot entry \"Playstation 4\" by default; not product-level regional evidence",
   "tools/gameeye-2026-08-30-ps4.json / gameye-hltb.json": "titles and HLTB only; no region or product identifiers",
@@ -295,49 +370,49 @@
   "Redump": "no Redump records exist in the repository or working folders"
  },
  "summary": {
-  "includedIdentities": 2982,
-  "northAmericanAvailable": 2392,
+  "includedIdentities": 2977,
+  "northAmericanAvailable": 2385,
   "usVerified": 1540,
-  "northAmericanListingOnly": 852,
+  "northAmericanListingOnly": 845,
   "confirmedInternational": 1879,
-  "northAmericanAndInternational": 1292,
-  "internationalOnlyUSUnverified": 587,
-  "northAmericanOnlyInternationalUnknown": 1100,
+  "northAmericanAndInternational": 1290,
+  "internationalOnlyUSUnverified": 589,
+  "northAmericanOnlyInternationalUnknown": 1095,
   "unresolvedNoRegionalEvidence": 3,
   "byRegionConfirmed": {
    "US": 1540,
-   "NA": 2264,
+   "NA": 2257,
    "CA": 0,
-   "EU": 1656,
-   "JP": 335,
-   "ASIA": 108,
-   "OTHER": 1
+   "EU": 1655,
+   "JP": 334,
+   "ASIA": 112,
+   "OTHER": 2
   },
   "englishOnInternationalOnly": {
-   "asianEnglish": 67,
+   "asianEnglish": 71,
    "palLikely": 439,
-   "jpUnknown": 81
+   "jpUnknown": 78
   },
-  "excludedIdentitiesWithEvidence": 105
+  "excludedIdentitiesWithEvidence": 110
  },
  "evidenceBySource": {
   "pricecharting-url": 129,
-  "research-ledger": 682,
+  "research-ledger": 684,
   "pricecharting-census-sweep": 443,
   "pricecharting-price-record": 700,
   "pricecharting-refresh-scan": 4082,
-  "verified-research": 656,
+  "verified-research": 672,
   "gamestop-us-catalog": 1497
  },
  "evidenceByMatch": {
-  "exact": 2605,
-  "package": 254,
-  "bound": 3878,
-  "exact-included": 15,
-  "edition": 770,
-  "verified": 642,
+  "exact": 2606,
+  "package": 252,
+  "bound": 3876,
+  "exact-included": 17,
+  "edition": 771,
+  "verified": 658,
   "verified-package": 14,
-  "merged-identity": 11
+  "merged-identity": 13
  },
  "curatorQueueIncludedTiebreak": [
   {
@@ -351,6 +426,18 @@
    "title": "Dying Light",
    "region": "NA",
    "product": "Dying Light The Following Enhanced Edition"
+  },
+  {
+   "id": 430,
+   "title": "Earthlock: Festival of Magic",
+   "region": "NA",
+   "product": "Earthlock Festival of Magic"
+  },
+  {
+   "id": 514,
+   "title": "Gal Gunvolt Burst",
+   "region": "NA",
+   "product": "Gal Gunvolt Burst"
   },
   {
    "id": 618,
@@ -730,6 +817,11 @@
    "EU"
   ],
   [
+   874,
+   "Oniken: Unstoppable Edition",
+   "ASIA"
+  ],
+  [
    895,
    "Patapon",
    "JP+ASIA"
@@ -1092,7 +1184,7 @@
   [
    1668,
    "Matterfall",
-   "EU"
+   "EU+ASIA"
   ],
   [
    1669,
@@ -2010,6 +2102,11 @@
    "EU"
   ],
   [
+   2256,
+   "Hammerwatch",
+   "EU"
+  ],
+  [
    2257,
    "Heroes of Hammerwatch - Ultimate Edition",
    "EU"
@@ -2382,7 +2479,7 @@
   [
    2541,
    "Buried Stars",
-   "JP"
+   "OTHER"
   ],
   [
    2542,
@@ -2642,7 +2739,7 @@
   [
    2779,
    "Zero: Tsukihami No Kamen",
-   "JP"
+   "JP+ASIA"
   ],
   [
    3112,
@@ -2912,7 +3009,7 @@
   [
    3226,
    "Kamen Rider: Memory of Heroez",
-   "JP"
+   "JP+ASIA"
   ],
   [
    3227,

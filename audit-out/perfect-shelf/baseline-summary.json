@@ -1,30 +1,30 @@
 {
   "operation": "Operation Perfect Shelf (issue #147) phase 1 baseline",
-  "generatedAt": "2026-12-22T15:34:52.145Z",
-  "sourceAuditGeneratedAt": "2026-12-22T15:34:37.748Z",
-  "includedIdentities": 2982,
+  "generatedAt": "2026-12-22T15:51:17.170Z",
+  "sourceAuditGeneratedAt": "2026-12-22T15:50:52.221Z",
+  "includedIdentities": 2977,
   "productionDisplay": {
-    "REAL": 2956,
-    "SYNTHETIC": 22,
+    "REAL": 2952,
+    "SYNTHETIC": 21,
     "FALLBACK": 2,
     "NONE": 2
   },
   "automatedQuality": {
-    "GOOD": 2956,
-    "REVIEW": 22,
+    "GOOD": 2952,
+    "REVIEW": 21,
     "FALLBACK": 2,
     "WATCH": 2
   },
   "visualApproval": {
-    "UNREVIEWED": 1625,
-    "APPROVED": 1332,
-    "REPLACE_PENDING": 25
+    "UNREVIEWED": 1624,
+    "APPROVED": 1329,
+    "REPLACE_PENDING": 24
   },
   "priorTitleLevelFixes": 94,
-  "distinctImages": 2894,
+  "distinctImages": 2890,
   "unfingerprinted": 20,
-  "reviewUnits": 2918,
-  "reviewUnitsNeedingDecision": 1615,
+  "reviewUnits": 2913,
+  "reviewUnitsNeedingDecision": 1614,
   "identitiesCoveredByIntentionalCompilationUnits": 108,
   "intentionalCompilationUnits": 44,
   "unitsByBucket": {
@@ -33,11 +33,11 @@
     "broken": 0,
     "not_authentic": 0,
     "questionable": 3,
-    "routine": 1611,
+    "routine": 1610,
     "deferred": 0,
     "tweak_pending": 0,
-    "replace_pending": 25,
-    "approved": 1278
+    "replace_pending": 24,
+    "approved": 1275
   },
   "identitiesByBucket": {
     "quarantined": 0,
@@ -45,20 +45,20 @@
     "broken": 0,
     "not_authentic": 0,
     "questionable": 3,
-    "routine": 1621,
+    "routine": 1620,
     "deferred": 0,
     "tweak_pending": 0,
-    "replace_pending": 25,
-    "approved": 1332
+    "replace_pending": 24,
+    "approved": 1329
   },
   "identityFlags": {
-    "low_res": 166,
+    "low_res": 163,
     "key_art_only": 18,
-    "case_shell_framing": 12,
-    "shared_image_unrelated": 6,
-    "padded_or_mockup_suspect": 6,
+    "case_shell_framing": 11,
+    "padded_or_mockup_suspect": 5,
+    "shared_image_unrelated": 4,
     "near_duplicate_art": 4,
-    "missing_ps4_banner": 3,
+    "missing_ps4_banner": 2,
     "known_fallback": 2,
     "fetch_blocked_host": 2,
     "square_art_suspect": 1,
@@ -66,37 +66,41 @@
     "case_photo_suspect": 1
   },
   "sources": {
-    "GAMEYE": 657,
-    "OWNER_APPROVED": 1220,
-    "CURATED_TITLE": 77,
+    "GAMEYE": 656,
+    "OWNER_APPROVED": 1218,
+    "CURATED_TITLE": 76,
     "LAUNCHBOX_BOX_FRONT": 737,
-    "PRICECHARTING_BOX_FRONT": 232,
+    "PRICECHARTING_BOX_FRONT": 231,
     "PRODUCT_BOX_FRONT": 38,
     "CURATED_ID": 2,
     "LEGACY_IGDB": 18,
     "MISSING": 1
   },
   "accounting": {
-    "includedIdentities": 2982,
-    "auditRows": 2982,
+    "includedIdentities": 2977,
+    "auditRows": 2977,
     "includedMissingFromAudit": [],
     "auditRowsNotIncluded": [],
-    "identitiesInUnits": 2982,
+    "identitiesInUnits": 2977,
     "includedMissingFromUnits": [],
     "unitIdentitiesNotIncluded": [],
     "identitiesInSeveralUnits": [],
     "unitsWithUnknownBucket": 0,
     "ledgerEntries": 1359,
-    "ledgerEntriesMatchedToCurrentArt": 1357,
+    "ledgerEntriesMatchedToCurrentArt": 1353,
     "ledgerEntriesChangedSinceDecision": [],
     "ledgerEntriesNotIncluded": [
+      1610,
+      1665,
+      1670,
+      1761,
       2308,
       2429
     ],
     "ok": true
   },
   "quarantined": [],
-  "coverInputsHash": "e43986aeb4ec757845a2551c133c1c5550a779541f3e7e363ae075f9136972e0",
+  "coverInputsHash": "8501d772c56ea7bfbf49accce8800c99e35e256b61cdd3b32357499e14861edc",
   "candidateSets": {
     "2026-12-11 batches 001-002 gallery": {
       "listed": 71,
@@ -108,5 +112,5 @@
       }
     }
   },
-  "baselineId": "2026-12-22-2982-2918"
+  "baselineId": "2026-12-22-2977-2913"
 }

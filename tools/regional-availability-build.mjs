@@ -143,7 +143,21 @@ const stats = { sources: {}, matches: {} };
 const bump = (o, k) => { o[k] = (o[k] || 0) + 1; };
 // PriceCharting files some Asian copies under its North American console; those rows never prove a North American release.
 const MISFILED_NA = new Set([3226]); // Kamen Rider: Memory of Heroez (curator item 29: Asian English edition)
+// Curator corrections (Josh, 2026-12-22): a listing filed under the wrong market moves to the market its copies come from (`to`)
+// or, where that market is already on record from the same edition, no longer proves the wrong one (`to: null`).
+const CORRECTIONS = [
+  { ids: [874], from: 'NA', url: /oniken-\+-odallus-collection/, to: 'ASIA', market: 'Asia (eastasiasoft, PLAS-10339/10341)', item: 8 },
+  { ids: [2256], from: 'NA', url: /epics-of-hammerwatch-heroes-edition/, to: null, item: 9 },   // sales are the European Strictly Limited edition
+  { ids: [2541], from: 'JP', url: /buried-stars/, to: 'OTHER', market: 'Korea', item: 11 },      // the Japanese release was digital
+];
+const corrected = new Map();
 function addEvidence(id, region, ev) {
+  const fix = CORRECTIONS.find((c) => c.ids.includes(id) && c.from === region && c.url.test(ev.url || ''));
+  if (fix) {
+    corrected.set(`${id}|${ev.url}`, { id, title: byId.get(id)?.title, url: ev.url, from: region, to: fix.to, curatorItem: fix.item });
+    if (!fix.to) return;
+    region = fix.to; ev = { ...ev, market: fix.market, correctedFrom: fix.from };
+  }
   if (region === 'NA' && MISFILED_NA.has(id) && /^pricecharting/.test(ev.source || '')) return;
   if (!byId.has(id)) return;
   if (!layer.has(id)) layer.set(id, {});
@@ -348,7 +362,7 @@ const recordFor = (x) => {
   for (const R of REGIONS) {
     const list = ev[R] || [];
     regions[R] = list.length
-      ? { status: 'confirmed', ...(R === 'ASIA' && list.every((e) => e.match === 'verified' && e.english !== 'yes' && !/asian-english-playstation-4/.test(e.url || '')) ? { english: 'unknown', basis: 'Asian release; English not stated for this edition' } : ENGLISH[R] || {}), ...(ENGLISH[R]?.english !== 'yes' && list.some((e) => e.match === 'verified' && e.english === 'yes') ? { english: 'yes', ...(list.some((e) => e.match === 'verified' && e.english === 'yes' && e.languageBasis !== 'store-code-match') ? { basis: 'English stated for this edition (verified research)' } : { basis: 'English listed by the PlayStation Store for the same product code; the disc itself is not verified', languageBasis: 'store-code-match' }) } : {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
+      ? { status: 'confirmed', ...(R === 'ASIA' && list.every((e) => (e.match === 'verified' || e.correctedFrom) && e.english !== 'yes' && !/asian-english-playstation-4/.test(e.url || '')) ? { english: 'unknown', basis: 'Asian release; English not stated for this edition' } : ENGLISH[R] || {}), ...(ENGLISH[R]?.english !== 'yes' && list.some((e) => e.match === 'verified' && e.english === 'yes') ? { english: 'yes', ...(list.some((e) => e.match === 'verified' && e.english === 'yes' && e.languageBasis !== 'store-code-match') ? { basis: 'English stated for this edition (verified research)' } : { basis: 'English listed by the PlayStation Store for the same product code; the disc itself is not verified', languageBasis: 'store-code-match' }) } : {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
       : { status: 'unknown' };
   }
   if (regions.US.status === 'unknown' && regions.NA.status === 'confirmed') regions.US.note = 'North American listing only; US-specific release not separately verified.';
@@ -388,6 +402,7 @@ const audit = {
   pricingRefreshScan: refreshUsed,
   verifiedResearch: verifiedUsed,
   curatorDuplicateMerges: mergesFolded,
+  curatorCorrections: [...corrected.values()].sort((a, b) => a.id - b.id),
   sourcesInspectedNotUsed: {
     'price-online-v041.js': 'labels every snapshot entry "Playstation 4" by default; not product-level regional evidence',
     'tools/gameeye-2026-08-30-ps4.json / gameye-hltb.json': 'titles and HLTB only; no region or product identifiers',
