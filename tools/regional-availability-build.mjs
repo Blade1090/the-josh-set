@@ -170,6 +170,8 @@ const tracked = execSync('git ls-files', { cwd: REPO, encoding: 'utf8', maxBuffe
     // Audit outputs and review queues cite URLs in order to question them; they are not evidence. Research-campaign
     // intake reaches the layer only through its regional/research-results-*-verified.json file.
     !f.startsWith('audit-out/regional-audit-') && !f.startsWith('research/regional-english-') &&
+    // Scout batch working files (decisions, rejected price candidates) and data-quality audits, for the same reason.
+    !f.startsWith('scout/') && !f.startsWith('audit-out/census-quality-audit-') &&
     /\.(js|mjs|json|csv|md|py)$/i.test(f) && !/^data\d/.test(f));
 
 const URL_RE = /https?:\/\/(?:www\.)?pricecharting\.com\/game\/(playstation-4|pal-playstation-4|jp-playstation-4|asian-english-playstation-4)\/([A-Za-z0-9%\-._~'!*()+]+)/g;
