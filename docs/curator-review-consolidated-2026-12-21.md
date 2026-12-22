@@ -105,3 +105,17 @@ Rebuilding this layer picks up publisher pages that v252 added for English. Five
 | 37 | What counts as a normal retail alternative to a limited print? | Limited Run titles sold in open retail and Tesura standard editions: yes. Compilations: yes, for the games on them. |
 | 38 | Licence and place for the public data export | CC BY 4.0, as a GitHub release file, after a spot check |
 | 39 | Should Backup include saved searches and price targets? | Yes, before those features are released |
+
+## 11. Update, 2026-12-21 evening (nothing above was applied or removed)
+
+- **Item 34:** better images were found for five of the 14: Jackbox 7, Steredenn, Legendary Eleven, Pig Eat Ball, Tunche. They pass the check and are in the v254 candidate. **Nine remain for you:** Smurfs: Dreams, Train Sim World 4, Bluecoats, Story of a Gladiator, Siralim 3, Super Toy Cars 2, Police Chase, Shin chan, WRATH.
+- **Item 35:** Centennial Case and Starsand now have covers from GameEye, so the wog.ch images are not needed.
+- **Items 32 and 33:** the five label changes were left out of v253, as you asked.
+- **Item 39:** built and tested in the v254 candidate, as you asked.
+
+| # | New question | Recommendation |
+|---|---|---|
+| 40 | **Three games were sold but nothing shows a PS4 copy arriving:** YIIK (1793; Limited Run still said "In Production" on 2026-12-20), Blast Brigade (1964) and Vesper (1970), both sold out at Strictly Limited. Collectors reported that the Blast Brigade PS4 version had not been printed. Keep them in the census while they are unshipped? | Keep, with no confirmed region, until a shipped copy or a cancellation is shown |
+| 41 | **175 announced PS4 titles have no census match** in the Limited Game News archive (`research/omission-leads-2026-12-22/limitedgamenews-unmatched.json`, data branch). Some are VR-only, renamed or never released. Research them as the next Scout batch? | Yes, as research only |
+
+**Held Scout games:** the Limited Run listing for Green Lava Studios Volume 2 is "Shipping Complete" and the back cover names Fenix Furia and Birdcake, but no source says disc or code. Still held. Supporting evidence was found that Gamepoch 6-in-1 has six separate game IDs on its disc, and that Leisure Suit Larry: Wet Dreams Saga has both games on one disc.
