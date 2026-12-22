@@ -150,6 +150,8 @@ function addEvidence(id, region, ev) {
   const r = layer.get(id); if (!r[region]) r[region] = [];
   const dupKey = ev.url || `${ev.source}|${ev.pcid || ''}|${ev.product || ''}|${ev.retailerId || ''}`;
   const hit = r[region].find((e) => (e.url || `${e.source}|${e.pcid || ''}|${e.product || ''}|${e.retailerId || ''}`) === dupKey);
+  // A later verified reading of the same page may add the language it states.
+  if (hit && ev.match === 'verified' && ev.english === 'yes' && hit.english === 'unknown') { hit.english = 'yes'; hit.languageFinding = ev.finding; }
   if (hit) { hit.files = [...new Set([...(hit.files || []), ...(ev.files || [])])]; for (const k of ['pcid', 'upc']) if (!hit[k] && ev[k]) hit[k] = ev[k]; return; }
   r[region].push(ev); bump(stats.sources, ev.source); bump(stats.matches, ev.match);
 }
