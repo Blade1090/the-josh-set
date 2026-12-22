@@ -271,7 +271,7 @@ for (const vf of verifiedFiles) {
     priorLeads.get(f.id).push({ finding: f.n, decision: f.decision, proposedRegion: f.proposed?.region || null, region: f.region, url: f.url, corroborating: f.corroborating, identifiers: f.identifiers, reason: f.reason, file: 'regional/' + vf });
   }
   const accepted = (doc.findings || []).filter((f) => f.decision === 'accepted' && REGIONS.includes(f.region) && byId.has(f.id));
-  const evOf = (f) => ({ source: 'verified-research', market: f.market, url: f.url, product: f.package || f.title, identifiers: f.identifiers || undefined, verified: doc.verifiedAt, finding: f.n, files: ['regional/' + vf] });
+  const evOf = (f) => ({ source: 'verified-research', market: f.market, url: f.url, product: f.package || f.title, identifiers: f.identifiers || undefined, verified: doc.verifiedAt, finding: f.n, ...(f.bundle ? { bundle: f.bundle } : {}), files: ['regional/' + vf] });
   // Direct findings first, so an identity's own verified row (with its English) wins over a sibling's propagation.
   for (const f of accepted) addEvidence(f.id, f.region, { ...evOf(f), english: f.english, match: 'verified' });
   for (const f of accepted) {
