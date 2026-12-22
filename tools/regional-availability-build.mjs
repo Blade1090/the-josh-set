@@ -141,7 +141,10 @@ const layer = new Map(); // id -> { regions: { R: [evidence] } }
 const ambiguous = new Map();
 const stats = { sources: {}, matches: {} };
 const bump = (o, k) => { o[k] = (o[k] || 0) + 1; };
+// PriceCharting files some Asian copies under its North American console; those rows never prove a North American release.
+const MISFILED_NA = new Set([3226]); // Kamen Rider: Memory of Heroez (curator item 29: Asian English edition)
 function addEvidence(id, region, ev) {
+  if (region === 'NA' && MISFILED_NA.has(id) && /^pricecharting/.test(ev.source || '')) return;
   if (!byId.has(id)) return;
   if (!layer.has(id)) layer.set(id, {});
   const r = layer.get(id); if (!r[region]) r[region] = [];
@@ -169,7 +172,9 @@ const tracked = execSync('git ls-files', { cwd: REPO, encoding: 'utf8', maxBuffe
     !f.startsWith('limited-print/intake/') && !/^limited-print\/verified-/.test(f) &&
     // Audit outputs and review queues cite URLs in order to question them; they are not evidence. Research-campaign
     // intake reaches the layer only through its regional/research-results-*-verified.json file.
-    !f.startsWith('audit-out/regional-audit-') && !f.startsWith('research/regional-english-') &&
+    !f.startsWith('audit-out/regional-audit-') && !f.startsWith('research/') &&
+    // The public export is generated from this layer; reading it back would let the layer confirm itself.
+    !f.startsWith('public-data/') &&
     // Scout batch working files (decisions, rejected price candidates) and data-quality audits, for the same reason.
     !f.startsWith('scout/') && !f.startsWith('audit-out/census-quality-audit-') &&
     /\.(js|mjs|json|csv|md|py)$/i.test(f) && !/^data\d/.test(f));

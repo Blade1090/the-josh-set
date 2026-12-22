@@ -1,8 +1,8 @@
 {
  "queue": "international-confirmed-us-unverified",
  "generated": "2026-12-22",
- "censusBuild": "shelfcheck-v253",
- "count": 584,
+ "censusBuild": "shelfcheck-v254",
+ "count": 587,
  "about": "INCLUDED identities confirmed physically outside North America with no US or North American evidence yet. US status is UNVERIFIED, not import-only.",
  "rules": [
   "Research only the identities listed here.",
@@ -24803,62 +24803,6 @@
    "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
   },
   {
-   "id": 3191,
-   "title": "We Love Katamari REROLL+ Royal Reverie",
-   "aliases": [
-    "we love katamari reroll royal reverie"
-   ],
-   "packages": [],
-   "current": {
-    "US": "unknown",
-    "NA": "unknown",
-    "CA": "unknown",
-    "EU": "unknown",
-    "JP": "unknown",
-    "ASIA": "confirmed",
-    "OTHER": "unknown"
-   },
-   "evidence": [
-    {
-     "region": "ASIA",
-     "source": "research-ledger",
-     "market": "Asian English",
-     "url": "https://www.pricecharting.com/game/asian-english-playstation-4/we-love-katamari-reroll-+-royal-reverie",
-     "pcid": "11004209",
-     "upc": "8885011017573",
-     "match": "bound",
-     "file": "audit-out/data-handoff-2026-12-11-ledger.json"
-    }
-   ],
-   "priorLeads": [
-    {
-     "finding": "3191.regional2p007.1",
-     "decision": "not_found",
-     "proposedRegion": null,
-     "region": null,
-     "url": null,
-     "corroborating": [],
-     "identifiers": null,
-     "reason": "Reviewed by ChatGPT pass 007 with no qualifying finding (not verified as absent; never import-only). Conflicting lead: GameFAQs US PS4 boxed row UPC 722674127332 and box shot; PriceCharting NA-market sales but region unconfirmed. Collectors reported only Asian/Japanese PS4 imports. Can't tie exact UPC to shipped US pressing; hold.",
-     "file": "regional/research-results-pass-007-verified.json"
-    },
-    {
-     "finding": "3191.weekend-r0x.12",
-     "decision": "not_found",
-     "proposedRegion": null,
-     "region": null,
-     "url": "https://www.dekudeals.com/items/we-love-katamari-reroll-plus-royal-reverie?platform=all",
-     "corroborating": [
-      "https://store.playstation.com/en-us/concept/10005624"
-     ],
-     "identifiers": "prior lead UPC 722674127332 not found on any indexed page",
-     "reason": "Weekend pass, 2026-12-19 (not verified as absent; never import-only): Census title confirmed as 'We Love Katamari REROLL+ Royal Reverie' (the brief's 'Katamari Damacy REROLL+' maps here; no other Katamari row is in the US-unverified queue). NA physical tracking shows PS5 (ASIN B0BVBV9T1R) and Switch only. The GameFAQs US PS4 UPC still cannot be tied to a shipped copy. Not import-only.",
-     "file": "regional/research-results-weekend-r0x-verified.json"
-    }
-   ],
-   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
-  },
-  {
    "id": 3196,
    "title": "Manifold Garden",
    "aliases": [],
@@ -26996,6 +26940,14 @@
    "evidence": [
     {
      "region": "ASIA",
+     "source": "pricecharting-price-record",
+     "market": "Asian English",
+     "product": "Grime",
+     "match": "bound",
+     "file": "price-batch-019-v100.js"
+    },
+    {
+     "region": "ASIA",
      "source": "verified-research",
      "market": "Asia",
      "url": "https://www.pricecharting.com/pt/game/asian-english-playstation-4/grime",
@@ -27040,6 +26992,14 @@
     "OTHER": "unknown"
    },
    "evidence": [
+    {
+     "region": "JP",
+     "source": "pricecharting-price-record",
+     "market": "NTSC-J",
+     "product": "Kamen Rider: Climax Fighters",
+     "match": "bound",
+     "file": "price-batch-019-v100.js"
+    },
     {
      "region": "JP",
      "source": "verified-research",
@@ -28307,6 +28267,14 @@
      "url": "https://www.pricecharting.com/game/pal-playstation-4/knights-of-pen-",
      "match": "bound",
      "file": "audit-out/data-batches-020-037-2026-12-17-ledger.json"
+    },
+    {
+     "region": "EU",
+     "source": "pricecharting-price-record",
+     "market": "PAL",
+     "product": "Knights of Pen & Paper +1 Deluxier Edition",
+     "match": "bound",
+     "file": "price-batch-019-v100.js"
     }
    ],
    "priorLeads": [
@@ -28399,6 +28367,14 @@
      "url": "https://www.pricecharting.com/game/jp-playstation-4/night-slashers-remake",
      "match": "bound",
      "file": "audit-out/data-batches-020-037-2026-12-17-ledger.json"
+    },
+    {
+     "region": "JP",
+     "source": "pricecharting-price-record",
+     "market": "NTSC-J",
+     "product": "Night Slashers: Remake",
+     "match": "bound",
+     "file": "price-batch-019-v100.js"
     },
     {
      "region": "JP",
@@ -28694,6 +28670,14 @@
      "url": "https://www.pricecharting.com/game/pal-playstation-4/stonefly-collector%27s-edition",
      "match": "bound",
      "file": "audit-out/data-batches-020-037-2026-12-17-ledger.json"
+    },
+    {
+     "region": "EU",
+     "source": "pricecharting-price-record",
+     "market": "PAL",
+     "product": "Stonefly",
+     "match": "bound",
+     "file": "price-batch-019-v100.js"
     },
     {
      "region": "EU",
@@ -29035,6 +29019,14 @@
      "url": "https://www.pricecharting.com/game/pal-playstation-4/lovecraft%27s-untold-stories.",
      "match": "exact",
      "file": "census-data-batches-020-037-v001.js"
+    },
+    {
+     "region": "EU",
+     "source": "pricecharting-price-record",
+     "market": "PAL",
+     "product": "Lovecraft's Untold Stories",
+     "match": "bound",
+     "file": "price-batch-019-v100.js"
     },
     {
      "region": "EU",
@@ -29606,6 +29598,19 @@
      "english": "unknown",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=148608",
+     "product": "Kowloon High-School Chronicle",
+     "identifiers": "EAN 5060690792444; CUSA-27034",
+     "verified": "2026-12-22",
+     "finding": "3364.scout79-2026-12-22.1",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-scout79-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [],
@@ -29638,6 +29643,19 @@
      "english": "yes",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    },
+    {
+     "region": "ASIA",
+     "source": "verified-research",
+     "market": "Asian English",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=175801",
+     "product": "The Centennial Case: A Shijima Story",
+     "identifiers": "UPC 885011016484; PLAS-11181",
+     "verified": "2026-12-22",
+     "finding": "3365.scout79-2026-12-22.1",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-scout79-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [],
@@ -29965,6 +29983,14 @@
      "url": "https://www.pricecharting.com/game/pal-playstation-4/space-blaze.",
      "match": "exact",
      "file": "census-data-batches-038-062-v001.js"
+    },
+    {
+     "region": "EU",
+     "source": "pricecharting-price-record",
+     "market": "PAL",
+     "product": "Space Blaze",
+     "match": "bound",
+     "file": "price-batch-020-v101.js"
     },
     {
      "region": "EU",
@@ -30779,6 +30805,19 @@
      "english": "yes",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=156090",
+     "product": "Legendary Eleven",
+     "identifiers": "EAN 8424365720670",
+     "verified": "2026-12-22",
+     "finding": "3396.scout79-2026-12-22.1",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-scout79-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [],
@@ -30992,6 +31031,19 @@
      "english": "unknown",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=153057",
+     "product": "Pixel Heroes: Byte & Magic",
+     "identifiers": "EAN 4018281682583; CUSA-03761",
+     "verified": "2026-12-22",
+     "finding": "3401.scout79-2026-12-22.1",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-scout79-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [],
@@ -31088,6 +31140,19 @@
      "english": "yes",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=102143",
+     "product": "Zenith",
+     "identifiers": "EAN 8402862060826",
+     "verified": "2026-12-22",
+     "finding": "3405.scout79-2026-12-22.1",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-scout79-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [],
@@ -31311,6 +31376,19 @@
      "english": "yes",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=153620",
+     "product": "Mini Motor Racing X",
+     "identifiers": "EAN 5060522095736; CUSA-17916",
+     "verified": "2026-12-22",
+     "finding": "3414.scout79-2026-12-22.1",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-scout79-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [],
@@ -31490,6 +31568,19 @@
      "english": "yes",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=106785",
+     "product": "The Inner World",
+     "identifiers": "EAN 4018281681678; CUSA-07222",
+     "verified": "2026-12-22",
+     "finding": "3419.scout79-2026-12-22.1",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-scout79-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [],
@@ -31573,6 +31664,19 @@
      "english": "unknown",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=119888",
+     "product": "Mount & Blade: Warband",
+     "identifiers": "CUSA-03263",
+     "verified": "2026-12-22",
+     "finding": "3421.scout79-2026-12-22.1",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-scout79-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [],
@@ -31679,6 +31783,19 @@
      "english": "yes",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    },
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://ogdb.eu/index.php?section=game&gameid=161656",
+     "product": "WRATH: Aeon of Ruin",
+     "identifiers": "CUSA-48215",
+     "verified": "2026-12-22",
+     "finding": "3424.scout79-2026-12-22.1",
+     "english": "yes",
+     "match": "verified",
+     "file": "regional/research-results-scout79-2026-12-22-verified.json"
     }
    ],
    "priorLeads": [],
@@ -32080,6 +32197,134 @@
      "english": "yes",
      "match": "verified",
      "file": "regional/research-results-scout-038-062-verified.json"
+    }
+   ],
+   "priorLeads": [],
+   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
+  },
+  {
+   "id": 3438,
+   "title": "Mountain Rescue Simulator",
+   "aliases": [],
+   "packages": [],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "confirmed",
+    "JP": "unknown",
+    "ASIA": "unknown",
+    "OTHER": "unknown"
+   },
+   "evidence": [
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://wss2.cex.uk.webuy.io/v3/boxes/4020636153259/detail",
+     "product": "Mountain Rescue Simulator",
+     "identifiers": "EAN 4020636153259",
+     "verified": "2026-12-21",
+     "finding": "3438.approved5.1",
+     "english": "unknown",
+     "match": "verified",
+     "file": "regional/research-results-scout-approved5-verified.json"
+    }
+   ],
+   "priorLeads": [],
+   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
+  },
+  {
+   "id": 3439,
+   "title": "The Escapists: The Walking Dead",
+   "aliases": [],
+   "packages": [],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "confirmed",
+    "JP": "unknown",
+    "ASIA": "unknown",
+    "OTHER": "unknown"
+   },
+   "evidence": [
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://wss2.cex.uk.webuy.io/v3/boxes/5060236964120/detail",
+     "product": "The Escapists: The Walking Dead",
+     "identifiers": "EAN 5060236964120",
+     "verified": "2026-12-21",
+     "finding": "3439.approved5.1",
+     "english": "unknown",
+     "match": "verified",
+     "file": "regional/research-results-scout-approved5-verified.json"
+    }
+   ],
+   "priorLeads": [],
+   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
+  },
+  {
+   "id": 3440,
+   "title": "Transport Giant",
+   "aliases": [],
+   "packages": [],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "confirmed",
+    "JP": "unknown",
+    "ASIA": "unknown",
+    "OTHER": "unknown"
+   },
+   "evidence": [
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://www.gedistribuzione.com/items/detail/21966",
+     "product": "Transport Giant",
+     "identifiers": "EAN 4020636133244",
+     "verified": "2026-12-21",
+     "finding": "3440.approved5.1",
+     "english": "unknown",
+     "match": "verified",
+     "file": "regional/research-results-scout-approved5-verified.json"
+    }
+   ],
+   "priorLeads": [],
+   "ask": "Confirmed outside North America; determine whether a US or North American physical release exists."
+  },
+  {
+   "id": 3442,
+   "title": "Strike Force 2: Terrorist Hunt",
+   "aliases": [],
+   "packages": [],
+   "current": {
+    "US": "unknown",
+    "NA": "unknown",
+    "CA": "unknown",
+    "EU": "confirmed",
+    "JP": "unknown",
+    "ASIA": "unknown",
+    "OTHER": "unknown"
+   },
+   "evidence": [
+    {
+     "region": "EU",
+     "source": "verified-research",
+     "market": "PAL",
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/strike-force-2-terrorist-hunt",
+     "product": "Strike Force 2: Terrorist Hunt",
+     "identifiers": "EAN 5055377605186",
+     "verified": "2026-12-21",
+     "finding": "3442.approved5.1",
+     "english": "unknown",
+     "match": "verified",
+     "file": "regional/research-results-scout-approved5-verified.json"
     }
    ],
    "priorLeads": [],

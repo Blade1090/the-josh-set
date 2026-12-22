@@ -12,6 +12,7 @@
     ["Kowloon High-School Chronicle",19.65,"Kowloon High-School Chronicle","PAL Playstation 4"], // thin: 2 CIB sales
     ["TheNightfall",30.9,"The Truth Is Out There: Mystery Adventure Pack","PAL Playstation 4"],
     ["The Jackbox Party Pack 7",9.97,"The Jackbox Party Pack 7","Playstation 4"],
+    ["Space Blaze",48.84,"Space Blaze","PAL Playstation 4"], // added 2026-12-22 (curator item 36): PEGI box (EAN 4020636136238) of the same disc code CUSA-13708; 7 CIB sales
     ["Starsand",12.76,"Starsand","Playstation 4"], // added 2026-12-22: US edition (UPC 850047777096, sold by GameStop US), 7 CIB sales
     ["Numantia",13.65,"Numantia","PAL Playstation 4"],
     ["Reverie Knights Tactics",4.73,"Reverie Knights Tactics","PAL Playstation 4"],

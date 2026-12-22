@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-22",
- "censusBuild": "shelfcheck-v253",
- "censusIncluded": 2977,
+ "censusBuild": "shelfcheck-v254",
+ "censusIncluded": 2982,
  "pricingRefreshScan": {
   "file": "C:/Users/josh/Documents/the-josh-set/audit-out/price-refresh-report.json",
   "generatedAt": "2026-09-23T20:48:34.006Z",
@@ -137,6 +137,24 @@
     "findings": 83,
     "identities": 74,
     "englishYes": 33
+   }
+  },
+  {
+   "file": "regional/research-results-scout-approved5-verified.json",
+   "verifiedAt": "2026-12-21",
+   "counts": {
+    "findings": 5,
+    "identities": 5,
+    "englishYes": 0
+   }
+  },
+  {
+   "file": "regional/research-results-scout79-2026-12-22-verified.json",
+   "verifiedAt": "2026-12-22",
+   "counts": {
+    "findings": 14,
+    "accepted": 14,
+    "englishYes": 14
    }
   },
   {
@@ -277,27 +295,27 @@
   "Redump": "no Redump records exist in the repository or working folders"
  },
  "summary": {
-  "includedIdentities": 2977,
-  "northAmericanAvailable": 2390,
+  "includedIdentities": 2982,
+  "northAmericanAvailable": 2392,
   "usVerified": 1539,
-  "northAmericanListingOnly": 851,
-  "confirmedInternational": 1873,
-  "northAmericanAndInternational": 1289,
-  "internationalOnlyUSUnverified": 584,
-  "northAmericanOnlyInternationalUnknown": 1101,
+  "northAmericanListingOnly": 853,
+  "confirmedInternational": 1879,
+  "northAmericanAndInternational": 1292,
+  "internationalOnlyUSUnverified": 587,
+  "northAmericanOnlyInternationalUnknown": 1100,
   "unresolvedNoRegionalEvidence": 3,
   "byRegionConfirmed": {
    "US": 1539,
-   "NA": 2261,
+   "NA": 2264,
    "CA": 0,
-   "EU": 1652,
+   "EU": 1656,
    "JP": 335,
-   "ASIA": 106,
+   "ASIA": 108,
    "OTHER": 1
   },
   "englishOnInternationalOnly": {
-   "asianEnglish": 68,
-   "palLikely": 435,
+   "asianEnglish": 67,
+   "palLikely": 439,
    "jpUnknown": 81
   },
   "excludedIdentitiesWithEvidence": 105
@@ -306,19 +324,19 @@
   "pricecharting-url": 126,
   "research-ledger": 682,
   "pricecharting-census-sweep": 443,
-  "pricecharting-price-record": 690,
+  "pricecharting-price-record": 700,
   "pricecharting-refresh-scan": 4082,
-  "verified-research": 628,
+  "verified-research": 644,
   "gamestop-us-catalog": 1497
  },
  "evidenceByMatch": {
   "exact": 2602,
   "package": 254,
-  "bound": 3868,
+  "bound": 3878,
   "exact-included": 15,
   "edition": 770,
-  "verified": 617,
-  "verified-package": 11,
+  "verified": 631,
+  "verified-package": 13,
   "merged-identity": 11
  },
  "curatorQueueIncludedTiebreak": [
@@ -2777,11 +2795,6 @@
    "EU"
   ],
   [
-   3191,
-   "We Love Katamari REROLL+ Royal Reverie",
-   "ASIA"
-  ],
-  [
    3196,
    "Manifold Garden",
    "JP"
@@ -3495,6 +3508,26 @@
    3437,
    "The House of the Dead 2: Remake",
    "JP"
+  ],
+  [
+   3438,
+   "Mountain Rescue Simulator",
+   "EU"
+  ],
+  [
+   3439,
+   "The Escapists: The Walking Dead",
+   "EU"
+  ],
+  [
+   3440,
+   "Transport Giant",
+   "EU"
+  ],
+  [
+   3442,
+   "Strike Force 2: Terrorist Hunt",
+   "EU"
   ]
  ]
 }
