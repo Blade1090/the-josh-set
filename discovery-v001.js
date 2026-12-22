@@ -166,7 +166,7 @@
     const reg=!R.length?'Region unknown':R.map(g=>SHORT[g.k]).join(' \u00b7 ')+(na?'':' \u00b7 NA unverified');
     return `<article class="card dcard${o?' cover-owned':''}" data-id="${x.id}" tabindex="0" role="button" aria-label="${E(x.title)}"><div class="cover-shell">${c?`<img src="${E(c)}" alt="" loading="lazy">`:'<div class="cover-fallback">COVER<br>NEEDED</div>'}</div>
 <div class="top"><b>${E(x.title)}</b><span class="badge ${o?'OWNED':'NEEDED'}">${o?'OWNED':'NEEDED'}</span></div>
-<div class="sub"><span class="facts"><span class="pr">${E(facts[1])}</span><span class="hr">${E(facts[0])}</span></span><span class="rg${na?'':' imp'}">${E(reg)}</span></div></article>`;
+<div class="sub"><span class="facts"><span class="pr">${E(facts[1])}</span><span class="hr">${E(facts[0])}</span></span><span class="rg${na||!R.length?'':' imp'}">${E(reg)}</span></div></article>`;
   }
   function build(){
     screen=document.createElement('section');screen.id='discoverScreen';screen.className='disc disc-screen';screen.hidden=true;

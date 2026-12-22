@@ -1,0 +1,1376 @@
+{
+ "batch": "Data Scout 038-062",
+ "date": "2026-12-21",
+ "baseMain": {
+  "commit": "3932315",
+  "build": "shelfcheck-v252"
+ },
+ "idRange": [
+  3364,
+  3437
+ ],
+ "nextId": 3438,
+ "totals": {
+  "identitiesReviewed": 87,
+  "added": 74,
+  "held": 12,
+  "rejected": 1,
+  "censusIncludedBefore": 2903,
+  "censusIncludedAfter": 2977,
+  "directPrices": 46,
+  "packagePriced": 7,
+  "pricePending": 21,
+  "coversShown": 43,
+  "coversHeldByGate": 14,
+  "coversNone": 17,
+  "hltbTimed": 31,
+  "dossiers": 74,
+  "limitedPrint": 14,
+  "englishConfirmed": 47
+ },
+ "pricePolicy": "CIB read on the exact PriceCharting page with real CIB sales only; 0-sale estimates and barcode/edition/console mismatches stay PENDING. thin = 1-2 CIB sales.",
+ "coverAudit": "New IDs audited in a scratch run and merged; existing rows unchanged; regression gate SUBSET_OK.",
+ "method": "scout/README tools: scout-reconcile, scout-decide, scout-batch-build; live quote re-checks in scout/. howlongtobeat.com and play-asia.com not read.",
+ "decisions": [
+  {
+   "census_id": 3364,
+   "title": "Kowloon High-School Chronicle",
+   "disposition": "ADDED",
+   "package": "Kowloon High-School Chronicle",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 19.65,
+    "sales": 2,
+    "status": "thin",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/kowloon-high-school-chronicle"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3365,
+   "title": "The Centennial Case: A Shijima Story",
+   "disposition": "ADDED",
+   "package": "The Centennial Case: A Shijima Story",
+   "regions": [
+    "ASIA+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "No Asian English PlayStation 4 page found on PriceCharting (only an Asian English PlayStation 5 page exists; guessed asian-english-playstation-4 slug returned 403/not found)"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3366,
+   "title": "TheNightfall",
+   "disposition": "ADDED",
+   "package": "The Truth Is Out There: Mystery Adventure Pack",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 30.9,
+    "sales": 14,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-truth-is-out-there-mystery-adventure-pack"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3367,
+   "title": "Nexomon",
+   "disposition": "ADDED",
+   "package": "Nexomon + Nexomon: Extinction - Complete Collection",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "package": "Nexomon + Nexomon: Extinction - Complete Collection",
+    "cib": 19.88,
+    "sales": 3,
+    "status": "package-priced"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3368,
+   "title": "RetroRealms: Halloween",
+   "disposition": "ADDED",
+   "package": "RetroRealms Double Feature: Halloween and Ash vs Evil Dead",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "package": "RetroRealms Double Feature: Halloween and Ash vs Evil Dead",
+    "cib": 27.46,
+    "sales": 2,
+    "status": "package-thin"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3369,
+   "title": "RetroRealms: Ash vs Evil Dead",
+   "disposition": "ADDED",
+   "package": "RetroRealms Double Feature: Halloween and Ash vs Evil Dead",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "package": "RetroRealms Double Feature: Halloween and Ash vs Evil Dead",
+    "cib": 27.46,
+    "sales": 2,
+    "status": "package-thin"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3370,
+   "title": "The Jackbox Party Pack 7",
+   "disposition": "ADDED",
+   "package": "The Jackbox Party Pack 7",
+   "regions": [
+    "US+en",
+    "NA+en"
+   ],
+   "price": {
+    "cib": 9.97,
+    "sales": 23,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/playstation-4/the-jackbox-party-pack-7"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3371,
+   "title": "Numantia",
+   "disposition": "ADDED",
+   "package": "Numantia",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 13.65,
+    "sales": 12,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/numantia"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3372,
+   "title": "Reverie Knights Tactics",
+   "disposition": "ADDED",
+   "package": "Reverie Knights Tactics",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 4.73,
+    "sales": 3,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/3289076"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3373,
+   "title": "Road Maintenance Simulator",
+   "disposition": "ADDED",
+   "package": "Road Maintenance Simulator",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 22.93,
+    "sales": 15,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/road-maintenance-simulator"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3374,
+   "title": "Silver Chains",
+   "disposition": "ADDED",
+   "package": "Silver Chains",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 89.66,
+    "sales": 14,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/silver-chains"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3375,
+   "title": "Space Blaze",
+   "disposition": "ADDED",
+   "package": "Space Blaze",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Barcode mismatch: page EAN 4020636136238 vs package EAN 4020636136221 (possibly a different PAL variant); also CIB $48.84 above New $37.83"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3376,
+   "title": "Sublevel Zero Redux",
+   "disposition": "ADDED",
+   "package": "Sublevel Zero Redux",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 23.09,
+    "sales": 11,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/sublevel-zero-redux"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3377,
+   "title": "The Long Journey Home",
+   "disposition": "ADDED",
+   "package": "The Long Journey Home",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 15.13,
+    "sales": 8,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-long-journey-home"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3378,
+   "title": "Rescue HQ - The Tycoon",
+   "disposition": "ADDED",
+   "package": "Rescue HQ - The Tycoon",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Algorithmic CIB $8.07 with 0 CIB sales"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3379,
+   "title": "Steredenn: Binary Stars",
+   "disposition": "ADDED",
+   "package": "Steredenn: Binary Stars",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 34.56,
+    "sales": 9,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/steredenn-binary-stars"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3380,
+   "title": "Super Crazy Rhythm Castle",
+   "disposition": "ADDED",
+   "package": "Super Crazy Rhythm Castle",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 7.39,
+    "sales": 1,
+    "status": "thin",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/super-crazy-rhythm-castle"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3381,
+   "title": "The Long Reach",
+   "disposition": "ADDED",
+   "package": "The Long Reach",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 25.57,
+    "sales": 29,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-long-reach"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3382,
+   "title": "Fairy Tail 2",
+   "disposition": "ADDED",
+   "package": "Fairy Tail 2",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 34.99,
+    "sales": 5,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/playstation-4/fairy-tail-2"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3383,
+   "title": "Syberia: The World Before",
+   "disposition": "ADDED",
+   "package": "Syberia: The World Before - 20 Years Edition",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 28.97,
+    "sales": 5,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/syberia-the-world-before-20-years-edition"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3384,
+   "title": "The Smurfs: Dreams",
+   "disposition": "ADDED",
+   "package": "The Smurfs: Dreams - Reverie Edition",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 33.26,
+    "sales": 1,
+    "status": "thin",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-smurfs-dreams-reverie-edition"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3385,
+   "title": "Train Sim World 4",
+   "disposition": "ADDED",
+   "package": "Train Sim World 4: Flying Scotsman Centenary Edition",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 29.37,
+    "sales": 4,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/train-sim-world-4-flying-scotsman-centenary-edition"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3386,
+   "title": "The Smurfs: Village Party",
+   "disposition": "ADDED",
+   "package": "The Smurfs: Village Party",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Algorithmic CIB $22.14 with 0 CIB sales"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3387,
+   "title": "Truck & Logistics Simulator",
+   "disposition": "ADDED",
+   "package": "Truck & Logistics Simulator",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 19.9,
+    "sales": 29,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/truck-&-logistics-simulator"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3388,
+   "title": "Leisure Suit Larry: Wet Dreams Don't Dry",
+   "disposition": "ADDED",
+   "package": "Leisure Suit Larry: Wet Dreams Don't Dry",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 29.99,
+    "sales": 27,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/leisure-suit-larry-wet-dreams-don't-dry"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3389,
+   "title": "Professional Construction: The Simulation",
+   "disposition": "ADDED",
+   "package": "Professional Construction: The Simulation",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 23.78,
+    "sales": 30,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/playstation-4/professional-construction-the-simulation"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3390,
+   "title": "The Sisters 2: Road to Fame",
+   "disposition": "ADDED",
+   "package": "The Sisters 2: Road to Fame",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "No PriceCharting page found (search for PAL/NA PS4 \"The Sisters 2: Road to Fame\" returned nothing; guessed PAL slug not found)"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3391,
+   "title": "Farmer's Dynasty",
+   "disposition": "ADDED",
+   "package": "Farmer's Dynasty",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Barcode mismatch: page EAN 3499550369281 vs package EAN 3499550369328 (different PAL variant); page CIB $21.87 on 20 sales would otherwise apply"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3392,
+   "title": "Farmers vs. Zombies",
+   "disposition": "ADDED",
+   "package": "Farmers vs. Zombies",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 10.25,
+    "sales": 4,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/farmers-vs-zombies"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3393,
+   "title": "Speaking Simulator",
+   "disposition": "ADDED",
+   "package": "Speaking Simulator",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 14.14,
+    "sales": 3,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/playstation-4/speaking-simulator"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3394,
+   "title": "The Addams Family: Mansion Mayhem",
+   "disposition": "ADDED",
+   "package": "The Addams Family: Mansion Mayhem",
+   "regions": [
+    "US+en",
+    "EU+en"
+   ],
+   "price": {
+    "cib": 18.12,
+    "sales": 30,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-addams-family-mansion-mayhem"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3395,
+   "title": "The Walking Dead: Destinies",
+   "disposition": "ADDED",
+   "package": "The Walking Dead: Destinies",
+   "regions": [
+    "US+en",
+    "EU+en"
+   ],
+   "price": {
+    "cib": 16.11,
+    "sales": 30,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-walking-dead-destinies"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3396,
+   "title": "Legendary Eleven",
+   "disposition": "ADDED",
+   "package": "Legendary Eleven",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 15.29,
+    "sales": 3,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/legendary-eleven"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3397,
+   "title": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+   "disposition": "ADDED",
+   "package": "FINAL FANTASY TACTICS - The Ivalice Chronicles Deluxe Edition",
+   "regions": [
+    "JP+en"
+   ],
+   "price": {
+    "cib": 63.5,
+    "sales": 2,
+    "status": "thin",
+    "url": "https://www.pricecharting.com/game/jp-playstation-4/final-fantasy-tactics-the-ivalice-chronicles-deluxe-edition"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3398,
+   "title": "The Bluecoats: North & South",
+   "disposition": "ADDED",
+   "package": "The Bluecoats: North & South",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 4.41,
+    "sales": 3,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-bluecoats-north-&-south"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3399,
+   "title": "Story of a Gladiator",
+   "disposition": "ADDED",
+   "package": "Story of a Gladiator",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 14.99,
+    "sales": 12,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/playstation-4/story-of-a-gladiator"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3400,
+   "title": "Taxi Driver: The Simulation",
+   "disposition": "ADDED",
+   "package": "Taxi Driver: The Simulation",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 15.76,
+    "sales": 9,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/taxi-driver-the-simulation"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3401,
+   "title": "Pixel Heroes: Byte & Magic",
+   "disposition": "ADDED",
+   "package": "Pixel Heroes: Byte & Magic",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 34.08,
+    "sales": 2,
+    "status": "thin",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/pixel-heroes-byte-&-magic"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3402,
+   "title": "Siralim 3",
+   "disposition": "ADDED",
+   "package": "Siralim 3",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 19.99,
+    "sales": 13,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/playstation-4/siralim-3"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3403,
+   "title": "The Eternal Castle [REMASTERED]",
+   "disposition": "ADDED",
+   "package": "The Eternal Castle [REMASTERED]",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 15.5,
+    "sales": 1,
+    "status": "thin",
+    "url": "https://www.pricecharting.com/game/playstation-4/the-eternal-castle-remastered"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3404,
+   "title": "Trulon: The Shadow Engine",
+   "disposition": "ADDED",
+   "package": "Trulon: The Shadow Engine",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 26.72,
+    "sales": 1,
+    "status": "thin",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/trulon-the-shadow-engine"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3405,
+   "title": "Zenith",
+   "disposition": "ADDED",
+   "package": "Zenith",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Barcode mismatch: page EAN 8402862060611 vs package EAN 8402862060826 (different PAL variant); page CIB $10.27 on 29 sales would otherwise apply"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3406,
+   "title": "Speed Limit",
+   "disposition": "ADDED",
+   "package": "Speed Limit",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 24.65,
+    "sales": 3,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/speed-limit"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3407,
+   "title": "Starsand",
+   "disposition": "ADDED",
+   "package": "Starsand",
+   "regions": [
+    "US+en",
+    "EU+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "No PriceCharting page found (guessed PAL slug not found; search returned nothing)"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3408,
+   "title": "Super Toy Cars 2",
+   "disposition": "ADDED",
+   "package": "Super Toy Cars 2 Ultimate Racing",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 15.07,
+    "sales": 3,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/super-toy-cars-2-ultimate-racing"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3409,
+   "title": "Takotan",
+   "disposition": "ADDED",
+   "package": "Takotan",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 30.65,
+    "sales": 3,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/takotan"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3410,
+   "title": "Pig Eat Ball",
+   "disposition": "ADDED",
+   "package": "Pig Eat Ball",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 8.98,
+    "sales": 5,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/playstation-4/pig-eat-ball"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3411,
+   "title": "Summer in Mara",
+   "disposition": "ADDED",
+   "package": "Summer in Mara",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 23.29,
+    "sales": 1,
+    "status": "thin",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/summer-in-mara"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3412,
+   "title": "Super Meat Boy Forever",
+   "disposition": "ADDED",
+   "package": "Super Meat Boy Forever",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 27.11,
+    "sales": 17,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/playstation-4/super-meat-boy-forever"
+   },
+   "cover": "NONE",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3413,
+   "title": "Tunche",
+   "disposition": "ADDED",
+   "package": "Tunche",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 45.99,
+    "sales": 3,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/playstation-4/tunche"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3414,
+   "title": "Mini Motor Racing X",
+   "disposition": "ADDED",
+   "package": "Mini Motor Racing X",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Barcode mismatch: page EAN 5060522095712 vs package EAN 5060522095736 (different PAL variant); page CIB $30.00 on 29 sales would otherwise apply"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3415,
+   "title": "Restless Night",
+   "disposition": "ADDED",
+   "package": "Restless Night",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "cib": 14.99,
+    "sales": 1,
+    "status": "thin",
+    "url": "https://www.pricecharting.com/game/playstation-4/restless-night"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3416,
+   "title": "Police Chase",
+   "disposition": "ADDED",
+   "package": "Police Chase",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 16.36,
+    "sales": 28,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/police-chase"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3417,
+   "title": "Stardust Galaxy Warriors: Stellar Climax",
+   "disposition": "ADDED",
+   "package": "Stardust Galaxy Warriors: Stellar Climax",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 31.96,
+    "sales": 6,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/stardust-galaxy-warriors"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3418,
+   "title": "The Touryst",
+   "disposition": "ADDED",
+   "package": "The Touryst",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Algorithmic CIB $75.75 with 0 CIB sales"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED",
+    "MULTIPLE_BOUTIQUE"
+   ]
+  },
+  {
+   "census_id": 3419,
+   "title": "The Inner World",
+   "disposition": "ADDED",
+   "package": "The Inner World",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 9.3,
+    "sales": 19,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-inner-world"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3420,
+   "title": "Realms of Arkania: Star Trail",
+   "disposition": "ADDED",
+   "package": "Realms of Arkania: Star Trail",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 33.87,
+    "sales": 8,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/realms-of-arkania-star-trail"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3421,
+   "title": "Mount & Blade: Warband",
+   "disposition": "ADDED",
+   "package": "Mount & Blade: Warband",
+   "regions": [
+    "EU"
+   ],
+   "price": {
+    "cib": 13.56,
+    "sales": 28,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/mount-&-blade-warband"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3422,
+   "title": "River City: Rival Showdown",
+   "disposition": "ADDED",
+   "package": "River City: Rival Showdown",
+   "regions": [
+    "ASIA+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Console mismatch: only an NA \"Playstation 4\" page exists (CIB $29.99, 2 sales, no barcode); identity package is Asian English PLAS-11454A - no Asian English PlayStation 4 page found"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3423,
+   "title": "Shin chan: Me and the Professor on Summer Vacation -The Endless Seven-Day Journey-",
+   "disposition": "ADDED",
+   "package": "Shin chan: Me and the Professor on Summer Vacation -The Endless Seven-Day Journey-",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Page has no prices at all (no sales recorded)"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3424,
+   "title": "WRATH: Aeon of Ruin",
+   "disposition": "ADDED",
+   "package": "WRATH: Aeon of Ruin",
+   "regions": [
+    "EU+en"
+   ],
+   "price": {
+    "cib": 21.3,
+    "sales": 5,
+    "status": "priced",
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/wrath-aeon-of-ruin"
+   },
+   "cover": "HELD_BY_GATE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3425,
+   "title": "Zombies Ate My Neighbors",
+   "disposition": "ADDED",
+   "package": "Zombies Ate My Neighbors & Ghoul Patrol",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "package": "Zombies Ate My Neighbors & Ghoul Patrol",
+    "cib": 33.97,
+    "sales": 30,
+    "status": "package-priced"
+   },
+   "cover": "NONE",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3426,
+   "title": "Ghoul Patrol",
+   "disposition": "ADDED",
+   "package": "Zombies Ate My Neighbors & Ghoul Patrol",
+   "regions": [
+    "NA+en"
+   ],
+   "price": {
+    "package": "Zombies Ate My Neighbors & Ghoul Patrol",
+    "cib": 33.97,
+    "sales": 30,
+    "status": "package-priced"
+   },
+   "cover": "NONE",
+   "limitedPrint": [
+    "LIMITED_ONLY_VERIFIED"
+   ]
+  },
+  {
+   "census_id": 3427,
+   "title": "Yumeutsutsu Re:Master",
+   "disposition": "ADDED",
+   "package": "Yumeutsutsu Re:Master Bundle Pack",
+   "regions": [
+    "ASIA"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Console mismatch: product is filed under NA \"Playstation 4\" (CIB $50.00 on 1 sale 2025-09-02, no barcode) while the package is the Asian PLAS-10629 release; cover appears to be the Asian bundle pack, so this is probably the same product misfiled - owner decision. Would be thin even if accepted."
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3428,
+   "title": "The Bridge Curse 2: The Extrication",
+   "disposition": "ADDED",
+   "package": "The Bridge Curse 2: The Extrication",
+   "regions": [
+    "ASIA+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "No PS4 page found on PriceCharting (only PS5/Switch pages; asian-english-playstation-4 slug guess not found)"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3429,
+   "title": "Element4l",
+   "disposition": "ADDED",
+   "package": "Gamepoch 6-in-1 Game Collection",
+   "regions": [
+    "ASIA"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "priced at package level; see packages[]"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3430,
+   "title": "Nihilumbra",
+   "disposition": "ADDED",
+   "package": "Gamepoch 6-in-1 Game Collection",
+   "regions": [
+    "ASIA"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "priced at package level; see packages[]"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3431,
+   "title": "Life Goes On: Done to Death",
+   "disposition": "ADDED",
+   "package": "Gamepoch 6-in-1 Game Collection",
+   "regions": [
+    "ASIA"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "priced at package level; see packages[]"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3432,
+   "title": "ArcRunner",
+   "disposition": "ADDED",
+   "package": "ArcRunner",
+   "regions": [
+    "JP+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "No JP Playstation 4 page found on PriceCharting"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3433,
+   "title": "SCHiM",
+   "disposition": "ADDED",
+   "package": "SCHiM - スキム -",
+   "regions": [
+    "JP"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "No JP Playstation 4 page found on PriceCharting (jp-playstation-4/schim not found)"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3434,
+   "title": "Wing of Darkness",
+   "disposition": "ADDED",
+   "package": "Yuuyoku no Fräulein: Wing of Darkness [Limited Edition]",
+   "regions": [
+    "JP"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Edition mismatch: PriceCharting page is the standard edition (JAN 4570005940398, CIB $26.27 on 7 sales); package is the Limited Edition (JAN 4570005940404, CPJS-1) and no separate Limited Edition page was found"
+   },
+   "cover": "NONE",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3435,
+   "title": "The Exit 8",
+   "disposition": "ADDED",
+   "package": "The Exit 8 | Platform 8",
+   "regions": [
+    "JP+en"
+   ],
+   "price": {
+    "package": "The Exit 8 | Platform 8",
+    "cib": 30.74,
+    "sales": 1,
+    "status": "package-thin"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3436,
+   "title": "Platform 8",
+   "disposition": "ADDED",
+   "package": "The Exit 8 | Platform 8",
+   "regions": [
+    "JP+en"
+   ],
+   "price": {
+    "package": "The Exit 8 | Platform 8",
+    "cib": 30.74,
+    "sales": 1,
+    "status": "package-thin"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "census_id": 3437,
+   "title": "The House of the Dead 2: Remake",
+   "disposition": "ADDED",
+   "package": "The House of the Dead 2: Remake",
+   "regions": [
+    "JP+en"
+   ],
+   "price": {
+    "status": "PENDING",
+    "reason": "Algorithmic CIB $30.73 with 0 CIB sales"
+   },
+   "cover": "SHOWN",
+   "limitedPrint": null
+  },
+  {
+   "source_id": "sc-ps4-game-outbreak",
+   "title": "Outbreak",
+   "disposition": "HELD",
+   "reason": "Disc confirmed (UPC 819976026279), but that all five games are on it comes only from search-result text; the LRG page was rate-limited.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-outbreak-epidemic",
+   "title": "Outbreak: Epidemic",
+   "disposition": "HELD",
+   "reason": "Same five-game disc as Outbreak; contents not read from a live page.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-outbreak-lost-hope",
+   "title": "Outbreak: Lost Hope",
+   "disposition": "HELD",
+   "reason": "Same five-game disc as Outbreak; contents not read from a live page.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-outbreak-the-nightmare-chronicles",
+   "title": "Outbreak: The Nightmare Chronicles",
+   "disposition": "HELD",
+   "reason": "Same five-game disc as Outbreak; contents not read from a live page.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-outbreak-the-new-nightmare",
+   "title": "Outbreak: The New Nightmare",
+   "disposition": "HELD",
+   "reason": "Same five-game disc as Outbreak; contents not read from a live page.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-mountain-rescue-simulator",
+   "title": "Mountain Rescue Simulator",
+   "disposition": "HELD",
+   "reason": "Thin: two PAL sales without an EAN; the EAN match comes from unread search results.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-the-escapists-the-walking-dead",
+   "title": "The Escapists: The Walking Dead",
+   "disposition": "HELD",
+   "reason": "A physical UK release (Sold Out, EAN 5060236964120) is very likely, but every barcode-bearing source (Centresoft 404, Finna library, eBay, Proshop, Zavvi, PriceCharting) was blocked or gone; the only page I could re-read (Second Disc) names a PS4 product without an EAN.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-transport-giant",
+   "title": "Transport Giant",
+   "disposition": "HELD",
+   "reason": "Physical evidence is thin: the scout's NA UPC 819759020005 was not confirmed anywhere I could read, PriceCharting has no UPC and a single sale, and the only barcode found is a different EU EAN (4020636133244) on an Italian distributor page with no format field.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-strike-force-2-terrorist-hunt",
+   "title": "Strike Force 2: Terrorist Hunt",
+   "disposition": "HELD",
+   "reason": "Physical confirmed; budget Funbox release, so curator to decide whether the shovelware rule applies.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-the-wanderer-frankensteins-creature",
+   "title": "The Wanderer: Frankenstein’s Creature",
+   "disposition": "HELD",
+   "reason": "No physical-evidence quote was on its live page at re-check.",
+   "laterResearch": "resolved_accept"
+  },
+  {
+   "source_id": "sc-ps4-game-pure-holdem-world-poker-championship",
+   "title": "Pure Hold'em World Poker Championship",
+   "disposition": "REJECTED",
+   "reason": "Duplicate of existing census identity 1451 World Poker Championship (same CUSA-02813, already an alias). The physical disc exists (DKOldies), but it adds no new identity.",
+   "laterResearch": null
+  },
+  {
+   "source_id": "sc-ps4-game-fenix-furia",
+   "title": "Fenix Furia",
+   "disposition": "HELD",
+   "reason": "Package is real (PriceCharting UPC 819976029645, one game disc, completed sales; Limited Game News names Fenix Furia and Birdcake as contents), but I could not re-read LRG's page (HTTP 429) to confirm each game is on the disc rather than a code.",
+   "laterResearch": "still_held"
+  },
+  {
+   "source_id": "sc-ps4-game-birdcake",
+   "title": "Birdcake",
+   "disposition": "HELD",
+   "reason": "Package is real (PriceCharting UPC 819976029645, one game disc, completed sales; Limited Game News names Fenix Furia and Birdcake as contents), but I could not re-read LRG's page (HTTP 429) to confirm each game is on the disc rather than a code.",
+   "laterResearch": "still_held"
+  }
+ ]
+}

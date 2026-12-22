@@ -170,6 +170,8 @@ const tracked = execSync('git ls-files', { cwd: REPO, encoding: 'utf8', maxBuffe
     // Audit outputs and review queues cite URLs in order to question them; they are not evidence. Research-campaign
     // intake reaches the layer only through its regional/research-results-*-verified.json file.
     !f.startsWith('audit-out/regional-audit-') && !f.startsWith('research/regional-english-') &&
+    // Scout batch working files (decisions, rejected price candidates) and data-quality audits, for the same reason.
+    !f.startsWith('scout/') && !f.startsWith('audit-out/census-quality-audit-') &&
     /\.(js|mjs|json|csv|md|py)$/i.test(f) && !/^data\d/.test(f));
 
 const URL_RE = /https?:\/\/(?:www\.)?pricecharting\.com\/game\/(playstation-4|pal-playstation-4|jp-playstation-4|asian-english-playstation-4)\/([A-Za-z0-9%\-._~'!*()+]+)/g;
@@ -269,7 +271,7 @@ for (const vf of verifiedFiles) {
     priorLeads.get(f.id).push({ finding: f.n, decision: f.decision, proposedRegion: f.proposed?.region || null, region: f.region, url: f.url, corroborating: f.corroborating, identifiers: f.identifiers, reason: f.reason, file: 'regional/' + vf });
   }
   const accepted = (doc.findings || []).filter((f) => f.decision === 'accepted' && REGIONS.includes(f.region) && byId.has(f.id));
-  const evOf = (f) => ({ source: 'verified-research', market: f.market, url: f.url, product: f.package || f.title, identifiers: f.identifiers || undefined, verified: doc.verifiedAt, finding: f.n, files: ['regional/' + vf] });
+  const evOf = (f) => ({ source: 'verified-research', market: f.market, url: f.url, product: f.package || f.title, identifiers: f.identifiers || undefined, verified: doc.verifiedAt, finding: f.n, ...(f.bundle ? { bundle: f.bundle } : {}), files: ['regional/' + vf] });
   // Direct findings first, so an identity's own verified row (with its English) wins over a sibling's propagation.
   for (const f of accepted) addEvidence(f.id, f.region, { ...evOf(f), english: f.english, match: 'verified' });
   for (const f of accepted) {
@@ -326,7 +328,7 @@ const recordFor = (x) => {
   for (const R of REGIONS) {
     const list = ev[R] || [];
     regions[R] = list.length
-      ? { status: 'confirmed', ...(ENGLISH[R] || {}), ...(ENGLISH[R]?.english !== 'yes' && list.some((e) => e.match === 'verified' && e.english === 'yes') ? { english: 'yes', basis: 'English stated for this edition (verified research)' } : {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
+      ? { status: 'confirmed', ...(R === 'ASIA' && list.every((e) => e.match === 'verified' && e.english !== 'yes' && !/asian-english-playstation-4/.test(e.url || '')) ? { english: 'unknown', basis: 'Asian release; English not stated for this edition' } : ENGLISH[R] || {}), ...(ENGLISH[R]?.english !== 'yes' && list.some((e) => e.match === 'verified' && e.english === 'yes') ? { english: 'yes', basis: 'English stated for this edition (verified research)' } : {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
       : { status: 'unknown' };
   }
   if (regions.US.status === 'unknown' && regions.NA.status === 'confirmed') regions.US.note = 'North American listing only; US-specific release not separately verified.';

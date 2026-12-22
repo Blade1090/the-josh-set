@@ -126,6 +126,8 @@ const regionsById = new Map(av.identities.map((r) => [r.id, r]));
 for (const r of av.identities) {
   if (r.josh !== 'INCLUDED') continue;
   for (const [Rg, v] of Object.entries(r.regions)) for (const e of v.evidence || []) {
+    // English-campaign rows state a language for an edition already on record; they are not another edition.
+    if (/research-results-english-/.test(e.file || '')) continue;
     const p = e.url && PUBLISHERS.find((q) => q.domains.some((d) => e.url.includes(d)));
     if (p) R(r.id).editions.push({ publisher: p.name, publisherKey: p.key, title: e.product || r.title, region: Rg, status: 'unknown', english: 'unknown', tier: 'regional-evidence', source: e.url, file: e.file || 'regional/availability-v001.json', identifiers: e.identifiers || {} });
   }

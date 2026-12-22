@@ -1,0 +1,489 @@
+{
+ "schema": "shelfcheck.regional.verified-research.v1",
+ "name": "English-language pass 3 (edition-specific, 2026-12-21)",
+ "verifiedAt": "2026-12-21",
+ "censusBuild": "shelfcheck-v251",
+ "intake": "research/regional-english-2026-12-21 pass 3 (r3-eu, r3-boutique, r3-jp); research/english-pass3-2026-12-21",
+ "method": "Phase A publisher product pages and Phase B/C researched sources; every quote re-fetched by tools/research-quote-verify.mjs, then independently re-fetched by tools/english-findings-reverify.mjs (quote on page, PS4 product on page, English named). Only regions already confirmed receive evidence; no PAL/region inference. Additive to research-results-english-2026-12-21-verified.json: only findings not already there. A later transient fetch failure does not revoke earlier verified evidence.",
+ "counts": {
+  "findings": 21,
+  "englishYes": 21,
+  "corroborating": 0
+ },
+ "findings": [
+  {
+   "n": 1,
+   "queue": "english-campaign-460",
+   "id": 3333,
+   "title": "UnMetal",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "Publisher product page for the physical edition lists English (Tesura Games: UnMetal)"
+   },
+   "url": "https://www.vgnysoft.com/product-page/unmetal-playstation-4",
+   "corroborating": [
+    "https://www.vgnysoft.com/product-page/unmetal-collector-s-edition-playstation-4"
+   ],
+   "reason": "Publisher product page for the physical edition lists English (Tesura Games: UnMetal). Quote: \"Languages: English, Spanish, French, German,Italian, Potuguese,Japanese, Chinese (simplified), Korean.\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 2,
+   "queue": "english-campaign-460",
+   "id": 3340,
+   "title": "Stonefly",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "Publisher product page for the physical edition lists English (Tesura Games: Stonefly)"
+   },
+   "url": "https://www.coolshop.co.uk/product/stonefly/23G7CB/",
+   "corroborating": [
+    "https://www.coolshop.co.uk/product/stonefly-collectors-edition/23G7CD/"
+   ],
+   "reason": "Publisher product page for the physical edition lists English (Tesura Games: Stonefly). Quote: \"Language in-game: English\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 3,
+   "queue": "english-campaign-460",
+   "id": 3343,
+   "title": "Koa and the Five Pirates of Mara",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "Publisher product page for the physical edition lists English (Tesura Games: Koa and the Five Pirates of Mara)"
+   },
+   "url": "https://www.xzone.cz/koa-and-the-five-pirates-of-mara-collectors-edition-ps4",
+   "corroborating": [],
+   "reason": "Publisher product page for the physical edition lists English (Tesura Games: Koa and the Five Pirates of Mara). Quote: \"Jazyk: Angličtina\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 4,
+   "queue": "english-campaign-460",
+   "id": 1448,
+   "title": "World End Syndrome",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "publisher statement for PQube (EU) World End Syndrome PS4, incl. Day One Edition (Toybox Games in Spain)"
+   },
+   "url": "https://pqube.co.uk/games/world-end-syndrome/",
+   "corroborating": [],
+   "reason": "publisher statement for PQube (EU) World End Syndrome PS4, incl. Day One Edition (Toybox Games in Spain). Quote: \"LANGUAGES English, Japanese\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 5,
+   "queue": "english-campaign-460",
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "publisher statement for Red Art Games BROK: The InvestiGator PS4 Exclusive Edition (999 copies)"
+   },
+   "url": "https://www.redartgames.com/games/646-brok-the-investigator-ps4-exclusive-edition.html",
+   "corroborating": [],
+   "reason": "publisher statement for Red Art Games BROK: The InvestiGator PS4 Exclusive Edition (999 copies). Quote: \"Languages : French, English, Italian, German, Spanish (Spain), Japanese, Brazilian Portuguese, Russian, Polish, Traditional Chinese, Simplified Chinese\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 6,
+   "queue": "english-campaign-460",
+   "id": 2418,
+   "title": "Dreamfall Chapters",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for Deep Silver Dreamfall Chapters PS4, EAN 4020628816476"
+   },
+   "url": "https://www.xzone.cz/dreamfall-chapters-ps4",
+   "corroborating": [],
+   "reason": "retailer statement for Deep Silver Dreamfall Chapters PS4, EAN 4020628816476. Quote: \"Jazyk : Angličtina\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 7,
+   "queue": "english-campaign-460",
+   "id": 2458,
+   "title": "Do Not Open",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for Perp Games Do Not Open PS4, EAN 5060522098218 (Meridiem distribution in Spain)"
+   },
+   "url": "https://www.xzone.cz/do-not-open-ps4",
+   "corroborating": [],
+   "reason": "retailer statement for Perp Games Do Not Open PS4, EAN 5060522098218 (Meridiem distribution in Spain). Quote: \"Jazyk : Angličtina\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 8,
+   "queue": "english-campaign-460",
+   "id": 2602,
+   "title": "Heart & Slash",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for Badland Games Heart & Slash PS4, EAN 8402862060659"
+   },
+   "url": "https://www.xzone.cz/heart-slash-ps4",
+   "corroborating": [],
+   "reason": "retailer statement for Badland Games Heart & Slash PS4, EAN 8402862060659. Quote: \"Jazyk : Angličtina\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 9,
+   "queue": "english-campaign-460",
+   "id": 2745,
+   "title": "Unbound: Worlds Apart",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for Perp Games Unbound: Worlds Apart PS4, EAN 5060522098522"
+   },
+   "url": "https://www.xzone.cz/unbound-worlds-apart-ps4",
+   "corroborating": [],
+   "reason": "retailer statement for Perp Games Unbound: Worlds Apart PS4, EAN 5060522098522. Quote: \"Jazyk : Angličtina\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 10,
+   "queue": "english-campaign-460",
+   "id": 3142,
+   "title": "Songbird Symphony",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "publisher statement for PQube Songbird Symphony PS4 (physical)"
+   },
+   "url": "https://pqube.co.uk/games/songbird-symphony/",
+   "corroborating": [],
+   "reason": "publisher statement for PQube Songbird Symphony PS4 (physical). Quote: \"LANGUAGES English, French, German, Spanish, Russian, Simplified Chinese\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 11,
+   "queue": "english-campaign-460",
+   "id": 3144,
+   "title": "Space Elite Force",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "publisher statement for Red Art Games Space Elite Force 2-in-1 PS4 (999 copies; contains Space Elite Force and Space Elite Force II)"
+   },
+   "url": "https://www.redartgames.com/playstation-4/424-space-elite-force-2-in-1-pre-order-ps4.html",
+   "corroborating": [],
+   "reason": "publisher statement for Red Art Games Space Elite Force 2-in-1 PS4 (999 copies; contains Space Elite Force and Space Elite Force II). Quote: \"Languages : English, Portuguese (Brazil)\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 12,
+   "queue": "english-campaign-460",
+   "id": 3145,
+   "title": "Space Elite Force II",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "publisher statement for Red Art Games Space Elite Force 2-in-1 PS4 (999 copies; contains Space Elite Force and Space Elite Force II)"
+   },
+   "url": "https://www.redartgames.com/playstation-4/424-space-elite-force-2-in-1-pre-order-ps4.html",
+   "corroborating": [],
+   "reason": "publisher statement for Red Art Games Space Elite Force 2-in-1 PS4 (999 copies; contains Space Elite Force and Space Elite Force II). Quote: \"Languages : English, Portuguese (Brazil)\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 13,
+   "queue": "english-campaign-460",
+   "id": 3252,
+   "title": "Alpine - The Simulation Game",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for Aerosoft Alpine - The Simulation Game PS4, EAN 4015918155168 (also distributed by Meridiem in Spain)"
+   },
+   "url": "https://www.xzone.cz/alpine-the-simulation-game-ps4",
+   "corroborating": [
+    "https://meridiem-games.com/en/game/alpine-the-simulation-game"
+   ],
+   "reason": "retailer statement for Aerosoft Alpine - The Simulation Game PS4, EAN 4015918155168 (also distributed by Meridiem in Spain). Quote: \"Jazyk : Angličtina\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 14,
+   "queue": "english-campaign-460",
+   "id": 3318,
+   "title": "ENCODYA",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "publisher statement for Meridiem Games distribution, ENCODYA (PS4/Switch)"
+   },
+   "url": "https://meridiem-games.com/en/game/encodya",
+   "corroborating": [],
+   "reason": "publisher statement for Meridiem Games distribution, ENCODYA (PS4/Switch). Quote: \"Subtitles: Chinese, Korean, Spanish, French, English, Italian, Japanese, Russian Voices: English\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 15,
+   "queue": "english-campaign-460",
+   "id": 1977,
+   "title": "Air Twister",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for ININ Air Twister Collector's Edition PS4; Coolshop SKU 1343202"
+   },
+   "url": "https://www.coolshop.co.uk/product/air-twister-collectors-edition/23Z5HM/",
+   "corroborating": [],
+   "reason": "retailer statement for ININ Air Twister Collector's Edition PS4; Coolshop SKU 1343202. Quote: \"Language in-game: English\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 16,
+   "queue": "english-campaign-460",
+   "id": 1978,
+   "title": "Rainbow Cotton",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for ININ Rainbow Cotton (Limited Edition) PS4 retail (different from the SLG collector's edition); Coolshop SKU 1343206"
+   },
+   "url": "https://www.coolshop.co.uk/product/rainbow-cotton-limited-edition/23Z5HS/",
+   "corroborating": [],
+   "reason": "retailer statement for ININ Rainbow Cotton (Limited Edition) PS4 retail (different from the SLG collector's edition); Coolshop SKU 1343206. Quote: \"Language in-game: English\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 17,
+   "queue": "english-campaign-460",
+   "id": 2255,
+   "title": "Wonder Boy Anniversary Collection",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for Atari Wonder Boy Anniversary Collection Collector's Edition PS4; Coolshop SKU 1284310"
+   },
+   "url": "https://www.coolshop.co.uk/product/wonder-boy-anniversary-collection-collectors-edition/23QW7R/",
+   "corroborating": [],
+   "reason": "retailer statement for Atari Wonder Boy Anniversary Collection Collector's Edition PS4; Coolshop SKU 1284310. Quote: \"Language in-game: English\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 18,
+   "queue": "english-campaign-460",
+   "id": 2286,
+   "title": "Beholgar",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for Tesura Games Beholgar PS4 Standard EAN 8436016711623; Collector's Edition EAN 8436016711647"
+   },
+   "url": "https://www.vgnysoft.com/product-page/beholgar-playstation-4",
+   "corroborating": [
+    "https://www.vgnysoft.com/product-page/beholgar-collector-s-edition-playstation-4"
+   ],
+   "reason": "retailer statement for Tesura Games Beholgar PS4 Standard EAN 8436016711623; Collector's Edition EAN 8436016711647. Quote: \"Languages: English, Spanish, French, German, Russian, Japanese, Chinese\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 19,
+   "queue": "english-campaign-460",
+   "id": 2733,
+   "title": "Tales of the Neon Sea",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for Tesura Games Tales of the Neon Sea PS4 Standard EAN 8436016711746; Collector's Edition EAN 8436016711777"
+   },
+   "url": "https://www.vgnysoft.com/product-page/tales-of-the-neon-sea-playstation-4",
+   "corroborating": [
+    "https://www.vgnysoft.com/product-page/tales-of-the-neon-sea-collector-s-edition-playstation-4"
+   ],
+   "reason": "retailer statement for Tesura Games Tales of the Neon Sea PS4 Standard EAN 8436016711746; Collector's Edition EAN 8436016711777. Quote: \"Languages: English, Italian, Russian, Simplified Chinese, Spanish\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 20,
+   "queue": "english-campaign-460",
+   "id": 3253,
+   "title": "Ankora: Lost Days",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "retailer statement for Tesura Games Ankora: Lost Days & Deiland: Pocket Planet PS4 double pack, EAN 8436016711371; Collector's Edition EAN 8436016711388"
+   },
+   "url": "https://www.vgnysoft.com/product-page/ankora",
+   "corroborating": [
+    "https://www.vgnysoft.com/product-page/ankora-lost-days-and-deiland-pocket-planet-collector-s-edition-playstation-4"
+   ],
+   "reason": "retailer statement for Tesura Games Ankora: Lost Days & Deiland: Pocket Planet PS4 double pack, EAN 8436016711371; Collector's Edition EAN 8436016711388. Quote: \"Languages: English, Spanish, French, German.\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  },
+  {
+   "n": 21,
+   "queue": "english-campaign-460",
+   "id": 2539,
+   "title": "Bunny Must Die! Chelsea and the 7 Devils",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "identifiers": null,
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified_twice",
+    "product": "publisher statement for EU physical PS4, Strictly Limited Games release #5 (publisher Mediascape), 31/03/2018"
+   },
+   "url": "https://www.strictlylimitedgames.com/releases/bunny-must-die",
+   "corroborating": [],
+   "reason": "publisher statement for EU physical PS4, Strictly Limited Games release #5 (publisher Mediascape), 31/03/2018. Quote: \"fully localised in English language, of course\". Re-fetched twice (2026-12-21): quote on page, PS4 product on page, English named in the language statement."
+  }
+ ]
+}
