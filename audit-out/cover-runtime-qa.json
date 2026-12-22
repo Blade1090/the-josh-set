@@ -2,48 +2,49 @@
   "generatedAt": "2026-12-17T19:25:03.698Z",
   "summary": {
     "generatedAt": "2026-12-17T19:25:03.698Z",
-    "included": 2908,
-    "good": 2882,
+    "included": 2982,
+    "good": 2938,
     "fallback": 2,
-    "review": 22,
+    "review": 40,
     "watch": 2,
-    "physicalVerify": 22,
-    "physicalLikely": 929,
+    "physicalVerify": 40,
+    "physicalLikely": 985,
     "physicalConfirmed": 1957,
     "manualConfirmedBad": 0,
     "manualFallback": 2,
     "manualEligibility": 0,
     "manualFixedTracked": 97,
     "reviewByReason": {
-      "missing_cover": 1,
+      "missing_cover": 10,
       "key_art_only": 18,
-      "missing_ps4_banner": 3
+      "missing_ps4_banner": 12
     },
     "watchByReason": {
       "image_fetch_failed": 2
     },
     "synthetic": 22,
     "verifiedCoverage": {
-      "displayedReal": 2884,
+      "displayedReal": 2940,
       "ownerApproved": 1143,
-      "detectorFlatFront": 1723,
-      "displayedUnverified": 18,
+      "detectorFlatFront": 1764,
+      "displayedUnverified": 33,
       "unverifiedByFlag": {
-        "aspect_off": 14,
-        "angled_banner": 9,
-        "banner_not_at_top": 7,
-        "no_ps4_banner": 2,
-        "padded": 5,
+        "aspect_off": 22,
+        "angled_banner": 19,
+        "banner_not_at_top": 16,
+        "no_ps4_banner": 3,
+        "padded": 13,
         "square_or_promo": 1,
         "case_border": 1,
-        "spine_visible": 1
+        "spine_visible": 1,
+        "low_resolution": 1
       }
     },
     "displayTiers": {
-      "GOOD": 2882,
+      "GOOD": 2938,
       "FALLBACK": 2,
       "SYNTHETIC": 22,
-      "BLANK": 2
+      "BLANK": 20
     },
     "syntheticByRealState": {
       "REVIEW": 20,
@@ -301,8 +302,53 @@
   },
   "review": [
     {
+      "id": 3432,
+      "title": "ArcRunner",
+      "reason": "missing_cover"
+    },
+    {
+      "id": 3429,
+      "title": "Element4l",
+      "reason": "missing_cover"
+    },
+    {
+      "id": 3431,
+      "title": "Life Goes On: Done to Death",
+      "reason": "missing_cover"
+    },
+    {
+      "id": 3430,
+      "title": "Nihilumbra",
+      "reason": "missing_cover"
+    },
+    {
+      "id": 3369,
+      "title": "RetroRealms: Ash vs Evil Dead",
+      "reason": "missing_cover"
+    },
+    {
+      "id": 3368,
+      "title": "RetroRealms: Halloween",
+      "reason": "missing_cover"
+    },
+    {
       "id": 3146,
       "title": "Sparkster",
+      "reason": "missing_cover"
+    },
+    {
+      "id": 3393,
+      "title": "Speaking Simulator",
+      "reason": "missing_cover"
+    },
+    {
+      "id": 3412,
+      "title": "Super Meat Boy Forever",
+      "reason": "missing_cover"
+    },
+    {
+      "id": 3428,
+      "title": "The Bridge Curse 2: The Extrication",
       "reason": "missing_cover"
     },
     {
@@ -401,13 +447,58 @@
       "reason": "missing_ps4_banner"
     },
     {
+      "id": 3416,
+      "title": "Police Chase",
+      "reason": "missing_ps4_banner"
+    },
+    {
       "id": 3311,
       "title": "TramSim: Console Edition",
       "reason": "missing_ps4_banner"
     },
     {
+      "id": 3424,
+      "title": "WRATH: Aeon of Ruin",
+      "reason": "missing_ps4_banner"
+    },
+    {
+      "id": 3385,
+      "title": "Train Sim World 4",
+      "reason": "missing_ps4_banner"
+    },
+    {
+      "id": 3384,
+      "title": "The Smurfs: Dreams",
+      "reason": "missing_ps4_banner"
+    },
+    {
+      "id": 3399,
+      "title": "Story of a Gladiator",
+      "reason": "missing_ps4_banner"
+    },
+    {
+      "id": 3408,
+      "title": "Super Toy Cars 2",
+      "reason": "missing_ps4_banner"
+    },
+    {
+      "id": 3398,
+      "title": "The Bluecoats: North & South",
+      "reason": "missing_ps4_banner"
+    },
+    {
+      "id": 3402,
+      "title": "Siralim 3",
+      "reason": "missing_ps4_banner"
+    },
+    {
       "id": 1670,
       "title": "Mighty Gunvolt Burst",
+      "reason": "missing_ps4_banner"
+    },
+    {
+      "id": 3423,
+      "title": "Shin chan: Me and the Professor on Summer Vacation -The Endless Seven-Day Journey-",
       "reason": "missing_ps4_banner"
     }
   ],

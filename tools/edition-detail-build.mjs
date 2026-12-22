@@ -49,7 +49,7 @@ for (const r of Object.values(A.identities)) {
   if (r.josh !== 'INCLUDED') continue;
   for (const [k, x] of Object.entries(r.regions)) {
     if (!NAME[k] || x.status !== 'confirmed') continue;
-    const ev = x.evidence || []; const m = new Set(ev.map((e) => e.match));
+    const ev = x.evidence || []; const m = new Set(ev.map((e) => (e.bundle ? 'bundle' : e.match)));
     const standalone = [...m].some((v) => /^(exact|exact-included|bound|merged-identity|verified)$/.test(v));
     if (standalone) continue;
     const p = ev.map((e) => e.product || e.package).find(Boolean);

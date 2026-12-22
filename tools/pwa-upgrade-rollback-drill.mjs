@@ -55,8 +55,16 @@ async function settleOn(b) {
 }
 const personal = () => page.evaluate(() => {
   const s = JSON.parse(localStorage.getItem('joshSetState') || '{}');
-  return JSON.stringify(Object.fromEntries(Object.keys(s).filter((k) => k !== 'updated').sort().map((k) => [k, s[k]])));
+  // joshSetState also caches the app's own price catalogue (prices + its batch marker). A release that ships a price batch
+  // extends it, so it is checked separately by catalogue(): existing rows must be identical, only new ones may appear.
+  return JSON.stringify(Object.fromEntries(Object.keys(s).filter((k) => !['updated', 'prices', 'priceSupplement'].includes(k)).sort().map((k) => [k, s[k]])));
 });
+const catalogue = () => page.evaluate(() => Object.fromEntries((JSON.parse(localStorage.getItem('joshSetState') || '{}').prices || []).map((p) => [p.t, JSON.stringify(p)])));
+const checkCatalogue = async (was, when) => {
+  const now = await catalogue(); const changed = Object.keys(was).filter((t) => now[t] !== was[t]);
+  assert.deepEqual(changed, [], `existing prices unchanged ${when}`);
+  log(`prices ${when}: ${Object.keys(was).length} -> ${Object.keys(now).length}, 0 existing rows changed`);
+};
 
 try {
   console.log(`drill ${B_OLD} -> ${B_NEW} -> ${B_OLD} -> ${B_NEW}`);
@@ -76,7 +84,7 @@ try {
     return { owned: pick.slice(0, 3), wishlist: pick.slice(3, 5), rejected: pick[5] };
   });
   await page.waitForTimeout(500);
-  const before = await personal();
+  const before = await personal(); const pricesBefore = await catalogue();
   assert.ok(before.includes(String(seeded.rejected)), 'seeded state recorded');
   log('seeded', JSON.stringify(seeded));
 
@@ -84,6 +92,7 @@ try {
   assert.equal(s1.discoverButton, true, 'release candidate UI is live after the upgrade');
   assert.notEqual(s1.appUpdate, s0.appUpdate, 'the new build serves its own app-update file');
   assert.equal(await personal(), before, 'personal state identical after upgrade');
+  await checkCatalogue(pricesBefore, 'after upgrade');
   // Use the new features, then confirm they did not write personal state.
   await page.evaluate(() => { window.SHELFCHECK_DISCOVER?.open?.(); document.getElementById('dlg')?.close?.(); window.SHELFCHECK_ROULETTE?.openShelfRoulette?.(); document.getElementById('dlg')?.close?.(); });
   await page.waitForTimeout(500);

@@ -89,7 +89,7 @@
 
   Promise.all([
     fetch('audit-out/cover-manual-qa.json?v=6',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(`manual QA ${r.status}`);return r.json()}),
-    fetch('audit-out/cover-runtime-qa.json?v=3',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(`runtime QA ${r.status}`);return r.json()})
+    fetch('audit-out/cover-runtime-qa.json?v=5',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(`runtime QA ${r.status}`);return r.json()})
   ])
     .then(([manual,runtime])=>ingest(manual,runtime))
     .catch(e=>console.warn('ShelfCheck: cover quality gate unavailable.',e));

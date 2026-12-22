@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21",
- "censusBuild": "shelfcheck-v251",
- "censusIncluded": 2903,
+ "generated": "2026-12-22",
+ "censusBuild": "shelfcheck-v253",
+ "censusIncluded": 2977,
  "pricingRefreshScan": {
   "file": "C:/Users/josh/Documents/the-josh-set/audit-out/price-refresh-report.json",
   "generatedAt": "2026-09-23T20:48:34.006Z",
@@ -26,6 +26,26 @@
     "englishYes": 280,
     "corroborating": 43,
     "skipped": 7
+   }
+  },
+  {
+   "file": "regional/research-results-english-pass3-2026-12-21-verified.json",
+   "verifiedAt": "2026-12-21",
+   "counts": {
+    "findings": 21,
+    "englishYes": 21,
+    "corroborating": 0
+   }
+  },
+  {
+   "file": "regional/research-results-english-pass4-2026-12-21-verified.json",
+   "verifiedAt": "2026-12-21",
+   "counts": {
+    "findings": 45,
+    "accepted": 45,
+    "englishYes": 45,
+    "corroborating": 0,
+    "skipped": 0
    }
   },
   {
@@ -108,6 +128,15 @@
     "findings": 178,
     "accepted": 12,
     "notFound": 166
+   }
+  },
+  {
+   "file": "regional/research-results-scout-038-062-verified.json",
+   "verifiedAt": "2026-12-21",
+   "counts": {
+    "findings": 83,
+    "identities": 74,
+    "englishYes": 33
    }
   },
   {
@@ -248,48 +277,48 @@
   "Redump": "no Redump records exist in the repository or working folders"
  },
  "summary": {
-  "includedIdentities": 2903,
-  "northAmericanAvailable": 2371,
-  "usVerified": 1535,
-  "northAmericanListingOnly": 836,
-  "confirmedInternational": 1815,
-  "northAmericanAndInternational": 1286,
-  "internationalOnlyUSUnverified": 529,
-  "northAmericanOnlyInternationalUnknown": 1085,
+  "includedIdentities": 2977,
+  "northAmericanAvailable": 2390,
+  "usVerified": 1539,
+  "northAmericanListingOnly": 851,
+  "confirmedInternational": 1873,
+  "northAmericanAndInternational": 1289,
+  "internationalOnlyUSUnverified": 584,
+  "northAmericanOnlyInternationalUnknown": 1101,
   "unresolvedNoRegionalEvidence": 3,
   "byRegionConfirmed": {
-   "US": 1535,
-   "NA": 2245,
+   "US": 1539,
+   "NA": 2261,
    "CA": 0,
-   "EU": 1608,
-   "JP": 328,
-   "ASIA": 99,
+   "EU": 1652,
+   "JP": 335,
+   "ASIA": 106,
    "OTHER": 1
   },
   "englishOnInternationalOnly": {
-   "asianEnglish": 61,
-   "palLikely": 394,
-   "jpUnknown": 74
+   "asianEnglish": 68,
+   "palLikely": 435,
+   "jpUnknown": 81
   },
   "excludedIdentitiesWithEvidence": 105
  },
  "evidenceBySource": {
-  "pricecharting-url": 92,
-  "research-ledger": 638,
+  "pricecharting-url": 126,
+  "research-ledger": 682,
   "pricecharting-census-sweep": 443,
-  "pricecharting-price-record": 644,
+  "pricecharting-price-record": 690,
   "pricecharting-refresh-scan": 4082,
-  "verified-research": 488,
-  "gamestop-us-catalog": 1493
+  "verified-research": 628,
+  "gamestop-us-catalog": 1497
  },
  "evidenceByMatch": {
-  "exact": 2569,
-  "package": 249,
-  "bound": 3778,
+  "exact": 2602,
+  "package": 254,
+  "bound": 3868,
   "exact-included": 15,
   "edition": 770,
-  "verified": 478,
-  "verified-package": 10,
+  "verified": 617,
+  "verified-package": 11,
   "merged-identity": 11
  },
  "curatorQueueIncludedTiebreak": [
@@ -386,9 +415,9 @@
  ],
  "curatorQueueAmbiguous": [],
  "unmatched": {
-  "pricechartingUrls": 29,
+  "pricechartingUrls": 35,
   "priceTuples": 0,
-  "gamestopListings": 467,
+  "gamestopListings": 463,
   "pricechartingUrlSample": [
    {
     "url": "https://www.pricecharting.com/game/playstation-4/the-elf-on-the-shelf-christmas-heroes",
@@ -473,6 +502,30 @@
    {
     "url": "https://www.pricecharting.com/game/playstation-4/jupiter-",
     "file": "census-data-batches-020-037-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/halloween-and-ash-vs-evil-dead-retrorealms-double-feature",
+    "file": "census-data-batches-038-062-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/truck-",
+    "file": "census-data-batches-038-062-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/playstation-4/leisure-suit-larry-wet-dreams-saga.",
+    "file": "census-data-batches-038-062-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/the-bluecoats-north-",
+    "file": "census-data-batches-038-062-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/pixel-heroes-byte-",
+    "file": "census-data-batches-038-062-v001.js"
+   },
+   {
+    "url": "https://www.pricecharting.com/game/pal-playstation-4/mount-",
+    "file": "census-data-batches-038-062-v001.js"
    },
    {
     "url": "https://www.pricecharting.com/game/pal-playstation-4/commandos-2-",
@@ -3166,6 +3219,281 @@
   [
    3363,
    "Tokyo Psychodemic",
+   "JP"
+  ],
+  [
+   3364,
+   "Kowloon High-School Chronicle",
+   "EU"
+  ],
+  [
+   3365,
+   "The Centennial Case: A Shijima Story",
+   "ASIA"
+  ],
+  [
+   3366,
+   "TheNightfall",
+   "EU"
+  ],
+  [
+   3367,
+   "Nexomon",
+   "EU"
+  ],
+  [
+   3371,
+   "Numantia",
+   "EU"
+  ],
+  [
+   3372,
+   "Reverie Knights Tactics",
+   "EU"
+  ],
+  [
+   3373,
+   "Road Maintenance Simulator",
+   "EU"
+  ],
+  [
+   3374,
+   "Silver Chains",
+   "EU"
+  ],
+  [
+   3375,
+   "Space Blaze",
+   "EU"
+  ],
+  [
+   3376,
+   "Sublevel Zero Redux",
+   "EU"
+  ],
+  [
+   3377,
+   "The Long Journey Home",
+   "EU"
+  ],
+  [
+   3378,
+   "Rescue HQ - The Tycoon",
+   "EU"
+  ],
+  [
+   3379,
+   "Steredenn: Binary Stars",
+   "EU"
+  ],
+  [
+   3380,
+   "Super Crazy Rhythm Castle",
+   "EU"
+  ],
+  [
+   3381,
+   "The Long Reach",
+   "EU"
+  ],
+  [
+   3383,
+   "Syberia: The World Before",
+   "EU"
+  ],
+  [
+   3384,
+   "The Smurfs: Dreams",
+   "EU"
+  ],
+  [
+   3385,
+   "Train Sim World 4",
+   "EU"
+  ],
+  [
+   3386,
+   "The Smurfs: Village Party",
+   "EU"
+  ],
+  [
+   3387,
+   "Truck & Logistics Simulator",
+   "EU"
+  ],
+  [
+   3388,
+   "Leisure Suit Larry: Wet Dreams Don't Dry",
+   "EU"
+  ],
+  [
+   3390,
+   "The Sisters 2: Road to Fame",
+   "EU"
+  ],
+  [
+   3391,
+   "Farmer's Dynasty",
+   "EU"
+  ],
+  [
+   3392,
+   "Farmers vs. Zombies",
+   "EU"
+  ],
+  [
+   3396,
+   "Legendary Eleven",
+   "EU"
+  ],
+  [
+   3397,
+   "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+   "JP"
+  ],
+  [
+   3398,
+   "The Bluecoats: North & South",
+   "EU"
+  ],
+  [
+   3400,
+   "Taxi Driver: The Simulation",
+   "EU"
+  ],
+  [
+   3401,
+   "Pixel Heroes: Byte & Magic",
+   "EU"
+  ],
+  [
+   3404,
+   "Trulon: The Shadow Engine",
+   "EU"
+  ],
+  [
+   3405,
+   "Zenith",
+   "EU"
+  ],
+  [
+   3406,
+   "Speed Limit",
+   "EU"
+  ],
+  [
+   3408,
+   "Super Toy Cars 2",
+   "EU"
+  ],
+  [
+   3409,
+   "Takotan",
+   "EU"
+  ],
+  [
+   3411,
+   "Summer in Mara",
+   "EU"
+  ],
+  [
+   3414,
+   "Mini Motor Racing X",
+   "EU"
+  ],
+  [
+   3416,
+   "Police Chase",
+   "EU"
+  ],
+  [
+   3417,
+   "Stardust Galaxy Warriors: Stellar Climax",
+   "EU"
+  ],
+  [
+   3418,
+   "The Touryst",
+   "EU"
+  ],
+  [
+   3419,
+   "The Inner World",
+   "EU"
+  ],
+  [
+   3420,
+   "Realms of Arkania: Star Trail",
+   "EU"
+  ],
+  [
+   3421,
+   "Mount & Blade: Warband",
+   "EU"
+  ],
+  [
+   3422,
+   "River City: Rival Showdown",
+   "ASIA"
+  ],
+  [
+   3424,
+   "WRATH: Aeon of Ruin",
+   "EU"
+  ],
+  [
+   3427,
+   "Yumeutsutsu Re:Master",
+   "ASIA"
+  ],
+  [
+   3428,
+   "The Bridge Curse 2: The Extrication",
+   "ASIA"
+  ],
+  [
+   3429,
+   "Element4l",
+   "ASIA"
+  ],
+  [
+   3430,
+   "Nihilumbra",
+   "ASIA"
+  ],
+  [
+   3431,
+   "Life Goes On: Done to Death",
+   "ASIA"
+  ],
+  [
+   3432,
+   "ArcRunner",
+   "JP"
+  ],
+  [
+   3433,
+   "SCHiM",
+   "JP"
+  ],
+  [
+   3434,
+   "Wing of Darkness",
+   "JP"
+  ],
+  [
+   3435,
+   "The Exit 8",
+   "JP"
+  ],
+  [
+   3436,
+   "Platform 8",
+   "JP"
+  ],
+  [
+   3437,
+   "The House of the Dead 2: Remake",
    "JP"
   ]
  ]

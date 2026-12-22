@@ -106,6 +106,10 @@
     {productTitle:"Clea Complete Collection",sourceTitle:"Clea: Complete Collection",m:39.97,c:"Playstation 4"}, // Data batch 018, 2026-12-14
     {productTitle:"Bridge Constructor Compilation",sourceTitle:"Bridge Constructor Compilation",m:10.36,c:"PAL Playstation 4"}, // Data batch 033, 2026-12-17 (PriceCharting CIB read 2026-12-17)
     {productTitle:"Neversong & Pinstripe",sourceTitle:"Neversong & Pinstripe",m:28.08,c:"JP Playstation 4"}, // Data batch 032, 2026-12-17 (PriceCharting CIB read 2026-12-17; thin: 2 CIB sales)
+    {productTitle:"Nexomon + Nexomon: Extinction - Complete Collection",sourceTitle:"Nexomon & Nexomon: Extinction: Complete Collection",m:19.88,c:"PAL Playstation 4"}, // Data Scout 038-062, 2026-12-21 (PriceCharting CIB read 2026-12-21; 3 CIB sales)
+    {productTitle:"RetroRealms Double Feature: Halloween and Ash vs Evil Dead",sourceTitle:"Halloween And Ash Vs Evil Dead RetroRealms Double Feature",m:27.46,c:"Playstation 4"}, // Data Scout 038-062, 2026-12-21 (thin: 2 CIB sales)
+    {productTitle:"Zombies Ate My Neighbors & Ghoul Patrol",sourceTitle:"Zombies Ate My Neighbors & Ghoul Patrol",m:33.97,c:"Playstation 4"}, // Data Scout 038-062, 2026-12-21 (30 CIB sales)
+    {productTitle:"The Exit 8 | Platform 8",sourceTitle:"The Exit 8 & Platform 8",m:30.74,c:"JP Playstation 4"}, // Data Scout 038-062, 2026-12-21 (thin: 1 CIB sale)
     {productTitle:"Enter/Exit the Gungeon",sourceTitle:"Enter-Exit The Gungeon",m:19.17,c:"PAL Playstation 4"}, // Data batch 018, 2026-12-14
     {productTitle:"Five Nights at Freddy's: Core Collection",sourceTitle:"Five Nights at Freddy's [Core Collection]",m:18.12,c:"Playstation 4"}, // Data handoff 2026-12-11
     {productTitle:"Klonoa Phantasy Reverie Series",sourceTitle:"Klonoa Phantasy Reverie Series",m:23.6,c:"PAL Playstation 4"}, // Data handoff 2026-12-11

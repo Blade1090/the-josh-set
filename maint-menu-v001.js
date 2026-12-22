@@ -39,7 +39,7 @@
     if(!document.querySelector('script[data-shelfcheck-pricecharting-covers]')){
       const s=document.createElement('script');
       s.async=false;
-      s.src='cover-pricecharting-retail.js?v=6';
+      s.src='cover-pricecharting-retail.js?v=8';
       s.dataset.shelfcheckPricechartingCovers='1';
       s.onerror=()=>console.warn('ShelfCheck: PriceCharting cover recovery layer unavailable.');
       document.body.appendChild(s);
@@ -69,7 +69,7 @@
     if(!document.querySelector('script[data-shelfcheck-cover-quality]')){
       const s=document.createElement('script');
       s.async=false;
-      s.src='cover-quality-v001.js?v=6';
+      s.src='cover-quality-v001.js?v=8';
       s.dataset.shelfcheckCoverQuality='1';
       document.body.appendChild(s);
     }
