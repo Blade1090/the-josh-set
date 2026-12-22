@@ -1,6 +1,6 @@
 // Unit test for the reprint / restock diff rules (tools/lib/reprint-watch.mjs). No network.
 import assert from 'node:assert/strict';
-import { isPs4Product, snapshot, diffSnapshots } from './lib/reprint-watch.mjs';
+import { isPs4Product, snapshot, diffSnapshots, fromNewsPost, fromWooProduct, mergeSnapshot } from './lib/reprint-watch.mjs';
 
 const P = (id, title, { tags = [], available = false, price = '34.99', handle } = {}) => ({ id, title, handle: handle || title.toLowerCase().replace(/[^a-z0-9]+/g, '-'), tags, published_at: '2026-01-01', updated_at: '2026-01-01', variants: [{ id: id * 10, title: 'Default', available, price, sku: null }] });
 
@@ -42,4 +42,13 @@ assert.deepEqual(kinds('NEW_UNMATCHED'), [6], 'unmatched new products are surfac
 assert.deepEqual(kinds('REMOVED'), [9]);
 assert.equal(ev[0].kind, 'NEW_PRINTING', 'reprints sort first');
 assert.deepEqual(diffSnapshots(next, next, res2), [], 'identical snapshots produce no events');
+// Adapters for the sources that do not run on Shopify.
+const post = (id, title) => ({ id, link: 'https://x/' + id, date: '2026-12-01', modified: '2026-12-01', title: { rendered: title } });
+const news = snapshot([post(1, 'Game A | PlayStation 4, Nintendo Switch | Label'), post(2, 'Game&#8217;s End | PlayStation 5'), post(3, 'Game B &#038; More | PlayStation 4')].map(fromNewsPost), 'News');
+assert.deepEqual(news.products.map((p) => p.title), ['Game A (PS4)', 'Game B & More (PS4)'], 'only PS4 announcements, entities decoded, platform list folded to (PS4)');
+const later = mergeSnapshot(news, snapshot([post(9, 'Game A Reprint | PlayStation 4')].map(fromNewsPost), 'News'));
+assert.deepEqual(diffSnapshots(news, later, resolve).map((e) => e.kind), ['NEW_PRINTING'], 'an incremental news fetch reports the new post and no removals');
+const woo = snapshot([{ id: 5, name: 'Game C &#8211; PS4', permalink: 'https://y/5', prices: { price: '3999', currency_minor_unit: 2 }, categories: [], is_in_stock: true, is_purchasable: true }].map(fromWooProduct), 'Woo');
+assert.deepEqual([woo.products[0].title, woo.products[0].available, woo.products[0].priceMin], ['Game C – PS4', true, 39.99]);
+
 console.log('PASS: reprint watch - PS4 product detection, status/restock/sold-out/price/reprint-tag/new-printing/new-release/unmatched/removed events, ordering, no-op diff.');

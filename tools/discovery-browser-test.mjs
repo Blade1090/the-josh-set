@@ -136,6 +136,39 @@ try {
   assert.equal(await page.locator('.disc details.alerts .al.hit').count(), 1, 'alert section highlights the hit');
   await page.evaluate(() => window.SHELFCHECK_DISCOVER.close());
 
+  // Backup / Restore carries saved searches and price targets, through the app's real buttons.
+  const backupSeed = await page.evaluate(() => {
+    const D = window.SHELFCHECK_DISCOVER, w = window.SHELFCHECK_WISHLIST.wishlistedItems()[0].id;
+    D.saveSearch('Backed up', { ...D.defaults, hMax: '8', genres: ['RPG'] }); D.setAlert(w, 12.5); D.setAlert(w, 1e9);
+    const hugeRefused = !(w in D.alerts()); D.setAlert(w, 12.5);
+    return { w, hugeRefused, searches: D.savedSearches(), targets: D.alerts() };
+  });
+  assert.ok(backupSeed.hugeRefused, 'an absurd price target is refused');
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.evaluate(() => document.querySelector('#backup').click())]);
+  const file = JSON.parse(await (await import('node:fs/promises')).readFile(await dl.path(), 'utf8'));
+  assert.deepEqual(file.discover, { v: 1, savedSearches: backupSeed.searches, priceTargets: backupSeed.targets }, 'backup file holds both lists');
+  assert.ok(Array.isArray(file.owned) && Array.isArray(file.prices), 'the rest of the backup is as before');
+  const restore = async (obj) => {
+    await page.evaluate(() => { document.querySelector('#syncmsg').textContent = ''; });
+    await page.setInputFiles('#restore', { name: 'b.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(obj)) });
+    await page.waitForFunction(() => /restored|Invalid/.test(document.querySelector('#syncmsg').textContent)); await page.waitForTimeout(100);
+    return page.evaluate(() => ({ msg: document.querySelector('#syncmsg').textContent, s: window.SHELFCHECK_DISCOVER.savedSearches(), a: window.SHELFCHECK_DISCOVER.alerts(), leaked: 'discover' in JSON.parse(localStorage.getItem('joshSetState')) }));
+  };
+  const owned0 = await page.evaluate(personal);
+  await page.evaluate(() => { localStorage.removeItem('shelfcheck.discover.saved.v1'); localStorage.removeItem('shelfcheck.wishlist.alerts.v1'); });
+  const r1 = await restore(file);
+  assert.deepEqual([r1.s, r1.a, r1.leaked], [backupSeed.searches, backupSeed.targets, false], 'a wiped device gets both lists back');
+  assert.match(r1.msg, /Also restored: 1 saved search and 1 price target\./); assert.equal(await page.evaluate(personal), owned0, 'personal marks unchanged by the round trip');
+  await page.evaluate(() => window.SHELFCHECK_DISCOVER.saveSearch('Made later', { ...window.SHELFCHECK_DISCOVER.defaults, own: 'owned' }));
+  const { discover: _omit, ...oldFile } = file;
+  const r2 = await restore(oldFile);
+  assert.deepEqual(r2.s.map((x) => x.name), ['Made later', 'Backed up'], 'a backup made before v254 leaves both lists alone'); assert.deepEqual(r2.a, backupSeed.targets);
+  const r3 = await restore(file);
+  assert.deepEqual(r3.s.map((x) => x.name).sort(), ['Backed up', 'Made later'], 'restoring keeps searches the file does not have');
+  const r4 = await restore({ ...file, discover: { v: 1, savedSearches: [null, 5, { name: 'x' }, { name: 'Odd <b>', f: { own: 7, evil: 'x', genres: 'RPG', hMax: '5' } }], priceTargets: { 99999999: 5, [backupSeed.w]: 'free', 1: -4, __proto__x: 3 } } });
+  assert.deepEqual(r4.s.find((x) => x.name === 'Odd <b>').f, { hMax: '5' }, 'only known filters of the right type are kept'); assert.equal(r4.s.length, 3); assert.deepEqual(r4.a, backupSeed.targets, 'bad targets ignored');
+  await page.evaluate((w) => { const D = window.SHELFCHECK_DISCOVER; for (const x of D.savedSearches()) D.deleteSearch(x.name); D.setAlert(w, ''); }, backupSeed.w);
+
   // Curation pass #16 (duplicate merges): personal marks on a merged duplicate move to its keeper on load;
   // personal rejections stay where they are.
   await page.evaluate(() => {

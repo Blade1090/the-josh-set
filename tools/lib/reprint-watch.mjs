@@ -72,3 +72,28 @@ export function diffSnapshots(prev, next, resolve = () => null) {
   const order = ['NEW_PRINTING', 'RESTOCK', 'REPRINT_TAG', 'NEW_RELEASE', 'STATUS', 'NEW_UNMATCHED', 'PRICE', 'SOLD_OUT', 'REMOVED'];
   return ev.sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind) || String(a.title).localeCompare(String(b.title)));
 }
+
+// Adapters: other sources mapped onto the Shopify product shape above, so the same diff rules apply.
+const ENT = { amp: '&', quot: '"', apos: "'", rsquo: '’', lsquo: '‘', ndash: '–', mdash: '—', hellip: '…', nbsp: ' ', eacute: 'é' };
+export const decode = (s) => String(s || '').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&(\w+);/g, (m, n) => ENT[n] ?? m);
+
+// Limited Game News (WordPress posts API): one post per announcement, titled "Game | PlayStation 4, Nintendo Switch | Label".
+// It covers many labels but reports announcements, not stock, so its products are never "available".
+export function fromNewsPost(post) {
+  const [game, ...rest] = decode(post.title?.rendered).split(/\s*\|\s*/); const meta = rest.join(' | ');
+  const ps4 = /playstation\s*4|\bps4\b/i.test(meta) || /playstation\s*4|\bps4\b/i.test(game);
+  return { id: post.id, handle: post.link, title: game.trim() + (ps4 ? ' (PS4)' : meta ? ` (${meta})` : ''), tags: /reprint|restock|second print/i.test(decode(post.title?.rendered)) ? ['Reprint'] : [], variants: [], published_at: post.date, updated_at: post.modified };
+}
+
+// WooCommerce Store API (Pixelheart).
+export function fromWooProduct(p) {
+  const unit = 10 ** (p.prices?.currency_minor_unit ?? 2), n = Number(p.prices?.price);
+  return { id: p.id, handle: p.permalink, title: decode(p.name), tags: (p.categories || []).map((c) => decode(c.name)).concat(p.is_on_backorder ? ['Pre-order'] : []),
+    variants: [{ id: p.id, title: 'default', available: p.is_in_stock === true && p.is_purchasable === true, price: Number.isFinite(n) && n > 0 ? (n / unit).toFixed(2) : null, sku: p.sku || null }], published_at: null, updated_at: null };
+}
+
+// A news archive only grows: carry earlier posts forward and overlay the newly fetched ones, so nothing looks "removed".
+export function mergeSnapshot(prev, next) {
+  const m = new Map((prev?.products || []).map((p) => [String(p.id), p])); for (const p of next.products) m.set(String(p.id), p);
+  return { ...next, products: [...m.values()].sort((a, b) => String(a.id).localeCompare(String(b.id))) };
+}

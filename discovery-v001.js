@@ -133,13 +133,37 @@
   const cleanF=f=>Object.fromEntries(Object.keys(DEF).filter(k=>JSON.stringify(f[k])!==JSON.stringify(DEF[k])).map(k=>[k,f[k]]));
   // Searches saved before v251 used English 'likely' (PAL inference); it now means edition-stated English.
   const norm=f=>({...DEF,...f,...(f.eng==='likely'?{eng:'stated'}:{})});
-  function saveSearch(name,f=F){name=String(name||'').trim().slice(0,60);if(!name||PRESETS.some(p=>p.name===name))return false;const list=savedSearches().filter(x=>x.name!==name);list.unshift({name,f:cleanF(f),savedAt:new Date().toISOString()});save(SAVED,list.slice(0,30));return true}
+  function saveSearch(name,f=F){name=String(name||'').trim().slice(0,60);if(!name||PRESETS.some(p=>p.name===name))return false;const list=savedSearches().filter(x=>x.name!==name);list.unshift({name,f:cleanF(f),savedAt:new Date().toISOString()});save(SAVED,list.slice(0,MAX_SAVED));return true}
   function deleteSearch(name){save(SAVED,savedSearches().filter(x=>x.name!==name))}
   function applySearch(name){const s=[...PRESETS,...savedSearches()].find(x=>x.name===name);if(!s)return false;F=norm(s.f);save(FKEY,F);return true}
   // Wishlist price alerts: a target price per wishlisted identity (the app's own price record), stored apart from
   // Josh Set state. A hit is a wishlisted game whose current price is at or under its target.
   const alerts=()=>{const v=load(ALERTS,{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}};
-  function setAlert(id,usd){const a=alerts();const n=Number(usd);if(usd===''||usd==null||!Number.isFinite(n)||n<=0)delete a[id];else a[id]=Math.round(n*100)/100;save(ALERTS,a);badge()}
+  function setAlert(id,usd){const a=alerts();const n=Number(usd);if(usd===''||usd==null||!Number.isFinite(n)||n<=0||n>MAX_TARGET)delete a[id];else a[id]=Math.round(n*100)/100;save(ALERTS,a);badge()}
+  // Backup / Restore (app.js): the two device-only lists travel in the backup file under `discover`. Restoring merges: an entry
+  // in the file replaces the one with the same name or game, anything else on the device stays. Backups made before v254 have
+  // no `discover` part and change nothing here. File contents are untrusted: only known filters of the right type are kept.
+  const MAX_TARGET=99999,MAX_SAVED=100;
+  const exportBackup=()=>({v:1,savedSearches:savedSearches(),priceTargets:alerts()});
+  function importBackup(d){
+    const res={searches:0,targets:0};if(!d||typeof d!=='object'||d.v!==1)return res;
+    const okVal=(k,v)=>Array.isArray(DEF[k])?Array.isArray(v)&&v.length<=60&&v.every(x=>typeof x==='string'&&x.length<=120):typeof v===typeof DEF[k]&&!Array.isArray(v)&&(typeof v!=='string'||v.length<=120);
+    const got=[];
+    for(const x of Array.isArray(d.savedSearches)?d.savedSearches:[]){
+      const name=typeof x?.name==='string'?x.name.trim().slice(0,60):'';
+      if(!name||!x.f||typeof x.f!=='object'||Array.isArray(x.f)||PRESETS.some(p=>p.name===name)||got.some(g=>g.name===name)||got.length>=MAX_SAVED)continue;
+      const f=Object.fromEntries(Object.entries(x.f).filter(([k,v])=>Object.hasOwn(DEF,k)&&v!=null&&DEF[k]!=null&&okVal(k,v)));
+      got.push({name,f,savedAt:typeof x.savedAt==='string'?x.savedAt.slice(0,40):new Date().toISOString()});
+    }
+    if(got.length){save(SAVED,[...got,...savedSearches().filter(x=>!got.some(g=>g.name===x.name))].slice(0,MAX_SAVED));res.searches=got.length}
+    const t=d.priceTargets;
+    if(t&&typeof t==='object'&&!Array.isArray(t)){
+      const a=alerts();
+      for(const [k,v] of Object.entries(t))if(/^\d{1,6}$/.test(k)&&byId.has(Number(k))&&typeof v==='number'&&v>0&&v<=MAX_TARGET){a[Number(k)]=Math.round(v*100)/100;res.targets++}
+      if(res.targets)save(ALERTS,a);
+    }
+    badge();return res;
+  }
   const wished=()=>{try{return window.SHELFCHECK_WISHLIST?.wishlistedItems?.()||[]}catch{return[]}};
   function alertHits(){const a=alerts();return wished().filter(x=>a[x.id]!=null&&price(x)!=null&&price(x)<=a[x.id])}
   function badge(){const b=document.getElementById('discoverBtn');if(!b)return;const n=alertHits().length;let s=b.querySelector('.bell');if(!n){s?.remove();return}if(!s){s=document.createElement('span');s.className='bell';b.appendChild(s)}s.textContent='🔔 '+n;s.title=n+' wishlisted game'+(n>1?'s are':' is')+' at or under your alert price'}
@@ -288,7 +312,7 @@ ${CATS.map(([k])=>`<div class="dz-panel" id="dzp-${k}" ${openCat===k?'':'hidden'
   });
   addEventListener('keydown',e=>{if(e.key==='Escape'&&screen&&!screen.hidden&&!document.getElementById('dlg')?.open)close()});
   function open(){const d=document.getElementById('dlg');if(d?.open)d.close();show()}
-  window.SHELFCHECK_DISCOVER={open,close,isOpen:()=>!!screen&&!screen.hidden,saveSearch,applySearch,deleteSearch,savedSearches,presets:()=>PRESETS.map(p=>({...p,f:{...p.f}})),setAlert,alerts,alertHits,get filters(){return{...F}},matches:(x,f)=>matches(x,{...DEF,...f},f?.similar?similarBase():null),count:f=>items.filter(x=>matches(x,{...DEF,...f},null)).length,defaults:DEF,label};
+  window.SHELFCHECK_DISCOVER={exportBackup,importBackup,open,close,isOpen:()=>!!screen&&!screen.hidden,saveSearch,applySearch,deleteSearch,savedSearches,presets:()=>PRESETS.map(p=>({...p,f:{...p.f}})),setAlert,alerts,alertHits,get filters(){return{...F}},matches:(x,f)=>matches(x,{...DEF,...f},f?.similar?similarBase():null),count:f=>items.filter(x=>matches(x,{...DEF,...f},null)).length,defaults:DEF,label};
   function install(){
     const bar=document.querySelector('.shelf-actions');if(!bar||document.getElementById('discoverBtn'))return;
     const b=document.createElement('button');b.id='discoverBtn';b.type='button';b.className='discover-entry-btn';b.textContent='🧭 DISCOVER';b.onclick=open;bar.prepend(b);setTimeout(badge,1500);
