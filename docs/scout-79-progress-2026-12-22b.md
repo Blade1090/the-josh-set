@@ -22,10 +22,22 @@ All 68 approvals matched an image that was offered, by address and fingerprint. 
 | English stated by a readable source | 22 | 24 | 17 only on sites that bar Claude, 14 assumed from North American release, 23 unknown, 1 Japanese only |
 | Limited-only print runs | 15 | 17 | 1 small label states no print run (3393) |
 
-## Waiting on a ruling
-Six discs (3367, 3372, 3376, 3379, 3416, 3420) have the same disc code as a European PlayStation Store page that lists English on screen. The page describes the download, so nothing was changed.
+## English after the store-code ruling
+Josh accepted PlayStation Store pages with the same product code as supporting evidence when platform, region and edition match exactly and nothing contradicts them. They are recorded as `store-code-match`, separate from `edition-source` (a page about the boxed edition) and `disc-record` (a dump of the disc).
+
+**Correction:** the earlier version of this report said all six discs had the same code as the store page. For three of them the code on file had itself come from the store. Each was checked again.
+
+| Games | Result |
+|---|---|
+| Reverie Knights Tactics (3372), Speed Limit (3406), Police Chase (3416), Star Trail (3420) | Store-code match, supporting evidence |
+| Nexomon (3367), Space Blaze (3375), Steredenn (3379), Stardust Galaxy Warriors (3417), The Touryst (3418) | OGDB lists English for the boxed edition itself |
+| Sublevel Zero Redux (3376) | Not accepted: the code is documented only on an Australian disc with another barcode |
+
+The 79 now: 29 English stated by a readable source, 4 supported by store code, 17 stated only on sites that bar Claude, 14 assumed from North American release, 14 unknown (3366, 3376, 3378, 3381, 3384, 3388, 3390, 3411, 3427, 3433, 3438, 3439, 3440, 3442), 1 Japanese only.
+
+## Approved covers on outside hosts
+The three re-compressed covers (1334, 1935, 3239) now load from the repository with the exact approved bytes. Before that change, 489 approvals used outside hosts, including those three. Exact copies of 439 are in the local folder shelfcheck-cover-archive; 50 are not (mostly LaunchBox, whose site rules bar Claude).
 
 ## Other findings
-- Three older approved covers (1334, 1935, 3239) now come back from the shop's server as different files. Same size and same picture; the files were re-compressed. Nothing was changed.
 - Mountain Rescue Simulator, The Escapists: The Walking Dead, Transport Giant and Strike Force 2 list English on their store pages, but no readable source gives the disc code of the box.
 - Item 24 (Larry Saga) and item 22 (Truth Is Out There pack) still lack a second source for what is on the disc.
