@@ -41,6 +41,11 @@
 // version checked before import); a non-empty human reviewer; and the identity must have no verified
 // timing yet (use CHANGE_VERIFIED to replace one). Rows are written with q OWNER_HLTB and are protected
 // by the same guard as every other verified row.
+//
+// Secondary figures (curator ruling 2026-12-22): ADD_SECONDARY_HLTB records HowLongToBeat hours read on another site that
+// credits HowLongToBeat: { id, title, action, hltbId, main, extras?, completionist?, sourceName, sourceUrl, evidence, approvedBy }.
+// They are written with q SECONDARY_HLTB, which the app labels as a secondary source and which is never a verified state.
+// They only fill an identity with no timing; an ADD_OWNER_HLTB or ADD_GAMEYE for the same id replaces them.
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -65,10 +70,10 @@ if (!prevLayer) { console.error(`Cannot parse ${layerPath}; refusing to overwrit
 const problems = [];
 const recorded = book.decisions.filter((d) => d.action === 'ADD_GAMEYE');
 // Explicit REJECT_VERIFIED / CHANGE_VERIFIED decisions: only valid, unconflicted ones authorize anything.
-const rejects = new Map(), changes = new Map(), ownerAdds = new Map();
+const rejects = new Map(), changes = new Map(), ownerAdds = new Map(), secondary = new Map();
 const VERIFIED_Q = new Set(['AUTO_OK', 'WEB_OK', 'MANUAL_OK', 'INHERITED_OK', 'GAMEYE_HLTB', 'OWNER_HLTB']);
 {
-  const explicitDecisions = book.decisions.filter((x) => ['REJECT_VERIFIED', 'CHANGE_VERIFIED', 'ADD_OWNER_HLTB'].includes(x.action));
+  const explicitDecisions = book.decisions.filter((x) => ['REJECT_VERIFIED', 'CHANGE_VERIFIED', 'ADD_OWNER_HLTB', 'ADD_SECONDARY_HLTB'].includes(x.action));
   // Identity map: the finalized runtime census, which every rebuild can regenerate from the repository.
   let census = null;
   if (explicitDecisions.length) {
@@ -106,10 +111,24 @@ const VERIFIED_Q = new Set(['AUTO_OK', 'WEB_OK', 'MANUAL_OK', 'INHERITED_OK', 'G
       const auditRow = rowsById.get(d.id);
       if ((prevRow && VERIFIED_Q.has(prevRow[5]) && prevRow[5] !== 'OWNER_HLTB') || (auditRow && auditRow.class === 'VERIFIED' && !(prevRow && prevRow[5] === 'OWNER_HLTB'))) why.push('identity already has a verified timing (use CHANGE_VERIFIED)');
     }
+    if (d.action === 'ADD_SECONDARY_HLTB') {
+      const pos = (v) => typeof v === 'number' && Number.isFinite(v) && v > 0;
+      if (!pos(d.main)) why.push('main must be a positive number');
+      if ([d.extras, d.completionist].some((v) => v != null && !pos(v))) why.push('extras/completionist must be positive numbers or null');
+      if (!Number.isInteger(d.hltbId) || d.hltbId <= 0) why.push('hltbId must be a positive integer');
+      if (typeof d.sourceName !== 'string' || !d.sourceName.trim() || !/^https:\/\//.test(d.sourceUrl || '')) why.push('missing sourceName or sourceUrl');
+      else if (/howlongtobeat\.com/i.test(d.sourceUrl)) why.push('sourceUrl must be the secondary page that was read');
+      if (typeof d.approvedBy !== 'string' || !d.approvedBy.trim()) why.push('missing approvedBy');
+      const auditRow = rowsById.get(d.id), prevRow = prevLayer.find((row) => row[0] === norm(census?.byId.get(d.id)?.title ?? d.title));
+      if ((prevRow && VERIFIED_Q.has(prevRow[5]) && !book.decisions.some((x) => x.id === d.id && ['ADD_OWNER_HLTB', 'ADD_GAMEYE'].includes(x.action))) || auditRow?.class === 'VERIFIED') why.push('identity already has a verified timing');
+    }
     if (why.length) { problems.push(`malformed ${label}: ${why.join('; ')}`); continue; }
     byId.set(d.id, [...(byId.get(d.id) || []), d]);
   }
-  for (const [id, ds] of byId) {
+  for (const [id, all] of byId) {
+    const sec = all.filter((d) => d.action === 'ADD_SECONDARY_HLTB'), ds = all.filter((d) => d.action !== 'ADD_SECONDARY_HLTB');
+    if (sec.length > 1) { problems.push(`conflicting explicit decisions for id ${id}: ${sec.length} ADD_SECONDARY_HLTB`); continue; }
+    if (!ds.length) { if (!recorded.some((d) => d.id === id)) secondary.set(id, sec[0]); continue; }   // anything better replaces it
     if (ds.length > 1) { problems.push(`conflicting explicit decisions for id ${id}: ${ds.map((d) => d.action).join(', ')}`); continue; }
     (ds[0].action === 'REJECT_VERIFIED' ? rejects : ds[0].action === 'ADD_OWNER_HLTB' ? ownerAdds : changes).set(id, ds[0]);
   }
@@ -150,6 +169,10 @@ for (const d of book.decisions) {
     layer.push([norm(title), title, d.main, d.extras ?? null, d.completionist ?? null, 'OWNER_HLTB', d.matchedTitle ?? null, `HLTB:${d.hltbId}`]);
     continue;
   }
+  if (d.action === 'ADD_SECONDARY_HLTB') {
+    if (secondary.get(d.id) === d) layer.push([norm(title), title, d.main, d.extras ?? null, d.completionist ?? null, 'SECONDARY_HLTB', null, `HLTB:${d.hltbId} via ${d.sourceName}`]);
+    continue;
+  }
   if (d.action === 'ADD_GAMEYE' || changes.get(d.id) === d) {
     layer.push([norm(title), title, d.main ?? null, d.extras ?? null, d.completionist ?? null, 'GAMEYE_HLTB', d.matchedTitle, d.gameyeId ? `GAMEYE:${d.gameyeId}` : d.evidence]);
     continue;
@@ -182,6 +205,8 @@ for (const row of prevLayer) {
   if (!now) problems.push(`verified row would be dropped: ${row[1]} (${row[0]})`);
   else if (JSON.stringify(now) !== JSON.stringify(row)) problems.push(`verified row would change: ${row[1]}: ${JSON.stringify(row.slice(2, 7))} -> ${JSON.stringify(now.slice(2, 7))}`);
 }
+// A secondary row may only disappear when a better timing takes its place.
+for (const row of prevLayer) if (row[5] === 'SECONDARY_HLTB' && !newByKey.has(row[0])) problems.push(`secondary row would be dropped: ${row[1]}`);
 const addIds = new Set(adds.map((d) => d.id));
 for (const d of recorded) if (!addIds.has(d.id) && !explicitIds.has(d.id)) problems.push(`ADD_GAMEYE decision would be dropped: ${d.id} ${d.title}`);
 const summary = { manual: manual.length, addGameye: adds.length, carriedForward: adds.length - fresh.length, newGameye: fresh.length, gameyeReview: reviews.length, layerRows: layer.length, previousLayerRows: prevLayer.length, mode: CHECK ? 'check' : 'write' };
@@ -193,6 +218,7 @@ if (problems.length) {
 const js = `// ShelfCheck v1.05 HLTB research layer. Generated by tools/hltb-research-build.mjs from
 // audit-out/hltb-research-decisions.json -- edit the decisions, not this file.
 // GAMEYE_HLTB rows are HowLongToBeat hours mirrored by GameEye for an exact PS4 title match.
+// SECONDARY_HLTB rows are HowLongToBeat hours shown by another site; the app labels them as a secondary source.
 // Rows never overwrite verified timing: they fill empty records, upgrade reviewed LIKELY rows,
 // or remove a mapping a curator rejected.
 (()=>{const rows=${JSON.stringify(layer)};const VERIFIED=new Set(['AUTO_OK','WEB_OK','MANUAL_OK','INHERITED_OK','GAMEYE_HLTB','OWNER_HLTB']);const timed=d=>d&&[d.a,d.e,d.c].some(v=>v!=null);let tries=0,t=setInterval(()=>{if(typeof HLTB==='undefined'||typeof norm!=='function'||!hltbReady){if(++tries>200)clearInterval(t);return}clearInterval(t);let n=0;for(const [k,title,a,e,c,q,m,src] of rows){const old=HLTB.get(k);if(timed(old)&&VERIFIED.has(old.q))continue;if(q==='MANUAL_OK'||q==='INHERITED_OK'){if(timed(old)){HLTB.set(k,{...old,q,src});n++}continue}if(q==='REJECTED_MAPPING'||q==='HLTB_NO_VERIFIED_MATCH'){HLTB.set(k,{t:title,q,rejected:m,note:src});n++;continue}if(timed(old))continue;const d={...(old||{}),t:title,m,q,src};if(a!=null)d.a=a;if(e!=null)d.e=e;if(c!=null)d.c=c;HLTB.set(k,d);n++}console.info('ShelfCheck HLTB v1.05 research layer applied:',n,'records');},50)})();
