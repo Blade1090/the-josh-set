@@ -83,13 +83,14 @@ export async function runAudit() {
       const sus = suspicion(x.title, d.m);
       if (q === 'INHERITED_OK') cls = 'VERIFIED_INHERITED';
       else if (q === 'LIKELY') cls = 'LIKELY';
+      else if (q === 'SECONDARY_HLTB') cls = 'SECONDARY';   // labelled in the app; never verified
       else if (VERIFIED_Q.has(q) || (layer && layer !== 'hltb-data.txt')) cls = 'VERIFIED';
       else cls = 'LIKELY';
       if (sus && cls !== 'VERIFIED_INHERITED' && !d.verifiedNote) { note = sus; if (cls === 'VERIFIED' && q === 'AUTO_OK') cls = 'SUSPICIOUS'; }
     }
     rows.push({ id: x.id, title: x.title, class: cls, matchedTitle: d?.m ?? null, hltbId: d?.i ?? null,
       main: d?.a ?? null, extras: d?.e ?? null, completionist: d?.c ?? null, q, source: layer, rule, hltbKey: key, confidence:
-      cls === 'VERIFIED' || cls === 'VERIFIED_INHERITED' ? 'high' : cls === 'LIKELY' ? 'medium' : cls === 'SUSPICIOUS' ? 'low' : null, note });
+      cls === 'VERIFIED' || cls === 'VERIFIED_INHERITED' ? 'high' : cls === 'LIKELY' || cls === 'SECONDARY' ? 'medium' : cls === 'SUSPICIOUS' ? 'low' : null, note });
   }
   // Every identity without timing carries an explicit, evidenced reason (no silent holes).
   const candPath = 'audit-out/gameye-hltb-candidates.json';

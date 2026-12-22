@@ -1,5 +1,5 @@
 {
- "note": "HLTB research decisions. VERIFY_EXISTING upgrades a reviewed LIKELY mapping (times unchanged). ADD_GAMEYE adds HLTB hours mirrored by GameEye for an exact normalized PS4 title/alias match. REJECT_LIKELY removes a wrong mapping. CHANGE_VERIFIED/REJECT_VERIFIED are the only actions allowed to alter previously verified rows (none so far).",
+ "note": "HLTB research decisions. VERIFY_EXISTING upgrades a reviewed LIKELY mapping (times unchanged). ADD_GAMEYE adds HLTB hours mirrored by GameEye for an exact normalized PS4 title/alias match. REJECT_LIKELY removes a wrong mapping. CHANGE_VERIFIED/REJECT_VERIFIED are the only actions allowed to alter previously verified rows (none so far). ADD_SECONDARY_HLTB adds hours read on another site that credits HowLongToBeat; labelled as secondary in the app and never verified.",
  "decisions": [
   {
    "id": 29,
@@ -838,6 +838,318 @@
    "reviewer": "monday-finish 2026-09-28"
   },
   {
+   "id": 3368,
+   "title": "RetroRealms: Halloween",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 155342,
+   "main": 2,
+   "extras": 3,
+   "completionist": 3.5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/retrorealms-halloween",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 155342; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3369,
+   "title": "RetroRealms: Ash vs Evil Dead",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 155343,
+   "main": 3,
+   "extras": 3,
+   "completionist": 4.5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/retrorealms-ash-vs-evil-dead",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 155343; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3377,
+   "title": "The Long Journey Home",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 46321,
+   "main": 19.5,
+   "extras": 55.5,
+   "completionist": null,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/the-long-journey-home",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 46321; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3378,
+   "title": "Rescue HQ - The Tycoon",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 70925,
+   "main": 6.5,
+   "extras": 15,
+   "completionist": null,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/rescue-hq-the-tycoon",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 70925; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3379,
+   "title": "Steredenn: Binary Stars",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 30736,
+   "main": 2,
+   "extras": 20.5,
+   "completionist": 24.5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/steredenn-binary-stars?platform=all",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 30736; all platforms combined. HowLongToBeat itself was not read. Binary Stars was a free update to Steredenn, so one record covers both.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3384,
+   "title": "The Smurfs: Dreams",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 149555,
+   "main": 7,
+   "extras": 7.5,
+   "completionist": 8.5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/the-smurfs-dreams",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 149555; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3385,
+   "title": "Train Sim World 4",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 134559,
+   "main": 17.5,
+   "extras": 53.5,
+   "completionist": 81.5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/train-sim-world-4",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 134559; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3387,
+   "title": "Truck & Logistics Simulator",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 81130,
+   "main": 20,
+   "extras": 25,
+   "completionist": 30,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/truck-and-logistics-simulator?platform=all",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 81130; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3392,
+   "title": "Farmers vs. Zombies",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 14178,
+   "main": 8.5,
+   "extras": 12,
+   "completionist": 21,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/farm-for-your-life",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 14178; all platforms combined. HowLongToBeat itself was not read. Listed as Farm for your Life, the recorded alias of this game.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3401,
+   "title": "Pixel Heroes: Byte & Magic",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 25225,
+   "main": 14.5,
+   "extras": 24,
+   "completionist": 64,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/pixel-heroes-byte-magic",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 25225; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3403,
+   "title": "The Eternal Castle [REMASTERED]",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 63226,
+   "main": 2.5,
+   "extras": 3.5,
+   "completionist": 6.5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/the-eternal-castle-remastered",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 63226; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3408,
+   "title": "Super Toy Cars 2",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 84488,
+   "main": 3.5,
+   "extras": 3.5,
+   "completionist": 5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/super-toy-cars-2",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 84488; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3420,
+   "title": "Realms of Arkania: Star Trail",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 50665,
+   "main": 20,
+   "extras": null,
+   "completionist": 54,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/realms-of-arkania-star-trail",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 50665; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3427,
+   "title": "Yumeutsutsu Re:Master",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 77621,
+   "main": 18.5,
+   "extras": 30.5,
+   "completionist": 46.5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/yumeutsutsu-remaster",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 77621; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3428,
+   "title": "The Bridge Curse 2: The Extrication",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 131033,
+   "main": 4.5,
+   "extras": 6,
+   "completionist": 7.5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/the-bridge-curse-2-the-extrication",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 131033; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3429,
+   "title": "Element4l",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 3076,
+   "main": 4.5,
+   "extras": 8.5,
+   "completionist": null,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/element4l",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 3076; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3430,
+   "title": "Nihilumbra",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 6608,
+   "main": 2.5,
+   "extras": 4.5,
+   "completionist": 10,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/nihilumbra",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 6608; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3431,
+   "title": "Life Goes On: Done to Death",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 18678,
+   "main": 5,
+   "extras": 10,
+   "completionist": 21,
+   "sourceName": "IsThereAnyDeal",
+   "sourceUrl": "https://isthereanydeal.com/game/life-goes-on-done-to-death/info/",
+   "evidence": "IsThereAnyDeal page read 2026-12-22 shows these hours, credited to HowLongToBeat record 18678; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3432,
+   "title": "ArcRunner",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 127690,
+   "main": 4.5,
+   "extras": null,
+   "completionist": null,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/arcrunner",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 127690; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3435,
+   "title": "The Exit 8",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 141499,
+   "main": 0.5,
+   "extras": 1,
+   "completionist": 1,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/the-exit-8",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 141499; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3436,
+   "title": "Platform 8",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 151348,
+   "main": 0.5,
+   "extras": 1,
+   "completionist": 1,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/platform-8",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 151348; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3439,
+   "title": "The Escapists: The Walking Dead",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 30643,
+   "main": 7.5,
+   "extras": 13,
+   "completionist": 27,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/the-escapists-the-walking-dead",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 30643; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3440,
+   "title": "Transport Giant",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 29787,
+   "main": 44,
+   "extras": 63,
+   "completionist": 100,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/transport-giant",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 29787; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
+   "id": 3441,
+   "title": "The Wanderer: Frankenstein’s Creature",
+   "action": "ADD_SECONDARY_HLTB",
+   "hltbId": 72074,
+   "main": 2,
+   "extras": null,
+   "completionist": 2.5,
+   "sourceName": "Deku Deals",
+   "sourceUrl": "https://www.dekudeals.com/items/the-wanderer-frankensteins-creature",
+   "evidence": "Deku Deals page read 2026-12-22 shows these hours, credited to HowLongToBeat record 72074; all platforms combined. HowLongToBeat itself was not read.",
+   "approvedBy": "Josh 2026-12-22"
+  },
+  {
    "id": 10,
    "title": "3D MiniGolf",
    "matchedTitle": "3D MiniGolf",
@@ -1044,6 +1356,39 @@
    "extras": 45.77,
    "completionist": null,
    "evidence": "GameEye PS4 item 140422 (\"Sword and Fairy 6\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 1235,
+   "title": "The Dark Pictures - Little Hope",
+   "matchedTitle": "Dark Pictures Anthology: Little Hope",
+   "gameyeId": 62956,
+   "main": 5.07,
+   "extras": 6.42,
+   "completionist": 24.15,
+   "evidence": "GameEye PS4 item 62956 (\"Dark Pictures Anthology: Little Hope\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 1254,
+   "title": "The King of Fighters '97: Global Match",
+   "matchedTitle": "King of Fighters '97: Global Match",
+   "gameyeId": 54193,
+   "main": 0.93,
+   "extras": 6.58,
+   "completionist": 14.07,
+   "evidence": "GameEye PS4 item 54193 (\"King of Fighters '97: Global Match\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 1277,
+   "title": "The Missing: JJ Macfield and the Island of Memories",
+   "matchedTitle": "Missing: JJ Macfield and the Island of Memories",
+   "gameyeId": 59602,
+   "main": 5.66,
+   "extras": 6.78,
+   "completionist": 9.69,
+   "evidence": "GameEye PS4 item 59602 (\"Missing: JJ Macfield and the Island of Memories\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -2056,6 +2401,50 @@
    "extras": 16.78,
    "completionist": 23.4,
    "evidence": "GameEye PS4 item 96161 (\"Supraland\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2353,
+   "title": "The Coma 2: Vicious Sisters",
+   "matchedTitle": "Coma 2: Vicious Sisters [Limited Run]",
+   "gameyeId": 87700,
+   "main": 8.21,
+   "extras": 8.92,
+   "completionist": 11.61,
+   "evidence": "GameEye PS4 item 87700 (\"Coma 2: Vicious Sisters [Limited Run]\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2354,
+   "title": "The Good Life",
+   "matchedTitle": "Good Life",
+   "gameyeId": 143655,
+   "main": 12.69,
+   "extras": 21.56,
+   "completionist": 36.62,
+   "evidence": "GameEye PS4 item 143655 (\"Good Life\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2355,
+   "title": "The Infectious Madness of Doctor Dekker",
+   "matchedTitle": "Infectious Madness of Doctor Dekker",
+   "gameyeId": 55673,
+   "main": 8,
+   "extras": 12.32,
+   "completionist": 16.46,
+   "evidence": "GameEye PS4 item 55673 (\"Infectious Madness of Doctor Dekker\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2356,
+   "title": "The Quarry",
+   "matchedTitle": "Quarry",
+   "gameyeId": 93791,
+   "main": 9.16,
+   "extras": 11,
+   "completionist": 34.02,
+   "evidence": "GameEye PS4 item 93791 (\"Quarry\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -4886,6 +5275,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 2804,
+   "title": "The Grinch: Christmas Adventures",
+   "matchedTitle": "Grinch: Christmas Adventures",
+   "gameyeId": 137350,
+   "main": 3.72,
+   "extras": 3.93,
+   "completionist": 5.71,
+   "evidence": "GameEye PS4 item 137350 (\"Grinch: Christmas Adventures\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 2807,
    "title": "Sniper Elite: Resistance",
    "matchedTitle": "Sniper Elite: Resistance",
@@ -4894,6 +5294,17 @@
    "extras": 13.15,
    "completionist": 28,
    "evidence": "GameEye PS4 item 162947 (\"Sniper Elite: Resistance\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2808,
+   "title": "The Rumble Fish 2",
+   "matchedTitle": "Rumble Fish 2",
+   "gameyeId": 104413,
+   "main": 0.65,
+   "extras": null,
+   "completionist": null,
+   "evidence": "GameEye PS4 item 104413 (\"Rumble Fish 2\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -5004,6 +5415,17 @@
    "extras": 8.82,
    "completionist": 20.58,
    "evidence": "GameEye PS4 item 79833 (\"Sonic Colors Ultimate\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2820,
+   "title": "The Crew Motorfest",
+   "matchedTitle": "Crew Motorfest",
+   "gameyeId": 143645,
+   "main": 21.3,
+   "extras": 35.15,
+   "completionist": 38.35,
+   "evidence": "GameEye PS4 item 143645 (\"Crew Motorfest\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -5147,6 +5569,17 @@
    "extras": 22.82,
    "completionist": 63.78,
    "evidence": "GameEye PS4 item 63593 (\"Hitman 3\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2836,
+   "title": "The Texas Chain Saw Massacre",
+   "matchedTitle": "Texas Chain Saw Massacre",
+   "gameyeId": 133545,
+   "main": 2.02,
+   "extras": 19.43,
+   "completionist": 74.76,
+   "evidence": "GameEye PS4 item 133545 (\"Texas Chain Saw Massacre\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -5458,6 +5891,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 2898,
+   "title": "The House of the Dead Remake",
+   "matchedTitle": "House of the Dead: Remake",
+   "gameyeId": 95228,
+   "main": 0.76,
+   "extras": 2.38,
+   "completionist": 6.1,
+   "evidence": "GameEye PS4 item 95228 (\"House of the Dead: Remake\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 2900,
    "title": "Tiny Tina's Wonderlands",
    "matchedTitle": "Tiny Tina's Wonderlands",
@@ -5634,6 +6078,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 2923,
+   "title": "The Dungeon of Naheulbeuk: The Amulet of Chaos",
+   "matchedTitle": "Dungeon of Naheulbeuk: The Amulet of Chaos [Chicken Edition]",
+   "gameyeId": 78345,
+   "main": 31.75,
+   "extras": 37.5,
+   "completionist": 48.7,
+   "evidence": "GameEye PS4 item 78345 (\"Dungeon of Naheulbeuk: The Amulet of Chaos [Chicken Edition]\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 2924,
    "title": "Star Ocean: The Second Story R",
    "matchedTitle": "Star Ocean: The Second Story R",
@@ -5642,6 +6097,17 @@
    "extras": 33.93,
    "completionist": 60.57,
    "evidence": "GameEye PS4 item 139400 (\"Star Ocean: The Second Story R\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2925,
+   "title": "The Last Stand: Aftermath",
+   "matchedTitle": "Last Stand: Aftermath",
+   "gameyeId": 90741,
+   "main": 21.04,
+   "extras": 26.84,
+   "completionist": 42.14,
+   "evidence": "GameEye PS4 item 90741 (\"Last Stand: Aftermath\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -5686,6 +6152,17 @@
    "extras": 5.11,
    "completionist": 9.07,
    "evidence": "GameEye PS4 item 78426 (\"Nickelodeon All Star Brawl\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2935,
+   "title": "The Golf Club 2019 Featuring PGA Tour",
+   "matchedTitle": "Golf Club 2019 Featuring PGA Tour",
+   "gameyeId": 54213,
+   "main": 30,
+   "extras": 32.88,
+   "completionist": 37.02,
+   "evidence": "GameEye PS4 item 54213 (\"Golf Club 2019 Featuring PGA Tour\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -5975,6 +6452,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 2980,
+   "title": "The Survivalists",
+   "matchedTitle": "Survivalists",
+   "gameyeId": 69104,
+   "main": 22.15,
+   "extras": 39.74,
+   "completionist": 47.91,
+   "evidence": "GameEye PS4 item 69104 (\"Survivalists\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 2982,
    "title": "Matchpoint: Tennis Championships",
    "matchedTitle": "Matchpoint: Tennis Championships",
@@ -6093,6 +6581,28 @@
    "extras": 8.67,
    "completionist": 9.36,
    "evidence": "GameEye PS4 item 123611 (\"Slaycation Paradise\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 2999,
+   "title": "The Smurfs: Mission Vileaf",
+   "matchedTitle": "Smurfs: Mission Vileaf",
+   "gameyeId": 142020,
+   "main": 6.16,
+   "extras": 8.7,
+   "completionist": 14.51,
+   "evidence": "GameEye PS4 item 142020 (\"Smurfs: Mission Vileaf\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3000,
+   "title": "The Cruel King and the Great Hero",
+   "matchedTitle": "Cruel King and the Great Hero",
+   "gameyeId": 139456,
+   "main": 15.21,
+   "extras": 23.08,
+   "completionist": 36.97,
+   "evidence": "GameEye PS4 item 139456 (\"Cruel King and the Great Hero\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -6294,6 +6804,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 3037,
+   "title": "The Eternal Cylinder",
+   "matchedTitle": "Eternal Cylinder",
+   "gameyeId": 90283,
+   "main": 12.25,
+   "extras": 17.46,
+   "completionist": 25.94,
+   "evidence": "GameEye PS4 item 90283 (\"Eternal Cylinder\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 3038,
    "title": "Root Film",
    "matchedTitle": "Root Film",
@@ -6313,6 +6834,17 @@
    "extras": 31.16,
    "completionist": 35.26,
    "evidence": "GameEye PS4 item 88326 (\"Surviving the Aftermath\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3043,
+   "title": "The Legend of Heroes: Trails to Azure",
+   "matchedTitle": "Legend of Heroes: Trails to Azure [Deluxe Edition]",
+   "gameyeId": 107294,
+   "main": 43.04,
+   "extras": 67.34,
+   "completionist": 100.32,
+   "evidence": "GameEye PS4 item 107294 (\"Legend of Heroes: Trails to Azure [Deluxe Edition]\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -6643,6 +7175,17 @@
    "extras": null,
    "completionist": null,
    "evidence": "GameEye PS4 item 58499 (\"Spike Volleyball\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3099,
+   "title": "The Outbound Ghost",
+   "matchedTitle": "Outbound Ghost",
+   "gameyeId": 105257,
+   "main": 14.86,
+   "extras": 16.31,
+   "completionist": 14.91,
+   "evidence": "GameEye PS4 item 105257 (\"Outbound Ghost\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -7185,6 +7728,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 3187,
+   "title": "The Legend of Tianding",
+   "matchedTitle": "Legend of Tianding",
+   "gameyeId": 140780,
+   "main": 5.25,
+   "extras": 7.97,
+   "completionist": 11.11,
+   "evidence": "GameEye PS4 item 140780 (\"Legend of Tianding\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 3188,
    "title": "Treasures of the Aegean",
    "matchedTitle": "Treasures of the Aegean",
@@ -7361,6 +7915,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 3220,
+   "title": "A Space for the Unbound",
+   "matchedTitle": "Space for the Unbound",
+   "gameyeId": 123612,
+   "main": 10,
+   "extras": 10.87,
+   "completionist": 12.25,
+   "evidence": "GameEye PS4 item 123612 (\"Space for the Unbound\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 3221,
    "title": "Axiom Verge 2",
    "matchedTitle": "Axiom Verge 2",
@@ -7479,6 +8044,39 @@
    "extras": 131.68,
    "completionist": 162.32,
    "evidence": "GameEye PS4 item 147881 (\"Library Of Ruina\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3235,
+   "title": "The Legend of Heroes: Trails into Reverie",
+   "matchedTitle": "Legend of Heroes: Trails into Reverie",
+   "gameyeId": 199397,
+   "main": 43.56,
+   "extras": 86.37,
+   "completionist": 117.56,
+   "evidence": "GameEye PS4 item 199397 (\"Legend of Heroes: Trails into Reverie\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3236,
+   "title": "The Legend of Heroes: Trails through Daybreak",
+   "matchedTitle": "Legend of Heroes: Trails Through Daybreak [Deluxe Edition]",
+   "gameyeId": 152614,
+   "main": 56.48,
+   "extras": 88.17,
+   "completionist": 110.65,
+   "evidence": "GameEye PS4 item 152614 (\"Legend of Heroes: Trails Through Daybreak [Deluxe Edition]\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3237,
+   "title": "The Last Spell",
+   "matchedTitle": "Last Spell",
+   "gameyeId": 143117,
+   "main": 40.66,
+   "extras": 66.02,
+   "completionist": 92.99,
+   "evidence": "GameEye PS4 item 143117 (\"Last Spell\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -7622,6 +8220,17 @@
    "extras": 7.2,
    "completionist": 9.1,
    "evidence": "GameEye PS4 item 53269 (\"Shiny\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3265,
+   "title": "The Karate Kid: Street Rumble",
+   "matchedTitle": "Karate Kid: Street Rumble",
+   "gameyeId": 157574,
+   "main": 2.62,
+   "extras": null,
+   "completionist": null,
+   "evidence": "GameEye PS4 item 157574 (\"Karate Kid: Street Rumble\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -8021,6 +8630,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 3334,
+   "title": "The Tartarus Key",
+   "matchedTitle": "Tartarus Key",
+   "gameyeId": 143662,
+   "main": 6.22,
+   "extras": 6.44,
+   "completionist": 7.07,
+   "evidence": "GameEye PS4 item 143662 (\"Tartarus Key\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 3335,
    "title": "Steel Assault",
    "matchedTitle": "Steel Assault",
@@ -8252,6 +8872,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 3365,
+   "title": "The Centennial Case: A Shijima Story",
+   "matchedTitle": "Centennial Case: A Shijima Story",
+   "gameyeId": 97300,
+   "main": 15,
+   "extras": 15.69,
+   "completionist": 15.89,
+   "evidence": "GameEye PS4 item 97300 (\"Centennial Case: A Shijima Story\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 3367,
    "title": "Nexomon",
    "matchedTitle": "Nexomon",
@@ -8260,6 +8891,17 @@
    "extras": 22.45,
    "completionist": 38.79,
    "evidence": "GameEye PS4 item 88507 (\"Nexomon\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3370,
+   "title": "The Jackbox Party Pack 7",
+   "matchedTitle": "Jackbox Party Pack 7",
+   "gameyeId": 91152,
+   "main": 3.69,
+   "extras": 7.2,
+   "completionist": 16.43,
+   "evidence": "GameEye PS4 item 91152 (\"Jackbox Party Pack 7\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -8307,6 +8949,17 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 3381,
+   "title": "The Long Reach",
+   "matchedTitle": "Long Reach",
+   "gameyeId": 52055,
+   "main": 2.92,
+   "extras": 3.13,
+   "completionist": 3.19,
+   "evidence": "GameEye PS4 item 52055 (\"Long Reach\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 3382,
    "title": "Fairy Tail 2",
    "matchedTitle": "Fairy Tail 2",
@@ -8326,6 +8979,17 @@
    "extras": 14.3,
    "completionist": 16.11,
    "evidence": "GameEye PS4 item 98672 (\"Syberia: The World Before\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3386,
+   "title": "The Smurfs: Village Party",
+   "matchedTitle": "Smurfs - Village Party",
+   "gameyeId": 151347,
+   "main": 5.13,
+   "extras": 7.02,
+   "completionist": null,
+   "evidence": "GameEye PS4 item 151347 (\"Smurfs - Village Party\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -8351,6 +9015,28 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 3394,
+   "title": "The Addams Family: Mansion Mayhem",
+   "matchedTitle": "Addams Family: Mansion Mayhem",
+   "gameyeId": 91257,
+   "main": 8.33,
+   "extras": 10.95,
+   "completionist": null,
+   "evidence": "GameEye PS4 item 91257 (\"Addams Family: Mansion Mayhem\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3395,
+   "title": "The Walking Dead: Destinies",
+   "matchedTitle": "Walking Dead: Destinies",
+   "gameyeId": 143664,
+   "main": 6.04,
+   "extras": 6.4,
+   "completionist": 11.97,
+   "evidence": "GameEye PS4 item 143664 (\"Walking Dead: Destinies\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 3396,
    "title": "Legendary Eleven",
    "matchedTitle": "Legendary Eleven",
@@ -8370,6 +9056,17 @@
    "extras": 46.04,
    "completionist": 58.87,
    "evidence": "GameEye PS4 item 176364 (\"Final Fantasy Tactics: The Ivalice Chronicles [Deluxe Edition]\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3398,
+   "title": "The Bluecoats: North & South",
+   "matchedTitle": "Bluecoats: North & South",
+   "gameyeId": 142074,
+   "main": 1.99,
+   "extras": 2.16,
+   "completionist": 3,
+   "evidence": "GameEye PS4 item 142074 (\"Bluecoats: North & South\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   },
   {
@@ -8516,6 +9213,28 @@
    "action": "ADD_GAMEYE"
   },
   {
+   "id": 3418,
+   "title": "The Touryst",
+   "matchedTitle": "Touryst",
+   "gameyeId": 126247,
+   "main": 4.95,
+   "extras": 5.93,
+   "completionist": 6.83,
+   "evidence": "GameEye PS4 item 126247 (\"Touryst\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3419,
+   "title": "The Inner World",
+   "matchedTitle": "Inner World",
+   "gameyeId": 68914,
+   "main": 6.55,
+   "extras": 7.19,
+   "completionist": 7.66,
+   "evidence": "GameEye PS4 item 68914 (\"Inner World\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
    "id": 3421,
    "title": "Mount & Blade: Warband",
    "matchedTitle": "Mount & Blade: Warband",
@@ -8579,6 +9298,17 @@
    "extras": null,
    "completionist": 4.6,
    "evidence": "GameEye PS4 item 76276 (\"Wing of Darkness\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 2 PS4 record(s) with HLTB data, all identical",
+   "action": "ADD_GAMEYE"
+  },
+  {
+   "id": 3437,
+   "title": "The House of the Dead 2: Remake",
+   "matchedTitle": "House of the Dead 2: Remake",
+   "gameyeId": 180895,
+   "main": 0.75,
+   "extras": null,
+   "completionist": null,
+   "evidence": "GameEye PS4 item 180895 (\"House of the Dead 2: Remake\") exact normalized title/alias match; HLTB block main_story/main_sides/completionist (seconds -> hours); 1 PS4 record(s) with HLTB data, all identical",
    "action": "ADD_GAMEYE"
   }
  ]

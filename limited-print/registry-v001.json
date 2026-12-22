@@ -162,6 +162,32 @@
     "US",
     "NA"
    ]
+  },
+  {
+   "key": "hcg",
+   "name": "Hard Copy Games",
+   "file": "hard-copy-games.json",
+   "domains": [
+    "hardcopygames.com"
+   ],
+   "home": [
+    "US",
+    "NA"
+   ],
+   "statedRunsOnly": true
+  },
+  {
+   "key": "llg",
+   "name": "Limited Legacy Games",
+   "file": "limited-legacy-games.json",
+   "domains": [
+    "limitedlegacygames.com"
+   ],
+   "home": [
+    "US",
+    "NA"
+   ],
+   "statedRunsOnly": true
   }
  ],
  "identities": [
@@ -1116,7 +1142,7 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_AND_RETAIL"
    ],
    "evidenceTier": "publisher-catalog",
    "numbered": true,
@@ -1148,7 +1174,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "JP standard retail compilation 'Kemco RPG Selection Vol. 1' (Asdivine Hearts, Revenant Saga, Antiquia Lost, Dragon Sinker) (JAN 4589871980025 (from retailer listing))",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
@@ -6076,6 +6108,37 @@
    "english": "unknown"
   },
   {
+   "id": 449,
+   "title": "Evoland: Legendary Edition",
+   "publishers": [
+    "Red Art Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "regional-evidence",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Red Art Games",
+     "publisherKey": "rag",
+     "title": "Evoland: Legendary Edition",
+     "region": "EU",
+     "status": "unknown",
+     "english": "unknown",
+     "tier": "regional-evidence",
+     "source": "https://www.redartgames.com/playstation-4/110-evoland-legendary-edition-ukfr-version-ps4-3770011615766.html",
+     "file": "regional/research-results-english-2026-12-21-verified.json",
+     "identifiers": {}
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [],
+   "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
    "id": 451,
    "title": "Exile's End",
    "publishers": [
@@ -8301,7 +8364,7 @@
     "Signature Edition Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "reference-list",
@@ -8331,7 +8394,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "Standard retail edition by Merge Games (UPC 819335020627; PriceCharting ID 593889)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
@@ -8925,6 +8994,43 @@
     ],
     "basis": "regional/availability-v001.json confirmed physical regions outside the markets the limited-print editions cover (stated region, else the label home market); price comparison not available"
    },
+   "english": "unknown"
+  },
+  {
+   "id": 634,
+   "title": "JackQuest: The Tale of the Sword",
+   "publishers": [
+    "Red Art Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "regional-evidence",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Red Art Games",
+     "publisherKey": "rag",
+     "title": "JackQuest: The Tale of the Sword",
+     "region": "EU",
+     "status": "unknown",
+     "english": "unknown",
+     "tier": "regional-evidence",
+     "source": "https://www.redartgames.com/playstation-4/34-jack-quest-the-tale-of-the-sword-playstation-4-3770011615346.html",
+     "file": "regional/research-results-english-2026-12-21-verified.json",
+     "identifiers": {}
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Published by Blowfish Studios; released for PS4 January 24, 2019; physical disc availability could not be firmly confirmed during research, so treat digital availability as the safe assumption unless a physical copy is verified in hand.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
    "english": "unknown"
   },
   {
@@ -12199,7 +12305,7 @@
     "eastasiasoft"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "dossier-note",
@@ -12215,7 +12321,13 @@
      "file": "dossier-overrides-59.js"
     }
    ],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "Standard retail physical edition by Soedesco (GameStop product 185054)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
@@ -12376,12 +12488,24 @@
    ],
    "categories": [
     "LIMITED_ONLY_VERIFIED",
-    "MULTIPLE_BOUTIQUE",
-    "INTERNATIONAL_ALTERNATIVE"
+    "MULTIPLE_BOUTIQUE"
    ],
-   "evidenceTier": "dossier-note",
+   "evidenceTier": "regional-evidence",
    "numbered": null,
-   "editions": [],
+   "editions": [
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "title": "Oniken: Unstoppable Edition",
+     "region": "ASIA",
+     "status": "unknown",
+     "english": "unknown",
+     "tier": "regional-evidence",
+     "source": "https://www.eastasiasoft.com/press/25/20190117",
+     "file": "regional/research-results-curator-2026-12-22-verified.json",
+     "identifiers": "PLAS-10339"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -12395,12 +12519,7 @@
    ],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
-   "internationalAlternative": {
-    "regions": [
-     "NA"
-    ],
-    "basis": "regional/availability-v001.json confirmed physical regions outside the markets the limited-print editions cover (stated region, else the label home market); price comparison not available"
-   },
+   "internationalAlternative": null,
    "english": "unknown"
   },
   {
@@ -12561,7 +12680,7 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_AND_RETAIL"
    ],
    "evidenceTier": "publisher-catalog",
    "numbered": true,
@@ -12602,7 +12721,13 @@
      "file": "dossier-overrides-59.js"
     }
    ],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "'Buster Edition' PAL standard retail by Meridiem Games",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note claims a standard retail release; verify",
@@ -12912,7 +13037,7 @@
     "Strictly Limited Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "publisher-catalog",
@@ -12986,7 +13111,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "Standard retail edition by Natsume (with Natsume) (GameStop product 342524)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
@@ -13061,7 +13192,7 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "publisher-catalog",
@@ -13093,7 +13224,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "'Collector's Edition' standard retail by Maximum Games (name only; ordinary retail SKU) (GameStop product 226172)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note claims a standard retail release; verify",
@@ -13266,7 +13403,7 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "publisher-catalog",
@@ -13324,7 +13461,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "EU standard retail by PQube (includes soundtrack)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
@@ -16985,7 +17128,7 @@
     "Signature Edition Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "reference-list",
@@ -17015,7 +17158,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "Standard retail edition by Merge Games (UPC 819335020481; PriceCharting ID 65646; possible EU GTIN 5060264374014 (eBay))",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
@@ -19001,7 +19150,7 @@
     "Strictly Limited Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "publisher-catalog",
@@ -19040,7 +19189,13 @@
      "file": "dossier-overrides-75.js"
     }
    ],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "Standard retail edition by ININ Games (GameStop product 349205)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
@@ -19223,9 +19378,76 @@
    "categories": [
     "LIMITED_ONLY_VERIFIED"
    ],
-   "evidenceTier": "dossier-note",
-   "numbered": null,
-   "editions": [],
+   "evidenceTier": "reference-list",
+   "numbered": true,
+   "editions": [
+    {
+     "publisher": "Special Reserve Games",
+     "publisherKey": "srv",
+     "distributor": "Special Reserve Games",
+     "publisherNamed": null,
+     "title": "The Swords of Ditto",
+     "edition": "PS4 Reserve",
+     "number": null,
+     "numbered": true,
+     "region": null,
+     "printRun": 1000,
+     "identifiers": {},
+     "date": "pre-order September 29, 2020",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": "SRG Signature Edition (200, $200, covers both platforms); LRG PS4 Variant 1,500",
+     "tier": "reference-list",
+     "source": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
+     "sourceFetched": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
+     "file": "limited-print/intake/catalogs/special-reserve-games.json",
+     "match": "exact"
+    },
+    {
+     "publisher": "Special Reserve Games",
+     "publisherKey": "srv",
+     "distributor": "Special Reserve Games",
+     "publisherNamed": null,
+     "title": "The Swords of Ditto",
+     "edition": "Signature Edition (Special Reserve Games)",
+     "number": null,
+     "numbered": true,
+     "region": null,
+     "printRun": 200,
+     "identifiers": {},
+     "date": "pre-order September 29, 2020",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "reference-list",
+     "source": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
+     "sourceFetched": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
+     "file": "limited-print/intake/catalogs/special-reserve-games.json",
+     "match": "exact"
+    },
+    {
+     "publisher": "Special Reserve Games",
+     "publisherKey": "srv",
+     "distributor": "Limited Run Games",
+     "publisherNamed": null,
+     "title": "The Swords of Ditto",
+     "edition": "LRG PS4 Variant",
+     "number": null,
+     "numbered": false,
+     "region": null,
+     "printRun": 1500,
+     "identifiers": {},
+     "date": "pre-order September 29, 2020",
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "reference-list",
+     "source": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
+     "sourceFetched": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
+     "file": "limited-print/intake/catalogs/special-reserve-games.json",
+     "match": "exact"
+    }
+   ],
    "leads": [
     {
      "tier": "dossier-note",
@@ -19237,7 +19459,14 @@
     }
    ],
    "retailAlternative": "unknown",
-   "retailAlternativeLeads": [],
+   "retailAlternativeLeads": [
+    {
+     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
+     "text": "SRG Signature Edition (200, $200, covers both platforms); LRG PS4 Variant 1,500",
+     "source": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
+     "review": true
+    }
+   ],
    "internationalAlternative": null,
    "english": "unknown"
   },
@@ -22891,7 +23120,7 @@
     "Red Art Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "publisher-catalog",
@@ -22924,7 +23153,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "JP standard retail package by 3goo (EAN 4589857090045; PriceCharting id 70461; PLJM16267 (eBay MPN, seller data only))",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
@@ -25115,8 +25350,7 @@
     "eastasiasoft"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
-    "INTERNATIONAL_ALTERNATIVE"
+    "LIMITED_ONLY_VERIFIED"
    ],
    "evidenceTier": "publisher-catalog",
    "numbered": null,
@@ -25142,6 +25376,18 @@
      "sourceFetched": "https://www.eastasiasoft.com/limited-editions",
      "file": "limited-print/intake/catalogs/eastasiasoft.json",
      "match": "exact"
+    },
+    {
+     "publisher": "eastasiasoft",
+     "publisherKey": "eas",
+     "title": "GunLord X",
+     "region": "EU",
+     "status": "unknown",
+     "english": "unknown",
+     "tier": "regional-evidence",
+     "source": "https://www.eastasiasoft.com/games/gunlord-x",
+     "file": "regional/research-results-english-2026-12-21-verified.json",
+     "identifiers": {}
     }
    ],
    "leads": [],
@@ -25153,12 +25399,7 @@
      "review": true
     }
    ],
-   "internationalAlternative": {
-    "regions": [
-     "EU"
-    ],
-    "basis": "regional/availability-v001.json confirmed physical regions outside the markets the limited-print editions cover (stated region, else the label home market); price comparison not available"
-   },
+   "internationalAlternative": null,
    "english": "unknown"
   },
   {
@@ -27690,7 +27931,8 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "publisher-catalog",
    "numbered": true,
@@ -27732,7 +27974,12 @@
    ],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
-   "internationalAlternative": null,
+   "internationalAlternative": {
+    "regions": [
+     "ASIA"
+    ],
+    "basis": "regional/availability-v001.json confirmed physical regions outside the markets the limited-print editions cover (stated region, else the label home market); price comparison not available"
+   },
    "english": "unknown"
   },
   {
@@ -28251,110 +28498,6 @@
    "english": "unknown"
   },
   {
-   "id": 1761,
-   "title": "The Swords of Ditto",
-   "publishers": [
-    "Special Reserve Games",
-    "Limited Run Games"
-   ],
-   "categories": [
-    "LIMITED_ONLY_VERIFIED",
-    "MULTIPLE_BOUTIQUE"
-   ],
-   "evidenceTier": "reference-list",
-   "numbered": true,
-   "editions": [
-    {
-     "publisher": "Special Reserve Games",
-     "publisherKey": "srv",
-     "distributor": "Special Reserve Games",
-     "publisherNamed": null,
-     "title": "The Swords of Ditto",
-     "edition": "PS4 Reserve",
-     "number": null,
-     "numbered": true,
-     "region": null,
-     "printRun": 1000,
-     "identifiers": {},
-     "date": "pre-order September 29, 2020",
-     "status": "unknown",
-     "english": "unknown",
-     "otherPhysicalNoted": "SRG Signature Edition (200, $200, covers both platforms); LRG PS4 Variant 1,500",
-     "tier": "reference-list",
-     "source": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
-     "sourceFetched": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
-     "file": "limited-print/intake/catalogs/special-reserve-games.json",
-     "match": "exact"
-    },
-    {
-     "publisher": "Special Reserve Games",
-     "publisherKey": "srv",
-     "distributor": "Special Reserve Games",
-     "publisherNamed": null,
-     "title": "The Swords of Ditto",
-     "edition": "Signature Edition (Special Reserve Games)",
-     "number": null,
-     "numbered": true,
-     "region": null,
-     "printRun": 200,
-     "identifiers": {},
-     "date": "pre-order September 29, 2020",
-     "status": "unknown",
-     "english": "unknown",
-     "otherPhysicalNoted": null,
-     "tier": "reference-list",
-     "source": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
-     "sourceFetched": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
-     "file": "limited-print/intake/catalogs/special-reserve-games.json",
-     "match": "exact"
-    },
-    {
-     "publisher": "Special Reserve Games",
-     "publisherKey": "srv",
-     "distributor": "Limited Run Games",
-     "publisherNamed": null,
-     "title": "The Swords of Ditto",
-     "edition": "LRG PS4 Variant",
-     "number": null,
-     "numbered": false,
-     "region": null,
-     "printRun": 1500,
-     "identifiers": {},
-     "date": "pre-order September 29, 2020",
-     "status": "unknown",
-     "english": "unknown",
-     "otherPhysicalNoted": null,
-     "tier": "reference-list",
-     "source": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
-     "sourceFetched": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
-     "file": "limited-print/intake/catalogs/special-reserve-games.json",
-     "match": "exact"
-    }
-   ],
-   "leads": [
-    {
-     "tier": "dossier-note",
-     "publishers": [
-      "Limited Run Games",
-      "Special Reserve Games"
-     ],
-     "note": "Limited Run Games published a region-free PS4 physical disc on behalf of Special Reserve Games, limited to 1,500 copies worldwide; the enhanced Mormo's Curse edition is a separate product from this base release.",
-     "file": "dossier-overrides-26.js"
-    }
-   ],
-   "retailAlternative": "unknown",
-   "retailAlternativeLeads": [
-    {
-     "basis": "catalog statement about another platform or edition; not a PS4 retail alternative",
-     "text": "SRG Signature Edition (200, $200, covers both platforms); LRG PS4 Variant 1,500",
-     "source": "https://limitedgamenews.com/2020/09/27/the-swords-of-ditto-srg-lrg-nintendo-switch-playstation-4/",
-     "review": true
-    }
-   ],
-   "internationalAlternative": null,
-   "english": "unknown"
-  },
-  {
    "id": 1769,
    "title": "Toto Temple Deluxe",
    "publishers": [
@@ -28535,7 +28678,8 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_ONLY_VERIFIED",
+    "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "publisher-catalog",
    "numbered": true,
@@ -28578,7 +28722,12 @@
    ],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
-   "internationalAlternative": null,
+   "internationalAlternative": {
+    "regions": [
+     "ASIA"
+    ],
+    "basis": "regional/availability-v001.json confirmed physical regions outside the markets the limited-print editions cover (stated region, else the label home market); price comparison not available"
+   },
    "english": "unknown"
   },
   {
@@ -31779,6 +31928,43 @@
     "basis": "regional/availability-v001.json confirmed physical regions outside the markets the limited-print editions cover (stated region, else the label home market); price comparison not available"
    },
    "english": "yes"
+  },
+  {
+   "id": 1849,
+   "title": "BROK: The InvestiGator",
+   "publishers": [
+    "Red Art Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "regional-evidence",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Red Art Games",
+     "publisherKey": "rag",
+     "title": "BROK: The InvestiGator",
+     "region": "EU",
+     "status": "unknown",
+     "english": "unknown",
+     "tier": "regional-evidence",
+     "source": "https://www.redartgames.com/games/646-brok-the-investigator-ps4-exclusive-edition.html",
+     "file": "regional/research-results-english-pass3-2026-12-21-verified.json",
+     "identifiers": {}
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note mentions a physical release without naming it limited-print; verify",
+     "text": "Count only a qualifying playable PS4 physical release for this identity. Verify region, language, disc contents, downloads, online dependence, peripherals and compilation coverage before purchase; codes, packaging and bonus entitlements never create another identity.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "unknown"
   },
   {
    "id": 1850,
@@ -37988,7 +38174,8 @@
    ],
    "internationalAlternative": {
     "regions": [
-     "NA"
+     "NA",
+     "EU"
     ],
     "basis": "regional/availability-v001.json confirmed physical regions outside the markets the limited-print editions cover (stated region, else the label home market); price comparison not available"
    },
@@ -43909,6 +44096,43 @@
    "english": "yes"
   },
   {
+   "id": 2067,
+   "title": "Toki",
+   "publishers": [
+    "PixelHeart"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "regional-evidence",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "PixelHeart",
+     "publisherKey": "pxh",
+     "title": "Toki",
+     "region": "EU",
+     "status": "unknown",
+     "english": "unknown",
+     "tier": "regional-evidence",
+     "source": "https://www.pixelheart.eu/?p=114347",
+     "file": "regional/research-results-english-2026-12-21-verified.json",
+     "identifiers": {}
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [
+    {
+     "basis": "dossier note claims a standard retail release; verify",
+     "text": "A physical PS4 release exists through standard retail channels. PS4 discs carry no region lock, so any copy plays on any PS4.",
+     "review": true
+    }
+   ],
+   "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
    "id": 2068,
    "title": "Beyond the Ice Palace 2",
    "publishers": [
@@ -44448,7 +44672,7 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "publisher-catalog",
@@ -44480,7 +44704,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "JP/Asia standard retail package by Inti Creates (PriceCharting JP id 4748126 (no EAN shown))",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
@@ -45382,7 +45612,7 @@
     "Strictly Limited Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "dossier-note",
@@ -45398,7 +45628,13 @@
      "file": "dossier-overrides-44.js"
     }
    ],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "NA and EU standard retail by ININ Games (NA UPC 850010758220; EU EAN 4260650741456 (VGCollect 209014); PAL PriceCharting id 3510544)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "standard edition in a distributor catalogue (platform from catalogue icon); verify",
@@ -45647,8 +45883,7 @@
     "Strictly Limited Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
-    "INTERNATIONAL_ALTERNATIVE"
+    "LIMITED_ONLY_VERIFIED"
    ],
    "evidenceTier": "dossier-note",
    "numbered": null,
@@ -45665,12 +45900,7 @@
    ],
    "retailAlternative": "unknown",
    "retailAlternativeLeads": [],
-   "internationalAlternative": {
-    "regions": [
-     "NA"
-    ],
-    "basis": "regional/availability-v001.json confirmed physical regions outside the markets the limited-print editions cover (stated region, else the label home market); price comparison not available"
-   },
+   "internationalAlternative": null,
    "english": "unknown"
   },
   {
@@ -52591,7 +52821,7 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_AND_RETAIL"
    ],
    "evidenceTier": "publisher-catalog",
    "numbered": false,
@@ -52623,7 +52853,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "PAL standard retail by Wired Productions; NA retail standard (non-LRG cover) (NA UPC 810810030964 (PriceCharting id 5436931); PAL PriceCharting id 6167228)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
@@ -53156,7 +53392,7 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_AND_RETAIL"
    ],
    "evidenceTier": "publisher-catalog",
    "numbered": false,
@@ -53187,7 +53423,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "PAL standard retail (Fulqrum Publishing) (PAL EAN 5055957705121; PriceCharting PAL id 10619353)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
@@ -53330,7 +53572,7 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED"
+    "LIMITED_AND_RETAIL"
    ],
    "evidenceTier": "publisher-catalog",
    "numbered": false,
@@ -53385,7 +53627,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "NA standard retail by Dotemu (UPC 810105674378; PriceCharting id 6792156)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
@@ -54433,7 +54681,7 @@
     "Limited Run Games"
    ],
    "categories": [
-    "LIMITED_ONLY_VERIFIED",
+    "LIMITED_AND_RETAIL",
     "INTERNATIONAL_ALTERNATIVE"
    ],
    "evidenceTier": "publisher-catalog",
@@ -54489,7 +54737,13 @@
     }
    ],
    "leads": [],
-   "retailAlternative": "unknown",
+   "retailAlternative": [
+    {
+     "basis": "verified research",
+     "text": "JP standard retail package by D3 Publisher; Asian English release by Clouded Leopard (Asia PLAS-11478 (from lead) / EAN 4570005942040; PriceCharting id 6573139)",
+     "file": "limited-print/verified-l04.json"
+    }
+   ],
    "retailAlternativeLeads": [
     {
      "basis": "dossier note mentions a physical release without naming it limited-print; verify",
@@ -57662,7 +57916,7 @@
      "publishers": [
       "Strictly Limited Games"
      ],
-     "note": "Qualifies through Strictly Limited Games release #8 (EAN 4260558696223, CUSA-04998, released 29 July 2018), a European limited print; the disc's language list is unconfirmed here.",
+     "note": "Qualifies through Strictly Limited Games release #8 (EAN 4260558696223, CUSA-04998, released 29 July 2018), a European limited print with English text.",
      "file": "dossier-overrides-96.js"
     }
    ],
@@ -57777,6 +58031,48 @@
    "english": "unknown"
   },
   {
+   "id": 3403,
+   "title": "The Eternal Castle [REMASTERED]",
+   "publishers": [
+    "Hard Copy Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Hard Copy Games",
+     "publisherKey": "hcg",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "The Eternal Castle Remastered",
+     "edition": "Physical edition",
+     "number": null,
+     "numbered": null,
+     "region": "US",
+     "printRun": 1000,
+     "identifiers": {},
+     "date": null,
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "printRunStatement": "limited to only 1,000 prints",
+     "tier": "publisher-catalog",
+     "source": "https://hardcopygames.com/the-eternal-castle-remastered/",
+     "sourceFetched": "https://www.gematsu.com/2021/06/the-eternal-castle-remastered-coming-to-ps4-on-june-24",
+     "file": "limited-print/intake/catalogs/hard-copy-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [],
+   "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
    "id": 3406,
    "title": "Speed Limit",
    "publishers": [
@@ -57817,7 +58113,7 @@
      "publishers": [
       "Strictly Limited Games"
      ],
-     "note": "Qualifies through Strictly Limited Games #44 for Europe (EAN 4260650742019); the physical release date and disc language list are not recorded here.",
+     "note": "Qualifies through Strictly Limited Games #44 for Europe (EAN 4260650742019, CUSA-25851); the PlayStation Store lists English under the same product code, but the disc's own language list has not been checked. The physical release date is not recorded here.",
      "file": "dossier-overrides-96.js"
     }
    ],
@@ -58136,6 +58432,48 @@
    "english": "unknown"
   },
   {
+   "id": 3415,
+   "title": "Restless Night",
+   "publishers": [
+    "Limited Legacy Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "reference-list",
+   "numbered": null,
+   "editions": [
+    {
+     "publisher": "Limited Legacy Games",
+     "publisherKey": "llg",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "Restless Night",
+     "edition": "Standard edition",
+     "number": null,
+     "numbered": null,
+     "region": "US",
+     "printRun": 1000,
+     "identifiers": {},
+     "date": null,
+     "status": "unknown",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "printRunStatement": "Individually Numbered: No, but limited to 1000 units",
+     "tier": "reference-list",
+     "source": "https://www.vgnysoft.com/product-page/restless-night-playstation-4",
+     "sourceFetched": "https://www.vgnysoft.com/product-page/restless-night-playstation-4",
+     "file": "limited-print/intake/catalogs/limited-legacy-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [],
+   "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
    "id": 3417,
    "title": "Stardust Galaxy Warriors: Stellar Climax",
    "publishers": [
@@ -58166,7 +58504,7 @@
      "publishers": [
       "Strictly Limited Games"
      ],
-     "note": "Qualifies through Strictly Limited Games #09 for Europe (EAN 4260558692188), released 26 August 2018; the disc's language list is unconfirmed.",
+     "note": "Qualifies through Strictly Limited Games #09 for Europe (EAN 4260558692188), released 26 August 2018, with English text.",
      "file": "dossier-overrides-96.js"
     }
    ],
@@ -58219,7 +58557,7 @@
       "Limited Run Games",
       "Super Rare Games"
      ],
-     "note": "Qualifies through Super Rare Games PS4 #2 (EAN 0604565505347), released 22 June 2023 in a limited run; the disc's language list is unconfirmed.",
+     "note": "Qualifies through Super Rare Games PS4 #2 (EAN 0604565505347), released 22 June 2023 in a limited run, with English text.",
      "file": "dossier-overrides-96.js"
     }
    ],
@@ -58358,6 +58696,58 @@
      ],
      "note": "Qualifies only through Limited Run Games #414's North American Zombies Ate My Neighbors & Ghoul Patrol double pack (UPC 819976026316) from 2022; it has no standalone PS4 disc, and the disc's language list is unconfirmed.",
      "file": "dossier-overrides-96.js"
+    }
+   ],
+   "retailAlternative": "unknown",
+   "retailAlternativeLeads": [],
+   "internationalAlternative": null,
+   "english": "unknown"
+  },
+  {
+   "id": 3441,
+   "title": "The Wanderer: Frankenstein’s Creature",
+   "publishers": [
+    "Limited Run Games"
+   ],
+   "categories": [
+    "LIMITED_ONLY_VERIFIED"
+   ],
+   "evidenceTier": "publisher-catalog",
+   "numbered": false,
+   "editions": [
+    {
+     "publisher": "Limited Run Games",
+     "publisherKey": "lrg",
+     "distributor": null,
+     "publisherNamed": null,
+     "title": "The Wanderer: Frankenstein's Creature (PS4)",
+     "edition": "Standard Edition (publisher tag)",
+     "number": null,
+     "numbered": false,
+     "region": "region-free (stated by publisher)",
+     "printRun": null,
+     "identifiers": {
+      "sku": "PS4-TWFC, PS4-TWFCOST"
+     },
+     "date": null,
+     "status": "shipped",
+     "english": "unknown",
+     "otherPhysicalNoted": null,
+     "tier": "publisher-catalog",
+     "source": "https://limitedrungames.com/products/the-wanderer-frankensteins-creature-ps4",
+     "sourceFetched": "https://limitedrungames.com/products.json?limit=250&page=8",
+     "file": "limited-print/intake/catalogs/limited-run-games.json",
+     "match": "exact"
+    }
+   ],
+   "leads": [
+    {
+     "tier": "dossier-note",
+     "publishers": [
+      "Limited Run Games"
+     ],
+     "note": "Qualifies through the PS4 disc distributed by Limited Run Games for Hidden Trap (UPC 810105672411), an unnumbered release sold in a pre-order window that closed in October 2022. It is not the PSVR game The Wanderer.",
+     "file": "dossier-overrides-97.js"
     }
    ],
    "retailAlternative": "unknown",

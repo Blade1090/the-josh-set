@@ -9,7 +9,7 @@
 // with a result count, an active-filter summary and Clear all. Defaults are unrestricted (all games, no curator-picks
 // filter). Every v1 filter is kept with the same semantics; readable labels replace raw tags.
 (()=>{
-  const FKEY='shelfcheck.discover.filters.v3',SEEN='shelfcheck.discover.seen.v1',PAGE=40;
+  const FKEY='shelfcheck.discover.filters.v3',SEEN='shelfcheck.discover.seen.v1',SAVED='shelfcheck.discover.saved.v1',ALERTS='shelfcheck.wishlist.alerts.v1',PAGE=40;
   const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
   const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
@@ -37,7 +37,7 @@
   const label=t=>LABEL[t]||t.replace(/-/g,' ').replace(/^./,c=>c.toUpperCase());
   const REGION={US:'United States',NA:'North America',EU:'Europe',JP:'Japan',ASIA:'Asia'};
   const OWN={not:'Not owned',any:'All games',owned:'Owned'};
-  const ENG={any:'Any',stated:'English confirmed for the edition'};
+  const ENG={any:'Any',stated:'English confirmed or supported'};
   const LPL={any:'Any','any-lp':'Has a limited-print edition','only-lp':'Limited print only (no verified standard retail)',numbered:'Numbered limited print',none:'No limited-print edition on record'};
   const SORT={shuffle:'Shuffle (unseen first)',shortest:'Shortest first',cheapest:'Cheapest first',verdict:'Curator verdict',title:'Title A–Z'};
 
@@ -55,7 +55,7 @@
     if(f.noNA&&(!r||(r&(RB.US|RB.NA|RB.CA))))return false;
     if(f.regionUnknown&&r)return false;
     const eng=T().ids[x.id]?.[2]||0;
-    // English counts only with edition-specific evidence (2). A PAL release alone (1) is unverified, never English;
+    // English counts only with edition-specific evidence (2) or a store page with the same product code (3). A PAL release alone (1) is unverified, never English;
     // the legacy 'likely' value is treated as 'stated'.
     if((f.eng==='stated'||f.eng==='likely')&&eng<2)return false;
     const lp=LP().ids[x.id];
@@ -116,15 +116,73 @@
 .disc .acts button[aria-pressed="true"]{background:#28415d;border-color:#80b2ff}
 .disc .res .card{cursor:pointer}.disc .res .card .sub{display:flex;flex-direction:column;gap:6px}.disc .res .card .facts{display:flex;gap:12px;align-items:baseline}.disc .res .card .pr{font-size:1.02rem;font-weight:900;color:#f4f6fa}.disc .res .card .hr{font-size:.86rem;font-weight:800;color:#aab6c8}.disc .res .card .rg{font-size:.78rem;color:#8e9aad;font-weight:700}.disc .res .card .rg.imp{color:#ffe08a}
 .disc .empty{padding:24px 8px;text-align:center;color:#8e9aad}
+.disc .chip.preset{border-style:dashed}.disc .chip.del{padding:6px 12px;min-width:38px;min-height:36px;color:#ff9b9b;flex:none}.disc .saved-row{display:inline-flex;gap:2px;max-width:100%;min-width:0}.disc .saved-row .chip:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.disc .al{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;font-size:.8rem;padding:6px 0;border-bottom:1px solid #263142}.disc .al.hit{color:#f5c542;font-weight:850}.disc .al input{width:70px}
+.discover-entry-btn .bell{margin-left:6px;padding:1px 7px;border-radius:999px;background:#04121f;color:#f5c542;font-size:.8rem}
 .disc .more{width:100%;margin:12px 0;padding:13px;border-radius:12px;border:1px solid #46556d;background:#1b2230;color:#e1e9f7;font-weight:900;cursor:pointer}
 @media(min-width:900px){.dz-wrap{max-width:1100px}.disc .res{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}.disc .res .card{margin:7px 0}}`;
   document.head.appendChild(st);
 
   let screen=null,openCat=null,hand=null,shown=PAGE,lastList=[];
-  const CATS=[['own','Collection'],['genre','Genre'],['play','Gameplay'],['len','Length & price'],['region','Region & English'],['lp','Limited print'],['sim','Similar to']];
+  // Saved searches: built-in presets plus the collector's own, stored apart from Josh Set state (device only).
+  const PRESETS=[
+    {name:'Import hunting',preset:true,f:{own:'not',noNA:true,eng:'stated',sort:'cheapest'}},
+    {name:'Short & cheap, not owned',preset:true,f:{own:'not',hMax:'8',pMax:'20',sort:'shortest'}},
+    {name:'Limited print, no retail alternative',preset:true,f:{own:'not',lp:'only-lp',sort:'cheapest'}}];
+  const savedSearches=()=>{const v=load(SAVED,[]);return Array.isArray(v)?v.filter(x=>x&&typeof x.name==='string'&&x.f&&typeof x.f==='object'):[]};
+  const cleanF=f=>Object.fromEntries(Object.keys(DEF).filter(k=>JSON.stringify(f[k])!==JSON.stringify(DEF[k])).map(k=>[k,f[k]]));
+  // Searches saved before v251 used English 'likely' (PAL inference); it now means edition-stated English.
+  const norm=f=>({...DEF,...f,...(f.eng==='likely'?{eng:'stated'}:{})});
+  function saveSearch(name,f=F){name=String(name||'').trim().slice(0,60);if(!name||PRESETS.some(p=>p.name===name))return false;const list=savedSearches().filter(x=>x.name!==name);list.unshift({name,f:cleanF(f),savedAt:new Date().toISOString()});save(SAVED,list.slice(0,MAX_SAVED));return true}
+  function deleteSearch(name){save(SAVED,savedSearches().filter(x=>x.name!==name))}
+  function applySearch(name){const s=[...PRESETS,...savedSearches()].find(x=>x.name===name);if(!s)return false;F=norm(s.f);save(FKEY,F);return true}
+  // Wishlist price alerts: a target price per wishlisted identity (the app's own price record), stored apart from
+  // Josh Set state. A hit is a wishlisted game whose current price is at or under its target.
+  const alerts=()=>{const v=load(ALERTS,{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}};
+  function setAlert(id,usd){const a=alerts();const n=Number(usd);if(usd===''||usd==null||!Number.isFinite(n)||n<=0||n>MAX_TARGET)delete a[id];else a[id]=Math.round(n*100)/100;save(ALERTS,a);badge()}
+  // Backup / Restore (app.js): the two device-only lists travel in the backup file under `discover`. Restoring merges: an entry
+  // in the file replaces the one with the same name or game, anything else on the device stays. Backups made before v254 have
+  // no `discover` part and change nothing here. File contents are untrusted: only known filters of the right type are kept.
+  const MAX_TARGET=99999,MAX_SAVED=100;
+  const exportBackup=()=>({v:1,savedSearches:savedSearches(),priceTargets:alerts()});
+  function importBackup(d){
+    const res={searches:0,targets:0};if(!d||typeof d!=='object'||d.v!==1)return res;
+    const okVal=(k,v)=>Array.isArray(DEF[k])?Array.isArray(v)&&v.length<=60&&v.every(x=>typeof x==='string'&&x.length<=120):typeof v===typeof DEF[k]&&!Array.isArray(v)&&(typeof v!=='string'||v.length<=120);
+    const got=[];
+    for(const x of Array.isArray(d.savedSearches)?d.savedSearches:[]){
+      const name=typeof x?.name==='string'?x.name.trim().slice(0,60):'';
+      if(!name||!x.f||typeof x.f!=='object'||Array.isArray(x.f)||PRESETS.some(p=>p.name===name)||got.some(g=>g.name===name)||got.length>=MAX_SAVED)continue;
+      const f=Object.fromEntries(Object.entries(x.f).filter(([k,v])=>Object.hasOwn(DEF,k)&&v!=null&&DEF[k]!=null&&okVal(k,v)));
+      got.push({name,f,savedAt:typeof x.savedAt==='string'?x.savedAt.slice(0,40):new Date().toISOString()});
+    }
+    if(got.length){save(SAVED,[...got,...savedSearches().filter(x=>!got.some(g=>g.name===x.name))].slice(0,MAX_SAVED));res.searches=got.length}
+    // Targets saved for an entry that was since merged belong to the entry that was kept.
+    const t=window.SHELFCHECK_IDENTITY_MERGE_V003?.canonicalTargets(d.priceTargets)??d.priceTargets;
+    if(t&&typeof t==='object'&&!Array.isArray(t)){
+      const a=alerts();
+      for(const [k,v] of Object.entries(t))if(/^\d{1,6}$/.test(k)&&byId.has(Number(k))&&typeof v==='number'&&v>0&&v<=MAX_TARGET){a[Number(k)]=Math.round(v*100)/100;res.targets++}
+      if(res.targets)save(ALERTS,a);
+    }
+    badge();return res;
+  }
+  const wished=()=>{try{return window.SHELFCHECK_WISHLIST?.wishlistedItems?.()||[]}catch{return[]}};
+  function alertHits(){const a=alerts();return wished().filter(x=>a[x.id]!=null&&price(x)!=null&&price(x)<=a[x.id])}
+  function badge(){const b=document.getElementById('discoverBtn');if(!b)return;const n=alertHits().length;let s=b.querySelector('.bell');if(!n){s?.remove();return}if(!s){s=document.createElement('span');s.className='bell';b.appendChild(s)}s.textContent='🔔 '+n;s.title=n+' wishlisted game'+(n>1?'s are':' is')+' at or under your alert price'}
+  function savedPanel(){
+    return `<h4>Presets</h4><div class="chips">${PRESETS.map(p=>`<button type="button" class="chip preset" data-apply="${E(p.name)}">${E(p.name)}</button>`).join('')}</div>
+<h4>Your saved searches</h4><div class="chips">${savedSearches().map(p=>`<span class="saved-row"><button type="button" class="chip" data-apply="${E(p.name)}">${E(p.name)}</button><button type="button" class="chip del" data-del="${E(p.name)}" aria-label="Delete saved search ${E(p.name)}">×</button></span>`).join('')||'<span class="hint">None yet.</span>'}</div>
+<div class="row" style="margin-top:8px"><input type="search" id="dSaveName" maxlength="60" placeholder="Name the current filters" aria-label="Saved search name"><button type="button" class="chip" id="dSave">Save</button></div><p class="hint">Saved on this device only.</p>`;
+  }
+  function alertsPanel(){
+    const w=wished();if(!w.length)return '<p class="hint">Add games to your wishlist to set price alerts.</p>';
+    const a=alerts(),hits=new Set(alertHits().map(x=>x.id));
+    const rows=w.slice().sort((x,y)=>hits.has(y.id)-hits.has(x.id)||x.title.localeCompare(y.title)).map(x=>{const p=price(x);return`<div class="al${hits.has(x.id)?' hit':''}" data-id="${x.id}"><span>${hits.has(x.id)?'🔔 ':''}${E(x.title)}</span><span>${p?'$'+p.toFixed(2):'price ?'}</span><span>≤ $<input type="number" min="0" step="1" class="dAlert" data-id="${x.id}" value="${E(a[x.id]??'')}" placeholder="alert" aria-label="Alert price for ${E(x.title)}"></span></div>`}).join('');
+    return `<details class="alerts" open><summary>${hits.size} at or under target · ${Object.keys(a).length} set</summary>${rows}</details><p class="hint">Prices are the app's own price records. Alerts live on this device only and never change your wishlist.</p>`;
+  }
+  const CATS=[['own','Collection'],['genre','Genre'],['play','Gameplay'],['len','Length & price'],['region','Region & English'],['lp','Limited print'],['sim','Similar to'],['saved','Saved searches'],['alerts','Price alerts']];
   const chip=(group,val,text,on)=>`<button type="button" class="chip" data-g="${group}" data-v="${E(val)}" aria-pressed="${on}">${E(text)}</button>`;
   const catCount=k=>({own:(F.own!==DEF.own?1:0)+(F.pick?1:0),genre:F.genres.length,play:F.mechs.length,len:(F.hMin!==''||F.hMax!==''?1:0)+(F.pMax!==''?1:0),
-    region:F.regionHas.length+(F.noNA?1:0)+(F.regionUnknown?1:0)+(F.eng!=='any'?1:0),lp:F.lp!=='any'?1:0,sim:F.similar?1:0}[k]);
+    region:F.regionHas.length+(F.noNA?1:0)+(F.regionUnknown?1:0)+(F.eng!=='any'?1:0),lp:F.lp!=='any'?1:0,sim:F.similar?1:0,saved:0,alerts:alertHits().length}[k]);
   function panels(){
     const kinds=T().kinds,byLabel=(a,b)=>label(a).localeCompare(label(b));
     const genres=Object.keys(kinds).filter(k=>kinds[k]==='genre').sort(byLabel),mechs=Object.keys(kinds).filter(k=>kinds[k]==='mechanic').sort(byLabel);
@@ -136,10 +194,11 @@
 <h4>Price</h4><div class="row">Under $<input type="number" min="0" id="dPMax" value="${E(F.pMax)}" placeholder="any" aria-label="Maximum price"></div><p class="hint">Games without a known length or price are left out while these are set.</p>`,
       region:`<h4>Confirmed physical release in</h4><div class="chips">${Object.entries(REGION).map(([k,l])=>chip('regionHas',k,l,F.regionHas.includes(k))).join('')}</div>
 <h4>Evidence</h4><div class="chips">${chip('noNA','1','No verified North American physical release',F.noNA)}${chip('regionUnknown','1','Regional information unknown',F.regionUnknown)}</div>
-<h4>English</h4><div class="chips">${Object.entries(ENG).map(([v,l])=>chip('eng',v,l,F.eng===v)).join('')}</div><p class="hint">English counts as confirmed only where it is stated for that specific edition. A European (PAL) release alone is English unverified.</p>
+<h4>English</h4><div class="chips">${Object.entries(ENG).map(([v,l])=>chip('eng',v,l,F.eng===v)).join('')}</div><p class="hint">English is confirmed only where it is stated for that specific edition, and supported where the PlayStation Store lists it under the same product code. A European (PAL) release alone is English unverified.</p>
 <p class="hint">Regions list confirmed physical PS4 releases only. A missing region means it is not verified yet, not that the game was never released there, and no filter here means “exclusive”.</p>`,
       lp:`<h4>Limited-print editions</h4><div class="chips">${Object.entries(LPL).map(([v,l])=>chip('lp',v,l,F.lp===v)).join('')}</div><p class="hint">“Limited print only” means no standard retail edition has been verified yet.</p>`,
-      sim:`<h4>Games similar to</h4><input type="search" id="dSim" list="dSimList" value="${E(F.similar)}" placeholder="Type a game title"><datalist id="dSimList">${items.filter(x=>x.set==='INCLUDED').map(x=>`<option value="${E(x.title)}">`).join('')}</datalist><p class="hint" id="dSimWhy"></p>`
+      sim:`<h4>Games similar to</h4><input type="search" id="dSim" list="dSimList" value="${E(F.similar)}" placeholder="Type a game title"><datalist id="dSimList">${items.filter(x=>x.set==='INCLUDED').map(x=>`<option value="${E(x.title)}">`).join('')}</datalist><p class="hint" id="dSimWhy"></p>`,
+      saved:savedPanel(),alerts:alertsPanel()
     };
   }
   function activeChips(base){
@@ -153,7 +212,7 @@
     for(const k of F.regionHas)add(`Physical in ${REGION[k]}`,()=>F.regionHas=F.regionHas.filter(x=>x!==k));
     if(F.noNA)add('No verified N. American release',()=>F.noNA=false);
     if(F.regionUnknown)add('Region unknown',()=>F.regionUnknown=false);
-    if(F.eng!=='any')add('English confirmed',()=>F.eng='any');
+    if(F.eng!=='any')add('English confirmed or supported',()=>F.eng='any');
     if(F.lp!=='any')add(LPL[F.lp],()=>F.lp='any');
     if(F.similar)add(`Similar to ${base?base.title:F.similar}`,()=>F.similar='');
     return a;
@@ -206,6 +265,8 @@ ${CATS.map(([k])=>`<div class="dz-panel" id="dzp-${k}" ${openCat===k?'':'hidden'
     screen.querySelector('#dRes').innerHTML=show.length?show.map(card).join('')+(!hand&&list.length>shown?`<button type="button" class="more" id="dMore">Show ${Math.min(PAGE,list.length-shown)} more · ${shown} of ${n}</button>`:''):'<div class="empty">Nothing matches. Remove a filter above or use Clear all.</div>';
   }
   const changed=()=>{hand=null;shown=PAGE;setTimeout(update,0)};
+  // Rebuild one category panel in place (saved-search list, alert rows) and refresh its count.
+  function redraw(k){const el=screen?.querySelector('#dzp-'+k);if(el)el.innerHTML=k==='saved'?savedPanel():alertsPanel();for(const s of screen.querySelectorAll('[data-n]')){const n=catCount(s.dataset.n);s.hidden=!n;s.textContent=n||''}}
   function openGame(el){if(typeof detail==='function')detail(Number(el.dataset.id))}
   function onClick(e){
     const t=e.target.closest('button,.dcard');if(!t||!screen.contains(t))return;
@@ -218,6 +279,9 @@ ${CATS.map(([k])=>`<div class="dz-panel" id="dzp-${k}" ${openCat===k?'':'hidden'
       else{const a=new Set(F[g]);a.has(v)?a.delete(v):a.add(v);F[g]=[...a]}return changed()}
     if(t.dataset.undo!=null){screen._undo[Number(t.dataset.undo)]?.();return changed()}
     if(t.id==='dReset'){F={...DEF,sort:F.sort};return changed()}
+    if(t.dataset.apply!=null){if(applySearch(t.dataset.apply)){hand=null;shown=PAGE;drawShell();update()}return}
+    if(t.dataset.del!=null){deleteSearch(t.dataset.del);return redraw('saved')}
+    if(t.id==='dSave'){if(saveSearch(screen.querySelector('#dSaveName')?.value))redraw('saved');return}
     if(t.id==='dDeal'){hand=deal(results().list);return setTimeout(update,0)}
     if(t.id==='dAll'){hand=null;return setTimeout(update,0)}
     if(t.id==='dMore'){shown+=PAGE;return update()}
@@ -227,6 +291,7 @@ ${CATS.map(([k])=>`<div class="dz-panel" id="dzp-${k}" ${openCat===k?'':'hidden'
     const el=e.target,num=k=>{F[k]=el.value===''?'':String(Math.max(0,Number(el.value)));changed()};
     if(el.id==='dHMin')num('hMin');else if(el.id==='dHMax')num('hMax');else if(el.id==='dPMax')num('pMax');
     else if(el.id==='dSort'){F.sort=el.value;changed()}else if(el.id==='dSim'){F.similar=el.value;changed()}
+    else if(el.classList.contains('dAlert')){setAlert(Number(el.dataset.id),el.value);setTimeout(()=>redraw('alerts'),0)}
   }
   // Browser / phone Back closes Discover and returns to the homepage exactly where it was. If a game's detail dialog
   // is open on top, Back closes that dialog first and Discover stays.
@@ -248,10 +313,10 @@ ${CATS.map(([k])=>`<div class="dz-panel" id="dzp-${k}" ${openCat===k?'':'hidden'
   });
   addEventListener('keydown',e=>{if(e.key==='Escape'&&screen&&!screen.hidden&&!document.getElementById('dlg')?.open)close()});
   function open(){const d=document.getElementById('dlg');if(d?.open)d.close();show()}
-  window.SHELFCHECK_DISCOVER={open,close,isOpen:()=>!!screen&&!screen.hidden,matches:(x,f)=>matches(x,{...DEF,...f},f?.similar?similarBase():null),count:f=>items.filter(x=>matches(x,{...DEF,...f},null)).length,defaults:DEF,label};
+  window.SHELFCHECK_DISCOVER={exportBackup,importBackup,open,close,isOpen:()=>!!screen&&!screen.hidden,saveSearch,applySearch,deleteSearch,savedSearches,presets:()=>PRESETS.map(p=>({...p,f:{...p.f}})),setAlert,alerts,alertHits,get filters(){return{...F}},matches:(x,f)=>matches(x,{...DEF,...f},f?.similar?similarBase():null),count:f=>items.filter(x=>matches(x,{...DEF,...f},null)).length,defaults:DEF,label};
   function install(){
     const bar=document.querySelector('.shelf-actions');if(!bar||document.getElementById('discoverBtn'))return;
-    const b=document.createElement('button');b.id='discoverBtn';b.type='button';b.className='discover-entry-btn';b.textContent='🧭 DISCOVER';b.onclick=open;bar.prepend(b);
+    const b=document.createElement('button');b.id='discoverBtn';b.type='button';b.className='discover-entry-btn';b.textContent='🧭 DISCOVER';b.onclick=open;bar.prepend(b);setTimeout(badge,1500);
     if(location.hash==='#discover')history.replaceState(history.state,'',location.pathname+location.search);
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install);else install();

@@ -21,7 +21,7 @@ import { loadRuntimeCensus } from './lib/runtime-census.mjs';
 const REPO = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read = (f) => fs.readFileSync(path.join(REPO, f), 'utf8');
 const census = await loadRuntimeCensus({ repo: REPO });
-const EXPECTED_INCLUDED = 2977;   // 2,903 after curation pass #16, plus the 74 approved Data Scout 038-062 identities (3364-3437)
+const EXPECTED_INCLUDED = 2977;   // 2,903 after curation pass #16, plus 74 approved Data Scout 038-062 identities (3364-3437) and five approved 2026-12-22 (3438-3442), minus one exclusion and four merges (curation pass #17)
 assert.equal(census.included.length, EXPECTED_INCLUDED, 'finalized census INCLUDED count');
 
 // Independent expectation from the full evidence layer.

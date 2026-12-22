@@ -45,7 +45,11 @@ export const PUBLISHERS = [
   { key: 'vgp', name: 'Video Games Plus', file: 'video-games-plus.json', domains: ['videogamesplus.ca'], re: /\bvideo ?games ?plus\b|\bVGP\b/, sellerUnless: /exclusiv/i, home: ['NA'] },
   { key: 'sig', name: 'Signature Edition Games', file: 'signature-edition-games.json', domains: ['signatureeditiongames.com'], re: /\bsignature edition games\b/i, home: ['EU'] },
   { key: 'srv', name: 'Special Reserve Games', file: 'special-reserve-games.json', domains: ['specialreservegames.com'], re: /\bspecial reserve games\b/i, home: ['US','NA'] },
+  { key: 'hcg', name: 'Hard Copy Games', file: 'hard-copy-games.json', domains: ['hardcopygames.com'], re: /\bhard ?copy games\b/i, home: ['US','NA'], statedRunsOnly: true },
+  { key: 'llg', name: 'Limited Legacy Games', file: 'limited-legacy-games.json', domains: ['limitedlegacygames.com'], re: /\blimited legacy games\b/i, home: ['US','NA'], statedRunsOnly: true },
 ];
+// statedRunsOnly: this label counts only through catalog rows whose print run a source states, never through its domain or a
+// dossier note naming it (its catalog has not been researched as a whole).
 const byKey = new Map(PUBLISHERS.map((p) => [p.key, p]));
 
 // ---- census title index ------------------------------------------------------------------------------------------
@@ -121,14 +125,16 @@ for (const p of PUBLISHERS) {
 }
 
 // Regional-layer evidence on a publisher's own domain.
+const APPROVED_LABELS = new Set([449, 634, 1849, 2067, 1631]);
 const av = JSON.parse(fs.readFileSync(path.join(REPO, 'regional/availability-v001.json'), 'utf8'));
 const regionsById = new Map(av.identities.map((r) => [r.id, r]));
 for (const r of av.identities) {
   if (r.josh !== 'INCLUDED') continue;
   for (const [Rg, v] of Object.entries(r.regions)) for (const e of v.evidence || []) {
     // English-campaign rows state a language for an edition already on record; they are not another edition.
-    if (/research-results-english-/.test(e.file || '')) continue;
-    const p = e.url && PUBLISHERS.find((q) => q.domains.some((d) => e.url.includes(d)));
+    // Josh approved the new labels for five games (curator items 32-33, 2026-12-22).
+    if (/research-results-english-/.test(e.file || '') && !APPROVED_LABELS.has(r.id)) continue;
+    const p = e.url && PUBLISHERS.find((q) => !q.statedRunsOnly && q.domains.some((d) => e.url.includes(d)));
     if (p) R(r.id).editions.push({ publisher: p.name, publisherKey: p.key, title: e.product || r.title, region: Rg, status: 'unknown', english: 'unknown', tier: 'regional-evidence', source: e.url, file: e.file || 'regional/availability-v001.json', identifiers: e.identifiers || {} });
   }
 }
@@ -139,7 +145,7 @@ const notes = loadDossierNotes(REPO, norm);
 const noteFor = (x) => notes.get(norm(x.title)) || (census.aliasesById.get(x.id) || []).map((a) => notes.get(a)).find(Boolean);
 for (const x of inc) {
   const d = noteFor(x); if (!d?.b) continue;
-  const named = PUBLISHERS.filter((p) => p.re.test(d.b));
+  const named = PUBLISHERS.filter((p) => !p.statedRunsOnly && p.re.test(d.b));
   if (named.length) R(x.id).leads.push({ tier: 'dossier-note', publishers: named.map((p) => p.name), note: d.b, file: d.file });
 }
 

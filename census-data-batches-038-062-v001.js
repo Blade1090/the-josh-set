@@ -96,7 +96,8 @@
     {"title":"Super Toy Cars 2 Ultimate Racing","ids":[3408]},
     {"title":"Zombies Ate My Neighbors & Ghoul Patrol","ids":[3425,3426]},
     {"title":"Yumeutsutsu Re:Master Bundle Pack","ids":[3427]},
-    {"title":"Gamepoch 6-in-1 Game Collection","ids":[3429,3430,3431]},
+    // Volume and Super ComboMan added 2026-12-22 (curator item 23): Redump disc 75797 lists both content IDs on this disc.
+    {"title":"Gamepoch 6-in-1 Game Collection","ids":[3429,3430,3431,1783,1736]},
     {"title":"SCHiM - スキム -","ids":[3433]},
     {"title":"Yuuyoku no Fräulein: Wing of Darkness [Limited Edition]","ids":[3434]},
     {"title":"The Exit 8 | Platform 8","ids":[3435,3436]}

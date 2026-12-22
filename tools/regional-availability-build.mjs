@@ -141,12 +141,31 @@ const layer = new Map(); // id -> { regions: { R: [evidence] } }
 const ambiguous = new Map();
 const stats = { sources: {}, matches: {} };
 const bump = (o, k) => { o[k] = (o[k] || 0) + 1; };
+// PriceCharting files some Asian copies under its North American console; those rows never prove a North American release.
+const MISFILED_NA = new Set([3226]); // Kamen Rider: Memory of Heroez (curator item 29: Asian English edition)
+// Curator corrections (Josh, 2026-12-22): a listing filed under the wrong market moves to the market its copies come from (`to`)
+// or, where that market is already on record from the same edition, no longer proves the wrong one (`to: null`).
+const CORRECTIONS = [
+  { ids: [874], from: 'NA', url: /oniken-\+-odallus-collection/, to: 'ASIA', market: 'Asia (eastasiasoft, PLAS-10339/10341)', item: 8 },
+  { ids: [2256], from: 'NA', url: /epics-of-hammerwatch-heroes-edition/, to: null, item: 9 },   // sales are the European Strictly Limited edition
+  { ids: [2541], from: 'JP', url: /buried-stars/, to: 'OTHER', market: 'Korea', item: 11 },      // the Japanese release was digital
+];
+const corrected = new Map();
 function addEvidence(id, region, ev) {
+  const fix = CORRECTIONS.find((c) => c.ids.includes(id) && c.from === region && c.url.test(ev.url || ''));
+  if (fix) {
+    corrected.set(`${id}|${ev.url}`, { id, title: byId.get(id)?.title, url: ev.url, from: region, to: fix.to, curatorItem: fix.item });
+    if (!fix.to) return;
+    region = fix.to; ev = { ...ev, market: fix.market, correctedFrom: fix.from };
+  }
+  if (region === 'NA' && MISFILED_NA.has(id) && /^pricecharting/.test(ev.source || '')) return;
   if (!byId.has(id)) return;
   if (!layer.has(id)) layer.set(id, {});
   const r = layer.get(id); if (!r[region]) r[region] = [];
   const dupKey = ev.url || `${ev.source}|${ev.pcid || ''}|${ev.product || ''}|${ev.retailerId || ''}`;
   const hit = r[region].find((e) => (e.url || `${e.source}|${e.pcid || ''}|${e.product || ''}|${e.retailerId || ''}`) === dupKey);
+  // A later verified reading of the same page may add the language it states.
+  if (hit && ev.match === 'verified' && ev.english === 'yes' && hit.english === 'unknown') { hit.english = 'yes'; hit.languageFinding = ev.finding; hit.languageBasis = ev.languageBasis; }
   if (hit) { hit.files = [...new Set([...(hit.files || []), ...(ev.files || [])])]; for (const k of ['pcid', 'upc']) if (!hit[k] && ev[k]) hit[k] = ev[k]; return; }
   r[region].push(ev); bump(stats.sources, ev.source); bump(stats.matches, ev.match);
 }
@@ -169,9 +188,11 @@ const tracked = execSync('git ls-files', { cwd: REPO, encoding: 'utf8', maxBuffe
     !f.startsWith('limited-print/intake/') && !/^limited-print\/verified-/.test(f) &&
     // Audit outputs and review queues cite URLs in order to question them; they are not evidence. Research-campaign
     // intake reaches the layer only through its regional/research-results-*-verified.json file.
-    !f.startsWith('audit-out/regional-audit-') && !f.startsWith('research/regional-english-') &&
+    !f.startsWith('audit-out/regional-audit-') && !f.startsWith('research/') &&
+    // The public export is generated from this layer; reading it back would let the layer confirm itself.
+    !f.startsWith('public-data/') &&
     // Scout batch working files (decisions, rejected price candidates) and data-quality audits, for the same reason.
-    !f.startsWith('scout/') && !f.startsWith('audit-out/census-quality-audit-') &&
+    !f.startsWith('scout/') && !f.startsWith('audit-out/price-owner-checklist-') && !f.startsWith('audit-out/census-quality-audit-') &&
     /\.(js|mjs|json|csv|md|py)$/i.test(f) && !/^data\d/.test(f));
 
 const URL_RE = /https?:\/\/(?:www\.)?pricecharting\.com\/game\/(playstation-4|pal-playstation-4|jp-playstation-4|asian-english-playstation-4)\/([A-Za-z0-9%\-._~'!*()+]+)/g;
@@ -271,9 +292,22 @@ for (const vf of verifiedFiles) {
     priorLeads.get(f.id).push({ finding: f.n, decision: f.decision, proposedRegion: f.proposed?.region || null, region: f.region, url: f.url, corroborating: f.corroborating, identifiers: f.identifiers, reason: f.reason, file: 'regional/' + vf });
   }
   const accepted = (doc.findings || []).filter((f) => f.decision === 'accepted' && REGIONS.includes(f.region) && byId.has(f.id));
+  // How the language is known (curator ruling 2026-12-22): 'disc-record' = a dump of the physical disc; 'edition-source' = a page
+  // about the boxed edition; 'store-code-match' = a PlayStation Store page with the boxed copy's product code. The last supports
+  // English but never verifies the disc, and needs the code tied to the boxed copy by a source other than the store.
+  const langBasis = (f) => {
+    const b = f.languageBasis || (/redump\.info/.test(f.url) ? 'disc-record' : 'edition-source');
+    if (/store\.playstation\.com/.test(f.url) && b !== 'store-code-match') throw new Error(`${f.n}: a store page is only store-code-match evidence`);
+    if (b === 'store-code-match') {
+      const m = f.productCodeMatch, c = (m?.code || '').replace('-', '');
+      if (!/^CUSA\d{5}$/.test(c) || !m.storeUrl.includes(`${c}_`) || !f.identifiers.includes(m.code) || m.platform !== 'PS4' || m.region !== f.region
+        || !m.physicalCodeSource?.barcode || !f.identifiers.includes(m.physicalCodeSource.barcode) || /playstation\.com/.test(m.physicalCodeSource.url)) throw new Error(`${f.n}: store-code-match without an exact, independently sourced code`);
+    }
+    return b;
+  };
   const evOf = (f) => ({ source: 'verified-research', market: f.market, url: f.url, product: f.package || f.title, identifiers: f.identifiers || undefined, verified: doc.verifiedAt, finding: f.n, ...(f.bundle ? { bundle: f.bundle } : {}), files: ['regional/' + vf] });
   // Direct findings first, so an identity's own verified row (with its English) wins over a sibling's propagation.
-  for (const f of accepted) addEvidence(f.id, f.region, { ...evOf(f), english: f.english, match: 'verified' });
+  for (const f of accepted) addEvidence(f.id, f.region, { ...evOf(f), english: f.english, ...(f.english === 'yes' ? { languageBasis: langBasis(f) } : {}), match: 'verified' });
   for (const f of accepted) {
     const pk = f.package && [...packages.values()].find((p) => p.title === f.package);
     if (f.package && !pk) throw new Error(`verified finding ${f.n}: package not in census: ${f.package}`);
@@ -328,7 +362,7 @@ const recordFor = (x) => {
   for (const R of REGIONS) {
     const list = ev[R] || [];
     regions[R] = list.length
-      ? { status: 'confirmed', ...(R === 'ASIA' && list.every((e) => e.match === 'verified' && e.english !== 'yes' && !/asian-english-playstation-4/.test(e.url || '')) ? { english: 'unknown', basis: 'Asian release; English not stated for this edition' } : ENGLISH[R] || {}), ...(ENGLISH[R]?.english !== 'yes' && list.some((e) => e.match === 'verified' && e.english === 'yes') ? { english: 'yes', basis: 'English stated for this edition (verified research)' } : {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
+      ? { status: 'confirmed', ...(R === 'ASIA' && list.every((e) => (e.match === 'verified' || e.correctedFrom) && e.english !== 'yes' && !/asian-english-playstation-4/.test(e.url || '')) ? { english: 'unknown', basis: 'Asian release; English not stated for this edition' } : ENGLISH[R] || {}), ...(ENGLISH[R]?.english !== 'yes' && list.some((e) => e.match === 'verified' && e.english === 'yes') ? { english: 'yes', ...(list.some((e) => e.match === 'verified' && e.english === 'yes' && e.languageBasis !== 'store-code-match') ? { basis: 'English stated for this edition (verified research)' } : { basis: 'English listed by the PlayStation Store for the same product code; the disc itself is not verified', languageBasis: 'store-code-match' }) } : {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
       : { status: 'unknown' };
   }
   if (regions.US.status === 'unknown' && regions.NA.status === 'confirmed') regions.US.note = 'North American listing only; US-specific release not separately verified.';
@@ -368,6 +402,7 @@ const audit = {
   pricingRefreshScan: refreshUsed,
   verifiedResearch: verifiedUsed,
   curatorDuplicateMerges: mergesFolded,
+  curatorCorrections: [...corrected.values()].sort((a, b) => a.id - b.id),
   sourcesInspectedNotUsed: {
     'price-online-v041.js': 'labels every snapshot entry "Playstation 4" by default; not product-level regional evidence',
     'tools/gameeye-2026-08-30-ps4.json / gameye-hltb.json': 'titles and HLTB only; no region or product identifiers',

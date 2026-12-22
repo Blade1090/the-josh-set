@@ -1,4 +1,43 @@
-# Continuation checkpoint (update at every milestone)
+# Continuation checkpoint (read first)
+
+## Current state: 2026-12-20 (Sunday)
+- **v250 is LIVE (hotfix, deployed 2026-12-20/21).** main ca6e9cd = merge of `hotfix/v250-wolfenstein-combo` head c0e7c75.
+  - Head c0e7c75 was tested on a clean tree before the merge: 26/26 tests plus the v249 -> v250 PWA drill.
+  - The fix: GameEye's exact export title is "Wolfenstein: The New Order / The Old Blood combo", which v249 missed.
+    Both spellings now map to Wolfenstein: The Two Pack.
+  - Production checks:
+    - all 237 precached files are byte-identical;
+    - the v250 worker controls the page;
+    - a live import of the exact title owns 1442 + 1443, nothing unresolved, and The New Order still counts once.
+  - Josh must re-import the GameEye CSV once.
+  - The PWA drill is now version-agnostic.
+  - Rollback: `git revert -m 1 ca6e9cd` (back to v249).
+- Dev branch: main merged in (ff5c231), 27/27 tests.
+- **v249 is LIVE (deployed 2026-12-20, Josh approved).**
+  - main 4fe22bf is the merge commit of `release/rc-2026-12-21-v249` head 0b38f7e.
+  - Head 0b38f7e was tested on a clean tree before the merge: 26/26 tests plus the PWA drill.
+  - The RC added the GameEye alias "Wolfenstein: The New Order / The Old Blood" -> Wolfenstein: The Two Pack, with a
+    regression test. A GameEye row that an earlier import left unresolved needs a re-import of the CSV.
+  - Production checks:
+    - all 237 precached files byte-identical to 4fe22bf;
+    - the v249 worker controls the page, and offline works;
+    - INCLUDED 2,903, merges in place, alias applied.
+  - Known, pre-existing since v248: the 8-Bit Adventure Anthology GameFAQs cover is blocked by that site's CORP header.
+  - Rollback: revert 4fe22bf with `git revert -m 1`.
+- **Development:** `dev/collector-features-2026-12-20` (main merged in at ff5c231, so it includes v250): reprint watch, saved searches,
+  price alerts, price batch 019, HLTB checklist, L04 second pass, public data v1, English leads. 26/26 tests.
+  Report: `docs/maintenance/2026-12-20-sunday-report.md`.
+- Worktree `C:\Users\josh\Documents\tjs-weekend` is on the dev branch.
+- **Next, if continuing:**
+  - run `node tools/reprint-watch.mjs` weekly (it diffs against the 2026-12-20 baseline);
+  - apply Josh's decisions (D-001…D-014) once given;
+  - L04: the 13 review rows;
+  - regional: the 529 international-only identities (second source needed);
+  - F01 leftovers: alternative editions in the detail sheet.
+- Blocked: Play-Asia (Cloudflare challenge to plain fetches; the built-in browser was not permitted for it). VGP is
+  rate-limited.
+
+## Earlier weekend state (history)
 
 **Read this first when resuming.** Then read `WORK_QUEUE.md` (the queue) and `DECISIONS.md`.
 

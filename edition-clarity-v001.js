@@ -4,7 +4,8 @@
 //     region is confirmed only through a bundle or special edition;
 //   - "No verified North American physical release" only as a statement about evidence, never as "not released" or
 //     "exclusive";
-//   - English: confirmed only with edition-specific evidence, otherwise "English unverified" (a PAL release alone is
+//   - English: confirmed only with edition-specific evidence; "supported" when only a PlayStation Store page with the same
+//     product code lists it (the disc itself is not checked); otherwise "English unverified" (a PAL release alone is
 //     never treated as English);
 //   - limited-print editions on record versus verified standard retail alternatives (publisher, and region where the
 //     source states one);
@@ -30,6 +31,7 @@
     else if(!na)status.push({k:'nona',text:'No verified North American physical release'});
     if(r&&!na){
       if(eng===2)status.push({k:'eng',text:'English-playable import confirmed'});
+      else if(eng===3)status.push({k:'engsupported',text:'English supported by the matching store listing; disc not checked'});
       else status.push({k:'engunverified',text:'English unverified'});
     }
     const lp=window.SHELFCHECK_LIMITED_PRINT?.ids?.[id]||null,ed=window.SHELFCHECK_EDITIONS?.lp?.[id]||null;

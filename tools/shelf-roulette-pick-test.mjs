@@ -109,7 +109,7 @@ async function buildContext() {
   run(readFile('shelf-roulette-v001.js'), 'shelf-roulette-v001.js');
 
   let waited = 0;
-  while (!run('dossiersReady && hltbReady') && waited < 5000) { await new Promise((r) => setTimeout(r, 100)); waited += 100; }
+  while (!run('dossiersReady && hltbReady') && waited < 60000) { await new Promise((r) => setTimeout(r, 100)); waited += 100; }
   if (!run('dossiersReady && hltbReady')) throw new Error('Test setup error: dossiersReady/hltbReady never became true');
 
   return { run, detailHost };
@@ -118,6 +118,14 @@ async function buildContext() {
 function csvOf(titles) {
   const rows = titles.map((t) => `"${t.replace(/"/g, '""')}",PlayStation 4,Games,Owned`).join('\n');
   return `Title,Platform,Category,UserRecordType\n${rows}\n`;
+}
+
+// Wait for the picker animation itself, not a fixed time: its ticks are real timers, which stretch when the machine is
+// busy (the cause of the intermittent failures seen when this ran beside the browser drill).
+async function settled(run, limitMs = 60000) {
+  const t0 = Date.now();
+  do { await new Promise((r) => setTimeout(r, 25)); } while (run('window.SHELFCHECK_ROULETTE.picking') && Date.now() - t0 < limitMs);
+  if (run('window.SHELFCHECK_ROULETTE.picking')) throw new Error(`Pick For Me was still spinning after ${limitMs} ms`);
 }
 
 async function main() {
@@ -181,7 +189,7 @@ async function main() {
     const seen = new Set();
     for (let i = 0; i < 10; i++) {
       run('window.SHELFCHECK_ROULETTE.pickForMe()'); // matchMedia stubbed to reduced-motion:false, but no interval exists in this vm (setInterval/clearInterval are real Node timers) -- settle happens on the real interval below
-      await new Promise((r) => setTimeout(r, 1600));
+      await settled(run);
       const winner = run('window.SHELFCHECK_ROULETTE.winnerId');
       if (winner == null) { fail(`pickForMe() left winnerId null after settling (attempt ${i})`); break; }
       if (!handIds.includes(winner)) { fail(`pickForMe() picked id ${winner}, which is not one of the dealt hand ${JSON.stringify(handIds)}`); break; }
@@ -194,7 +202,7 @@ async function main() {
   {
     const before = run('JSON.stringify({owned:[...stateCache.owned].sort((a,b)=>a-b), played:stateCache.played, beaten:stateCache.beaten, wishlist:stateCache.wishlist||[]})');
     run('window.SHELFCHECK_ROULETTE.pickForMe()');
-    await new Promise((r) => setTimeout(r, 1600));
+    await settled(run);
     const after = run('JSON.stringify({owned:[...stateCache.owned].sort((a,b)=>a-b), played:stateCache.played, beaten:stateCache.beaten, wishlist:stateCache.wishlist||[]})');
     if (before !== after) fail(`Selecting a winner changed persistent state.\n  before: ${before}\n  after:  ${after}`);
     else ok('Owned/played/beaten/wishlist state is byte-identical before and after Pick For Me selects a winner');
@@ -217,7 +225,7 @@ async function main() {
 
     // First press = "PICK FOR ME" on the freshly dealt hand -- must NOT change the hand.
     pressPickButton();
-    await new Promise((r) => setTimeout(r, 1600));
+    await settled(run);
     if (run('window.SHELFCHECK_ROULETTE.winnerId') == null) fail('Test setup error: first button press did not produce a winner');
     const handAfterFirstPress = run('window.SHELFCHECK_ROULETTE.currentHandIds');
     if (JSON.stringify([...handAfterFirstPress].sort((a, b) => a - b)) !== JSON.stringify([...hand1].sort((a, b) => a - b))) fail('The initial PICK FOR ME press (before any NOPE) changed the dealt hand -- it should only mark a winner among it');
@@ -226,7 +234,7 @@ async function main() {
     // Second press on the SAME button is now "NOPE -- PICK AGAIN" -- this is the actual bug: it
     // must deal 3 DIFFERENT games (none of hand1), not just re-pick a winner among the same three.
     pressPickButton();
-    await new Promise((r) => setTimeout(r, 1600));
+    await settled(run);
     const hand2 = run('window.SHELFCHECK_ROULETTE.currentHandIds');
     const overlap12 = hand2.filter((id) => hand1.includes(id));
     if (overlap12.length) fail(`Pressing the button a second time (NOPE) redealt a game from the just-rejected hand instead of walking to new ones: overlap ${JSON.stringify(overlap12)} (hand1=${JSON.stringify(hand1)}, hand2=${JSON.stringify(hand2)})`);
@@ -237,7 +245,7 @@ async function main() {
     // Third press: the 9-game pool has exactly 3 left unseen (9 - 3 - 3) -- must be exactly those,
     // with zero overlap against EITHER prior hand.
     pressPickButton();
-    await new Promise((r) => setTimeout(r, 1600));
+    await settled(run);
     const hand3 = run('window.SHELFCHECK_ROULETTE.currentHandIds');
     const overlap123 = hand3.filter((id) => hand1.includes(id) || hand2.includes(id));
     if (overlap123.length) fail(`A further NOPE press repeated an already-rejected game: overlap ${JSON.stringify(overlap123)}`);
@@ -249,7 +257,7 @@ async function main() {
     // Fourth press: the bag is exhausted (all 9 already seen) -- dealHand() must reset and
     // recycle rather than error or return an empty hand.
     pressPickButton();
-    await new Promise((r) => setTimeout(r, 1600));
+    await settled(run);
     const hand4 = run('window.SHELFCHECK_ROULETTE.currentHandIds');
     const bagAfterReset = run('window.SHELFCHECK_ROULETTE.sessionSeenIds');
     if (hand4.length !== 3 || !hand4.every((id) => nineIds.includes(id))) fail(`Bag-exhaustion NOPE press did not deal a valid 3-card hand from the 9 eligible games: ${JSON.stringify(hand4)}`);
@@ -262,7 +270,7 @@ async function main() {
     // across many consecutive presses, not just the first one.
     for (let i = 0; i < 5; i++) {
       pressPickButton();
-      await new Promise((r) => setTimeout(r, 1600));
+      await settled(run);
       const hand = run('window.SHELFCHECK_ROULETTE.currentHandIds');
       const winner = run('window.SHELFCHECK_ROULETTE.winnerId');
       if (hand.length !== 3 || winner == null || !hand.includes(winner)) { fail(`Repeated NOPE press ${i + 1} left an invalid state: hand=${JSON.stringify(hand)} winner=${winner}`); break; }
@@ -295,7 +303,7 @@ async function main() {
   console.log('--- dealing a new hand clears the previous winner ---');
   {
     run('window.SHELFCHECK_ROULETTE.pickForMe()');
-    await new Promise((r) => setTimeout(r, 1600));
+    await settled(run);
     if (run('window.SHELFCHECK_ROULETTE.winnerId') == null) fail('Test setup error: expected a winner to be set before dealing again');
     run('shelfRouletteDeal()');
     const winnerAfterDeal = run('window.SHELFCHECK_ROULETTE.winnerId');

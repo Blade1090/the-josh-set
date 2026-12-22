@@ -156,6 +156,17 @@ for (const [name, extra, why] of refusedCases) {
   r = run(dir);
   check(r.status === 1 && /verified row would be dropped/.test(r.stderr) && read(dir, 'hltb-v105-research.js') === layerAfter, 'deleting an imported owner decision without evidence is refused');
   fs.rmSync(dir, { recursive: true, force: true });
+  // 8c. ADD_SECONDARY_HLTB (hours read on another site that credits HowLongToBeat; curator ruling 2026-12-22).
+  const sec = { id: free.id, title: free.title, action: 'ADD_SECONDARY_HLTB', hltbId: 4242, main: 6, extras: null, completionist: 8, sourceName: 'Test Site', sourceUrl: 'https://example.com/game', evidence: 'test: shown by Test Site', approvedBy: 'test owner' };
+  const rowIn = (extra) => { const d = sandbox(withOwn(extra)), q = run(d), out = { r: q, row: rowsOf(read(d, 'hltb-v105-research.js')).find((x) => x[1] === free.title) }; fs.rmSync(d, { recursive: true, force: true }); return out; };
+  let s = rowIn([sec]);
+  check(s.r.status === 0 && JSON.stringify(s.row?.slice(2, 8)) === JSON.stringify([6, null, 8, 'SECONDARY_HLTB', null, 'HLTB:4242 via Test Site']), 'a secondary figure is stored as SECONDARY_HLTB with its source');
+  s = rowIn([sec, own]);
+  check(s.r.status === 0 && s.row?.[5] === 'OWNER_HLTB' && s.row?.[2] === 7.5, 'an owner reading replaces a secondary figure');
+  for (const [name, bad] of [['that claims HowLongToBeat as the page read', { sourceUrl: 'https://howlongtobeat.com/game/4242' }], ['without approval', { approvedBy: '' }], ['without a main figure', { main: null }], ['for an identity whose timing is already verified', (({ id, title }) => ({ id, title }))(qaRows.find((r) => r.class === 'VERIFIED' && !originalDecisions.decisions.some((x) => x.id === r.id)))]])
+    check(rowIn([{ ...sec, ...bad }]).r.status === 1, `a secondary figure ${name} is refused`);
+  { const d = sandbox(withOwn([{ ...sec, id: victim.id, title: victim.title }])), q = run(d), after = rowsOf(read(d, 'hltb-v105-research.js')); fs.rmSync(d, { recursive: true, force: true });
+    check(q.status === 0 && JSON.stringify(after) === JSON.stringify(originalRows), 'a secondary figure never replaces a GameEye timing'); }
   const ownerRefused = [
     ['ADD_OWNER_HLTB without versionCheck', { ...own, versionCheck: undefined }, /versionCheck must be/],
     ['ADD_OWNER_HLTB whose evidence does not cite the HLTB page', { ...own, evidence: 'test: looked it up' }, /evidence must cite howlongtobeat.com\/game\/4242/],

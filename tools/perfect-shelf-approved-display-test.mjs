@@ -99,10 +99,13 @@ for (const p of pinned.covers) {
 // ---- owner-approved originals
 const ledger = JSON.parse(fs.readFileSync('audit-out/cover-approval-ledger.json', 'utf8')).entries;
 const visibleLabel = new Set(); for (const l of [manual.fallback, runtime.fallback]) for (const x of l || []) visibleLabel.add(norm(x.title));
-const originals = pinned.originals || []; let origShown = 0, origLabelled = 0; const origReplaced = [];
+const originals = pinned.originals || []; let origShown = 0, origLabelled = 0; const origReplaced = [], origRetired = [];
 for (const p of originals) {
   const x = byId.get(p.id);
   const bad = (why) => problems.push(`original ${p.id} ${p.title}: ${why}`);
+  // Retired by a curator duplicate merge: the ledger must still hold the approval, and the keeper must show a cover.
+  const keeper = x?.set === 'EXCLUDED' ? keeperOf(x) : null;
+  if (keeper && ledger.some((e) => e.id === p.id && e.decision === 'APPROVE' && e.sha256 === p.sha256) && coverFor(keeper)) { origRetired.push(`${p.id}->${keeper.id}`); continue; }
   if (!x || x.set !== 'INCLUDED') { bad(`no longer INCLUDED (${x?.set || 'missing'})`); continue; }
   if (meta[p.id]) { origReplaced.push(p.id); continue; }   // a later owner approval moved it into the layer
   if (!ledger.some((e) => e.id === p.id && e.decision === 'APPROVE' && e.sha256 === p.sha256)) { bad('the ledger no longer holds this APPROVE'); continue; }
@@ -123,6 +126,6 @@ for (const p of originals) {
 
 for (const msg of problems) console.error('FAIL', msg);
 console.log(`approved covers pinned ${pinned.covers.length}, displayed as approved ${displayed}${FETCH ? `, remote bytes re-verified ${fetched}` : ''} (moved onto a merge keeper ${moved.length}${moved.length ? ` [${moved.join(', ')}]` : ''}), retired by a duplicate merge ${retired.length}${retired.length ? ` [${retired.join(', ')}]` : ''}`);
-console.log(`approved originals pinned ${originals.length}, displayed ${origShown} (${origLabelled} with a visible FALLBACK label), replaced through the layer ${origReplaced.length}${origReplaced.length ? ` [${origReplaced.join(', ')}]` : ''}`);
-if (problems.length || displayed + retired.length !== pinned.covers.length || origShown + origReplaced.length !== originals.length) { console.error(`APPROVED_DISPLAY_REGRESSION (${problems.length} problems)`); process.exit(1); }
+console.log(`approved originals pinned ${originals.length}, displayed ${origShown} (${origLabelled} with a visible FALLBACK label), replaced through the layer ${origReplaced.length}${origReplaced.length ? ` [${origReplaced.join(', ')}]` : ''}, retired by a duplicate merge ${origRetired.length}${origRetired.length ? ` [${origRetired.join(', ')}]` : ''}`);
+if (problems.length || displayed + retired.length !== pinned.covers.length || origShown + origReplaced.length + origRetired.length !== originals.length) { console.error(`APPROVED_DISPLAY_REGRESSION (${problems.length} problems)`); process.exit(1); }
 console.log(`APPROVED_DISPLAY_OK ${displayed}/${pinned.covers.length} originals ${origShown}/${originals.length}`);
