@@ -4,7 +4,7 @@
  "verifiedAt": "2026-12-22",
  "censusBuild": "shelfcheck-v253",
  "intake": "OGDB and Redump edition pages",
- "method": "Edition pages read directly. English is accepted only where the page lists languages for the same barcode or the same disc code (curator item 25). 3434 is recorded in notes: Redump lists its disc as Japanese only.",
+ "method": "Edition pages read directly. English is accepted only where the page lists languages for the same barcode or the same disc code (curator item 25). 3434 is recorded in notes: Redump lists its disc as Japanese only. Curator ruling 2026-12-22: a PlayStation Store page with the same product code is accepted as supporting English evidence when platform, region and edition match exactly, the code is tied to the boxed copy by a source other than the store, and nothing contradicts it. Those findings carry languageBasis store-code-match and are not disc verification.",
  "notes": [
   {
    "id": 3434,
@@ -12,40 +12,15 @@
    "finding": "Language: Japanese (PLJM 16745)"
   },
   {
-   "id": 3367,
-   "url": "https://store.playstation.com/en-gb/product/EP4293-CUSA33325_00-NEXO0000COMPLETE",
-   "finding": "Not accepted: the European PlayStation Store page for CUSA-33325, the same code as the boxed disc, lists English on screen, but it describes the download. Awaiting a curator ruling on disc-code matches."
-  },
-  {
-   "id": 3372,
-   "url": "https://store.playstation.com/en-gb/product/EP2552-CUSA26542_00-REVERIE0000000EU",
-   "finding": "Not accepted: the European PlayStation Store page for CUSA-26542, the same code as the boxed disc, lists English on screen, but it describes the download. Awaiting a curator ruling on disc-code matches."
-  },
-  {
    "id": 3376,
    "url": "https://store.playstation.com/en-gb/product/EP1121-CUSA03030_00-0000000000000000",
-   "finding": "Not accepted: the European PlayStation Store page for CUSA-03030, the same code as the boxed disc, lists English on screen, but it describes the download. Awaiting a curator ruling on disc-code matches."
-  },
-  {
-   "id": 3379,
-   "url": "https://store.playstation.com/en-gb/product/EP1302-CUSA04998_00-STEREDENN0000PXN",
-   "finding": "Not accepted: the European PlayStation Store page for CUSA-04998, the same code as the boxed disc, lists English on screen, but it describes the download. Awaiting a curator ruling on disc-code matches."
-  },
-  {
-   "id": 3416,
-   "url": "https://store.playstation.com/en-gb/product/EP3550-CUSA10501_00-HIGHWAYCOPSPS4EU",
-   "finding": "Not accepted: the European PlayStation Store page for CUSA-10501, the same code as the boxed disc, lists English on screen, but it describes the download. Awaiting a curator ruling on disc-code matches."
-  },
-  {
-   "id": 3420,
-   "url": "https://store.playstation.com/en-gb/product/EP8935-CUSA02744_00-STARTRAIL0000001",
-   "finding": "Not accepted: the European PlayStation Store page for CUSA-02744, the same code as the boxed disc, lists English on screen, but it describes the download. Awaiting a curator ruling on disc-code matches."
+   "finding": "Not accepted: the store page for CUSA-03030 lists English, but no source ties that code to our European box (EAN 5060264371075). Chromagi (https://chromagi.com/sony/ps4/cusa-03030/) records the code on an Australian disc with another barcode (5060264371112), so the edition does not match exactly."
   }
  ],
  "counts": {
-  "findings": 16,
-  "accepted": 16,
-  "englishYes": 16
+  "findings": 25,
+  "accepted": 25,
+  "englishYes": 25
  },
  "findings": [
   {
@@ -68,7 +43,8 @@
    },
    "url": "https://ogdb.eu/index.php?section=game&gameid=148608",
    "corroborating": [],
-   "reason": "OGDB page for the same barcode lists English text and English/Japanese voices. Quote: \"Textsprache im Spiel: Englisch\". Read on the live page 2026-12-22."
+   "reason": "OGDB page for the same barcode lists English text and English/Japanese voices. Quote: \"Textsprache im Spiel: Englisch\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3365.scout79-2026-12-22.1",
@@ -92,7 +68,8 @@
    "corroborating": [
     "https://redump.info/disc/129422"
    ],
-   "reason": "OGDB page for the same barcode and serial lists English text. Quote: \"Textsprache im Spiel: Englisch\". Read on the live page 2026-12-22."
+   "reason": "OGDB page for the same barcode and serial lists English text. Quote: \"Textsprache im Spiel: Englisch\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3396.scout79-2026-12-22.1",
@@ -114,7 +91,8 @@
    },
    "url": "https://ogdb.eu/index.php?section=game&gameid=156090",
    "corroborating": [],
-   "reason": "OGDB page for the same barcode lists English text and voices. Quote: \"Textsprache im Spiel: Arabisch, Chinesisch, Deutsch, Englisch\". Read on the live page 2026-12-22."
+   "reason": "OGDB page for the same barcode lists English text and voices. Quote: \"Textsprache im Spiel: Arabisch, Chinesisch, Deutsch, Englisch\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3401.scout79-2026-12-22.1",
@@ -136,7 +114,8 @@
    },
    "url": "https://ogdb.eu/index.php?section=game&gameid=153057",
    "corroborating": [],
-   "reason": "OGDB page for the same barcode and disc code lists English text. Quote: \"Textsprache im Spiel: Deutsch, Englisch\". Read on the live page 2026-12-22."
+   "reason": "OGDB page for the same barcode and disc code lists English text. Quote: \"Textsprache im Spiel: Deutsch, Englisch\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3405.scout79-2026-12-22.1",
@@ -158,7 +137,8 @@
    },
    "url": "https://ogdb.eu/index.php?section=game&gameid=102143",
    "corroborating": [],
-   "reason": "OGDB page for the same barcode lists English text and voices. Quote: \"Textsprache im Spiel: Deutsch, Englisch, Japanisch\". Read on the live page 2026-12-22."
+   "reason": "OGDB page for the same barcode lists English text and voices. Quote: \"Textsprache im Spiel: Deutsch, Englisch, Japanisch\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3414.scout79-2026-12-22.1",
@@ -180,7 +160,8 @@
    },
    "url": "https://ogdb.eu/index.php?section=game&gameid=153620",
    "corroborating": [],
-   "reason": "OGDB page for the same barcode lists English text. Quote: \"Textsprache im Spiel: Englisch\". Read on the live page 2026-12-22."
+   "reason": "OGDB page for the same barcode lists English text. Quote: \"Textsprache im Spiel: Englisch\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3419.scout79-2026-12-22.1",
@@ -202,7 +183,8 @@
    },
    "url": "https://ogdb.eu/index.php?section=game&gameid=106785",
    "corroborating": [],
-   "reason": "OGDB page for the same barcode lists English text and voices. Quote: \"Textsprache im Spiel: Deutsch, Englisch\". Read on the live page 2026-12-22."
+   "reason": "OGDB page for the same barcode lists English text and voices. Quote: \"Textsprache im Spiel: Deutsch, Englisch\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3421.scout79-2026-12-22.1",
@@ -224,7 +206,8 @@
    },
    "url": "https://ogdb.eu/index.php?section=game&gameid=119888",
    "corroborating": [],
-   "reason": "OGDB page for the press copy of the same disc code lists checked languages and states its content is identical to the retail version. Quote: \"Textsprache im Spiel: Deutsch, Englisch, Französisch, Spanisch\". Read on the live page 2026-12-22."
+   "reason": "OGDB page for the press copy of the same disc code lists checked languages and states its content is identical to the retail version. Quote: \"Textsprache im Spiel: Deutsch, Englisch, Französisch, Spanisch\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3424.scout79-2026-12-22.1",
@@ -248,7 +231,8 @@
    "corroborating": [
     "https://vgcollect.com/item/277362"
    ],
-   "reason": "OGDB page for the German box of the same disc code lists English text. Quote: \"Textsprache im Spiel: Chinesisch, Deutsch, Englisch\". Read on the live page 2026-12-22."
+   "reason": "OGDB page for the German box of the same disc code lists English text. Quote: \"Textsprache im Spiel: Chinesisch, Deutsch, Englisch\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3429.scout79-2026-12-22.1",
@@ -270,7 +254,8 @@
    },
    "url": "https://redump.info/disc/75797",
    "corroborating": [],
-   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Siyuansu Da Maoxian (Four Elements Adventure) | Languages: Chinese, English\". Read on the live page 2026-12-22 (curator items 23 and 25)."
+   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Siyuansu Da Maoxian (Four Elements Adventure) | Languages: Chinese, English\". Read on the live page 2026-12-22 (curator items 23 and 25).",
+   "languageBasis": "disc-record"
   },
   {
    "n": "3430.scout79-2026-12-22.1",
@@ -292,7 +277,8 @@
    },
    "url": "https://redump.info/disc/75797",
    "corroborating": [],
-   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Xukong Zhi Chong (Nihilumbra) | Languages: Chinese, English\". Read on the live page 2026-12-22 (curator items 23 and 25)."
+   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Xukong Zhi Chong (Nihilumbra) | Languages: Chinese, English\". Read on the live page 2026-12-22 (curator items 23 and 25).",
+   "languageBasis": "disc-record"
   },
   {
    "n": "3431.scout79-2026-12-22.1",
@@ -314,7 +300,8 @@
    },
    "url": "https://redump.info/disc/75797",
    "corroborating": [],
-   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Shengsjeng-Buxi (Life Goes On (and on and on)) | Languages: Chinese, English\". Read on the live page 2026-12-22 (curator items 23 and 25)."
+   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Shengsjeng-Buxi (Life Goes On (and on and on)) | Languages: Chinese, English\". Read on the live page 2026-12-22 (curator items 23 and 25).",
+   "languageBasis": "disc-record"
   },
   {
    "n": "1783.scout79-2026-12-22.1",
@@ -336,7 +323,8 @@
    },
    "url": "https://redump.info/disc/75797",
    "corroborating": [],
-   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Yinliang (Volume) | Languages: Chinese, English\". Read on the live page 2026-12-22 (curator items 23 and 25)."
+   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Yinliang (Volume) | Languages: Chinese, English\". Read on the live page 2026-12-22 (curator items 23 and 25).",
+   "languageBasis": "disc-record"
   },
   {
    "n": "1736.scout79-2026-12-22.1",
@@ -358,7 +346,8 @@
    },
    "url": "https://redump.info/disc/75797",
    "corroborating": [],
-   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Chaoji Lianjiwang (Super Comboman) | Languages: English\". Read on the live page 2026-12-22 (curator items 23 and 25)."
+   "reason": "Redump page for this exact disc lists the game and its languages. Quote: \"Chaoji Lianjiwang (Super Comboman) | Languages: English\". Read on the live page 2026-12-22 (curator items 23 and 25).",
+   "languageBasis": "disc-record"
   },
   {
    "n": "3371.scout79-2026-12-22.2",
@@ -380,7 +369,8 @@
    },
    "url": "https://www.games2egypt.com/Product/18704/numantia-ps4",
    "corroborating": [],
-   "reason": "Shop page carrying EAN 8437015294117 for the boxed PS4 copy. Quote: \"Language, Subtitle Language & Spoken Language English\". Read on the live page 2026-12-22."
+   "reason": "Shop page carrying EAN 8437015294117 for the boxed PS4 copy. Quote: \"Language, Subtitle Language & Spoken Language English\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
   },
   {
    "n": "3415.scout79-2026-12-22.2",
@@ -402,7 +392,271 @@
    },
    "url": "https://www.vgnysoft.com/product-page/restless-night-playstation-4",
    "corroborating": [],
-   "reason": "Seller page for UPC 198715741629. Quote: \"Languages: English\". Read on the live page 2026-12-22."
+   "reason": "Seller page for UPC 198715741629. Quote: \"Languages: English\". Read on the live page 2026-12-22.",
+   "languageBasis": "edition-source"
+  },
+  {
+   "n": "3372.scout79-2026-12-22.2",
+   "queue": "scout-79-cleanup",
+   "id": 3372,
+   "title": "Reverie Knights Tactics",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "languageBasis": "store-code-match",
+   "identifiers": "EAN 5055957703189; CUSA-26542",
+   "proposed": {
+    "result_code": "english_supported_by_product_code",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "supporting",
+    "product": "Reverie Knights Tactics, European PS4 edition"
+   },
+   "url": "https://store.playstation.com/en-gb/product/EP2552-CUSA26542_00-REVERIE0000000EU",
+   "corroborating": [],
+   "productCodeMatch": {
+    "code": "CUSA-26542",
+    "storeUrl": "https://store.playstation.com/en-gb/product/EP2552-CUSA26542_00-REVERIE0000000EU",
+    "physicalCodeSource": {
+     "url": "https://www.pricecharting.com/game/3289076",
+     "barcode": "5055957703189",
+     "quote": "Model Number: #CUSA-26542; EAN / GTIN: 5055957703189 (search-index text; the page itself refuses automated reading)"
+    },
+    "platform": "PS4",
+    "region": "EU",
+    "edition": "standard game, same title",
+    "contradictingEvidence": "none found"
+   },
+   "reason": "The PlayStation Store page for CUSA-26542 (PS4, Europe) lists screen languages: Chinese (Simplified), English, German, Japanese, Portuguese (Brazil), Russian; voice English. The boxed copy's barcode and code are paired by PriceCharting. The North American store code differs (CUSA-26545). The store page describes the download; the disc's own language list has not been checked. Read 2026-12-22."
+  },
+  {
+   "n": "3406.scout79-2026-12-22.2",
+   "queue": "scout-79-cleanup",
+   "id": 3406,
+   "title": "Speed Limit",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "languageBasis": "store-code-match",
+   "identifiers": "EAN 4260650742019; CUSA-25851",
+   "proposed": {
+    "result_code": "english_supported_by_product_code",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "supporting",
+    "product": "Speed Limit, European PS4 edition"
+   },
+   "url": "https://store.playstation.com/en-gb/product/EP5438-CUSA25851_00-6530096655750954",
+   "corroborating": [],
+   "productCodeMatch": {
+    "code": "CUSA-25851",
+    "storeUrl": "https://store.playstation.com/en-gb/product/EP5438-CUSA25851_00-6530096655750954",
+    "physicalCodeSource": {
+     "url": "https://ogdb.eu/index.php?section=game&gameid=139896",
+     "barcode": "4260650742019",
+     "quote": "CUSA-25851 / Barcode: 4260650742019"
+    },
+    "platform": "PS4",
+    "region": "EU",
+    "edition": "standard game, same title",
+    "contradictingEvidence": "none found"
+   },
+   "reason": "The PlayStation Store page for CUSA-25851 (PS4, Europe) lists screen languages: Chinese, English, French, German, Italian, Japanese, Korean, Portuguese (Brazil), Russian, Spanish. OGDB pairs the boxed copy's barcode and code but gives no languages. Other regions use other codes (CUSA-25849, CUSA-25850). The store page describes the download; the disc's own language list has not been checked. Read 2026-12-22."
+  },
+  {
+   "n": "3416.scout79-2026-12-22.2",
+   "queue": "scout-79-cleanup",
+   "id": 3416,
+   "title": "Police Chase",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "languageBasis": "store-code-match",
+   "identifiers": "EAN 4020636153099; CUSA-10501",
+   "proposed": {
+    "result_code": "english_supported_by_product_code",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "supporting",
+    "product": "Police Chase, European PS4 edition"
+   },
+   "url": "https://store.playstation.com/en-gb/product/EP3550-CUSA10501_00-HIGHWAYCOPSPS4EU",
+   "corroborating": [],
+   "productCodeMatch": {
+    "code": "CUSA-10501",
+    "storeUrl": "https://store.playstation.com/en-gb/product/EP3550-CUSA10501_00-HIGHWAYCOPSPS4EU",
+    "physicalCodeSource": {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/police-chase",
+     "barcode": "4020636153099",
+     "quote": "EAN 4020636153099 with model CUSA-10501 (read 2026-12-21)"
+    },
+    "platform": "PS4",
+    "region": "EU",
+    "edition": "standard game, same title",
+    "contradictingEvidence": "none found"
+   },
+   "reason": "The PlayStation Store page for CUSA-10501 (PS4, Europe) lists screen languages: English, French, German, Italian, Spanish. The boxed copy's barcode and code are paired by PriceCharting's PAL page. The store page describes the download; the disc's own language list has not been checked. Read 2026-12-22."
+  },
+  {
+   "n": "3420.scout79-2026-12-22.2",
+   "queue": "scout-79-cleanup",
+   "id": 3420,
+   "title": "Realms of Arkania: Star Trail",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "languageBasis": "store-code-match",
+   "identifiers": "EAN 4020636133138; CUSA-02744",
+   "proposed": {
+    "result_code": "english_supported_by_product_code",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "supporting",
+    "product": "Realms of Arkania: Star Trail, European PS4 edition"
+   },
+   "url": "https://store.playstation.com/en-gb/product/EP8935-CUSA02744_00-STARTRAIL0000001",
+   "corroborating": [],
+   "productCodeMatch": {
+    "code": "CUSA-02744",
+    "storeUrl": "https://store.playstation.com/en-gb/product/EP8935-CUSA02744_00-STARTRAIL0000001",
+    "physicalCodeSource": {
+     "url": "https://www.pricecharting.com/game/pal-playstation-4/realms-of-arkania-star-trail",
+     "barcode": "4020636133138",
+     "quote": "EAN 4020636133138 with model CUSA-02744 (read 2026-12-21)"
+    },
+    "platform": "PS4",
+    "region": "EU",
+    "edition": "standard game, same title",
+    "contradictingEvidence": "none found"
+   },
+   "reason": "The PlayStation Store page for CUSA-02744 (PS4, Europe) lists screen languages: English, German. The boxed copy's barcode and code are paired by PriceCharting's PAL page. The box names UIG Entertainment; the store names Iridium Media Group. The store page describes the download; the disc's own language list has not been checked. Read 2026-12-22."
+  },
+  {
+   "n": "3367.scout79-2026-12-22.2",
+   "queue": "scout-79-cleanup",
+   "id": 3367,
+   "title": "Nexomon",
+   "package": "Nexomon + Nexomon: Extinction - Complete Collection",
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "languageBasis": "edition-source",
+   "identifiers": "EAN 5060690796381; CUSA-33325",
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified",
+    "product": "Nexomon, boxed European PS4 edition"
+   },
+   "url": "https://ogdb.eu/index.php?section=game&gameid=165578",
+   "corroborating": [
+    "https://store.playstation.com/en-gb/product/EP4293-CUSA33325_00-NEXO0000COMPLETE"
+   ],
+   "reason": "OGDB page for the boxed PS4 edition with this barcode and product code. In-game text: Chinese, German, English, French, Korean, Spanish. Read on the live page 2026-12-22."
+  },
+  {
+   "n": "3375.scout79-2026-12-22.2",
+   "queue": "scout-79-cleanup",
+   "id": 3375,
+   "title": "Space Blaze",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "languageBasis": "edition-source",
+   "identifiers": "EAN 4020636136221; CUSA-13708",
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified",
+    "product": "Space Blaze, boxed European PS4 edition"
+   },
+   "url": "https://ogdb.eu/index.php?section=game&gameid=131022",
+   "corroborating": [],
+   "reason": "OGDB page for the boxed PS4 edition with this barcode and product code. In-game text: German, English, French, Italian, Polish, Portuguese, Russian, Spanish, Turkish. Read on the live page 2026-12-22."
+  },
+  {
+   "n": "3379.scout79-2026-12-22.2",
+   "queue": "scout-79-cleanup",
+   "id": 3379,
+   "title": "Steredenn: Binary Stars",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "languageBasis": "edition-source",
+   "identifiers": "EAN 4260558696223; CUSA-04998",
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified",
+    "product": "Steredenn: Binary Stars, boxed European PS4 edition"
+   },
+   "url": "https://ogdb.eu/index.php?section=game&gameid=115209",
+   "corroborating": [
+    "https://store.playstation.com/en-gb/product/EP1302-CUSA04998_00-STEREDENN0000PXN"
+   ],
+   "reason": "OGDB page for the boxed PS4 edition with this barcode and product code. In-game text: Chinese, German, English, French, Italian, Japanese, Korean, Portuguese, Russian, Spanish. Read on the live page 2026-12-22."
+  },
+  {
+   "n": "3417.scout79-2026-12-22.2",
+   "queue": "scout-79-cleanup",
+   "id": 3417,
+   "title": "Stardust Galaxy Warriors: Stellar Climax",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "languageBasis": "edition-source",
+   "identifiers": "EAN 4260558692188; CUSA-12818",
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified",
+    "product": "Stardust Galaxy Warriors: Stellar Climax, boxed European PS4 edition"
+   },
+   "url": "https://ogdb.eu/index.php?section=game&gameid=116939",
+   "corroborating": [],
+   "reason": "OGDB page for the boxed PS4 edition with this barcode and product code. In-game text: English. Read on the live page 2026-12-22."
+  },
+  {
+   "n": "3418.scout79-2026-12-22.2",
+   "queue": "scout-79-cleanup",
+   "id": 3418,
+   "title": "The Touryst",
+   "package": null,
+   "decision": "accepted",
+   "region": "EU",
+   "market": "PAL",
+   "english": "yes",
+   "languageBasis": "edition-source",
+   "identifiers": "EAN 0604565505347; CUSA-27265",
+   "proposed": {
+    "result_code": "english_stated",
+    "region": "EU",
+    "english": "yes",
+    "certainty": "verified",
+    "product": "The Touryst, boxed European PS4 edition"
+   },
+   "url": "https://ogdb.eu/index.php?section=game&gameid=161577",
+   "corroborating": [],
+   "reason": "OGDB page for the boxed PS4 edition with this barcode and product code. In-game text: German, English, French, Spanish. Read on the live page 2026-12-22."
   }
  ]
 }
