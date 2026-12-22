@@ -6,7 +6,7 @@ import fs from 'node:fs';
 const J = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const host = (u) => { try { return new URL(u).host.replace(/^www\./, ''); } catch { return '?'; } };
 // English counts only from a page about the physical edition (retailer/publisher/distributor/disc dump/disc test).
-const NOT_EDITION = /(^|\.)(store\.playstation\.com|esrb\.org|gematsu\.com|allegrolokalnie\.pl|gamespress\.com|ogdb\.eu|ebay\.[a-z.]+|steampowered\.com)$/;
+const NOT_EDITION = /(^|\.)(store\.playstation\.com|esrb\.org|gematsu\.com|allegrolokalnie\.pl|gamespress\.com|ogdb\.eu|ebay\.[a-z.]+|redump\.info|(www\.)?doesitplay\.org|steampowered\.com)$/;
 const HOLD = {
   'Outbreak': 'Disc confirmed (UPC 819976026279), but that all five games are on it comes only from search-result text; the LRG page was rate-limited.',
   'Outbreak: Epidemic': 'Same five-game disc as Outbreak; contents not read from a live page.',

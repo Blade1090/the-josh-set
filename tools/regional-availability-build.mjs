@@ -328,7 +328,7 @@ const recordFor = (x) => {
   for (const R of REGIONS) {
     const list = ev[R] || [];
     regions[R] = list.length
-      ? { status: 'confirmed', ...(ENGLISH[R] || {}), ...(ENGLISH[R]?.english !== 'yes' && list.some((e) => e.match === 'verified' && e.english === 'yes') ? { english: 'yes', basis: 'English stated for this edition (verified research)' } : {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
+      ? { status: 'confirmed', ...(R === 'ASIA' && list.every((e) => e.match === 'verified' && e.english !== 'yes' && !/asian-english-playstation-4/.test(e.url || '')) ? { english: 'unknown', basis: 'Asian release; English not stated for this edition' } : ENGLISH[R] || {}), ...(ENGLISH[R]?.english !== 'yes' && list.some((e) => e.match === 'verified' && e.english === 'yes') ? { english: 'yes', basis: 'English stated for this edition (verified research)' } : {}), evidence: list.map(({ files, ...e }) => ({ ...e, file: files[0] })) }
       : { status: 'unknown' };
   }
   if (regions.US.status === 'unknown' && regions.NA.status === 'confirmed') regions.US.note = 'North American listing only; US-specific release not separately verified.';

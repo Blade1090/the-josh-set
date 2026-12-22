@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-22",
- "censusBuild": "shelfcheck-v252",
+ "censusBuild": "shelfcheck-v253",
  "censusIncluded": 2977,
  "pricingRefreshScan": {
   "file": "C:/Users/josh/Documents/the-josh-set/audit-out/price-refresh-report.json",
@@ -35,6 +35,17 @@
     "findings": 21,
     "englishYes": 21,
     "corroborating": 0
+   }
+  },
+  {
+   "file": "regional/research-results-english-pass4-2026-12-21-verified.json",
+   "verifiedAt": "2026-12-21",
+   "counts": {
+    "findings": 45,
+    "accepted": 45,
+    "englishYes": 45,
+    "corroborating": 0,
+    "skipped": 0
    }
   },
   {
@@ -125,7 +136,7 @@
    "counts": {
     "findings": 83,
     "identities": 74,
-    "englishYes": 37
+    "englishYes": 33
    }
   },
   {
@@ -292,21 +303,21 @@
   "excludedIdentitiesWithEvidence": 105
  },
  "evidenceBySource": {
-  "pricecharting-url": 131,
-  "research-ledger": 638,
+  "pricecharting-url": 126,
+  "research-ledger": 682,
   "pricecharting-census-sweep": 443,
   "pricecharting-price-record": 690,
   "pricecharting-refresh-scan": 4082,
-  "verified-research": 590,
+  "verified-research": 628,
   "gamestop-us-catalog": 1497
  },
  "evidenceByMatch": {
-  "exact": 2608,
-  "package": 253,
-  "bound": 3824,
+  "exact": 2602,
+  "package": 254,
+  "bound": 3868,
   "exact-included": 15,
   "edition": 770,
-  "verified": 579,
+  "verified": 617,
   "verified-package": 11,
   "merged-identity": 11
  },
