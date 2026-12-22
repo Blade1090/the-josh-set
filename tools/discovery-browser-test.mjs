@@ -45,6 +45,9 @@ try {
   });
   assert.deepEqual(r.eng, r.indep, 'brief example query matches an independent computation');
   assert.equal(r.legacyLikely, r.eng.length, 'legacy "likely" English filter no longer infers English from PAL');
+  const eng = await page.evaluate(() => { const say = (n) => items.filter((x) => x.set === 'INCLUDED' && SHELFCHECK_DISCOVERY_TAGS.ids[x.id]?.[2] === n).map((x) => SHELFCHECK_EDITION_INFO.info(x).status.map((s) => s.text).join('|')); return { stated: say(2), supported: say(3) }; });
+  assert.ok(eng.supported.length && eng.supported.every((t) => !/confirmed/.test(t)), 'store-code matches are never worded as confirmed English');
+  assert.ok(eng.supported.some((t) => /English supported/.test(t)) && eng.stated.some((t) => /English-playable import confirmed/.test(t)), 'supported and confirmed English are worded differently');
   assert.equal(r.palOnly, 0, 'English filter never admits a game without edition-specific English evidence');
   assert.equal(r.notOwned + r.ownedN, r.all, 'owned + not owned = any');
   assert.equal(r.all, r.inc, 'any = in-scope INCLUDED minus personal rejections');

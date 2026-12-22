@@ -37,7 +37,7 @@
   const label=t=>LABEL[t]||t.replace(/-/g,' ').replace(/^./,c=>c.toUpperCase());
   const REGION={US:'United States',NA:'North America',EU:'Europe',JP:'Japan',ASIA:'Asia'};
   const OWN={not:'Not owned',any:'All games',owned:'Owned'};
-  const ENG={any:'Any',stated:'English confirmed for the edition'};
+  const ENG={any:'Any',stated:'English confirmed or supported'};
   const LPL={any:'Any','any-lp':'Has a limited-print edition','only-lp':'Limited print only (no verified standard retail)',numbered:'Numbered limited print',none:'No limited-print edition on record'};
   const SORT={shuffle:'Shuffle (unseen first)',shortest:'Shortest first',cheapest:'Cheapest first',verdict:'Curator verdict',title:'Title A–Z'};
 
@@ -55,7 +55,7 @@
     if(f.noNA&&(!r||(r&(RB.US|RB.NA|RB.CA))))return false;
     if(f.regionUnknown&&r)return false;
     const eng=T().ids[x.id]?.[2]||0;
-    // English counts only with edition-specific evidence (2). A PAL release alone (1) is unverified, never English;
+    // English counts only with edition-specific evidence (2) or a store page with the same product code (3). A PAL release alone (1) is unverified, never English;
     // the legacy 'likely' value is treated as 'stated'.
     if((f.eng==='stated'||f.eng==='likely')&&eng<2)return false;
     const lp=LP().ids[x.id];
@@ -193,7 +193,7 @@
 <h4>Price</h4><div class="row">Under $<input type="number" min="0" id="dPMax" value="${E(F.pMax)}" placeholder="any" aria-label="Maximum price"></div><p class="hint">Games without a known length or price are left out while these are set.</p>`,
       region:`<h4>Confirmed physical release in</h4><div class="chips">${Object.entries(REGION).map(([k,l])=>chip('regionHas',k,l,F.regionHas.includes(k))).join('')}</div>
 <h4>Evidence</h4><div class="chips">${chip('noNA','1','No verified North American physical release',F.noNA)}${chip('regionUnknown','1','Regional information unknown',F.regionUnknown)}</div>
-<h4>English</h4><div class="chips">${Object.entries(ENG).map(([v,l])=>chip('eng',v,l,F.eng===v)).join('')}</div><p class="hint">English counts as confirmed only where it is stated for that specific edition. A European (PAL) release alone is English unverified.</p>
+<h4>English</h4><div class="chips">${Object.entries(ENG).map(([v,l])=>chip('eng',v,l,F.eng===v)).join('')}</div><p class="hint">English is confirmed only where it is stated for that specific edition, and supported where the PlayStation Store lists it under the same product code. A European (PAL) release alone is English unverified.</p>
 <p class="hint">Regions list confirmed physical PS4 releases only. A missing region means it is not verified yet, not that the game was never released there, and no filter here means “exclusive”.</p>`,
       lp:`<h4>Limited-print editions</h4><div class="chips">${Object.entries(LPL).map(([v,l])=>chip('lp',v,l,F.lp===v)).join('')}</div><p class="hint">“Limited print only” means no standard retail edition has been verified yet.</p>`,
       sim:`<h4>Games similar to</h4><input type="search" id="dSim" list="dSimList" value="${E(F.similar)}" placeholder="Type a game title"><datalist id="dSimList">${items.filter(x=>x.set==='INCLUDED').map(x=>`<option value="${E(x.title)}">`).join('')}</datalist><p class="hint" id="dSimWhy"></p>`,
@@ -211,7 +211,7 @@
     for(const k of F.regionHas)add(`Physical in ${REGION[k]}`,()=>F.regionHas=F.regionHas.filter(x=>x!==k));
     if(F.noNA)add('No verified N. American release',()=>F.noNA=false);
     if(F.regionUnknown)add('Region unknown',()=>F.regionUnknown=false);
-    if(F.eng!=='any')add('English confirmed',()=>F.eng='any');
+    if(F.eng!=='any')add('English confirmed or supported',()=>F.eng='any');
     if(F.lp!=='any')add(LPL[F.lp],()=>F.lp='any');
     if(F.similar)add(`Similar to ${base?base.title:F.similar}`,()=>F.similar='');
     return a;
