@@ -227,7 +227,7 @@ const TW = JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/tweak-00
 const CL = new Map(JSON.parse(fs.readFileSync('audit-out/perfect-shelf/recovery/replace-classification.json', 'utf8')).entries.map((e) => [e.id, e]));
 const REPLACE_TYPES = ['REPLACE', 'REPLACE_SOURCE', 'TWEAK_CURRENT'];
 await test('batch 001: tweak and replacement batches partition every REPLACE-type owner decision', () => {
-  const owner = [...ledger.values()].filter((e) => REPLACE_TYPES.includes(e.decision)).map((e) => e.id).sort((a, b) => a - b);
+  const owner = [...ledger.values()].filter((e) => REPLACE_TYPES.includes(e.decision) && e.decidedAt <= '2026-12-11' /* batch 001's own decisions; later ones belong to later batches */).map((e) => e.id).sort((a, b) => a - b);
   assert.deepEqual([...CL.keys()].sort((a, b) => a - b), owner, 'every REPLACE-type decision is classified');
   const tw = TW.units.map((u) => u.id), rp = C.units.map((u) => u.id);
   assert.equal(tw.filter((id) => rp.includes(id)).length, 0, 'no identity is in both batches');
@@ -297,6 +297,18 @@ await test('batch 001: research log records an outcome for every target and sour
 // ---- promotion of owner-ACCEPTed candidates (tools/perfect-shelf-promote.mjs) ------------------------
 const layerSrc = fs.readFileSync('cover-perfect-shelf.js', 'utf8');
 const layerWin = {}; vm.runInNewContext(layerSrc, { window: layerWin });
+// Identity that displays each approval: itself, the keeper of a curator duplicate merge when the owner moved the front there
+// (displayAs), or none (merged away; its record is kept but nothing displays it).
+const shownIds = async () => {
+  const { loadRuntimeCensus } = await import('./lib/runtime-census.mjs'); const { byId } = await loadRuntimeCensus({ repo: process.cwd() }); const out = new Map();
+  for (const [id, m] of Object.entries(META)) {
+    const x = byId.get(Number(id)); if (x?.set === 'INCLUDED') { out.set(Number(id), m); continue; }
+    const k = /^DUPLICATE_IDENTITY — same playable game as canonical identity (\d+)/.exec(x?.cleanupReason || '');
+    assert.ok(k && byId.get(Number(k[1]))?.set === 'INCLUDED', `${id} left the census without a duplicate merge`);
+    if (m.displayAs) { assert.equal(m.displayAs.id, Number(k[1])); out.set(m.displayAs.id, m); }
+  }
+  return out;
+};
 const META = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_META)), LCOVERS = JSON.parse(JSON.stringify(layerWin.SHELFCHECK_PERFECT_SHELF_COVERS));
 const ownerList = (f) => { const e = JSON.parse(fs.readFileSync(f, 'utf8')).entries; return Array.isArray(e) ? e : Object.values(e); };
 const DECISION_BATCHES = fs.readdirSync('audit-out/perfect-shelf/recovery').filter((f) => /^(tweak|replace|rectify)-\d+(?:-\d+)?-owner-decisions\.json$/.test(f))
@@ -318,7 +330,7 @@ const ACCEPTS = [...new Map(DECISION_BATCHES.filter((b) => PROMOTED.has(b.batch)
 // or failed the overnight visual inspection may carry the first owner decision on an identity (no earlier ledger
 // decision); same rule as tools/perfect-shelf-recovery-accept.mjs. Read from the batch file itself.
 const FIRST_DECISION_BUCKETS = ['missing artwork', 'synthetic recreation / hidden key art',
-  'detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)', 'overnight'];
+  'detector-verified but below the owner standard on visual inspection (overnight 2026-12-14)', 'overnight', 'owner approval page'];
 const FLAGGED_FIRST = new Set();
 for (const f of fs.readdirSync('audit-out/perfect-shelf/recovery').filter((x) => /^(replace|rectify)-\d+-candidates\.json$/.test(x))) {
   const b = f.replace('-candidates.json', '');
@@ -345,6 +357,11 @@ await test('promotion: stored derived images (crops and perspective corrections)
   const src = JSON.parse(fs.readFileSync('covers/ps4/SOURCES.json', 'utf8')).covers;
   for (const [id, m] of Object.entries(META)) {
     if (!m.url.startsWith('covers/')) { assert.match(m.url, /^https:\/\//); continue; }
+    if (src[id].storedExact) { // the exact approved remote file, kept here because its host serves browsers other bytes
+      assert.equal(m.url, src[id].file); assert.match(m.url, new RegExp(`^covers/ps4/${id}\\.(png|jpg)$`)); assert.equal(m.derivedFrom, undefined); assert.match(src[id].original, /^https:\/\//);
+      for (const h of [sha256(fs.readFileSync(m.url)), src[id].sha256, src[id].originalSha256]) assert.equal(h, m.sha256, `${id} exact approved bytes`);
+      continue;
+    }
     assert.equal(m.url, src[id].file || `covers/ps4/${id}.jpg`); assert.equal(sha256(fs.readFileSync(m.url)), m.sha256, `${id} bytes`);
     if (src[id].file) { // a correction of a curated original is stored beside it; the original is kept byte-for-byte
       assert.equal(src[id].file, `covers/ps4/${id}-perfect-shelf.jpg`); assert.equal(src[id].keptOriginal, `covers/ps4/${id}.jpg`);
@@ -372,13 +389,14 @@ await test('promotion: the owner layer loads last in the app and wins in every a
 await test('promotion: a title like "Constructor" never matches an inherited object property', async () => {
   const rows = JSON.parse(fs.readFileSync('audit-out/cover-source-audit.json', 'utf8')).rows;
   const owner = rows.filter((r) => r.source === 'OWNER_APPROVED');
-  assert.deepEqual(owner.map((r) => r.id).sort((a, b) => a - b), Object.keys(META).map(Number).sort((a, b) => a - b));
-  for (const r of owner) assert.equal(r.url, META[r.id].url);
+  const shown = await shownIds();
+  assert.deepEqual(owner.map((r) => r.id).sort((a, b) => a - b), [...shown.keys()].sort((a, b) => a - b));
+  for (const r of owner) assert.equal(r.url, shown.get(r.id).url);
 });
-await test('promotion: every promoted identity is GOOD as owner-approved, displayed, and never replaced by a recreated cover', () => {
+await test('promotion: every promoted identity is GOOD as owner-approved, displayed, and never replaced by a recreated cover', async () => {
   const rows = new Map(JSON.parse(fs.readFileSync('audit-out/cover-visual-audit.json', 'utf8')).rows.map((r) => [r.id, r]));
-  for (const id of Object.keys(META).map(Number)) {
-    const r = rows.get(id); assert.equal(r.qualityState, 'GOOD', `${id}`); assert.equal(r.reasonCode, 'owner_approved_front'); assert.equal(r.sha256, META[id].sha256); assert.equal(r.displayTier, 'GOOD');
+  for (const [id, m] of await shownIds()) {
+    const r = rows.get(id); assert.equal(r.qualityState, 'GOOD', `${id}`); assert.equal(r.reasonCode, 'owner_approved_front'); assert.equal(r.sha256, m.sha256); assert.equal(r.displayTier, 'GOOD');
   }
   const py = fs.readFileSync('tools/cover-visual-audit.py', 'utf8');
   assert.match(py, /if got and got==OWNER_SHA\.get\(url\):/, 'owner approval only holds for the reviewed bytes');
@@ -577,7 +595,7 @@ await test('campaign: no image (sha256) is offered in two galleries, and new gal
       assert.ok(!seen.has(key) || carried, `${f} re-offers ${u.id} ${c.sha256.slice(0, 10)} first offered in ${seen.get(key)}`);
       seen.set(key, f);
       // An earlier offer the owner later approved (it is shown now because of that approval) is history, not a re-offer.
-      const approvedNow = META[u.id]?.sha256 === c.sha256;
+      const approvedNow = META[u.id]?.sha256 === c.sha256 || u.bucket === 'owner approval page';   // that page asks for a first decision on the current cover
       if (n >= 2 && f.startsWith('replace') && !approvedNow) assert.notEqual(c.sha256, shown.get(u.id), `${f} offers the image already shown for ${u.id}`);
     }
   }
