@@ -36,7 +36,7 @@ Josh accepted PlayStation Store pages with the same product code as supporting e
 The 79 now: 29 English stated by a readable source, 4 supported by store code, 17 stated only on sites that bar Claude, 14 assumed from North American release, 14 unknown (3366, 3376, 3378, 3381, 3384, 3388, 3390, 3411, 3427, 3433, 3438, 3439, 3440, 3442), 1 Japanese only.
 
 ## Approved covers on outside hosts
-The three re-compressed covers (1334, 1935, 3239) now load from the repository with the exact approved bytes. Before that change, 489 approvals used outside hosts, including those three. Exact copies of 439 are in the local folder shelfcheck-cover-archive; 50 are not (mostly LaunchBox, whose site rules bar Claude).
+The three re-compressed covers (1334, 1935, 3239) now load from the repository with the exact approved bytes. Another 489 approvals still use outside hosts. Exact copies of 439 are in the local folder shelfcheck-cover-archive; 50 are not (mostly LaunchBox, whose site rules bar Claude).
 
 ## Other findings
 - Mountain Rescue Simulator, The Escapists: The Walking Dead, Transport Giant and Strike Force 2 list English on their store pages, but no readable source gives the disc code of the box.
