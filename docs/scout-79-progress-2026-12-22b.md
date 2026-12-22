@@ -14,8 +14,8 @@ All 68 approvals matched an image that was offered, by address and fingerprint. 
 ## Counts for the 79
 | | Before | Now | Still open |
 |---|---|---|---|
-| Covers approved by Josh | 2 | 70 | 9 |
-| Covers showing in the app | 56 | 71 (70 approved, plus 3419's current photo) | 8 show nothing; candidates are in part 2 |
+| Covers approved by Josh | 2 | 78 | 1 (3419) |
+| Covers showing in the app | 56 | 79 (78 approved, plus 3419's current photo) | 0 |
 | Dossiers checked | 74 | 79 | 0 |
 | Playtime | 38 | 62 (24 labelled secondary) | 17 |
 | Price | 55 | 55 | 24 |
@@ -46,3 +46,6 @@ The three re-compressed covers (1334, 1935, 3239) now load from the repository w
 - **Cover page:** the returned HTML is identical to the one sent and holds no decisions. Nothing was approved from it.
 - **Playtime:** 29 of the 41 missing games have figures credited to HowLongToBeat on other sites. All were checked on the live pages; one completionist figure differed by half an hour. 24 include a main-story time. Josh approved the 24 as labelled secondary figures; they are in the v254 candidate. 62 of the 79 now have a main-story time (38 from GameEye, 24 secondary) and 17 do not: 3366, 3371, 3372, 3373, 3375, 3389, 3390, 3391, 3400, 3407, 3410, 3415, 3416, 3425, 3426, 3438, 3442.
 - **Prices:** the package marks all 24 as having no verified complete-in-box sale, so all 24 stay missing.
+
+## Part 2 covers applied
+Josh approved all eight on 2026-12-22 (batch replace-048). Every approved Scout cover was checked in the running candidate app: 78 of 78 shown with the exact approved bytes. Whole census of 2,982: 2,956 good, 22 recreated, 2 fallback, 2 blank.
