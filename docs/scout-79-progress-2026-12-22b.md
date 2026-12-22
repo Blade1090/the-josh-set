@@ -41,3 +41,8 @@ The three re-compressed covers (1334, 1935, 3239) now load from the repository w
 ## Other findings
 - Mountain Rescue Simulator, The Escapists: The Walking Dead, Transport Giant and Strike Force 2 list English on their store pages, but no readable source gives the disc code of the box.
 - Item 24 (Larry Saga) and item 22 (Truth Is Out There pack) still lack a second source for what is on the disc.
+
+## Research package and part 2 page returned by Josh
+- **Cover page:** the returned HTML is identical to the one sent and holds no decisions. Nothing was approved from it.
+- **Playtime:** 29 of the 41 missing games have figures credited to HowLongToBeat on other sites. All were checked on the live pages; one completionist figure differed by half an hour. 24 include a main-story time. Not applied: saved in `audit-out/hltb-secondary-candidates-2026-12-22.json` on the v254 branch, waiting for a ruling.
+- **Prices:** the package marks all 24 as having no verified complete-in-box sale, so all 24 stay missing.
