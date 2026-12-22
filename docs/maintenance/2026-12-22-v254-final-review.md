@@ -1,6 +1,6 @@
-# v254: final review before deployment (2026-12-22)
+# v254: final review and release record (2026-12-22)
 
-Branch `dev/collector-features-2026-12-20`, which contains production v253. **Not deployed.** This replaces `2026-12-22-v254-review.md`.
+Branch `dev/collector-features-2026-12-20`, which contains production v253. **Deployed 2026-12-22 on Josh's approval** (`main` 28c0794). This replaces `2026-12-22-v254-review.md`.
 
 ## Census: 2,977
 
@@ -76,3 +76,7 @@ Saved searches and price targets in Discover, both included in backups (`v254-sc
 ## Deployment
 
 Merge this branch into `main`; GitHub Pages publishes it. To undo, revert that merge and publish under a new build name.
+
+## Production check
+
+All 40 changed files on the live site were byte-identical to the tested commit. A synthetic profile on the live app showed 2,977 games, merged marks on the kept entries, the rejection left in place, and the v254 worker serving the app offline, with no page errors.
