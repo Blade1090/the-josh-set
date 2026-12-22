@@ -75,3 +75,7 @@ It was excluded because "no physical PS4 release exists". OGDB lists a boxed Ger
 - Deferred: the exclusion, four merges, edition corrections and the other approved label and language updates.
 - Paused: new features, public export, reprint monitoring, 175 omission leads.
 - All 42 decisions stay on record.
+
+## Tests
+Candidate f924782: 28 of 28 tests pass. The upgrade drill from v253 to v254, back to v253 and forward again passes, with personal data
+unchanged throughout.
