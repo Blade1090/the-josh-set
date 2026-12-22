@@ -28,7 +28,7 @@ These change which product satisfies a game. No game leaves the census.
 | # | Game | Change | Evidence | Confidence |
 |---|---|---|---|---|
 | 6 | **Wonder Boy Collection** (1445) | Map to its own 2022 disc, not the Anniversary Collection | UPC 850010758510; EAN 4260650743757 | High |
-| 7 | **Mafia II: Definitive Edition** (737) | Satisfied by the Mafia: Trilogy disc | Three-disc set, one disc per game; EAN 5026555428262 | High |
+| 7 | **Mafia II: Definitive Edition** (737) | None: it is already mapped to Mafia: Trilogy. Confirm that this is right. | Three-disc set, one disc per game; EAN 5026555428262 | High |
 | 8 | **Oniken: Unstoppable Edition** (874) | Move the North America row to Asia | The listing's sales are the eastasiasoft set, PLAS-10339/10341 | High |
 | 9 | **Hammerwatch** (2256) | Remove the North America row | The listing's sales are the European Strictly Limited edition | High |
 | 10 | **Matterfall** (1668) | Add an Asian release | Physical in Europe and Asia; no North American disc found | High |
@@ -67,7 +67,9 @@ Every quote below was found on its live page again. These games are not in v253.
 | 26 | **Yumeutsutsu Re:Master** (3427) | Only a news article mentions English subtitles for the Asian edition | **Leave unknown.** |
 | 27 | **Atomicrops** (2281) and **Infinity Strash: Dragon Quest The Adventure of Dai** (2613) | The shop page for each contradicts itself, mentioning Switch on a PS4 listing | **Leave unknown** until a second source is found. |
 | 28 | **Labyrinth Life** (1650) | Press reports only | **Leave unknown.** |
-| 29 | **Blade Arcus from Shining EX** (2524) | One shop lists the budget reprint as Japanese only | **Leave unknown.** A shop field is weak proof that English is missing. |
+| 29 | **Zero: Tsukihami No Kamen** (2779) and **Kamen Rider: Memory of Heroez** (3226) | A shop confirms English on the **Asian** PS4 editions. The census only has the Japanese editions, and the Japanese Zero disc is listed as Japanese only. | **Add the Asian editions** as confirmed releases with English. |
+| 30 | **Tadeo Jones: La Tabla Esmeralda** (2729) | English is confirmed on the international edition, *Tad the Lost Explorer* (EAN 8424365723893). The Spanish edition was not checked. | **Accept** the international edition as the same game. |
+| 31 | **Blade Arcus from Shining EX** (2524) | One shop lists the budget reprint as Japanese only | **Leave unknown.** A shop field is weak proof that English is missing. |
 
 ## 7. Limited-print labels that will change in v253
 
@@ -75,8 +77,8 @@ Rebuilding this layer picks up publisher pages that v252 added for English. Five
 
 | # | Game | Change |
 |---|---|---|
-| 30 | **Evoland: Legendary Edition** (449), **JackQuest: The Tale of the Sword** (634), **BROK: The InvestiGator** (1849), **Toki** (2067) | Newly marked limited print only |
-| 31 | **GunLord X** (1631) | Loses "international alternative": the European copy turned out to be the same eastasiasoft edition |
+| 32 | **Evoland: Legendary Edition** (449), **JackQuest: The Tale of the Sword** (634), **BROK: The InvestiGator** (1849), **Toki** (2067) | Newly marked limited print only |
+| 33 | **GunLord X** (1631) | Loses "international alternative": the European copy turned out to be the same eastasiasoft edition |
 
 **Recommendation:** accept GunLord X. Check the four new labels, because the publisher page proves a limited edition exists but not that no standard edition does.
 
@@ -84,13 +86,13 @@ Rebuilding this layer picks up publisher pages that v252 added for English. Five
 
 | # | Item | Recommendation |
 |---|---|---|
-| 32 | **14 real covers are hidden** because the automatic PS4-banner check failed: The Jackbox Party Pack 7, Steredenn: Binary Stars, The Smurfs: Dreams, Train Sim World 4, Legendary Eleven, The Bluecoats: North & South, Story of a Gladiator, Siralim 3, Super Toy Cars 2, Pig Eat Ball, Tunche, Police Chase, Shin chan: Me and the Professor on Summer Vacation, WRATH: Aeon of Ruin | Approve them by eye in the local gallery: `tjs-scout/docs/maintenance/cover-review/2026-12-21-scout-038-062.html` |
-| 33 | **Two more covers** were found at wog.ch with matching barcodes: The Centennial Case: A Shijima Story and Starsand | Approve |
-| 34 | **Four prices** were left out because the listing shows a different European barcode: Space Blaze, Farmer's Dynasty, Zenith, Mini Motor Racing X | Leave pending, or allow a different barcode of the same edition |
+| 34 | **14 real covers are hidden** because the automatic PS4-banner check failed: The Jackbox Party Pack 7, Steredenn: Binary Stars, The Smurfs: Dreams, Train Sim World 4, Legendary Eleven, The Bluecoats: North & South, Story of a Gladiator, Siralim 3, Super Toy Cars 2, Pig Eat Ball, Tunche, Police Chase, Shin chan: Me and the Professor on Summer Vacation, WRATH: Aeon of Ruin | Approve them by eye in the local gallery: `tjs-scout/docs/maintenance/cover-review/2026-12-21-scout-038-062.html` |
+| 35 | **Two more covers** were found at wog.ch with matching barcodes: The Centennial Case: A Shijima Story and Starsand | Approve |
+| 36 | **Four prices** were left out because the listing shows a different European barcode: Space Blaze, Farmer's Dynasty, Zenith, Mini Motor Racing X | Leave pending, or allow a different barcode of the same edition |
 
 ## 9. No decision needed: kept as they are
 
-- **Keep in the census:** Super Stardust Ultra (3204), Downward Spiral: Horus Station (2459) and Agatha Christie: Murder on the Orient Express - Deluxe Edition (1563). Each was checked, and none needs excluding.
+- **Keep in the census:** Super Stardust Ultra (3204), Downward Spiral: Horus Station (2459) and Agatha Christie: Murder on the Orient Express - Deluxe Edition (1563). Each was checked, and none needs excluding. For Agatha Christie, a Swiss shop lists physical PS4 copies of both editions: Deluxe is EAN 3701529508998 and Standard is 3701529509094. The earlier recommendation had given the Standard number for the Deluxe.
 - **No confirmed region yet:** YIIK: A Postmodern RPG (1793), still in production; Blast Brigade vs. the Evil Legion of Dr. Cread (1964); Vesper: Zero Light Edition (1970).
 - **Waiting for one better source:** River City Girls 2 in Asia; PlateUp, Adam Wolfe and Earth Defense Force 6 in the US.
 - **Physical PS4 copy in doubt, more research needed:** Cross Tails (3360), where one shop lists only Switch and PS5; Transference (1770) in Japan, where two passes disagree.
@@ -100,6 +102,6 @@ Rebuilding this layer picks up publisher pages that v252 added for English. Five
 
 | # | Question | Recommendation |
 |---|---|---|
-| 35 | What counts as a normal retail alternative to a limited print? | Limited Run titles sold in open retail and Tesura standard editions: yes. Compilations: yes, for the games on them. |
-| 36 | Licence and place for the public data export | CC BY 4.0, as a GitHub release file, after a spot check |
-| 37 | Should Backup include saved searches and price targets? | Yes, before those features are released |
+| 37 | What counts as a normal retail alternative to a limited print? | Limited Run titles sold in open retail and Tesura standard editions: yes. Compilations: yes, for the games on them. |
+| 38 | Licence and place for the public data export | CC BY 4.0, as a GitHub release file, after a spot check |
+| 39 | Should Backup include saved searches and price targets? | Yes, before those features are released |
